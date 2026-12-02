@@ -9,59 +9,58 @@
     "address_line_2": "Sialkot - 51310 Punjab - Pakistan",
     "days": "Monday – Saturday",
     "hours": "8:00 AM – 6:00 PM",
-    "map_name": "MECAXE INTERNATIONAL",
-    "map_location": "",
-    "map_link": ""
+    "map_name": "MECAXE INTERNATIONAL"
   },
-  "social": {
-    "facebook": "",
-    "instagram": "",
-    "youtube": "",
-    "x": "",
-    "linkedin": "",
-    "tiktok": "",
-    "pinterest": ""
+  "seo": {
+    "title": "MECAXE INTERNATIONAL | Safety Workwear, Motorbike Wear, Uniforms & Costumes",
+    "description": "MECAXE International, Sialkot, Pakistan: manufacturer and exporter of safety workwear, hi-vis clothing, work gloves, motorbike leather suits and riding gear, uniforms and costumes. Wholesale, private label and custom orders since 2010."
+  },
+  "look": {
+    "fonts": "Industrial (Big Shoulders + Fira Sans)"
+  },
+  "intro": {
+    "enabled": true,
+    "sound": true
   },
   "hero": [
     {
       "title": "Storm Shift",
+      "model_360": "Hi-vis jacket (Storm Shift)",
+      "seconds": 6,
       "ghost": "Storm Shift",
       "text": "A waterproof, fleece-lined hi-vis parka engineered for long winter shifts, with a two-tone body, detachable hood and 50 mm reflective tape stitched at every edge.",
       "button": "Explore Storm Shift",
       "link": "#product-mx-1061",
       "image": "/assets/img/jacket3d-front.webp",
-      "turn_360": true,
-      "video": "",
-      "model_360": "Hi-vis jacket (Storm Shift)",
-      "seconds": 6
+      "turn_360": true
     },
     {
       "title": "Choose Your MECAXE",
+      "model_360": "None",
+      "seconds": 9,
       "ghost": "Choose Yours",
       "text": "Hi-vis parkas, coveralls, gloves, leather riding jackets and race suits. Pick yours: every piece is cut, sewn, branded and packed under one roof in Sialkot.",
       "button": "Explore All Products",
       "link": "#collections",
-      "image": "",
-      "turn_360": false,
-      "video": "",
+      "showcase_style": "Group",
       "showcase": [
         {
+          "product": "MX-1061 · Storm Shift Hi-Vis Parka",
           "image": "/assets/img/jacket3d-front.webp",
           "name": "Storm Shift Hi-Vis Parka",
           "category": "Jackets & Outerwear",
           "link": "#product-mx-1061",
           "color": "#d9e021",
-          "size": 0.8,
-          "product": "MX-1061 · Storm Shift Hi-Vis Parka"
+          "size": 0.8
         },
         {
+          "product": "MX-2003 · Circuit Sport One-Piece Suit",
           "image": "/assets/img/suit3d-front.webp",
           "name": "Circuit Sport One-Piece Suit",
           "category": "Motorcycle Leather Suits",
           "link": "#product-mx-2003",
           "color": "#e53935",
-          "size": 1,
-          "product": "MX-2003 · Circuit Sport One-Piece Suit"
+          "size": 1
         },
         {
           "image": "/assets/img/glove3d-front.webp",
@@ -72,230 +71,166 @@
           "size": 0.55
         },
         {
+          "product": "MX-1109 · MX-3 Hi-Vis Coverall",
           "image": "/assets/img/cov-front.webp",
           "name": "MX-3 Hi-Vis Coverall",
           "category": "Coveralls & Overalls",
           "link": "#product-mx-1109",
           "color": "#ff6a13",
-          "size": 1,
-          "product": "MX-1109 · MX-3 Hi-Vis Coverall"
+          "size": 1
         },
         {
+          "product": "MX-2013 · Roadline Leather Jacket",
           "image": "/assets/img/p-jacket.webp",
           "name": "Roadline Leather Jacket",
           "category": "Motorbike Jackets",
           "link": "#product-mx-2013",
           "color": "#c0763f",
-          "size": 0.74,
-          "product": "MX-2013 · Roadline Leather Jacket"
+          "size": 0.74
         }
       ],
-      "showcase_style": "Group",
-      "model_360": "None",
-      "seconds": 9
+      "turn_360": false
     },
     {
       "title": "Circuit Sport",
+      "model_360": "Race suit (Circuit Sport)",
+      "seconds": 6,
       "ghost": "Circuit Sport",
       "text": "A one-piece cowhide race suit in red, white and black with MECAXE prints, an aero hump, CE armour and knee sliders, worn with matching race gloves and boots.",
       "button": "Explore Circuit Sport",
       "link": "#product-mx-2003",
       "image": "/assets/img/suit3d-front.webp",
-      "turn_360": true,
-      "video": "",
-      "model_360": "Race suit (Circuit Sport)",
-      "seconds": 6
+      "turn_360": true
     },
     {
       "title": "Impact Grip",
+      "model_360": "Mechanic glove (Impact Grip)",
+      "seconds": 6,
       "ghost": "Impact Grip",
       "text": "A hi-vis mechanic glove with TPR impact guards on the knuckles and fingers, a textured grip palm and a black cuff with a pull tab, built for workshop and site work.",
       "button": "Explore Mechanic Gloves",
       "link": "#collection-mechanic-impact-gloves",
       "image": "/assets/img/glove3d-front.webp",
-      "turn_360": true,
-      "video": "",
-      "model_360": "Mechanic glove (Impact Grip)",
-      "seconds": 6
+      "turn_360": true
+    }
+  ],
+  "reel": [
+    {
+      "top_text": "FBR PAKISTAN",
+      "bottom_text": "REGISTERED",
+      "icon": "Document with tick"
+    },
+    {
+      "top_text": "REGISTERED",
+      "bottom_text": "FACTORY",
+      "icon": "Factory"
+    },
+    {
+      "top_text": "HIGH VISIBILITY",
+      "bottom_text": "EN ISO 20471",
+      "icon": "Hi-vis vest"
+    },
+    {
+      "top_text": "WORK GLOVES",
+      "bottom_text": "EN 388",
+      "icon": "Work glove"
+    },
+    {
+      "top_text": "HEAT & FLAME",
+      "bottom_text": "EN ISO 11612",
+      "icon": "Flame"
+    },
+    {
+      "top_text": "WELDING",
+      "bottom_text": "EN ISO 11611",
+      "icon": "Welding"
+    },
+    {
+      "top_text": "PROTECTIVE",
+      "bottom_text": "EN ISO 13688",
+      "icon": "Protective garment"
+    },
+    {
+      "top_text": "MOTORCYCLE",
+      "bottom_text": "EN 17092",
+      "icon": "Motorcycle"
+    },
+    {
+      "top_text": "IMPACT PROTECTION",
+      "bottom_text": "EN 1621",
+      "icon": "Impact shield"
+    },
+    {
+      "top_text": "MOTO GLOVES",
+      "bottom_text": "EN 13594",
+      "icon": "Motorbike glove"
+    },
+    {
+      "top_text": "ARC FLASH",
+      "bottom_text": "IEC 61482-2",
+      "icon": "Arc flash"
     }
   ],
   "images": {
     "intro": {
-      "image": "/assets/img/factory-building.webp",
-      "video": ""
+      "image": "/assets/img/factory-building.webp"
     },
     "process": [
       {
-        "image": "/assets/img/f-inquiry.webp",
-        "video": ""
+        "image": "/assets/img/f-inquiry.webp"
       },
       {
-        "image": "/assets/img/f-sample.webp",
-        "video": ""
+        "image": "/assets/img/f-sample.webp"
       },
       {
-        "image": "/assets/img/f-cutting.webp",
-        "video": ""
+        "image": "/assets/img/f-cutting.webp"
       },
       {
-        "image": "/assets/img/f-sewing.webp",
-        "video": ""
+        "image": "/assets/img/f-sewing.webp"
       },
       {
-        "image": "/assets/img/w-branding.webp",
-        "video": ""
+        "image": "/assets/img/w-branding.webp"
       },
       {
-        "image": "/assets/img/f-packing.webp",
-        "video": ""
+        "image": "/assets/img/f-packing.webp"
       }
     ],
     "partner": [
       {
-        "image": "/assets/img/w-wholesale-2.webp",
-        "video": ""
+        "image": "/assets/img/w-wholesale-2.webp"
       },
       {
-        "image": "/assets/img/w-branding-2.webp",
-        "video": ""
+        "image": "/assets/img/w-branding-2.webp"
       },
       {
-        "image": "/assets/img/w-crew-3.webp",
-        "video": ""
+        "image": "/assets/img/w-crew-3.webp"
       },
       {
-        "image": "/assets/img/w-rider-2.webp",
-        "video": ""
+        "image": "/assets/img/w-rider-2.webp"
       }
     ],
     "side_left": [
       {
-        "image": "/assets/img/w-crew.webp",
-        "video": ""
+        "image": "/assets/img/w-crew.webp"
       },
       {
-        "image": "/assets/img/n-hivis.webp",
-        "video": ""
-      },
-      {
-        "image": "/assets/img/n-winter.webp",
-        "video": ""
+        "image": "/assets/img/n-hivis.webp"
       }
     ],
     "side_right": [
       {
         "image": "/assets/img/w-rider.webp",
-        "video": ""
-      },
-      {
-        "image": "/assets/img/n-jackets.webp",
-        "video": ""
-      },
-      {
-        "image": "/assets/img/n-leathercare.webp",
-        "video": ""
+        "video": "/assets/uploads/dasa.mp4"
       }
     ],
     "coverall_front": "/assets/img/cov-front.webp",
-    "coverall_back": "/assets/img/cov-back.webp",
     "coverall_left": "/assets/img/cov-left.webp",
+    "coverall_back": "/assets/img/cov-back.webp",
     "coverall_right": "/assets/img/cov-right.webp"
   },
   "video": {
     "file": "/assets/brand-video.mp4",
     "poster": "/assets/brand-video-poster.webp"
   },
-  "video_dim": 30,
-  "intro": {
-    "enabled": true,
-    "sound": true
-  },
-  "reel": [
-    {
-      "logo": "",
-      "link": "",
-      "top_text": "FBR PAKISTAN",
-      "bottom_text": "REGISTERED",
-      "icon": "Document with tick"
-    },
-    {
-      "logo": "",
-      "link": "",
-      "top_text": "REGISTERED",
-      "bottom_text": "FACTORY",
-      "icon": "Factory"
-    },
-    {
-      "logo": "",
-      "link": "",
-      "top_text": "HIGH VISIBILITY",
-      "bottom_text": "EN ISO 20471",
-      "icon": "Hi-vis vest"
-    },
-    {
-      "logo": "",
-      "link": "",
-      "top_text": "WORK GLOVES",
-      "bottom_text": "EN 388",
-      "icon": "Work glove"
-    },
-    {
-      "logo": "",
-      "link": "",
-      "top_text": "HEAT & FLAME",
-      "bottom_text": "EN ISO 11612",
-      "icon": "Flame"
-    },
-    {
-      "logo": "",
-      "link": "",
-      "top_text": "WELDING",
-      "bottom_text": "EN ISO 11611",
-      "icon": "Welding"
-    },
-    {
-      "logo": "",
-      "link": "",
-      "top_text": "PROTECTIVE",
-      "bottom_text": "EN ISO 13688",
-      "icon": "Protective garment"
-    },
-    {
-      "logo": "",
-      "link": "",
-      "top_text": "MOTORCYCLE",
-      "bottom_text": "EN 17092",
-      "icon": "Motorcycle"
-    },
-    {
-      "logo": "",
-      "link": "",
-      "top_text": "IMPACT PROTECTION",
-      "bottom_text": "EN 1621",
-      "icon": "Impact shield"
-    },
-    {
-      "logo": "",
-      "link": "",
-      "top_text": "MOTO GLOVES",
-      "bottom_text": "EN 13594",
-      "icon": "Motorbike glove"
-    },
-    {
-      "logo": "",
-      "link": "",
-      "top_text": "ARC FLASH",
-      "bottom_text": "IEC 61482-2",
-      "icon": "Arc flash"
-    }
-  ],
-  "seo": {
-    "title": "MECAXE INTERNATIONAL | Safety Workwear, Motorbike Wear, Uniforms & Costumes",
-    "description": "MECAXE International, Sialkot, Pakistan: manufacturer and exporter of safety workwear, hi-vis clothing, work gloves, motorbike leather suits and riding gear, uniforms and costumes. Wholesale, private label and custom orders since 2010."
-  },
-  "text_changes": [],
-  "picture_changes": [],
-  "look": {
-    "fonts": "Industrial (Big Shoulders + Fira Sans)"
-  }
+  "video_dim": 30
 }
