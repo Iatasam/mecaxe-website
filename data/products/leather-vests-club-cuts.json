@@ -1,0 +1,792 @@
+{
+ "products": [
+  {
+   "sku": "MX-2068",
+   "title": "Cruiser Leather Vest",
+   "published": true,
+   "featured": true,
+   "sub_category": "Cruiser Leather Vests",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cowhide · Snap front",
+   "description": "A classic cruiser vest in heavy cowhide with a snap front and inside gun pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    },
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Heavy cowhide leather",
+    "Snap front closure",
+    "Two inside pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Leather",
+     "value": "1.2–1.4 mm cowhide"
+    },
+    {
+     "label": "Lining",
+     "value": "Satin"
+    },
+    {
+     "label": "Closure",
+     "value": "Snaps"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 outer, 2 inner"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2069",
+   "title": "Classic Club Leather Vest",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cruiser Leather Vests",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Plain back",
+   "description": "A cruiser leather vest with a plain back panel for patches, a snap front and inside pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    },
+    {
+     "name": "Black / silver",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A plain back panel for patches",
+    "Heavy cowhide leather",
+    "Two inside pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Leather",
+     "value": "1.2–1.4 mm cowhide"
+    },
+    {
+     "label": "Lining",
+     "value": "Satin, plain back"
+    },
+    {
+     "label": "Closure",
+     "value": "Snaps"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2070",
+   "title": "Zip Front Leather Vest",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cruiser Leather Vests",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Zip front",
+   "description": "A cruiser leather vest with a zip front, a snap front and inside pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Distressed brown",
+     "main": "#6b4a32",
+     "trim": "#4a3222",
+     "image": ""
+    },
+    {
+     "name": "Dark brown",
+     "main": "#3b2a1c",
+     "trim": "#2b1d14",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A zip front",
+    "Heavy cowhide leather",
+    "Two inside pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Leather",
+     "value": "1.2–1.4 mm cowhide"
+    },
+    {
+     "label": "Lining",
+     "value": "Satin"
+    },
+    {
+     "label": "Closure",
+     "value": "Zip"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2071",
+   "title": "Laced Side Leather Vest",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cruiser Leather Vests",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Laced sides",
+   "description": "A cruiser leather vest with adjustable laced sides, a snap front and inside pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / silver",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Adjustable laced sides",
+    "Heavy cowhide leather",
+    "Two inside pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Leather",
+     "value": "1.2–1.4 mm cowhide"
+    },
+    {
+     "label": "Lining",
+     "value": "Satin"
+    },
+    {
+     "label": "Closure",
+     "value": "Snaps, laced sides"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2072",
+   "title": "Buffalo Leather Vest",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cruiser Leather Vests",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Buffalo leather",
+   "description": "A cruiser leather vest with rugged buffalo leather, a snap front and inside pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Dark brown",
+     "main": "#3b2a1c",
+     "trim": "#2b1d14",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Rugged buffalo leather",
+    "Heavy cowhide leather",
+    "Two inside pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Leather",
+     "value": "1.3 mm buffalo"
+    },
+    {
+     "label": "Lining",
+     "value": "Satin"
+    },
+    {
+     "label": "Closure",
+     "value": "Snaps"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2073",
+   "title": "Concealed Carry Vest",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cruiser Leather Vests",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Concealed pockets",
+   "description": "A cruiser leather vest with two concealed inside pockets, a snap front and inside pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    },
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Two concealed inside pockets",
+    "Heavy cowhide leather",
+    "Two inside pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Leather",
+     "value": "1.2–1.4 mm cowhide"
+    },
+    {
+     "label": "Lining",
+     "value": "Satin, concealed pockets"
+    },
+    {
+     "label": "Closure",
+     "value": "Snaps"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2074",
+   "title": "Classic Denim Cut",
+   "published": true,
+   "featured": true,
+   "sub_category": "Denim Cuts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Heavy denim · Patch-ready",
+   "description": "A heavy denim cut vest with a plain back panel, ready for club patches.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Stone wash",
+     "main": "#5b7fa6",
+     "trim": "#3d5a80",
+     "image": ""
+    },
+    {
+     "name": "Dark denim",
+     "main": "#2c4361",
+     "trim": "#1f2f45",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Heavy 14 oz denim",
+    "Plain back for patches",
+    "Metal snap front"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Fabric",
+     "value": "14 oz cotton denim"
+    },
+    {
+     "label": "Back",
+     "value": "Plain panel"
+    },
+    {
+     "label": "Closure",
+     "value": "Metal snaps"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 chest, 2 inner"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2075",
+   "title": "Distressed Denim Cut",
+   "published": true,
+   "featured": false,
+   "sub_category": "Denim Cuts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Distressed",
+   "description": "A denim cut vest with a distressed, worn finish, a plain back panel for club patches.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Dark denim",
+     "main": "#2c4361",
+     "trim": "#1f2f45",
+     "image": ""
+    },
+    {
+     "name": "Mid blue",
+     "main": "#3f6690",
+     "trim": "#2c4a6b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A distressed, worn finish",
+    "Plain back for patches",
+    "Metal snap front"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Fabric",
+     "value": "14 oz denim, distressed"
+    },
+    {
+     "label": "Back",
+     "value": "Plain panel"
+    },
+    {
+     "label": "Closure",
+     "value": "Metal snaps"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2076",
+   "title": "Leather Trim Denim Cut",
+   "published": true,
+   "featured": false,
+   "sub_category": "Denim Cuts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Leather trim",
+   "description": "A denim cut vest with leather collar and trims, a plain back panel for club patches.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black denim",
+     "main": "#2a2c2f",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Grey denim",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Leather collar and trims",
+    "Plain back for patches",
+    "Metal snap front"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Fabric",
+     "value": "14 oz denim with leather trim"
+    },
+    {
+     "label": "Back",
+     "value": "Plain panel"
+    },
+    {
+     "label": "Closure",
+     "value": "Metal snaps"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2077",
+   "title": "Black Denim Cut",
+   "published": true,
+   "featured": false,
+   "sub_category": "Denim Cuts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Black denim",
+   "description": "A denim cut vest with black denim, a plain back panel for club patches.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Mid blue",
+     "main": "#3f6690",
+     "trim": "#2c4a6b",
+     "image": ""
+    },
+    {
+     "name": "Stone wash",
+     "main": "#5b7fa6",
+     "trim": "#3d5a80",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Black denim",
+    "Plain back for patches",
+    "Metal snap front"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Fabric",
+     "value": "14 oz black denim"
+    },
+    {
+     "label": "Back",
+     "value": "Plain panel"
+    },
+    {
+     "label": "Closure",
+     "value": "Metal snaps"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2078",
+   "title": "Raw Edge Denim Cut",
+   "published": true,
+   "featured": false,
+   "sub_category": "Denim Cuts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Raw edges",
+   "description": "A denim cut vest with raw cut edges, a plain back panel for club patches.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey denim",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Dark denim",
+     "main": "#2c4361",
+     "trim": "#1f2f45",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Raw cut edges",
+    "Plain back for patches",
+    "Metal snap front"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Fabric",
+     "value": "16 oz denim, raw edges"
+    },
+    {
+     "label": "Back",
+     "value": "Plain panel"
+    },
+    {
+     "label": "Closure",
+     "value": "Metal snaps"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2079",
+   "title": "Denim Club Vest · Collarless",
+   "published": true,
+   "featured": false,
+   "sub_category": "Denim Cuts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Collarless",
+   "description": "A denim cut vest with a collarless design, a plain back panel for club patches.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Stone wash",
+     "main": "#5b7fa6",
+     "trim": "#3d5a80",
+     "image": ""
+    },
+    {
+     "name": "Black denim",
+     "main": "#2a2c2f",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A collarless design",
+    "Plain back for patches",
+    "Metal snap front"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Fabric",
+     "value": "14 oz cotton denim"
+    },
+    {
+     "label": "Back",
+     "value": "Plain panel, collarless"
+    },
+    {
+     "label": "Closure",
+     "value": "Metal snaps"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  }
+ ]
+}

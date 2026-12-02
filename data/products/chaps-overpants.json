@@ -1,0 +1,792 @@
+{
+ "products": [
+  {
+   "sku": "MX-2080",
+   "title": "Leather Riding Chaps",
+   "published": true,
+   "featured": true,
+   "sub_category": "Leather Riding Chaps",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cowhide · Full-length zips",
+   "description": "Leather riding chaps with full-length leg zips and an adjustable belt, worn over your jeans.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Full-length leg zips",
+    "Adjustable belt",
+    "Quilted thermal liner"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Leather",
+     "value": "1.2 mm cowhide"
+    },
+    {
+     "label": "Zips",
+     "value": "Full length"
+    },
+    {
+     "label": "Belt",
+     "value": "Adjustable, buckle"
+    },
+    {
+     "label": "Liner",
+     "value": "Removable thermal"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2081",
+   "title": "Fringed Leather Chaps",
+   "published": true,
+   "featured": false,
+   "sub_category": "Leather Riding Chaps",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Fringe",
+   "description": "Leather riding chaps with classic side fringe, full-length leg zips and an adjustable belt.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / oxblood",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Classic side fringe",
+    "Full-length leg zips",
+    "Adjustable belt"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Leather",
+     "value": "1.2 mm cowhide, fringe"
+    },
+    {
+     "label": "Zips",
+     "value": "Full length"
+    },
+    {
+     "label": "Belt",
+     "value": "Adjustable, buckle"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2082",
+   "title": "Lined Leather Chaps",
+   "published": true,
+   "featured": false,
+   "sub_category": "Leather Riding Chaps",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Thermal liner",
+   "description": "Leather riding chaps with a removable thermal liner, full-length leg zips and an adjustable belt.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#2b1d14",
+     "image": ""
+    },
+    {
+     "name": "Grey / yellow",
+     "main": "#3b4046",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A removable thermal liner",
+    "Full-length leg zips",
+    "Adjustable belt"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Leather",
+     "value": "1.2 mm cowhide"
+    },
+    {
+     "label": "Zips",
+     "value": "Full length, liner"
+    },
+    {
+     "label": "Belt",
+     "value": "Adjustable, buckle"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2083",
+   "title": "Braided Leather Chaps",
+   "published": true,
+   "featured": false,
+   "sub_category": "Leather Riding Chaps",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Braided trim",
+   "description": "Leather riding chaps with braided side trim, full-length leg zips and an adjustable belt.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Braided side trim",
+    "Full-length leg zips",
+    "Adjustable belt"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Leather",
+     "value": "1.3 mm cowhide, braided trim"
+    },
+    {
+     "label": "Zips",
+     "value": "Full length"
+    },
+    {
+     "label": "Belt",
+     "value": "Adjustable, buckle"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2084",
+   "title": "Vented Leather Chaps",
+   "published": true,
+   "featured": false,
+   "sub_category": "Leather Riding Chaps",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Vents",
+   "description": "Leather riding chaps with zip vents for summer, full-length leg zips and an adjustable belt.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / yellow",
+     "main": "#3b4046",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Zip vents for summer",
+    "Full-length leg zips",
+    "Adjustable belt"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Leather",
+     "value": "1.2 mm cowhide"
+    },
+    {
+     "label": "Zips",
+     "value": "Full length, vents"
+    },
+    {
+     "label": "Belt",
+     "value": "Adjustable, buckle"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2085",
+   "title": "Women's Leather Chaps",
+   "published": true,
+   "featured": false,
+   "sub_category": "Leather Riding Chaps",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Women's cut",
+   "description": "Leather riding chaps with a women's cut, full-length leg zips and an adjustable belt.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / oxblood",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A women's cut",
+    "Full-length leg zips",
+    "Adjustable belt"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Leather",
+     "value": "1.1 mm cowhide, women's cut"
+    },
+    {
+     "label": "Zips",
+     "value": "Full length"
+    },
+    {
+     "label": "Belt",
+     "value": "Adjustable, buckle"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2086",
+   "title": "Textile Overpants",
+   "published": true,
+   "featured": false,
+   "sub_category": "Textile Overpants",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Waterproof · Full side zips",
+   "description": "Waterproof textile overpants with full side zips, to pull on over your trousers.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#3b4046",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "Full-length side zips",
+    "Waterproof membrane",
+    "Knee armour pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-5 · Class B"
+    },
+    {
+     "label": "Shell",
+     "value": "Abrasion-resistant textile"
+    },
+    {
+     "label": "Membrane",
+     "value": "Waterproof"
+    },
+    {
+     "label": "Zips",
+     "value": "Full length"
+    },
+    {
+     "label": "Armour pockets",
+     "value": "Knee, hip"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 5,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2087",
+   "title": "Lightweight Overpants",
+   "published": true,
+   "featured": false,
+   "sub_category": "Textile Overpants",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Packable",
+   "description": "Textile overpants with a light, packable build, full side zips and knee armour pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / oxblood",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "A light, packable build",
+    "Full-length side zips",
+    "Knee armour pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-5 · Class B"
+    },
+    {
+     "label": "Shell",
+     "value": "Lightweight textile"
+    },
+    {
+     "label": "Membrane",
+     "value": "Waterproof"
+    },
+    {
+     "label": "Zips",
+     "value": "Full length"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 5,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2088",
+   "title": "Thermal Overpants",
+   "published": true,
+   "featured": false,
+   "sub_category": "Textile Overpants",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Thermal lining",
+   "description": "Textile overpants with a thermal lining, full side zips and knee armour pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#2b1d14",
+     "image": ""
+    },
+    {
+     "name": "Grey / yellow",
+     "main": "#3b4046",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "A thermal lining",
+    "Full-length side zips",
+    "Knee armour pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-5 · Class B"
+    },
+    {
+     "label": "Shell",
+     "value": "Abrasion-resistant textile"
+    },
+    {
+     "label": "Membrane",
+     "value": "Waterproof + thermal"
+    },
+    {
+     "label": "Zips",
+     "value": "Full length"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 5,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2089",
+   "title": "Commuter Overpants",
+   "published": true,
+   "featured": false,
+   "sub_category": "Textile Overpants",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Hi-vis details",
+   "description": "Textile overpants with hi-vis reflective details, full side zips and knee armour pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "Hi-vis reflective details",
+    "Full-length side zips",
+    "Knee armour pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-5 · Class B"
+    },
+    {
+     "label": "Shell",
+     "value": "Textile with reflective panels"
+    },
+    {
+     "label": "Membrane",
+     "value": "Waterproof"
+    },
+    {
+     "label": "Zips",
+     "value": "Full length"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 5,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2090",
+   "title": "Armoured Overpants · A",
+   "published": true,
+   "featured": false,
+   "sub_category": "Textile Overpants",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Class A",
+   "description": "Textile overpants with CE knee and hip armour, full side zips and knee armour pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / yellow",
+     "main": "#3b4046",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "CE knee and hip armour",
+    "Full-length side zips",
+    "Knee armour pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-4 · Class A"
+    },
+    {
+     "label": "Shell",
+     "value": "Abrasion-resistant textile"
+    },
+    {
+     "label": "Membrane",
+     "value": "Waterproof"
+    },
+    {
+     "label": "Zips",
+     "value": "Full length"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 5,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2091",
+   "title": "Short Overpants",
+   "published": true,
+   "featured": false,
+   "sub_category": "Textile Overpants",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Short leg",
+   "description": "Textile overpants with a short leg length, full side zips and knee armour pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / oxblood",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "A short leg length",
+    "Full-length side zips",
+    "Knee armour pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-5 · Class B"
+    },
+    {
+     "label": "Shell",
+     "value": "Abrasion-resistant textile"
+    },
+    {
+     "label": "Membrane",
+     "value": "Waterproof"
+    },
+    {
+     "label": "Zips",
+     "value": "Full length, short leg"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 5,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  }
+ ]
+}

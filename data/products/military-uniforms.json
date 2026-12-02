@@ -1,0 +1,179 @@
+{
+ "products": [
+  {
+   "sku": "MX-3004",
+   "title": "Combat Uniform Set",
+   "published": true,
+   "featured": false,
+   "sub_category": "Combat Uniforms",
+   "also_in": [],
+   "tag": "Popular",
+   "spec": "Jacket + trousers · Ripstop",
+   "description": "A two-piece combat uniform in ripstop fabric, printed in the camouflage or plain colour you specify.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#3a4119",
+     "image": ""
+    },
+    {
+     "name": "Khaki",
+     "main": "#b9a37e",
+     "trim": "#8f7c5c",
+     "image": ""
+    },
+    {
+     "name": "Multi-terrain pattern",
+     "main": "#7a7a52",
+     "trim": "#4b5320",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "bullets": [
+    "Ripstop fabric, IR-treated on request",
+    "Elbow and knee pad pockets",
+    "Name tapes and rank tabs"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "50/50 nylon-cotton ripstop"
+    },
+    {
+     "label": "Print",
+     "value": "Your own camouflage pattern"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 5,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-3005",
+   "title": "Ceremonial Dress Uniform",
+   "published": true,
+   "featured": false,
+   "sub_category": "Dress Uniforms",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Tailored tunic + trousers",
+   "description": "A tailored ceremonial tunic and trousers with braid, buttons and insignia to your design.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy / gold",
+     "main": "#1f2a44",
+     "trim": "#f2b51d",
+     "image": ""
+    },
+    {
+     "name": "Black / silver",
+     "main": "#1b1b1d",
+     "trim": "#c9ced3",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "36",
+    "38",
+    "40",
+    "42",
+    "44",
+    "46",
+    "48",
+    "50"
+   ],
+   "bullets": [
+    "Tailored fit",
+    "Gold or silver braid and buttons",
+    "Insignia to your design"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Wool-blend gabardine"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-3006",
+   "title": "M65-Style Field Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Field Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Four pockets · Hood in collar",
+   "description": "A four-pocket field jacket with a hood stored in the collar and a removable liner.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#3a4119",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    },
+    {
+     "name": "Tan",
+     "main": "#c49a6c",
+     "trim": "#8f6d48",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "bullets": [
+    "Four bellows pockets",
+    "Hood stored in the collar",
+    "Removable quilted liner"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Nylon-cotton sateen"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 3,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  }
+ ]
+}

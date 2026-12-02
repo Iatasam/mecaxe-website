@@ -1,0 +1,154 @@
+{
+ "products": [
+  {
+   "sku": "MX-3019",
+   "title": "Leather Cat Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "Leather Cat Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Full grain lambskin · Zip front",
+   "description": "A one-piece cat suit in soft lambskin leather with a long front zip, for stage and fashion.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    },
+    {
+     "name": "Red",
+     "main": "#c0262d",
+     "trim": "#8a1a1f",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "bullets": [
+    "Soft lambskin leather",
+    "Long two-way front zip",
+    "Stretch panels for movement"
+   ],
+   "specs": [
+    {
+     "label": "Leather",
+     "value": "Lambskin, 0.6-0.8 mm"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 4,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-3020",
+   "title": "Stretch Cat Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "Stretch Cat Suits",
+   "also_in": [],
+   "tag": "New",
+   "spec": "4-way stretch · Shiny finish",
+   "description": "A four-way stretch cat suit with a glossy finish for stage shows and costume events.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    },
+    {
+     "name": "Silver",
+     "main": "#c9ced3",
+     "trim": "#9aa0a6",
+     "image": ""
+    },
+    {
+     "name": "Red",
+     "main": "#c0262d",
+     "trim": "#8a1a1f",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "bullets": [
+    "Four-way stretch",
+    "Back zip",
+    "Made in your colours"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyester / spandex, wet-look finish"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 3,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-3021",
+   "title": "Faux Leather Cat Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "Leather Cat Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "PU · Lightweight",
+   "description": "A lightweight faux leather cat suit for performers who need easy care and lower cost.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "bullets": [
+    "Lightweight PU leather",
+    "Front zip",
+    "Machine washable on cold"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "PU on stretch knit"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  }
+ ]
+}

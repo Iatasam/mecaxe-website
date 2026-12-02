@@ -1,0 +1,784 @@
+{
+ "products": [
+  {
+   "sku": "MX-2241",
+   "title": "Thermal Base Layer Undersuit",
+   "published": true,
+   "featured": false,
+   "sub_category": "Thermal Undersuits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Thermal knit · One-piece",
+   "description": "A one-piece thermal undersuit that wicks moisture and makes leather suits easier to put on.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#5a5d62",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#5a5d62",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Moisture-wicking thermal knit",
+    "Flat seams",
+    "Thumb loops"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyester-elastane thermal knit"
+    },
+    {
+     "label": "Seams",
+     "value": "Flat-lock"
+    },
+    {
+     "label": "Closure",
+     "value": "Front zip"
+    },
+    {
+     "label": "Use",
+     "value": "Under leather suits"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2242",
+   "title": "Cooling Undersuit",
+   "published": true,
+   "featured": false,
+   "sub_category": "Thermal Undersuits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cooling",
+   "description": "A thermal base layer with a cooling summer fabric, wicking moisture and making suits easier to put on.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#5a5d62",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A cooling summer fabric",
+    "Moisture-wicking thermal knit",
+    "Flat seams"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Cooling polyester mesh"
+    },
+    {
+     "label": "Seams",
+     "value": "Flat-lock"
+    },
+    {
+     "label": "Closure",
+     "value": "Front zip"
+    },
+    {
+     "label": "Use",
+     "value": "Under leather suits"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2243",
+   "title": "Merino Base Layer Set",
+   "published": true,
+   "featured": false,
+   "sub_category": "Thermal Undersuits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Merino",
+   "description": "A thermal base layer with merino wool, wicking moisture and making suits easier to put on.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / hi-vis",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Merino wool",
+    "Moisture-wicking thermal knit",
+    "Flat seams"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Merino wool blend"
+    },
+    {
+     "label": "Seams",
+     "value": "Flat-lock"
+    },
+    {
+     "label": "Closure",
+     "value": "Front zip"
+    },
+    {
+     "label": "Use",
+     "value": "Under leather suits"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2244",
+   "title": "Thermal Base Layer Top",
+   "published": true,
+   "featured": false,
+   "sub_category": "Thermal Undersuits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Top",
+   "description": "A thermal base layer with a long-sleeve top, wicking moisture and making suits easier to put on.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A long-sleeve top",
+    "Moisture-wicking thermal knit",
+    "Flat seams"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyester-elastane thermal knit"
+    },
+    {
+     "label": "Seams",
+     "value": "Flat-lock"
+    },
+    {
+     "label": "Closure",
+     "value": "Pull-over top"
+    },
+    {
+     "label": "Use",
+     "value": "Under leather suits"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2245",
+   "title": "Thermal Base Layer Pants",
+   "published": true,
+   "featured": false,
+   "sub_category": "Thermal Undersuits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Pants",
+   "description": "A thermal base layer with base-layer pants, wicking moisture and making suits easier to put on.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#5a5d62",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Base-layer pants",
+    "Moisture-wicking thermal knit",
+    "Flat seams"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyester-elastane thermal knit"
+    },
+    {
+     "label": "Seams",
+     "value": "Flat-lock"
+    },
+    {
+     "label": "Closure",
+     "value": "Elasticated waist"
+    },
+    {
+     "label": "Use",
+     "value": "Under leather suits"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2246",
+   "title": "Windproof Base Layer",
+   "published": true,
+   "featured": false,
+   "sub_category": "Thermal Undersuits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Windproof chest",
+   "description": "A thermal base layer with a windproof chest panel, wicking moisture and making suits easier to put on.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#5a5d62",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A windproof chest panel",
+    "Moisture-wicking thermal knit",
+    "Flat seams"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Thermal knit with windproof chest"
+    },
+    {
+     "label": "Seams",
+     "value": "Flat-lock"
+    },
+    {
+     "label": "Closure",
+     "value": "Front zip"
+    },
+    {
+     "label": "Use",
+     "value": "Under leather suits"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2247",
+   "title": "Waterproof Rain Over-Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "Waterproof Over-Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Waterproof · Packable",
+   "description": "A one-piece waterproof over-suit with reflective panels that packs into its own bag.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / hi-vis",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Waterproof, taped seams",
+    "Reflective panels",
+    "Packs into its own bag"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "PU-coated nylon"
+    },
+    {
+     "label": "Seams",
+     "value": "Taped"
+    },
+    {
+     "label": "Visibility",
+     "value": "Reflective panels"
+    },
+    {
+     "label": "Packing",
+     "value": "Stuff bag"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 5,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2248",
+   "title": "Two-Piece Rain Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "Waterproof Over-Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Jacket + pants",
+   "description": "A waterproof over-suit with a jacket and trouser set, taped seams and reflective panels.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#5a5d62",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A jacket and trouser set",
+    "Waterproof, taped seams",
+    "Reflective panels"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "PU-coated nylon"
+    },
+    {
+     "label": "Seams",
+     "value": "Taped"
+    },
+    {
+     "label": "Visibility",
+     "value": "Reflective panels"
+    },
+    {
+     "label": "Packing",
+     "value": "Stuff bag, 2 pieces"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 5,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2249",
+   "title": "Breathable Rain Over-Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "Waterproof Over-Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Breathable",
+   "description": "A waterproof over-suit with a breathable membrane, taped seams and reflective panels.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / hi-vis",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A breathable membrane",
+    "Waterproof, taped seams",
+    "Reflective panels"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Breathable laminated nylon"
+    },
+    {
+     "label": "Seams",
+     "value": "Taped"
+    },
+    {
+     "label": "Visibility",
+     "value": "Reflective panels"
+    },
+    {
+     "label": "Packing",
+     "value": "Stuff bag"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 5,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2250",
+   "title": "Hi-Vis Rain Over-Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "Waterproof Over-Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Hi-vis",
+   "description": "A waterproof over-suit with a hi-vis yellow body, taped seams and reflective panels.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A hi-vis yellow body",
+    "Waterproof, taped seams",
+    "Reflective panels"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "PU-coated nylon"
+    },
+    {
+     "label": "Seams",
+     "value": "Taped"
+    },
+    {
+     "label": "Visibility",
+     "value": "Hi-vis body and reflective panels"
+    },
+    {
+     "label": "Packing",
+     "value": "Stuff bag"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 5,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2251",
+   "title": "Rain Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Waterproof Over-Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Jacket only",
+   "description": "A waterproof over-suit with a jacket-only design, taped seams and reflective panels.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#5a5d62",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A jacket-only design",
+    "Waterproof, taped seams",
+    "Reflective panels"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "PU-coated nylon"
+    },
+    {
+     "label": "Seams",
+     "value": "Taped"
+    },
+    {
+     "label": "Visibility",
+     "value": "Reflective panels"
+    },
+    {
+     "label": "Packing",
+     "value": "Stuff bag, jacket"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 5,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2252",
+   "title": "Rain Pants",
+   "published": true,
+   "featured": false,
+   "sub_category": "Waterproof Over-Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Pants only",
+   "description": "A waterproof over-suit with a pants-only design with boot zips, taped seams and reflective panels.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#5a5d62",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A pants-only design with boot zips",
+    "Waterproof, taped seams",
+    "Reflective panels"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "PU-coated nylon"
+    },
+    {
+     "label": "Seams",
+     "value": "Taped"
+    },
+    {
+     "label": "Visibility",
+     "value": "Reflective panels"
+    },
+    {
+     "label": "Packing",
+     "value": "Stuff bag, pants"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 5,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  }
+ ]
+}

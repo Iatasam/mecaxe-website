@@ -1,0 +1,3752 @@
+{
+ "products": [
+  {
+   "sku": "MX-1170",
+   "title": "Rigger Leather Gloves",
+   "published": true,
+   "featured": true,
+   "sub_category": "Rigger Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Leather palm · Canvas cuff",
+   "description": "Classic rigger gloves with a soft leather palm and a stiff canvas cuff for general handling.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Tan",
+     "main": "#c49a6c",
+     "trim": "#8a5a2b",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#8a8f94",
+     "trim": "#5d6166",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Leather palm and fingers",
+    "Stiff canvas safety cuff",
+    "Cotton lining"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN ISO 21420"
+    },
+    {
+     "label": "Palm",
+     "value": "Split cowhide leather"
+    },
+    {
+     "label": "Back",
+     "value": "Leather"
+    },
+    {
+     "label": "Cuff",
+     "value": "Canvas safety cuff"
+    },
+    {
+     "label": "Lining",
+     "value": "Cotton"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1171",
+   "title": "Grain Leather Rigger Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Rigger Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Grain leather",
+   "description": "Rigger gloves with soft grain cowhide, a leather palm and canvas safety cuff.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#9a9ea3",
+     "trim": "#5d6166",
+     "image": ""
+    },
+    {
+     "name": "Brown",
+     "main": "#7a5232",
+     "trim": "#4a3020",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Soft grain cowhide",
+    "Leather palm and fingers",
+    "Canvas safety cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN ISO 21420"
+    },
+    {
+     "label": "Palm",
+     "value": "Grain cowhide leather"
+    },
+    {
+     "label": "Cuff",
+     "value": "Canvas safety cuff"
+    },
+    {
+     "label": "Lining",
+     "value": "Cotton"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1172",
+   "title": "Lined Rigger Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Rigger Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Thermal lining",
+   "description": "Rigger gloves with a warm fleece lining, a leather palm and canvas safety cuff.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Natural",
+     "main": "#d8c7a6",
+     "trim": "#8a7a5b",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#2a2c2f",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A warm fleece lining",
+    "Leather palm and fingers",
+    "Canvas safety cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN ISO 21420"
+    },
+    {
+     "label": "Palm",
+     "value": "Split cowhide leather"
+    },
+    {
+     "label": "Cuff",
+     "value": "Canvas safety cuff"
+    },
+    {
+     "label": "Lining",
+     "value": "Fleece"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1173",
+   "title": "Hi-Vis Rigger Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Rigger Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Hi-vis back",
+   "description": "Rigger gloves with a hi-vis knit back, a leather palm and canvas safety cuff.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#7a5232",
+     "trim": "#4a3020",
+     "image": ""
+    },
+    {
+     "name": "Yellow",
+     "main": "#d9b23a",
+     "trim": "#8a6a14",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A hi-vis knit back",
+    "Leather palm and fingers",
+    "Canvas safety cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN ISO 21420"
+    },
+    {
+     "label": "Palm",
+     "value": "Split cowhide leather"
+    },
+    {
+     "label": "Cuff",
+     "value": "Hi-vis canvas"
+    },
+    {
+     "label": "Lining",
+     "value": "Cotton"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1174",
+   "title": "Heavy Duty Rigger Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Rigger Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Reinforced palm",
+   "description": "Rigger gloves with a double-layer palm patch, a leather palm and canvas safety cuff.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#2a2c2f",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Tan",
+     "main": "#c49a6c",
+     "trim": "#8a5a2b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A double-layer palm patch",
+    "Leather palm and fingers",
+    "Canvas safety cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN ISO 21420"
+    },
+    {
+     "label": "Palm",
+     "value": "Split cowhide, reinforced"
+    },
+    {
+     "label": "Cuff",
+     "value": "Canvas safety cuff"
+    },
+    {
+     "label": "Lining",
+     "value": "Cotton"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1175",
+   "title": "Economy Rigger Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Rigger Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Value grade",
+   "description": "Rigger gloves with value-grade split leather, a leather palm and canvas safety cuff.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Yellow",
+     "main": "#d9b23a",
+     "trim": "#8a6a14",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#9a9ea3",
+     "trim": "#5d6166",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Value-grade split leather",
+    "Leather palm and fingers",
+    "Canvas safety cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN ISO 21420"
+    },
+    {
+     "label": "Palm",
+     "value": "Split leather, value grade"
+    },
+    {
+     "label": "Cuff",
+     "value": "Canvas safety cuff"
+    },
+    {
+     "label": "Lining",
+     "value": "Cotton"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1176",
+   "title": "Driver Leather Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Driver Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Grain cowhide leather",
+   "description": "Soft grain leather driver gloves with an elasticated back for a close fit.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Tan",
+     "main": "#c49a6c",
+     "trim": "#8a5a2b",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#9a9ea3",
+     "trim": "#5d6166",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Soft grain cowhide",
+    "Elasticated back",
+    "Keystone thumb"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN ISO 21420"
+    },
+    {
+     "label": "Leather",
+     "value": "Cowhide grain"
+    },
+    {
+     "label": "Back",
+     "value": "Elasticated"
+    },
+    {
+     "label": "Thumb",
+     "value": "Keystone"
+    },
+    {
+     "label": "Use",
+     "value": "Driving, handling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1177",
+   "title": "Goatskin Driver Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Driver Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Goatskin",
+   "description": "Leather driver gloves with supple goatskin leather, a keystone thumb and close fit.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#9a9ea3",
+     "trim": "#5d6166",
+     "image": ""
+    },
+    {
+     "name": "Brown",
+     "main": "#7a5232",
+     "trim": "#4a3020",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Supple goatskin leather",
+    "Keystone thumb",
+    "Close, flexible fit"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN ISO 21420"
+    },
+    {
+     "label": "Leather",
+     "value": "Goatskin grain"
+    },
+    {
+     "label": "Back",
+     "value": "Elasticated"
+    },
+    {
+     "label": "Use",
+     "value": "Driving, handling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1178",
+   "title": "Lined Driver Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Driver Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Thermal lining",
+   "description": "Leather driver gloves with a thermal lining, a keystone thumb and close fit.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Natural",
+     "main": "#d8c7a6",
+     "trim": "#8a7a5b",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#2a2c2f",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A thermal lining",
+    "Keystone thumb",
+    "Close, flexible fit"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN ISO 21420"
+    },
+    {
+     "label": "Leather",
+     "value": "Cowhide grain"
+    },
+    {
+     "label": "Back",
+     "value": "Elasticated, thermal lined"
+    },
+    {
+     "label": "Use",
+     "value": "Driving, handling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1179",
+   "title": "Pigskin Driver Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Driver Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Pigskin",
+   "description": "Leather driver gloves with durable pigskin leather, a keystone thumb and close fit.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#7a5232",
+     "trim": "#4a3020",
+     "image": ""
+    },
+    {
+     "name": "Yellow",
+     "main": "#d9b23a",
+     "trim": "#8a6a14",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Durable pigskin leather",
+    "Keystone thumb",
+    "Close, flexible fit"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN ISO 21420"
+    },
+    {
+     "label": "Leather",
+     "value": "Pigskin grain"
+    },
+    {
+     "label": "Back",
+     "value": "Elasticated"
+    },
+    {
+     "label": "Use",
+     "value": "Driving, handling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1180",
+   "title": "Deerskin Driver Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Driver Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Deerskin",
+   "description": "Leather driver gloves with soft deerskin leather, a keystone thumb and close fit.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#2a2c2f",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Tan",
+     "main": "#c49a6c",
+     "trim": "#8a5a2b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Soft deerskin leather",
+    "Keystone thumb",
+    "Close, flexible fit"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN ISO 21420"
+    },
+    {
+     "label": "Leather",
+     "value": "Deerskin grain"
+    },
+    {
+     "label": "Back",
+     "value": "Elasticated"
+    },
+    {
+     "label": "Use",
+     "value": "Driving, handling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1181",
+   "title": "Cut-Resistant Driver Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Driver Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cut level B",
+   "description": "Leather driver gloves with a cut-resistant lining, a keystone thumb and close fit.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Yellow",
+     "main": "#d9b23a",
+     "trim": "#8a6a14",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#9a9ea3",
+     "trim": "#5d6166",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A cut-resistant lining",
+    "Keystone thumb",
+    "Close, flexible fit"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · Cut level B"
+    },
+    {
+     "label": "Leather",
+     "value": "Cowhide grain"
+    },
+    {
+     "label": "Back",
+     "value": "Elasticated"
+    },
+    {
+     "label": "Use",
+     "value": "Driving, handling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1182",
+   "title": "TIG Welding Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tig & Welding Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Goatskin · Long cuff",
+   "description": "Thin goatskin welding gloves for TIG work, with a long split-leather cuff.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Natural",
+     "main": "#d8c7a6",
+     "trim": "#8a7a5b",
+     "image": ""
+    },
+    {
+     "name": "Tan",
+     "main": "#c49a6c",
+     "trim": "#8a5a2b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Thin goatskin for dexterity",
+    "Long protective cuff",
+    "Heat-resistant thread stitching"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 12477 type A · EN 407"
+    },
+    {
+     "label": "Palm",
+     "value": "Goatskin grain"
+    },
+    {
+     "label": "Cuff",
+     "value": "15 cm split leather"
+    },
+    {
+     "label": "Stitching",
+     "value": "Heat-resistant thread"
+    },
+    {
+     "label": "Use",
+     "value": "TIG welding"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1183",
+   "title": "MIG Welding Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tig & Welding Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Lined · Type A",
+   "description": "Leather welding gloves with a cotton lining, a long protective cuff and heat-resistant stitching.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#9a9ea3",
+     "trim": "#5d6166",
+     "image": ""
+    },
+    {
+     "name": "Brown",
+     "main": "#7a5232",
+     "trim": "#4a3020",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A cotton lining",
+    "Long protective cuff",
+    "Heat-resistant stitching"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 12477 type A · EN 407"
+    },
+    {
+     "label": "Palm",
+     "value": "Split cowhide"
+    },
+    {
+     "label": "Cuff",
+     "value": "15 cm split leather"
+    },
+    {
+     "label": "Use",
+     "value": "MIG welding"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1184",
+   "title": "Stick Welding Gauntlets",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tig & Welding Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Heavy duty · Kevlar® stitching",
+   "description": "Leather welding gloves with heavy split leather for stick welding, a long protective cuff and heat-resistant stitching.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Natural",
+     "main": "#d8c7a6",
+     "trim": "#8a7a5b",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#2a2c2f",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Heavy split leather for stick welding",
+    "Long protective cuff",
+    "Heat-resistant stitching"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 12477 type A · EN 407"
+    },
+    {
+     "label": "Palm",
+     "value": "Split cowhide"
+    },
+    {
+     "label": "Cuff",
+     "value": "15 cm split leather"
+    },
+    {
+     "label": "Use",
+     "value": "Stick (MMA) welding"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1185",
+   "title": "Goatskin TIG Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tig & Welding Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Type B · Dexterity",
+   "description": "Leather welding gloves with thin goatskin for dexterity, a long protective cuff and heat-resistant stitching.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#7a5232",
+     "trim": "#4a3020",
+     "image": ""
+    },
+    {
+     "name": "Yellow",
+     "main": "#d9b23a",
+     "trim": "#8a6a14",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Thin goatskin for dexterity",
+    "Long protective cuff",
+    "Heat-resistant stitching"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 12477 type B"
+    },
+    {
+     "label": "Palm",
+     "value": "Goatskin grain"
+    },
+    {
+     "label": "Cuff",
+     "value": "15 cm split leather"
+    },
+    {
+     "label": "Use",
+     "value": "MIG and stick welding"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1186",
+   "title": "Aluminised Welding Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tig & Welding Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Radiant heat",
+   "description": "Leather welding gloves with an aluminised back, a long protective cuff and heat-resistant stitching.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#2a2c2f",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Tan",
+     "main": "#c49a6c",
+     "trim": "#8a5a2b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "An aluminised back",
+    "Long protective cuff",
+    "Heat-resistant stitching"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 12477 type A · EN 407 level 4"
+    },
+    {
+     "label": "Palm",
+     "value": "Split cowhide"
+    },
+    {
+     "label": "Cuff",
+     "value": "15 cm split leather"
+    },
+    {
+     "label": "Use",
+     "value": "MIG and stick welding"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1187",
+   "title": "Long Cuff Welding Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tig & Welding Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "20 cm cuff",
+   "description": "Leather welding gloves with an extra-long 20 cm cuff, a long protective cuff and heat-resistant stitching.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Yellow",
+     "main": "#d9b23a",
+     "trim": "#8a6a14",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#9a9ea3",
+     "trim": "#5d6166",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "An extra-long 20 cm cuff",
+    "Long protective cuff",
+    "Heat-resistant stitching"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 12477 type A · EN 407"
+    },
+    {
+     "label": "Palm",
+     "value": "Split cowhide"
+    },
+    {
+     "label": "Cuff",
+     "value": "20 cm split leather"
+    },
+    {
+     "label": "Use",
+     "value": "MIG and stick welding"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1188",
+   "title": "Impact Mechanic Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Mechanic & Impact Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "TPR impact back",
+   "description": "Mechanic gloves with TPR impact protection on the back of the hand and a synthetic leather palm.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / hi-vis",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / orange",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "TPR impact guards",
+    "Synthetic leather palm",
+    "Hook-and-loop cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN 388 P (impact)"
+    },
+    {
+     "label": "Palm",
+     "value": "Synthetic leather"
+    },
+    {
+     "label": "Back",
+     "value": "TPR impact guards"
+    },
+    {
+     "label": "Cuff",
+     "value": "Hook and loop"
+    },
+    {
+     "label": "Use",
+     "value": "Mechanics, rigging, oil and gas"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1189",
+   "title": "Oil Grip Impact Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Mechanic & Impact Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Nitrile palm",
+   "description": "Mechanic gloves with an oil-grip nitrile palm, TPR impact guards and a synthetic leather palm.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "An oil-grip nitrile palm",
+    "TPR impact guards",
+    "Hook-and-loop cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN 388 P (impact)"
+    },
+    {
+     "label": "Palm",
+     "value": "Nitrile coated"
+    },
+    {
+     "label": "Back",
+     "value": "TPR impact guards"
+    },
+    {
+     "label": "Use",
+     "value": "Mechanics, rigging, oil and gas"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1190",
+   "title": "Cut Level F Impact Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Mechanic & Impact Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cut level F",
+   "description": "Mechanic gloves with a cut level F liner, TPR impact guards and a synthetic leather palm.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / hi-vis",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A cut level F liner",
+    "TPR impact guards",
+    "Hook-and-loop cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · Cut F · Impact P"
+    },
+    {
+     "label": "Palm",
+     "value": "Synthetic leather"
+    },
+    {
+     "label": "Back",
+     "value": "TPR impact guards"
+    },
+    {
+     "label": "Use",
+     "value": "Mechanics, rigging, oil and gas"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1191",
+   "title": "Touchscreen Mechanic Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Mechanic & Impact Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Touchscreen",
+   "description": "Mechanic gloves with touchscreen fingertips, TPR impact guards and a synthetic leather palm.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "Black / blue",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Touchscreen fingertips",
+    "TPR impact guards",
+    "Hook-and-loop cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN 388 P (impact)"
+    },
+    {
+     "label": "Palm",
+     "value": "Synthetic leather, touchscreen"
+    },
+    {
+     "label": "Back",
+     "value": "TPR impact guards"
+    },
+    {
+     "label": "Use",
+     "value": "Mechanics, rigging, oil and gas"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 1,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1192",
+   "title": "Winter Impact Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Mechanic & Impact Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Thermal lining",
+   "description": "Mechanic gloves with a thermal lining, TPR impact guards and a synthetic leather palm.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A thermal lining",
+    "TPR impact guards",
+    "Hook-and-loop cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN 388 P (impact)"
+    },
+    {
+     "label": "Palm",
+     "value": "Synthetic leather"
+    },
+    {
+     "label": "Back",
+     "value": "TPR guards, thermal lined"
+    },
+    {
+     "label": "Use",
+     "value": "Mechanics, rigging, oil and gas"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1193",
+   "title": "Light Mechanic Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Mechanic & Impact Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Lightweight",
+   "description": "Mechanic gloves with a thin, flexible build, TPR impact guards and a synthetic leather palm.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / blue",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A thin, flexible build",
+    "TPR impact guards",
+    "Hook-and-loop cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN 388 P (impact)"
+    },
+    {
+     "label": "Palm",
+     "value": "Synthetic leather"
+    },
+    {
+     "label": "Back",
+     "value": "Stretch spandex"
+    },
+    {
+     "label": "Use",
+     "value": "Mechanics, rigging, oil and gas"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1194",
+   "title": "Grip-Line Work Gloves",
+   "published": true,
+   "featured": true,
+   "sub_category": "Assembly & Precision Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Coated palm · Sizes 7–11",
+   "description": "General-purpose work gloves with a coated grip palm and a breathable knit back.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / orange",
+     "main": "#8a8f94",
+     "trim": "#ff6a13",
+     "image": ""
+    },
+    {
+     "name": "Grey / yellow",
+     "main": "#8a8f94",
+     "trim": "#efe21c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Coated palm and fingertips for grip",
+    "Breathable knit back",
+    "Knit wrist with reflective band"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN ISO 21420"
+    },
+    {
+     "label": "Palm",
+     "value": "Coated grip"
+    },
+    {
+     "label": "Back",
+     "value": "Breathable knit"
+    },
+    {
+     "label": "Cuff",
+     "value": "Knit wrist, reflective band"
+    },
+    {
+     "label": "Use",
+     "value": "Handling, construction, logistics"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1195",
+   "title": "PU Palm Precision Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Assembly & Precision Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "PU coated",
+   "description": "Assembly gloves with a thin PU-coated palm, a knitted liner and excellent dexterity.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / yellow",
+     "main": "#8a8f94",
+     "trim": "#efe21c",
+     "image": ""
+    },
+    {
+     "name": "Blue / grey",
+     "main": "#2448a8",
+     "trim": "#8a8f94",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A thin PU-coated palm",
+    "Seamless knitted liner",
+    "Touchscreen fingertips"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN ISO 21420"
+    },
+    {
+     "label": "Liner",
+     "value": "Nylon knit, 15 gauge"
+    },
+    {
+     "label": "Coating",
+     "value": "PU palm"
+    },
+    {
+     "label": "Use",
+     "value": "Assembly, warehouse"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1196",
+   "title": "Nitrile Foam Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Assembly & Precision Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Nitrile foam",
+   "description": "Assembly gloves with a breathable nitrile foam palm, a knitted liner and excellent dexterity.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#2a2c2f",
+     "trim": "#8a8f94",
+     "image": ""
+    },
+    {
+     "name": "Green / black",
+     "main": "#3f7a3a",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A breathable nitrile foam palm",
+    "Seamless knitted liner",
+    "Touchscreen fingertips"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN ISO 21420"
+    },
+    {
+     "label": "Liner",
+     "value": "Nylon knit, 15 gauge"
+    },
+    {
+     "label": "Coating",
+     "value": "Nitrile foam"
+    },
+    {
+     "label": "Use",
+     "value": "Assembly, warehouse"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1197",
+   "title": "Micro-Dot Grip Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Assembly & Precision Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Micro-dot grip",
+   "description": "Assembly gloves with a micro-dot grip palm, a knitted liner and excellent dexterity.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Blue / grey",
+     "main": "#2448a8",
+     "trim": "#8a8f94",
+     "image": ""
+    },
+    {
+     "name": "White / grey",
+     "main": "#e8e8e4",
+     "trim": "#8a8f94",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A micro-dot grip palm",
+    "Seamless knitted liner",
+    "Touchscreen fingertips"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN ISO 21420"
+    },
+    {
+     "label": "Liner",
+     "value": "Nylon knit, 15 gauge"
+    },
+    {
+     "label": "Coating",
+     "value": "PVC micro dots"
+    },
+    {
+     "label": "Use",
+     "value": "Assembly, warehouse"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1198",
+   "title": "ESD Assembly Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Assembly & Precision Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Antistatic · EN 16350",
+   "description": "Assembly gloves with carbon antistatic yarn, a knitted liner and excellent dexterity.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Green / black",
+     "main": "#3f7a3a",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Grey / orange",
+     "main": "#8a8f94",
+     "trim": "#ff6a13",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Carbon antistatic yarn",
+    "Seamless knitted liner",
+    "Touchscreen fingertips"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN 16350"
+    },
+    {
+     "label": "Liner",
+     "value": "Nylon knit, 15 gauge"
+    },
+    {
+     "label": "Coating",
+     "value": "PU palm"
+    },
+    {
+     "label": "Use",
+     "value": "Assembly, warehouse"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1199",
+   "title": "Bamboo Comfort Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Assembly & Precision Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Bamboo liner",
+   "description": "Assembly gloves with a soft bamboo-fibre liner, a knitted liner and excellent dexterity.",
+   "images": [],
+   "colors": [
+    {
+     "name": "White / grey",
+     "main": "#e8e8e4",
+     "trim": "#8a8f94",
+     "image": ""
+    },
+    {
+     "name": "Grey / yellow",
+     "main": "#8a8f94",
+     "trim": "#efe21c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A soft bamboo-fibre liner",
+    "Seamless knitted liner",
+    "Touchscreen fingertips"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN ISO 21420"
+    },
+    {
+     "label": "Liner",
+     "value": "Bamboo fibre, 18 gauge"
+    },
+    {
+     "label": "Coating",
+     "value": "PU palm"
+    },
+    {
+     "label": "Use",
+     "value": "Assembly, warehouse"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1200",
+   "title": "CutGuard Level C Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cut-Resistant Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cut level C · Nitrile coated",
+   "description": "Cut-resistant knitted gloves with a nitrile-coated palm, for glass, sheet metal and blade handling.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / black",
+     "main": "#8a8f94",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Grey / orange",
+     "main": "#8a8f94",
+     "trim": "#ff6a13",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "HPPE cut-resistant shell",
+    "Nitrile foam coated palm",
+    "Touchscreen fingertips"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · Cut level C"
+    },
+    {
+     "label": "Shell",
+     "value": "HPPE knit, 13 gauge"
+    },
+    {
+     "label": "Coating",
+     "value": "Nitrile foam"
+    },
+    {
+     "label": "Use",
+     "value": "Glass, sheet metal"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1201",
+   "title": "CutGuard Level D Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cut-Resistant Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cut level D",
+   "description": "Cut-resistant gloves with a cut level D shell, a nitrile-coated palm and touchscreen fingertips.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / yellow",
+     "main": "#8a8f94",
+     "trim": "#efe21c",
+     "image": ""
+    },
+    {
+     "name": "Blue / grey",
+     "main": "#2448a8",
+     "trim": "#8a8f94",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A cut level D shell",
+    "HPPE cut-resistant shell",
+    "Touchscreen fingertips"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · Cut level D"
+    },
+    {
+     "label": "Shell",
+     "value": "HPPE knit, 13 gauge"
+    },
+    {
+     "label": "Coating",
+     "value": "Nitrile foam"
+    },
+    {
+     "label": "Use",
+     "value": "Glass, sheet metal"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1202",
+   "title": "CutGuard Level F Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cut-Resistant Gloves",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Cut level F",
+   "description": "Cut-resistant gloves with maximum cut level F protection, a nitrile-coated palm and touchscreen fingertips.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#2a2c2f",
+     "trim": "#8a8f94",
+     "image": ""
+    },
+    {
+     "name": "Green / black",
+     "main": "#3f7a3a",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Maximum cut level F protection",
+    "HPPE cut-resistant shell",
+    "Touchscreen fingertips"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · Cut level F"
+    },
+    {
+     "label": "Shell",
+     "value": "HPPE knit, 13 gauge"
+    },
+    {
+     "label": "Coating",
+     "value": "Nitrile foam"
+    },
+    {
+     "label": "Use",
+     "value": "Glass, sheet metal"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1203",
+   "title": "Sleeved Cut Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cut-Resistant Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Wrist sleeve",
+   "description": "Cut-resistant gloves with an extended wrist sleeve, a nitrile-coated palm and touchscreen fingertips.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Blue / grey",
+     "main": "#2448a8",
+     "trim": "#8a8f94",
+     "image": ""
+    },
+    {
+     "name": "White / grey",
+     "main": "#e8e8e4",
+     "trim": "#8a8f94",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "An extended wrist sleeve",
+    "HPPE cut-resistant shell",
+    "Touchscreen fingertips"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · Cut level C"
+    },
+    {
+     "label": "Shell",
+     "value": "HPPE knit with sleeve"
+    },
+    {
+     "label": "Coating",
+     "value": "Nitrile foam"
+    },
+    {
+     "label": "Use",
+     "value": "Glass, sheet metal"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1204",
+   "title": "Oil Grip Cut Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cut-Resistant Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Sandy nitrile",
+   "description": "Cut-resistant gloves with a sandy nitrile oil grip, a nitrile-coated palm and touchscreen fingertips.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Green / black",
+     "main": "#3f7a3a",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Grey / orange",
+     "main": "#8a8f94",
+     "trim": "#ff6a13",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A sandy nitrile oil grip",
+    "HPPE cut-resistant shell",
+    "Touchscreen fingertips"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · Cut level C"
+    },
+    {
+     "label": "Shell",
+     "value": "HPPE knit, 13 gauge"
+    },
+    {
+     "label": "Coating",
+     "value": "Sandy nitrile"
+    },
+    {
+     "label": "Use",
+     "value": "Glass, sheet metal"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1205",
+   "title": "Thermal Cut Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cut-Resistant Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Thermal liner",
+   "description": "Cut-resistant gloves with a thermal liner for cold work, a nitrile-coated palm and touchscreen fingertips.",
+   "images": [],
+   "colors": [
+    {
+     "name": "White / grey",
+     "main": "#e8e8e4",
+     "trim": "#8a8f94",
+     "image": ""
+    },
+    {
+     "name": "Grey / yellow",
+     "main": "#8a8f94",
+     "trim": "#efe21c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A thermal liner for cold work",
+    "HPPE cut-resistant shell",
+    "Touchscreen fingertips"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · Cut level C"
+    },
+    {
+     "label": "Shell",
+     "value": "HPPE with thermal liner"
+    },
+    {
+     "label": "Coating",
+     "value": "Nitrile foam"
+    },
+    {
+     "label": "Use",
+     "value": "Glass, sheet metal"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1206",
+   "title": "ThermoGrip Winter Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Winter Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Thermal lining · Grip palm",
+   "description": "Lined winter work gloves with a grip-coated palm for cold-weather handling.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / orange",
+     "main": "#8a8f94",
+     "trim": "#ff6a13",
+     "image": ""
+    },
+    {
+     "name": "Black / yellow",
+     "main": "#2a2c2f",
+     "trim": "#efe21c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Thermal brushed lining",
+    "Grip-coated palm",
+    "Elastic knit wrist"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN 511"
+    },
+    {
+     "label": "Palm",
+     "value": "Coated grip"
+    },
+    {
+     "label": "Lining",
+     "value": "Thermal brushed acrylic"
+    },
+    {
+     "label": "Cuff",
+     "value": "Knit wrist"
+    },
+    {
+     "label": "Use",
+     "value": "Cold stores, winter sites"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 5,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1207",
+   "title": "Waterproof Winter Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Winter Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Fully coated",
+   "description": "Winter work gloves with a fully coated waterproof shell, a grip-coated palm and thermal lining.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / yellow",
+     "main": "#8a8f94",
+     "trim": "#efe21c",
+     "image": ""
+    },
+    {
+     "name": "Blue / grey",
+     "main": "#2448a8",
+     "trim": "#8a8f94",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A fully coated waterproof shell",
+    "Thermal brushed lining",
+    "Grip-coated palm"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN 511"
+    },
+    {
+     "label": "Palm",
+     "value": "Fully latex coated"
+    },
+    {
+     "label": "Lining",
+     "value": "Thermal brushed acrylic"
+    },
+    {
+     "label": "Use",
+     "value": "Cold stores, winter sites"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 5,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1208",
+   "title": "Freezer Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Winter Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "-30 °C",
+   "description": "Winter work gloves with extra insulation for freezers, a grip-coated palm and thermal lining.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#2a2c2f",
+     "trim": "#8a8f94",
+     "image": ""
+    },
+    {
+     "name": "Green / black",
+     "main": "#3f7a3a",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Extra insulation for freezers",
+    "Thermal brushed lining",
+    "Grip-coated palm"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN 511"
+    },
+    {
+     "label": "Palm",
+     "value": "Coated grip"
+    },
+    {
+     "label": "Lining",
+     "value": "Thinsulate™-type insulation"
+    },
+    {
+     "label": "Use",
+     "value": "Cold stores, winter sites"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 5,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1209",
+   "title": "Hi-Vis Winter Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Winter Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Hi-vis back",
+   "description": "Winter work gloves with a hi-vis back, a grip-coated palm and thermal lining.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Blue / grey",
+     "main": "#2448a8",
+     "trim": "#8a8f94",
+     "image": ""
+    },
+    {
+     "name": "White / grey",
+     "main": "#e8e8e4",
+     "trim": "#8a8f94",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A hi-vis back",
+    "Thermal brushed lining",
+    "Grip-coated palm"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN 511"
+    },
+    {
+     "label": "Palm",
+     "value": "Coated grip"
+    },
+    {
+     "label": "Lining",
+     "value": "Thermal brushed acrylic"
+    },
+    {
+     "label": "Use",
+     "value": "Roadworks, logistics"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 5,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1210",
+   "title": "Leather Winter Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Winter Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Leather palm",
+   "description": "Winter work gloves with a leather palm and fleece lining, a grip-coated palm and thermal lining.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Green / black",
+     "main": "#3f7a3a",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Grey / orange",
+     "main": "#8a8f94",
+     "trim": "#ff6a13",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A leather palm and fleece lining",
+    "Thermal brushed lining",
+    "Grip-coated palm"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN 511"
+    },
+    {
+     "label": "Palm",
+     "value": "Cowhide leather"
+    },
+    {
+     "label": "Lining",
+     "value": "Thermal brushed acrylic"
+    },
+    {
+     "label": "Use",
+     "value": "Cold stores, winter sites"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 5,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1211",
+   "title": "Touchscreen Winter Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Winter Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Touchscreen",
+   "description": "Winter work gloves with touchscreen fingertips, a grip-coated palm and thermal lining.",
+   "images": [],
+   "colors": [
+    {
+     "name": "White / grey",
+     "main": "#e8e8e4",
+     "trim": "#8a8f94",
+     "image": ""
+    },
+    {
+     "name": "Grey / yellow",
+     "main": "#8a8f94",
+     "trim": "#efe21c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Touchscreen fingertips",
+    "Thermal brushed lining",
+    "Grip-coated palm"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 388 · EN 511"
+    },
+    {
+     "label": "Palm",
+     "value": "Nitrile, touchscreen"
+    },
+    {
+     "label": "Lining",
+     "value": "Thermal brushed acrylic"
+    },
+    {
+     "label": "Use",
+     "value": "Cold stores, winter sites"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 5,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1212",
+   "title": "AV Anti-Vibration Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Anti-Vibration Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Gel padded palm",
+   "description": "Anti-vibration gloves with gel padding in the palm to reduce vibration from power tools.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / yellow",
+     "main": "#2a2c2f",
+     "trim": "#efe21c",
+     "image": ""
+    },
+    {
+     "name": "Grey / orange",
+     "main": "#5d6166",
+     "trim": "#ff6a13",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Gel-padded palm",
+    "Reinforced thumb crotch",
+    "Hook-and-loop cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 10819 · EN 388"
+    },
+    {
+     "label": "Palm",
+     "value": "Gel padding"
+    },
+    {
+     "label": "Back",
+     "value": "Breathable spandex"
+    },
+    {
+     "label": "Cuff",
+     "value": "Hook and loop"
+    },
+    {
+     "label": "Use",
+     "value": "Power tools, breakers"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1213",
+   "title": "Full Finger AV Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Anti-Vibration Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Full finger",
+   "description": "Anti-vibration gloves with full-finger protection, gel padding and a reinforced thumb crotch.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / yellow",
+     "main": "#8a8f94",
+     "trim": "#efe21c",
+     "image": ""
+    },
+    {
+     "name": "Blue / grey",
+     "main": "#2448a8",
+     "trim": "#8a8f94",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Full-finger protection",
+    "Gel-padded palm",
+    "Hook-and-loop cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 10819 · EN 388"
+    },
+    {
+     "label": "Palm",
+     "value": "Gel padding, full finger"
+    },
+    {
+     "label": "Back",
+     "value": "Breathable spandex"
+    },
+    {
+     "label": "Use",
+     "value": "Power tools, breakers"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1214",
+   "title": "Fingerless AV Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Anti-Vibration Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Fingerless",
+   "description": "Anti-vibration gloves with open fingers for dexterity, gel padding and a reinforced thumb crotch.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#2a2c2f",
+     "trim": "#8a8f94",
+     "image": ""
+    },
+    {
+     "name": "Green / black",
+     "main": "#3f7a3a",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Open fingers for dexterity",
+    "Gel-padded palm",
+    "Hook-and-loop cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 10819 · EN 388"
+    },
+    {
+     "label": "Palm",
+     "value": "Gel padding, fingerless"
+    },
+    {
+     "label": "Back",
+     "value": "Breathable spandex"
+    },
+    {
+     "label": "Use",
+     "value": "Power tools, breakers"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1215",
+   "title": "Leather AV Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Anti-Vibration Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Leather palm",
+   "description": "Anti-vibration gloves with a leather palm with gel, gel padding and a reinforced thumb crotch.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Blue / grey",
+     "main": "#2448a8",
+     "trim": "#8a8f94",
+     "image": ""
+    },
+    {
+     "name": "White / grey",
+     "main": "#e8e8e4",
+     "trim": "#8a8f94",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A leather palm with gel",
+    "Gel-padded palm",
+    "Hook-and-loop cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 10819 · EN 388"
+    },
+    {
+     "label": "Palm",
+     "value": "Leather with gel padding"
+    },
+    {
+     "label": "Back",
+     "value": "Breathable spandex"
+    },
+    {
+     "label": "Use",
+     "value": "Power tools, breakers"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1216",
+   "title": "Impact AV Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Anti-Vibration Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Impact back",
+   "description": "Anti-vibration gloves with TPR impact guards, gel padding and a reinforced thumb crotch.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Green / black",
+     "main": "#3f7a3a",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Grey / orange",
+     "main": "#8a8f94",
+     "trim": "#ff6a13",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "TPR impact guards",
+    "Gel-padded palm",
+    "Hook-and-loop cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 10819 · EN 388"
+    },
+    {
+     "label": "Palm",
+     "value": "Gel padding"
+    },
+    {
+     "label": "Back",
+     "value": "TPR impact guards"
+    },
+    {
+     "label": "Use",
+     "value": "Power tools, breakers"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1217",
+   "title": "Winter AV Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Anti-Vibration Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Thermal lining",
+   "description": "Anti-vibration gloves with a thermal lining, gel padding and a reinforced thumb crotch.",
+   "images": [],
+   "colors": [
+    {
+     "name": "White / grey",
+     "main": "#e8e8e4",
+     "trim": "#8a8f94",
+     "image": ""
+    },
+    {
+     "name": "Grey / yellow",
+     "main": "#8a8f94",
+     "trim": "#efe21c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A thermal lining",
+    "Gel-padded palm",
+    "Hook-and-loop cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 10819 · EN 388"
+    },
+    {
+     "label": "Palm",
+     "value": "Gel padding"
+    },
+    {
+     "label": "Back",
+     "value": "Thermal lined"
+    },
+    {
+     "label": "Use",
+     "value": "Power tools, breakers"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1218",
+   "title": "Electricians Insulating Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Electrical Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Insulating rubber · Class 0",
+   "description": "Insulating rubber gloves for electrical work, to be worn with leather over-gloves.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red",
+     "main": "#c0392b",
+     "trim": "#8e2a22",
+     "image": ""
+    },
+    {
+     "name": "Yellow",
+     "main": "#efc21c",
+     "trim": "#b58f0e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Insulating natural rubber",
+    "Rolled cuff",
+    "Supplied with storage bag"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 60903 · Class 0"
+    },
+    {
+     "label": "Material",
+     "value": "Natural rubber"
+    },
+    {
+     "label": "Length",
+     "value": "36 cm"
+    },
+    {
+     "label": "Use",
+     "value": "Electrical work"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1219",
+   "title": "Class 00 Insulating Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Electrical Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "500 V",
+   "description": "Electrical safety gloves with Class 00 protection up to 500 V, supplied with a storage bag.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Yellow",
+     "main": "#efc21c",
+     "trim": "#b58f0e",
+     "image": ""
+    },
+    {
+     "name": "Beige",
+     "main": "#d8c7a6",
+     "trim": "#8a7a5b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Class 00 protection up to 500 V",
+    "Inspected and tested before dispatch",
+    "Supplied with storage bag"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 60903 · Class 00"
+    },
+    {
+     "label": "Material",
+     "value": "Natural rubber"
+    },
+    {
+     "label": "Length",
+     "value": "36 cm"
+    },
+    {
+     "label": "Use",
+     "value": "Electrical work"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1220",
+   "title": "Class 1 Insulating Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Electrical Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "7,500 V",
+   "description": "Electrical safety gloves with Class 1 protection up to 7,500 V, supplied with a storage bag.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#2a2c2f",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Red",
+     "main": "#c0392b",
+     "trim": "#8e2a22",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Class 1 protection up to 7,500 V",
+    "Inspected and tested before dispatch",
+    "Supplied with storage bag"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 60903 · Class 1"
+    },
+    {
+     "label": "Material",
+     "value": "Natural rubber"
+    },
+    {
+     "label": "Length",
+     "value": "36 cm"
+    },
+    {
+     "label": "Use",
+     "value": "Electrical work"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1221",
+   "title": "Class 2 Insulating Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Electrical Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "17,000 V",
+   "description": "Electrical safety gloves with Class 2 protection up to 17,000 V, supplied with a storage bag.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Beige",
+     "main": "#d8c7a6",
+     "trim": "#8a7a5b",
+     "image": ""
+    },
+    {
+     "name": "Yellow",
+     "main": "#efc21c",
+     "trim": "#b58f0e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Class 2 protection up to 17,000 V",
+    "Inspected and tested before dispatch",
+    "Supplied with storage bag"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 60903 · Class 2"
+    },
+    {
+     "label": "Material",
+     "value": "Natural rubber"
+    },
+    {
+     "label": "Length",
+     "value": "36 cm"
+    },
+    {
+     "label": "Use",
+     "value": "Electrical work"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1222",
+   "title": "Leather Over-Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Electrical Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Goatskin",
+   "description": "Electrical safety gloves with a goatskin protector design worn over rubber insulating gloves, supplied with a storage bag.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red",
+     "main": "#c0392b",
+     "trim": "#8e2a22",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#2a2c2f",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A goatskin protector design worn over rubber insulating gloves",
+    "Inspected and tested before dispatch",
+    "Supplied with storage bag"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 60903 · Class 0"
+    },
+    {
+     "label": "Material",
+     "value": "Goatskin leather"
+    },
+    {
+     "label": "Length",
+     "value": "36 cm"
+    },
+    {
+     "label": "Use",
+     "value": "Electrical work"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1223",
+   "title": "Arc Rated Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Electrical Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "IEC 61482-2",
+   "description": "Electrical safety gloves with arc-rated FR knit, supplied with a storage bag.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Yellow",
+     "main": "#efc21c",
+     "trim": "#b58f0e",
+     "image": ""
+    },
+    {
+     "name": "Beige",
+     "main": "#d8c7a6",
+     "trim": "#8a7a5b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Arc-rated FR knit",
+    "Inspected and tested before dispatch",
+    "Supplied with storage bag"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "IEC 61482-2 · EN 407"
+    },
+    {
+     "label": "Material",
+     "value": "Natural rubber"
+    },
+    {
+     "label": "Length",
+     "value": "36 cm"
+    },
+    {
+     "label": "Use",
+     "value": "Electrical work"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1224",
+   "title": "HeatPro Heat Resistant Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Heat Resistant Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Contact heat protection",
+   "description": "Heat resistant gloves for foundries, kilns and handling hot parts.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Aluminised",
+     "main": "#b9bec4",
+     "trim": "#7d8389",
+     "image": ""
+    },
+    {
+     "name": "Tan",
+     "main": "#c49a6c",
+     "trim": "#8a5a2b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Aluminised back reflects radiant heat",
+    "Thick insulated lining",
+    "Long protective cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 407"
+    },
+    {
+     "label": "Shell",
+     "value": "Aluminised fabric and leather"
+    },
+    {
+     "label": "Lining",
+     "value": "Insulating"
+    },
+    {
+     "label": "Use",
+     "value": "Foundries, hot parts"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 5,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1225",
+   "title": "Aramid Heat Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Heat Resistant Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Aramid knit · 250 °C",
+   "description": "Heat resistant gloves with aramid knit for contact heat, an insulated lining and a long protective cuff.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Grey / red",
+     "main": "#3b4046",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Aramid knit for contact heat",
+    "Thick insulated lining",
+    "Long protective cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 407 · EN 388"
+    },
+    {
+     "label": "Shell",
+     "value": "Aramid knit"
+    },
+    {
+     "label": "Lining",
+     "value": "Insulating"
+    },
+    {
+     "label": "Use",
+     "value": "Foundries, hot parts"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 5,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1226",
+   "title": "Oven Mitts · Industrial",
+   "published": true,
+   "featured": false,
+   "sub_category": "Heat Resistant Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Mitten · 350 °C",
+   "description": "Heat resistant gloves with an industrial mitten design, an insulated lining and a long protective cuff.",
+   "images": [],
+   "colors": [
+    {
+     "name": "All black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / orange",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "An industrial mitten design",
+    "Thick insulated lining",
+    "Long protective cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 407 · EN 388"
+    },
+    {
+     "label": "Shell",
+     "value": "Aramid with silicone grip"
+    },
+    {
+     "label": "Lining",
+     "value": "Insulating"
+    },
+    {
+     "label": "Use",
+     "value": "Foundries, hot parts"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 5,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1227",
+   "title": "Foundry Gauntlets",
+   "published": true,
+   "featured": false,
+   "sub_category": "Heat Resistant Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Aluminised · 40 cm",
+   "description": "Heat resistant gloves with an aluminised 40 cm gauntlet, an insulated lining and a long protective cuff.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / red",
+     "main": "#3b4046",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Navy / red",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "An aluminised 40 cm gauntlet",
+    "Thick insulated lining",
+    "Long protective cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 407 · EN 388"
+    },
+    {
+     "label": "Shell",
+     "value": "Aluminised leather"
+    },
+    {
+     "label": "Lining",
+     "value": "Insulating"
+    },
+    {
+     "label": "Use",
+     "value": "Foundries, hot parts"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 5,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1228",
+   "title": "Silicone Grip Heat Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Heat Resistant Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Silicone grip",
+   "description": "Heat resistant gloves with a silicone grip pattern, an insulated lining and a long protective cuff.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / orange",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A silicone grip pattern",
+    "Thick insulated lining",
+    "Long protective cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 407 · EN 388"
+    },
+    {
+     "label": "Shell",
+     "value": "Aramid with silicone"
+    },
+    {
+     "label": "Lining",
+     "value": "Insulating"
+    },
+    {
+     "label": "Use",
+     "value": "Foundries, hot parts"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 5,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1229",
+   "title": "Leather Kiln Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Heat Resistant Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Leather · Lined",
+   "description": "Heat resistant gloves with thick lined leather, an insulated lining and a long protective cuff.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy / red",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Thick lined leather",
+    "Thick insulated lining",
+    "Long protective cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 407 · EN 388"
+    },
+    {
+     "label": "Shell",
+     "value": "Cowhide, lined"
+    },
+    {
+     "label": "Lining",
+     "value": "Insulating"
+    },
+    {
+     "label": "Use",
+     "value": "Foundries, hot parts"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 5,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "products": [
+  {
+   "sku": "MX-3022",
+   "title": "Victorian Gentleman Costume",
+   "published": true,
+   "featured": false,
+   "sub_category": "Victorian Costumes",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Frock coat + waistcoat",
+   "description": "A Victorian frock coat and waistcoat costume for theatre, film and themed events.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    },
+    {
+     "name": "Burgundy",
+     "main": "#6b1f2a",
+     "trim": "#4a1520",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "bullets": [
+    "Frock coat and waistcoat",
+    "Brocade waistcoat front",
+    "Made to order in bulk"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Wool-look suiting and brocade"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-3023",
+   "title": "Renaissance Gown",
+   "published": true,
+   "featured": false,
+   "sub_category": "Renaissance Costumes",
+   "also_in": [],
+   "tag": "Popular",
+   "spec": "Corset bodice · Full skirt",
+   "description": "A renaissance gown with a laced bodice, full skirt and trimmed sleeves.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Burgundy / gold",
+     "main": "#6b1f2a",
+     "trim": "#f2b51d",
+     "image": ""
+    },
+    {
+     "name": "Emerald / gold",
+     "main": "#1f6b4a",
+     "trim": "#f2b51d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "bullets": [
+    "Laced bodice",
+    "Full skirt with underskirt",
+    "Trimmed puff sleeves"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Velvet and satin"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 5,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-3024",
+   "title": "Roman Centurion Costume",
+   "published": true,
+   "featured": false,
+   "sub_category": "Ancient World Costumes",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Tunic + armour look + cape",
+   "description": "A Roman centurion costume with tunic, faux armour, belt and cape.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red / gold",
+     "main": "#c0262d",
+     "trim": "#f2b51d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "bullets": [
+    "Tunic, faux armour and cape",
+    "Leather-look belt",
+    "Helmet available as an accessory"
+   ],
+   "specs": [
+    {
+     "label": "Materials",
+     "value": "Polyester, faux leather, foam"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 3,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  }
+ ]
+}

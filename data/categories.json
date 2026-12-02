@@ -1,0 +1,576 @@
+{
+ "workwear": {
+  "name": "Safety Workwear",
+  "all": "All Workwear",
+  "description": "Our complete safety workwear range: trousers, jackets, tops, coveralls, hi-vis, flame retardant clothing, gloves and accessories.",
+  "categories": [
+   {
+    "name": "Trousers & Pants",
+    "file": "trousers-pants",
+    "description": "Cargo, holster pocket, knee pad and painters trousers, plus bib and brace overalls.",
+    "subs": [
+     "Cargo Trousers",
+     "Holster Pocket Trousers",
+     "Knee Pad Trousers",
+     "Painters Trousers",
+     "Bib & Brace"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Jackets & Outerwear",
+    "file": "jackets-outerwear",
+    "description": "Softshells, bombers, suede leather jackets, fleeces, bodywarmers, parkas and waterproof rainwear for every season.",
+    "subs": [
+     "Softshell Jackets",
+     "Bomber Jackets",
+     "Suede Leather Jackets",
+     "Fleece Jackets",
+     "Bodywarmers / Gilets",
+     "Parkas",
+     "Waterproof Rainwear"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Tops & Shirts",
+    "file": "tops-shirts",
+    "description": "Polo shirts, heavyweight T-shirts, hoodies and flannel work shirts for uniforms and teams.",
+    "subs": [
+     "Work Polo Shirts",
+     "Heavyweight T-Shirts",
+     "Sweatshirts & Hoodies",
+     "Check / Flannel Work Shirts"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Coveralls & Overalls",
+    "file": "coveralls-overalls",
+    "description": "Boiler suits, stud front coveralls and zip front coveralls.",
+    "subs": [
+     "Boiler Suits",
+     "Stud Front Coveralls",
+     "Zip Front Coveralls"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Hi-Vis Workwear",
+    "file": "hi-vis-workwear",
+    "description": "High-visibility vests, polos, jackets, trousers and hoodies in EN ISO 20471 classes 1 to 3.",
+    "subs": [
+     "Hi-Vis Vests / Waistcoats",
+     "Hi-Vis Polos",
+     "Hi-Vis Jackets",
+     "Hi-Vis Trousers",
+     "Hi-Vis Hoodies"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Flame Retardant (FR)",
+    "file": "flame-retardant-fr",
+    "description": "Flame retardant coveralls, trousers, shirts and arc flash gear for heat and flame hazards.",
+    "subs": [
+     "FR Coveralls",
+     "FR Trousers",
+     "FR Shirts",
+     "Arc Flash Gear"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Work Gloves",
+    "file": "work-gloves",
+    "description": "Hand protection for every task, from rigging and driving to welding, cut and electrical work.",
+    "subs": [
+     "Rigger Gloves",
+     "Driver Gloves",
+     "Tig & Welding Gloves",
+     "Mechanic & Impact Gloves",
+     "Assembly & Precision Gloves",
+     "Cut-Resistant Gloves",
+     "Winter Gloves",
+     "Anti-Vibration Gloves",
+     "Electrical Gloves",
+     "Heat Resistant Gloves"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Work Accessories",
+    "file": "work-accessories",
+    "description": "Tool belts, heavy duty belts, braces, work socks and tool bags.",
+    "subs": [
+     "Tool Belts",
+     "Heavy Duty Belts",
+     "Braces / Suspenders",
+     "Work Socks",
+     "Tool Bags"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   }
+  ]
+ },
+ "moto": {
+  "name": "Motorbike Wear",
+  "all": "All Motorbike Wear",
+  "description": "Our complete motorbike range: leather suits, jackets, pants, gloves, boots, MX gear, protection, luggage and custom team gear.",
+  "categories": [
+   {
+    "name": "Motorcycle Leather Suits",
+    "file": "motorcycle-leather-suits",
+    "description": "One-piece and two-piece leather racing suits for the track and fast road riding.",
+    "subs": [
+     "1-Piece Racing Suits",
+     "2-Piece Racing Suits"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Motorbike Jackets",
+    "file": "motorbike-jackets",
+    "description": "Leather, textile, mesh and touring jackets with pockets for CE armour.",
+    "subs": [
+     "Leather Jackets",
+     "Textile Jackets",
+     "Mesh Jackets",
+     "Touring Jackets"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Motorbike Pants & Jeans",
+    "file": "motorbike-pants-jeans",
+    "description": "Leather pants, Kevlar® riding jeans and touring trousers with armour pockets.",
+    "subs": [
+     "Leather Pants",
+     "Kevlar® Riding Jeans",
+     "Touring Trousers"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Riding Hoodies & Kevlar® Shirts",
+    "file": "riding-hoodies-kevlar-shirts",
+    "description": "Armored hoodies and aramid-lined flannel shirts for casual riding.",
+    "subs": [
+     "Armored Hoodies",
+     "Aramid Flannel Shirts"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Leather Vests & Club Cuts",
+    "file": "leather-vests-club-cuts",
+    "description": "Cruiser leather vests and denim cuts for riders and clubs.",
+    "subs": [
+     "Cruiser Leather Vests",
+     "Denim Cuts"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Chaps & Overpants",
+    "file": "chaps-overpants",
+    "description": "Leather riding chaps and textile overpants that go over your everyday trousers.",
+    "subs": [
+     "Leather Riding Chaps",
+     "Textile Overpants"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Motorbike Gloves",
+    "file": "motorbike-gloves",
+    "description": "Racing gauntlets, touring, summer mesh and winter riding gloves.",
+    "subs": [
+     "Racing Gauntlets",
+     "Touring Gloves",
+     "Summer Mesh Gloves",
+     "Winter Riding Gloves"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Motorbike Boots & Shoes",
+    "file": "motorbike-boots-shoes",
+    "description": "Racing boots, adventure and touring boots, and riding sneakers.",
+    "subs": [
+     "Racing Boots",
+     "Adventure / Touring Boots",
+     "Riding Sneakers"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "MX / Motocross Gear",
+    "file": "mx-motocross-gear",
+    "description": "MX jerseys, pants, gloves and off-road boots for motocross and enduro.",
+    "subs": [
+     "MX Jerseys",
+     "MX Pants",
+     "MX Gloves",
+     "Off-Road Boots"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Women's Motorbike Gear",
+    "file": "women-s-motorbike-gear",
+    "description": "Leather suits, jackets, pants and gloves cut for women riders.",
+    "subs": [
+     "Ladies Leather Suits",
+     "Ladies Jackets",
+     "Ladies Pants",
+     "Ladies Gloves"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Kids & Youth Racing Gear",
+    "file": "kids-youth-racing-gear",
+    "description": "Mini-moto suits, youth MX jerseys, pants and gloves for young riders.",
+    "subs": [
+     "Mini-Moto Suits",
+     "Youth MX Jerseys",
+     "Youth MX Pants",
+     "Youth Gloves"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Airbag Vests & Jackets",
+    "file": "airbag-vests-jackets",
+    "description": "Electronic and tethered airbag systems that add protection to your riding gear.",
+    "subs": [
+     "Electronic Airbag Systems",
+     "Tethered Airbag Systems"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Heated Riding Gear",
+    "file": "heated-riding-gear",
+    "description": "Heated jackets, gloves, vests and pants for cold-weather riding.",
+    "subs": [
+     "Heated Jackets",
+     "Heated Gloves",
+     "Heated Vests",
+     "Heated Pants"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Base Layers & Rainwear",
+    "file": "base-layers-rainwear",
+    "description": "Thermal undersuits and waterproof over-suits for every season.",
+    "subs": [
+     "Thermal Undersuits",
+     "Waterproof Over-Suits"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Protective Armor & Sliders",
+    "file": "protective-armor-sliders",
+    "description": "CE level 1 and 2 back, knee and elbow protectors, plus knee sliders.",
+    "subs": [
+     "Back Protectors",
+     "Knee Protectors",
+     "Elbow Protectors",
+     "Knee Sliders"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Headwear & Neck Protection",
+    "file": "headwear-neck-protection",
+    "description": "Balaclavas, neck tubes and skull caps for comfort under the helmet.",
+    "subs": [
+     "Balaclavas",
+     "Neck Tubes",
+     "Skull Caps"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Biker Bags & Luggage",
+    "file": "biker-bags-luggage",
+    "description": "Saddlebags, tank bags, tail bags and riding backpacks.",
+    "subs": [
+     "Saddlebags",
+     "Tank Bags",
+     "Tail Bags",
+     "Riding Backpacks"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Custom Made-to-Measure Gear",
+    "file": "custom-made-to-measure-gear",
+    "description": "Made-to-measure racing suits, team jackets and club patches in your own design.",
+    "subs": [
+     "Custom Racing Suits",
+     "Team Jackets",
+     "Club Patches"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   }
+  ]
+ },
+ "uniform": {
+  "name": "Uniforms & Costumes",
+  "all": "All Uniforms & Costumes",
+  "description": "Police, military, security, pilot and tactical uniforms, Bavarian garments, cat suits, historical, traditional, stage, western, dance and medieval costumes, plus accessories.",
+  "categories": [
+   {
+    "name": "Police Uniforms",
+    "file": "police-uniforms",
+    "description": "Duty shirts, trousers and patrol jackets made to your department's specification.",
+    "subs": [
+     "Police Shirts",
+     "Police Trousers",
+     "Police Jackets"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Military Uniforms",
+    "file": "military-uniforms",
+    "description": "Combat uniforms, ceremonial dress uniforms and field jackets in your colours and patterns.",
+    "subs": [
+     "Combat Uniforms",
+     "Dress Uniforms",
+     "Field Jackets"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Security Uniforms",
+    "file": "security-uniforms",
+    "description": "Shirts, jackets and trousers for security officers and guarding companies.",
+    "subs": [
+     "Security Shirts",
+     "Security Jackets",
+     "Security Trousers"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Pilot Uniforms",
+    "file": "pilot-uniforms",
+    "description": "Pilot shirts, captain blazers and flight suits for airlines and flying schools.",
+    "subs": [
+     "Pilot Shirts",
+     "Pilot Jackets & Blazers",
+     "Flight Suits"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Tactical Uniforms",
+    "file": "tactical-uniforms",
+    "description": "Combat shirts, tactical pants and modular vests for professional teams.",
+    "subs": [
+     "Tactical Shirts",
+     "Tactical Pants",
+     "Tactical Vests"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Bavarian Garments",
+    "file": "bavarian-garments",
+    "description": "Leather lederhosen, dirndl dresses and trachten shirts for festivals and events.",
+    "subs": [
+     "Lederhosen",
+     "Dirndl Dresses",
+     "Trachten Shirts"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Cat Suits",
+    "file": "cat-suits",
+    "description": "Leather, faux leather and stretch cat suits for stage, fashion and costume events.",
+    "subs": [
+     "Leather Cat Suits",
+     "Stretch Cat Suits"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Historical Costumes",
+    "file": "historical-costumes",
+    "description": "Victorian, renaissance and ancient world costumes for theatre, film and themed events.",
+    "subs": [
+     "Victorian Costumes",
+     "Renaissance Costumes",
+     "Ancient World Costumes"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Traditional Costumes",
+    "file": "traditional-costumes",
+    "description": "Folk costumes and national dress made to your traditional patterns.",
+    "subs": [
+     "Folk Costumes",
+     "National Dress"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Stage Costumes",
+    "file": "stage-costumes",
+    "description": "Theatre and performance costumes and marching band uniforms.",
+    "subs": [
+     "Theatre Costumes",
+     "Performance Costumes",
+     "Marching Band Uniforms"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Western Costumes",
+    "file": "western-costumes",
+    "description": "Cowboy costumes, fringed western leather jackets and western vests.",
+    "subs": [
+     "Cowboy Costumes",
+     "Western Leather Jackets",
+     "Western Vests"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Dance Costumes",
+    "file": "dance-costumes",
+    "description": "Ballroom, Latin, belly dance, ballet and contemporary dance costumes.",
+    "subs": [
+     "Ballroom & Latin Costumes",
+     "Belly Dance Costumes",
+     "Ballet & Contemporary"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Medieval Costumes",
+    "file": "medieval-costumes",
+    "description": "Knight and warrior costumes, medieval dresses and tunics, cloaks and capes.",
+    "subs": [
+     "Knight & Warrior Costumes",
+     "Medieval Dresses & Tunics",
+     "Cloaks & Capes"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Uniform Accessories",
+    "file": "uniform-accessories",
+    "description": "Caps and berets, duty belts, patches, epaulettes, ties and lanyards.",
+    "subs": [
+     "Caps & Berets",
+     "Duty Belts",
+     "Patches & Epaulettes",
+     "Ties & Lanyards"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   },
+   {
+    "name": "Costume Accessories",
+    "file": "costume-accessories",
+    "description": "Costume hats, masks and gloves to finish every costume.",
+    "subs": [
+     "Costume Hats",
+     "Masks",
+     "Costume Gloves"
+    ],
+    "picture": "",
+    "video": "",
+    "hidden": false
+   }
+  ]
+ }
+}

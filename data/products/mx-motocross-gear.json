@@ -1,0 +1,1550 @@
+{
+ "products": [
+  {
+   "sku": "MX-2133",
+   "title": "MX Pro Jersey",
+   "published": true,
+   "featured": true,
+   "sub_category": "MX Jerseys",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Breathable · Sublimated",
+   "description": "A lightweight, breathable motocross jersey with sublimated graphics.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Orange / black",
+     "main": "#ff6a13",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Blue / white",
+     "main": "#2448a8",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Breathable polyester mesh",
+    "Sublimated graphics",
+    "Athletic fit"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyester mesh"
+    },
+    {
+     "label": "Print",
+     "value": "Sublimated"
+    },
+    {
+     "label": "Cuffs",
+     "value": "Elasticated"
+    },
+    {
+     "label": "Branding",
+     "value": "Custom names and numbers"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2134",
+   "title": "MX Lite Jersey",
+   "published": true,
+   "featured": false,
+   "sub_category": "MX Jerseys",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Ultra-light",
+   "description": "A motocross jersey with an ultra-light fabric, breathable mesh and sublimated graphics.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Blue / white",
+     "main": "#2448a8",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "An ultra-light fabric",
+    "Breathable polyester mesh",
+    "Sublimated graphics"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Ultra-light polyester"
+    },
+    {
+     "label": "Print",
+     "value": "Sublimated"
+    },
+    {
+     "label": "Cuffs",
+     "value": "Elasticated"
+    },
+    {
+     "label": "Branding",
+     "value": "Custom names and numbers"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2135",
+   "title": "MX Vented Jersey",
+   "published": true,
+   "featured": false,
+   "sub_category": "MX Jerseys",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Laser vents",
+   "description": "A motocross jersey with laser-cut vents, breathable mesh and sublimated graphics.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red / white",
+     "main": "#c0392b",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Green / black",
+     "main": "#2e9e44",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Laser-cut vents",
+    "Breathable polyester mesh",
+    "Sublimated graphics"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyester with laser vents"
+    },
+    {
+     "label": "Print",
+     "value": "Sublimated"
+    },
+    {
+     "label": "Cuffs",
+     "value": "Elasticated"
+    },
+    {
+     "label": "Branding",
+     "value": "Custom names and numbers"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2136",
+   "title": "Enduro Jersey",
+   "published": true,
+   "featured": false,
+   "sub_category": "MX Jerseys",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Zip neck",
+   "description": "A motocross jersey with a zip neck for enduro, breathable mesh and sublimated graphics.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A zip neck for enduro",
+    "Breathable polyester mesh",
+    "Sublimated graphics"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyester mesh"
+    },
+    {
+     "label": "Print",
+     "value": "Sublimated"
+    },
+    {
+     "label": "Cuffs",
+     "value": "Elasticated, zip neck"
+    },
+    {
+     "label": "Branding",
+     "value": "Custom names and numbers"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2137",
+   "title": "Team MX Jersey",
+   "published": true,
+   "featured": false,
+   "sub_category": "MX Jerseys",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Team graphics",
+   "description": "A motocross jersey with custom team graphics, breathable mesh and sublimated graphics.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Green / black",
+     "main": "#2e9e44",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Orange / black",
+     "main": "#ff6a13",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Custom team graphics",
+    "Breathable polyester mesh",
+    "Sublimated graphics"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyester mesh"
+    },
+    {
+     "label": "Print",
+     "value": "Sublimated, custom design"
+    },
+    {
+     "label": "Cuffs",
+     "value": "Elasticated"
+    },
+    {
+     "label": "Branding",
+     "value": "Custom names and numbers"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2138",
+   "title": "Women's MX Jersey",
+   "published": true,
+   "featured": false,
+   "sub_category": "MX Jerseys",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Women's fit",
+   "description": "A motocross jersey with a women's fit, breathable mesh and sublimated graphics.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Blue / white",
+     "main": "#2448a8",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A women's fit",
+    "Breathable polyester mesh",
+    "Sublimated graphics"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyester mesh, women's fit"
+    },
+    {
+     "label": "Print",
+     "value": "Sublimated"
+    },
+    {
+     "label": "Cuffs",
+     "value": "Elasticated"
+    },
+    {
+     "label": "Branding",
+     "value": "Custom names and numbers"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2139",
+   "title": "MX Pro Pants",
+   "published": true,
+   "featured": true,
+   "sub_category": "MX Pants",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Leather knees · Ratchet closure",
+   "description": "Durable motocross pants with leather knee panels, stretch zones and a ratchet closure.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Orange / black",
+     "main": "#ff6a13",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Blue / white",
+     "main": "#2448a8",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "Heat-resistant leather knee panels",
+    "Stretch panels",
+    "Ratchet waist closure"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "600D polyester"
+    },
+    {
+     "label": "Knees",
+     "value": "Leather panels"
+    },
+    {
+     "label": "Closure",
+     "value": "Ratchet buckle"
+    },
+    {
+     "label": "Fit",
+     "value": "Athletic"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2140",
+   "title": "MX Lite Pants",
+   "published": true,
+   "featured": false,
+   "sub_category": "MX Pants",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Lightweight",
+   "description": "Motocross pants with a lightweight stretch build, leather knee panels and a ratchet closure.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Blue / white",
+     "main": "#2448a8",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "A lightweight stretch build",
+    "Heat-resistant leather knee panels",
+    "Ratchet waist closure"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "Stretch polyester"
+    },
+    {
+     "label": "Knees",
+     "value": "Leather panels"
+    },
+    {
+     "label": "Closure",
+     "value": "Ratchet buckle"
+    },
+    {
+     "label": "Fit",
+     "value": "Athletic"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2141",
+   "title": "MX Vented Pants",
+   "published": true,
+   "featured": false,
+   "sub_category": "MX Pants",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Vents",
+   "description": "Motocross pants with zip vents, leather knee panels and a ratchet closure.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red / white",
+     "main": "#c0392b",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Green / black",
+     "main": "#2e9e44",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "Zip vents",
+    "Heat-resistant leather knee panels",
+    "Ratchet waist closure"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "600D polyester with vents"
+    },
+    {
+     "label": "Knees",
+     "value": "Leather panels"
+    },
+    {
+     "label": "Closure",
+     "value": "Ratchet buckle"
+    },
+    {
+     "label": "Fit",
+     "value": "Athletic"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2142",
+   "title": "Enduro Pants",
+   "published": true,
+   "featured": false,
+   "sub_category": "MX Pants",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cordura®",
+   "description": "Motocross pants with Cordura® panels for enduro, leather knee panels and a ratchet closure.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "Cordura® panels for enduro",
+    "Heat-resistant leather knee panels",
+    "Ratchet waist closure"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "Cordura® panels"
+    },
+    {
+     "label": "Knees",
+     "value": "Leather panels"
+    },
+    {
+     "label": "Closure",
+     "value": "Ratchet buckle"
+    },
+    {
+     "label": "Fit",
+     "value": "Athletic"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 1,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2143",
+   "title": "Team MX Pants",
+   "published": true,
+   "featured": false,
+   "sub_category": "MX Pants",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Team graphics",
+   "description": "Motocross pants with custom team graphics, leather knee panels and a ratchet closure.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Green / black",
+     "main": "#2e9e44",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Orange / black",
+     "main": "#ff6a13",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "Custom team graphics",
+    "Heat-resistant leather knee panels",
+    "Ratchet waist closure"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "600D polyester"
+    },
+    {
+     "label": "Knees",
+     "value": "Leather panels"
+    },
+    {
+     "label": "Closure",
+     "value": "Ratchet buckle"
+    },
+    {
+     "label": "Fit",
+     "value": "Athletic, custom print"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2144",
+   "title": "Women's MX Pants",
+   "published": true,
+   "featured": false,
+   "sub_category": "MX Pants",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Women's fit",
+   "description": "Motocross pants with a women's fit, leather knee panels and a ratchet closure.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Blue / white",
+     "main": "#2448a8",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "A women's fit",
+    "Heat-resistant leather knee panels",
+    "Ratchet waist closure"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "600D polyester"
+    },
+    {
+     "label": "Knees",
+     "value": "Leather panels"
+    },
+    {
+     "label": "Closure",
+     "value": "Ratchet buckle"
+    },
+    {
+     "label": "Fit",
+     "value": "Women's"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2145",
+   "title": "MX Grip Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "MX Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Thin palm · Silicone grip",
+   "description": "Thin motocross gloves with a silicone-printed palm for grip and feel.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Orange / black",
+     "main": "#ff6a13",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Blue / white",
+     "main": "#2448a8",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Single-layer palm for feel",
+    "Silicone fingertip grip",
+    "Slip-on cuff"
+   ],
+   "specs": [
+    {
+     "label": "Palm",
+     "value": "Synthetic suede"
+    },
+    {
+     "label": "Back",
+     "value": "Stretch mesh"
+    },
+    {
+     "label": "Grip",
+     "value": "Silicone print"
+    },
+    {
+     "label": "Cuff",
+     "value": "Slip-on"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2146",
+   "title": "MX Lite Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "MX Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Ultra-thin",
+   "description": "Motocross gloves with an ultra-thin palm, a thin palm and silicone grip.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Blue / white",
+     "main": "#2448a8",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "An ultra-thin palm",
+    "Silicone fingertip grip",
+    "Slip-on cuff"
+   ],
+   "specs": [
+    {
+     "label": "Palm",
+     "value": "Single-layer synthetic"
+    },
+    {
+     "label": "Back",
+     "value": "Stretch mesh"
+    },
+    {
+     "label": "Grip",
+     "value": "Silicone print"
+    },
+    {
+     "label": "Cuff",
+     "value": "Slip-on"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2147",
+   "title": "Enduro Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "MX Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Knuckle padding",
+   "description": "Motocross gloves with padded knuckles, a thin palm and silicone grip.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red / white",
+     "main": "#c0392b",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Green / black",
+     "main": "#2e9e44",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Padded knuckles",
+    "Silicone fingertip grip",
+    "Slip-on cuff"
+   ],
+   "specs": [
+    {
+     "label": "Palm",
+     "value": "Synthetic suede"
+    },
+    {
+     "label": "Back",
+     "value": "Mesh with knuckle padding"
+    },
+    {
+     "label": "Grip",
+     "value": "Silicone print"
+    },
+    {
+     "label": "Cuff",
+     "value": "Slip-on"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2148",
+   "title": "MX Pro Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "MX Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Vented",
+   "description": "Motocross gloves with laser-cut vents, a thin palm and silicone grip.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Laser-cut vents",
+    "Silicone fingertip grip",
+    "Slip-on cuff"
+   ],
+   "specs": [
+    {
+     "label": "Palm",
+     "value": "Synthetic suede"
+    },
+    {
+     "label": "Back",
+     "value": "Vented stretch mesh"
+    },
+    {
+     "label": "Grip",
+     "value": "Silicone print"
+    },
+    {
+     "label": "Cuff",
+     "value": "Slip-on"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2149",
+   "title": "Cold Weather MX Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "MX Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Windproof",
+   "description": "Motocross gloves with a windproof back, a thin palm and silicone grip.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Green / black",
+     "main": "#2e9e44",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Orange / black",
+     "main": "#ff6a13",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A windproof back",
+    "Silicone fingertip grip",
+    "Slip-on cuff"
+   ],
+   "specs": [
+    {
+     "label": "Palm",
+     "value": "Synthetic suede"
+    },
+    {
+     "label": "Back",
+     "value": "Windproof softshell"
+    },
+    {
+     "label": "Grip",
+     "value": "Silicone print"
+    },
+    {
+     "label": "Cuff",
+     "value": "Slip-on"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2150",
+   "title": "Women's MX Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "MX Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Women's sizing",
+   "description": "Motocross gloves with women's sizing, a thin palm and silicone grip.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Blue / white",
+     "main": "#2448a8",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Women's sizing",
+    "Silicone fingertip grip",
+    "Slip-on cuff"
+   ],
+   "specs": [
+    {
+     "label": "Palm",
+     "value": "Synthetic suede, women's fit"
+    },
+    {
+     "label": "Back",
+     "value": "Stretch mesh"
+    },
+    {
+     "label": "Grip",
+     "value": "Silicone print"
+    },
+    {
+     "label": "Cuff",
+     "value": "Slip-on"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2151",
+   "title": "Off-Road MX Boots",
+   "published": true,
+   "featured": false,
+   "sub_category": "Off-Road Boots",
+   "also_in": [],
+   "tag": "None",
+   "spec": "4 buckles · Shin plate",
+   "description": "Tall off-road boots with four buckles, a shin plate and a steel shank.",
+   "images": [],
+   "colors": [
+    {
+     "name": "White / red",
+     "main": "#f2f1ee",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black / orange",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46"
+   ],
+   "bullets": [
+    "Four aluminium buckles",
+    "Shin plate and heel cup",
+    "Steel shank"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13634 · 2 2 2 2"
+    },
+    {
+     "label": "Upper",
+     "value": "Microfibre"
+    },
+    {
+     "label": "Closure",
+     "value": "4 buckles"
+    },
+    {
+     "label": "Protection",
+     "value": "Shin, ankle, heel"
+    },
+    {
+     "label": "Sole",
+     "value": "Off-road rubber"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2152",
+   "title": "MX Pro Boots",
+   "published": true,
+   "featured": false,
+   "sub_category": "Off-Road Boots",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Hinged ankle",
+   "description": "Off-road boots with a hinged ankle system, buckles, a shin plate and a steel shank.",
+   "images": [],
+   "colors": [
+    {
+     "name": "White / red",
+     "main": "#f2f1ee",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46"
+   ],
+   "bullets": [
+    "A hinged ankle system",
+    "Aluminium buckles",
+    "Shin plate and heel cup"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13634 · 2 2 2 2"
+    },
+    {
+     "label": "Upper",
+     "value": "Microfibre with hinged ankle"
+    },
+    {
+     "label": "Closure",
+     "value": "4 buckles"
+    },
+    {
+     "label": "Sole",
+     "value": "Off-road rubber"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2153",
+   "title": "Enduro Boots",
+   "published": true,
+   "featured": false,
+   "sub_category": "Off-Road Boots",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Enduro sole",
+   "description": "Off-road boots with an enduro sole for grip, buckles, a shin plate and a steel shank.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#2b1d14",
+     "image": ""
+    },
+    {
+     "name": "Black / yellow",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46"
+   ],
+   "bullets": [
+    "An enduro sole for grip",
+    "Aluminium buckles",
+    "Shin plate and heel cup"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13634 · 2 2 2 2"
+    },
+    {
+     "label": "Upper",
+     "value": "Microfibre"
+    },
+    {
+     "label": "Closure",
+     "value": "4 buckles"
+    },
+    {
+     "label": "Sole",
+     "value": "Enduro rubber"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2154",
+   "title": "Trail Boots",
+   "published": true,
+   "featured": false,
+   "sub_category": "Off-Road Boots",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Lighter",
+   "description": "Off-road boots with a lighter trail build, buckles, a shin plate and a steel shank.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    },
+    {
+     "name": "Grey / black",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46"
+   ],
+   "bullets": [
+    "A lighter trail build",
+    "Aluminium buckles",
+    "Shin plate and heel cup"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13634 · 2 2 2 2"
+    },
+    {
+     "label": "Upper",
+     "value": "Microfibre"
+    },
+    {
+     "label": "Closure",
+     "value": "3 buckles"
+    },
+    {
+     "label": "Sole",
+     "value": "Off-road rubber"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2155",
+   "title": "Waterproof Off-Road Boots",
+   "published": true,
+   "featured": false,
+   "sub_category": "Off-Road Boots",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Waterproof",
+   "description": "Off-road boots with a waterproof membrane, buckles, a shin plate and a steel shank.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / yellow",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46"
+   ],
+   "bullets": [
+    "A waterproof membrane",
+    "Aluminium buckles",
+    "Shin plate and heel cup"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13634 · 2 2 2 2"
+    },
+    {
+     "label": "Upper",
+     "value": "Microfibre with waterproof membrane"
+    },
+    {
+     "label": "Closure",
+     "value": "4 buckles"
+    },
+    {
+     "label": "Sole",
+     "value": "Off-road rubber"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2156",
+   "title": "Women's Off-Road Boots",
+   "published": true,
+   "featured": false,
+   "sub_category": "Off-Road Boots",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Women's fit",
+   "description": "Off-road boots with a women's fit, buckles, a shin plate and a steel shank.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / black",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "White / red",
+     "main": "#f2f1ee",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46"
+   ],
+   "bullets": [
+    "A women's fit",
+    "Aluminium buckles",
+    "Shin plate and heel cup"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13634 · 2 2 2 2"
+    },
+    {
+     "label": "Upper",
+     "value": "Microfibre, women's last"
+    },
+    {
+     "label": "Closure",
+     "value": "4 buckles"
+    },
+    {
+     "label": "Sole",
+     "value": "Off-road rubber"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  }
+ ]
+}

@@ -1,0 +1,1956 @@
+{
+ "products": [
+  {
+   "sku": "MX-1116",
+   "title": "SiteGuard Hi-Vis Vest",
+   "published": true,
+   "featured": true,
+   "sub_category": "Hi-Vis Vests / Waistcoats",
+   "also_in": [],
+   "tag": "None",
+   "spec": "EN ISO 20471 · Class 2",
+   "description": "A lightweight hi-vis vest for everyday site work, with two bands of reflective tape and shoulder braces.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#2a2c2f",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#2a2c2f",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Two horizontal tape bands plus shoulder braces",
+    "Front zip closure",
+    "Fits over jackets and hoodies"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 2"
+    },
+    {
+     "label": "Fabric",
+     "value": "100% polyester knit, 120 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective, sewn on"
+    },
+    {
+     "label": "Closure",
+     "value": "Front zip"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1117",
+   "title": "Foreman Hi-Vis Vest",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Vests / Waistcoats",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Class 2 · ID pocket",
+   "description": "A supervisor vest with a clear ID pocket, phone pocket and pen slots, built on our standard hi-vis body.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow / navy",
+     "main": "#efe21c",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Signal orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Clear ID badge pocket",
+    "Phone and pen pockets",
+    "Two-tone body with navy panel"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 2"
+    },
+    {
+     "label": "Fabric",
+     "value": "Polyester knit, 140 gsm"
+    },
+    {
+     "label": "Pockets",
+     "value": "ID, phone, pen"
+    },
+    {
+     "label": "Closure",
+     "value": "Front zip"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1118",
+   "title": "AirFlow Mesh Vest",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Vests / Waistcoats",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Breathable mesh · Class 2",
+   "description": "A breathable mesh hi-vis vest for hot climates and long summer shifts.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#2a2c2f",
+     "image": ""
+    },
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#2a2c2f",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Open mesh fabric for airflow",
+    "Lightweight for all-day wear",
+    "Hook-and-loop front closure"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 2"
+    },
+    {
+     "label": "Fabric",
+     "value": "Polyester mesh, 100 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Closure",
+     "value": "Hook and loop"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1119",
+   "title": "Surveyor Utility Vest",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Vests / Waistcoats",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Multi-pocket · Class 2",
+   "description": "A multi-pocket utility vest for surveyors and engineers, with room for tablets, radios and drawings.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow / navy",
+     "main": "#efe21c",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Large back pocket for drawings",
+    "Radio loop and tablet pocket",
+    "Adjustable side straps"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 2"
+    },
+    {
+     "label": "Fabric",
+     "value": "Poly-oxford, 150 gsm"
+    },
+    {
+     "label": "Pockets",
+     "value": "10, incl. back document pocket"
+    },
+    {
+     "label": "Fit",
+     "value": "Adjustable sides"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1120",
+   "title": "Economy Hi-Vis Vest",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Vests / Waistcoats",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Hook-and-loop",
+   "description": "A hi-vis vest with a simple hook-and-loop front, two reflective bands and shoulder braces.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#2a2c2f",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A simple hook-and-loop front",
+    "Two reflective bands and braces",
+    "Fits over jackets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 2"
+    },
+    {
+     "label": "Fabric",
+     "value": "100% polyester knit, 120 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective, sewn on"
+    },
+    {
+     "label": "Closure",
+     "value": "Hook and loop"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1121",
+   "title": "Executive Hi-Vis Waistcoat",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Vests / Waistcoats",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Two-tone · ID pocket",
+   "description": "A hi-vis vest with a two-tone body and ID pocket, two reflective bands and shoulder braces.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#2a2c2f",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A two-tone body and ID pocket",
+    "Two reflective bands and braces",
+    "Fits over jackets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 2"
+    },
+    {
+     "label": "Fabric",
+     "value": "Polyester, two-tone, 140 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective, sewn on"
+    },
+    {
+     "label": "Closure",
+     "value": "Front zip"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1122",
+   "title": "Breakaway Hi-Vis Vest",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Vests / Waistcoats",
+   "also_in": [],
+   "tag": "None",
+   "spec": "5-point breakaway",
+   "description": "A hi-vis vest with five-point safety breakaway, two reflective bands and shoulder braces.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#2a2c2f",
+     "image": ""
+    },
+    {
+     "name": "Signal orange / black",
+     "main": "#ff6a13",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Five-point safety breakaway",
+    "Two reflective bands and braces",
+    "Fits over jackets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 2"
+    },
+    {
+     "label": "Fabric",
+     "value": "100% polyester knit, 120 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective, sewn on"
+    },
+    {
+     "label": "Closure",
+     "value": "5-point breakaway"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1123",
+   "title": "Class 1 Hi-Vis Waistcoat",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Vests / Waistcoats",
+   "also_in": [],
+   "tag": "None",
+   "spec": "EN ISO 20471 · Class 1",
+   "description": "A hi-vis vest with a short Class 1 cut, two reflective bands and shoulder braces.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow / navy",
+     "main": "#efe21c",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A short Class 1 cut",
+    "Two reflective bands and braces",
+    "Fits over jackets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 1"
+    },
+    {
+     "label": "Fabric",
+     "value": "100% polyester knit, 120 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective, sewn on"
+    },
+    {
+     "label": "Closure",
+     "value": "Front zip"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1124",
+   "title": "Hi-Vis Polo Shirt",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Polos",
+   "also_in": [],
+   "tag": "None",
+   "spec": "EN ISO 20471 · Class 2",
+   "description": "A breathable hi-vis polo shirt with reflective tape, for warm-weather work in high-visibility areas.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Moisture-wicking bird-eye knit",
+    "Two reflective bands",
+    "Navy collar and placket"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 2"
+    },
+    {
+     "label": "Fabric",
+     "value": "Polyester bird-eye, 150 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective, sewn on"
+    },
+    {
+     "label": "Collar",
+     "value": "Knitted, navy"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1125",
+   "title": "Long Sleeve Hi-Vis Polo",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Polos",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Long sleeves · Class 3",
+   "description": "A hi-vis polo shirt with long sleeves and arm bands, reflective tape and a knitted collar.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#2a2c2f",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Long sleeves and arm bands",
+    "Reflective tape, sewn on",
+    "Knitted collar"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 3"
+    },
+    {
+     "label": "Fabric",
+     "value": "Polyester bird-eye, 150 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Collar",
+     "value": "Knitted"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1126",
+   "title": "Two-Tone Hi-Vis Polo",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Polos",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Navy lower panel",
+   "description": "A hi-vis polo shirt with a navy lower body panel, reflective tape and a knitted collar.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#2a2c2f",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A navy lower body panel",
+    "Reflective tape, sewn on",
+    "Knitted collar"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 2"
+    },
+    {
+     "label": "Fabric",
+     "value": "Polyester, two-tone, 160 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Collar",
+     "value": "Knitted"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1127",
+   "title": "Segmented Tape Hi-Vis Polo",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Polos",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Segmented tape",
+   "description": "A hi-vis polo shirt with flexible segmented reflective tape, reflective tape and a knitted collar.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#2a2c2f",
+     "image": ""
+    },
+    {
+     "name": "Signal orange / black",
+     "main": "#ff6a13",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Flexible segmented reflective tape",
+    "Reflective tape, sewn on",
+    "Knitted collar"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 2"
+    },
+    {
+     "label": "Fabric",
+     "value": "Polyester bird-eye, 150 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "Segmented heat-transfer"
+    },
+    {
+     "label": "Collar",
+     "value": "Knitted"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1128",
+   "title": "Cotton Comfort Hi-Vis Polo",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Polos",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cotton-backed",
+   "description": "A hi-vis polo shirt with a cotton-backed inner face, reflective tape and a knitted collar.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow / navy",
+     "main": "#efe21c",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A cotton-backed inner face",
+    "Reflective tape, sewn on",
+    "Knitted collar"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 2"
+    },
+    {
+     "label": "Fabric",
+     "value": "Polyester / cotton-backed, 180 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Collar",
+     "value": "Knitted"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1129",
+   "title": "Pocket Hi-Vis Polo",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Polos",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Chest pocket",
+   "description": "A hi-vis polo shirt with a chest pen pocket, reflective tape and a knitted collar.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange / black",
+     "main": "#ff6a13",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Signal orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A chest pen pocket",
+    "Reflective tape, sewn on",
+    "Knitted collar"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 2"
+    },
+    {
+     "label": "Fabric",
+     "value": "Polyester bird-eye, 150 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Collar",
+     "value": "Knitted, navy"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1130",
+   "title": "Hi-Vis Bomber Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Padded · Class 3",
+   "description": "A hi-vis jacket with a short padded bomber cut, reflective tape and a waterproof shell.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#2a2c2f",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A short padded bomber cut",
+    "Reflective tape on body and arms",
+    "Waterproof shell"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 3 · EN 343"
+    },
+    {
+     "label": "Shell",
+     "value": "Polyester oxford, padded"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Hood",
+     "value": "Concealed"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1131",
+   "title": "Hi-Vis Fleece Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Anti-pill fleece",
+   "description": "A hi-vis jacket with an anti-pill fleece body, reflective tape and a waterproof shell.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#2a2c2f",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "An anti-pill fleece body",
+    "Reflective tape on body and arms",
+    "Waterproof shell"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 3 · EN 343"
+    },
+    {
+     "label": "Shell",
+     "value": "Polyester fleece, 300 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Hood",
+     "value": "Concealed"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 4,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1132",
+   "title": "Hi-Vis 3-in-1 Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Removable inner",
+   "description": "A hi-vis jacket with a removable inner jacket, reflective tape and a waterproof shell.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#2a2c2f",
+     "image": ""
+    },
+    {
+     "name": "Signal orange / black",
+     "main": "#ff6a13",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A removable inner jacket",
+    "Reflective tape on body and arms",
+    "Waterproof shell"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 3 · EN 343"
+    },
+    {
+     "label": "Shell",
+     "value": "300D Oxford, PU coated"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Hood",
+     "value": "Detachable"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 4,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1133",
+   "title": "Hi-Vis Bodywarmer",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Sleeveless · Class 2",
+   "description": "A hi-vis jacket with a padded sleeveless body, reflective tape and a waterproof shell.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow / navy",
+     "main": "#efe21c",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A padded sleeveless body",
+    "Reflective tape on body and arms",
+    "Waterproof shell"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 2"
+    },
+    {
+     "label": "Shell",
+     "value": "300D Oxford, PU coated"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Hood",
+     "value": "Concealed"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1134",
+   "title": "Hi-Vis Cargo Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Trousers",
+   "also_in": [
+    "Cargo Trousers"
+   ],
+   "tag": "None",
+   "spec": "Class 1 · Knee-pad pockets",
+   "description": "Hi-vis cargo trousers with reflective bands, knee-pad pockets and plenty of storage.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow / navy",
+     "main": "#efe21c",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Signal orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Two reflective bands per leg",
+    "Knee-pad pockets",
+    "Cargo and rule pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 1"
+    },
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton, 270 gsm"
+    },
+    {
+     "label": "Knees",
+     "value": "Pad pockets"
+    },
+    {
+     "label": "Pockets",
+     "value": "7"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1135",
+   "title": "Hi-Vis Holster Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Holster pockets · Class 2",
+   "description": "Hi-vis work trousers with detachable holster pockets, two reflective bands per leg and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#2a2c2f",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Detachable holster pockets",
+    "Two reflective bands per leg",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 2"
+    },
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton, 270 gsm"
+    },
+    {
+     "label": "Knees",
+     "value": "Pad pockets"
+    },
+    {
+     "label": "Pockets",
+     "value": "7"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1136",
+   "title": "Hi-Vis Rain Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Waterproof · EN 343",
+   "description": "Hi-vis work trousers with a waterproof, taped shell, two reflective bands per leg and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#2a2c2f",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A waterproof, taped shell",
+    "Two reflective bands per leg",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 1"
+    },
+    {
+     "label": "Fabric",
+     "value": "PU-coated polyester"
+    },
+    {
+     "label": "Knees",
+     "value": "Pad pockets"
+    },
+    {
+     "label": "Pockets",
+     "value": "7"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1137",
+   "title": "Hi-Vis Stretch Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Stretch panels",
+   "description": "Hi-vis work trousers with stretch panels for movement, two reflective bands per leg and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#2a2c2f",
+     "image": ""
+    },
+    {
+     "name": "Signal orange / black",
+     "main": "#ff6a13",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Stretch panels for movement",
+    "Two reflective bands per leg",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 1"
+    },
+    {
+     "label": "Fabric",
+     "value": "Polyester-elastane, 250 gsm"
+    },
+    {
+     "label": "Knees",
+     "value": "Pad pockets"
+    },
+    {
+     "label": "Pockets",
+     "value": "7"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1138",
+   "title": "Hi-Vis Winter Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Padded · Class 2",
+   "description": "Hi-vis work trousers with a padded lining, two reflective bands per leg and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow / navy",
+     "main": "#efe21c",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A padded lining",
+    "Two reflective bands per leg",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 1"
+    },
+    {
+     "label": "Fabric",
+     "value": "Polyester oxford, padded"
+    },
+    {
+     "label": "Knees",
+     "value": "Pad pockets"
+    },
+    {
+     "label": "Pockets",
+     "value": "7"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1139",
+   "title": "Hi-Vis Shorts",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Class 1 · Summer",
+   "description": "Hi-vis work trousers with a short summer cut, two reflective bands per leg and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange / black",
+     "main": "#ff6a13",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Signal orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A short summer cut",
+    "Two reflective bands per leg",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 1"
+    },
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton, 270 gsm"
+    },
+    {
+     "label": "Knees",
+     "value": "Pad pockets"
+    },
+    {
+     "label": "Pockets",
+     "value": "6"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1140",
+   "title": "Hi-Vis Hoodie",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Hoodies",
+   "also_in": [],
+   "tag": "New",
+   "spec": "EN ISO 20471 · Class 3",
+   "description": "A fleece-backed hi-vis hoodie with reflective tape on the body and sleeves.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow / navy",
+     "main": "#efe21c",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Brushed fleece back",
+    "Reflective tape on body and sleeves",
+    "Kangaroo pocket"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 3"
+    },
+    {
+     "label": "Fabric",
+     "value": "Polyester fleece, 280 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Hood",
+     "value": "Drawcord"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 4,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1141",
+   "title": "Hi-Vis Zip Hoodie",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Hoodies",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Full zip · Class 3",
+   "description": "A hi-vis hoodie with a full-length zip, a brushed fleece back and reflective tape.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#2a2c2f",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A full-length zip",
+    "Reflective tape on body and sleeves",
+    "Brushed fleece back"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 3"
+    },
+    {
+     "label": "Fabric",
+     "value": "Polyester fleece, 280 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Closure",
+     "value": "Full zip"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1142",
+   "title": "Hi-Vis Sweatshirt",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Hoodies",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Crew neck · Class 2",
+   "description": "A hi-vis hoodie with a crew neck, a brushed fleece back and reflective tape.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#2a2c2f",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A crew neck",
+    "Reflective tape on body and sleeves",
+    "Brushed fleece back"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 2"
+    },
+    {
+     "label": "Fabric",
+     "value": "Polyester fleece, 280 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Hood",
+     "value": "Drawcord"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 4,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1143",
+   "title": "Two-Tone Hi-Vis Hoodie",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Hoodies",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Navy panels",
+   "description": "A hi-vis hoodie with navy lower panels, a brushed fleece back and reflective tape.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#2a2c2f",
+     "image": ""
+    },
+    {
+     "name": "Signal orange / black",
+     "main": "#ff6a13",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Navy lower panels",
+    "Reflective tape on body and sleeves",
+    "Brushed fleece back"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 3"
+    },
+    {
+     "label": "Fabric",
+     "value": "Polyester fleece, two-tone"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Hood",
+     "value": "Drawcord"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 4,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1144",
+   "title": "Hi-Vis Softshell Hoodie",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Hoodies",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Water-repellent",
+   "description": "A hi-vis hoodie with a water-repellent softshell face, a brushed fleece back and reflective tape.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow / navy",
+     "main": "#efe21c",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A water-repellent softshell face",
+    "Reflective tape on body and sleeves",
+    "Brushed fleece back"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 3"
+    },
+    {
+     "label": "Fabric",
+     "value": "Softshell, 280 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Hood",
+     "value": "Drawcord"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1145",
+   "title": "Hi-Vis Sherpa Hoodie",
+   "published": true,
+   "featured": false,
+   "sub_category": "Hi-Vis Hoodies",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Sherpa lining",
+   "description": "A hi-vis hoodie with a sherpa lining, a brushed fleece back and reflective tape.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange / black",
+     "main": "#ff6a13",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Signal orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A sherpa lining",
+    "Reflective tape on body and sleeves",
+    "Brushed fleece back"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 3"
+    },
+    {
+     "label": "Fabric",
+     "value": "Fleece with sherpa lining"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Hood",
+     "value": "Drawcord"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 4,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  }
+ ]
+}

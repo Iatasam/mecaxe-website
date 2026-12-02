@@ -1,0 +1,169 @@
+{
+ "products": [
+  {
+   "sku": "MX-3016",
+   "title": "Short Leather Lederhosen",
+   "published": true,
+   "featured": false,
+   "sub_category": "Lederhosen",
+   "also_in": [],
+   "tag": "Best seller",
+   "spec": "Goat suede · Embroidered",
+   "description": "Short lederhosen in soft goat suede with traditional embroidery and matching braces.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Dark brown",
+     "main": "#5a3a26",
+     "trim": "#3a2618",
+     "image": ""
+    },
+    {
+     "name": "Light brown",
+     "main": "#c49a6c",
+     "trim": "#8f6d48",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58"
+   ],
+   "bullets": [
+    "Soft goat suede",
+    "Traditional embroidery",
+    "H-braces included"
+   ],
+   "specs": [
+    {
+     "label": "Leather",
+     "value": "Goat suede, 1.0-1.2 mm"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 3,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-3017",
+   "title": "Knee-Length Lederhosen",
+   "published": true,
+   "featured": false,
+   "sub_category": "Lederhosen",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cowhide · Kniebund",
+   "description": "Knee-length kniebund lederhosen in cowhide, for festivals and traditional events.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Dark brown",
+     "main": "#5a3a26",
+     "trim": "#3a2618",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "44",
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58"
+   ],
+   "bullets": [
+    "Knee-length with lacing",
+    "Embroidered side seams",
+    "Braces included"
+   ],
+   "specs": [
+    {
+     "label": "Leather",
+     "value": "Cowhide suede"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-3018",
+   "title": "Classic Dirndl Dress",
+   "published": true,
+   "featured": false,
+   "sub_category": "Dirndl Dresses",
+   "also_in": [],
+   "tag": "Popular",
+   "spec": "Dress + blouse + apron",
+   "description": "A three-piece dirndl with dress, blouse and apron in festival colours.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Green / pink",
+     "main": "#2f5d3a",
+     "trim": "#e5a9b5",
+     "image": ""
+    },
+    {
+     "name": "Navy / red",
+     "main": "#1f2a44",
+     "trim": "#c0262d",
+     "image": ""
+    },
+    {
+     "name": "Burgundy / gold",
+     "main": "#6b1f2a",
+     "trim": "#f2b51d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "32",
+    "34",
+    "36",
+    "38",
+    "40",
+    "42",
+    "44",
+    "46"
+   ],
+   "bullets": [
+    "Dress, blouse and apron included",
+    "Front lacing and buttons",
+    "Midi length"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Cotton and polyester blend"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 3,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  }
+ ]
+}

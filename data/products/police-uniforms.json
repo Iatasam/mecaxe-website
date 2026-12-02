@@ -1,0 +1,174 @@
+{
+ "products": [
+  {
+   "sku": "MX-3001",
+   "title": "Duty Shirt Long Sleeve",
+   "published": true,
+   "featured": false,
+   "sub_category": "Police Shirts",
+   "also_in": [],
+   "tag": "Popular",
+   "spec": "Epaulettes · Badge tabs",
+   "description": "A long-sleeve duty shirt with epaulettes, badge tabs and pen pockets, made to your department's colours and specification.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#2f4a6b",
+     "image": ""
+    },
+    {
+     "name": "Light blue",
+     "main": "#9cc3e6",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "White",
+     "main": "#f2f1ee",
+     "trim": "#d9d6cf",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "bullets": [
+    "Epaulettes and badge / name tabs",
+    "Mic loops on both shoulders",
+    "Made to your department specification"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton, 140 gsm"
+    },
+    {
+     "label": "Minimum order",
+     "value": "100 pieces per colour"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 5,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-3002",
+   "title": "Duty Cargo Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Police Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cargo pockets · Ripstop",
+   "description": "Hard-wearing duty trousers in ripstop fabric with cargo pockets and a reinforced seat.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#2f4a6b",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "28",
+    "30",
+    "32",
+    "34",
+    "36",
+    "38",
+    "40",
+    "42",
+    "44"
+   ],
+   "bullets": [
+    "Ripstop poly-cotton",
+    "Two cargo pockets with flaps",
+    "Reinforced knees and seat"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton ripstop, 220 gsm"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 5,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-3003",
+   "title": "Patrol Softshell Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Police Jackets",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Waterproof · Reflective",
+   "description": "A waterproof softshell patrol jacket with reflective trim and ID panels front and back.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    },
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#2f4a6b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "bullets": [
+    "Waterproof, breathable softshell",
+    "Reflective trim and ID panels",
+    "Radio pocket and mic loops"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "3-layer softshell, 10,000 mm"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  }
+ ]
+}

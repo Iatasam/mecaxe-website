@@ -1,0 +1,103 @@
+{
+ "articles": [
+  {
+   "slug": "hi-vis-classes",
+   "title": "Class 1, 2 or 3: picking the right hi-vis",
+   "published": true,
+   "category": "Guides",
+   "summary": "What the EN ISO 20471 classes mean, how much reflective tape each one needs, and which class your site should ask for.",
+   "image": "/assets/img/n-hivis.webp",
+   "read_minutes": 4,
+   "publish_date": "2026-11-14",
+   "body": "<p>EN ISO 20471 is the European standard for high-visibility clothing for professional use. It sorts garments into three classes, based on the minimum area of fluorescent background material and retroreflective tape the garment must show.</p><div class=\"nw-tw\"><table><thead><tr><th scope=\"col\">Class</th><th scope=\"col\">Fluorescent background</th><th scope=\"col\">Reflective tape</th><th scope=\"col\">Typical garments</th></tr></thead><tbody><tr><th scope=\"row\">Class 1</th><td>0.14 m²</td><td>0.10 m²</td><td>Lightweight vests, some trousers</td></tr><tr><th scope=\"row\">Class 2</th><td>0.50 m²</td><td>0.13 m²</td><td>Vests, polos, T-shirts</td></tr><tr><th scope=\"row\">Class 3</th><td>0.80 m²</td><td>0.20 m²</td><td>Jackets with sleeves, coveralls, jacket and trouser sets</td></tr></tbody></table></div><h2>Which class does your site need?</h2><p>The class follows from your own risk assessment: how fast traffic moves near your people, how busy the background is, and whether they work in poor light or bad weather. Work next to fast road or rail traffic usually calls for Class 3. Warehouses, yards and slower traffic areas are often covered by Class 2. Always check the rules that apply in your country and on your site.</p><h2>Combining garments</h2><p>Two garments can reach a higher class together. A Class 2 jacket worn with Class 1 trousers, for example, can be certified as a Class 3 ensemble, but only when that combination has been tested and is stated on the label.</p><h2>Keep it working</h2><ul><li>Check the label for the maximum number of wash cycles.</li><li>Replace garments when the fluorescent colour fades or the tape cracks or peels.</li><li>Do not cover reflective tape with logos, bags or other clothing.</li></ul><p class=\"nw-note\">Every hi-vis product on this website lists its standard and class in the specifications. Ask us for the test report together with your quotation.</p>"
+  },
+  {
+   "slug": "leather-or-textile",
+   "title": "Leather or textile for your next riding jacket?",
+   "published": true,
+   "category": "Guides",
+   "summary": "Abrasion, weather and comfort compared, season by season, so you can pick the jacket that fits how you ride.",
+   "image": "/assets/img/n-jackets.webp",
+   "read_minutes": 5,
+   "publish_date": "2026-11-06",
+   "body": "<p>Both materials can protect you well. The right choice depends on how and where you ride, and on the protection class on the label.</p><h2>Abrasion</h2><p>Cowhide leather of 1.1 to 1.4 mm gives very high abrasion resistance for its weight, which is why most track suits are leather. Modern textiles such as Cordura® and high-denier polyester, often reinforced with aramid in the impact zones, can also reach high protection classes.</p><h2>Weather</h2><p>Textile jackets win in changing weather: a waterproof membrane, a removable thermal liner and zip vents let one jacket work through most of the year. Leather needs a liner in the cold and care after rain.</p><div class=\"nw-tw\"><table><thead><tr><th scope=\"col\"></th><th scope=\"col\">Leather</th><th scope=\"col\">Textile</th></tr></thead><tbody><tr><th scope=\"row\">Abrasion</th><td>Excellent</td><td>Good to very good</td></tr><tr><th scope=\"row\">Rain</th><td>Needs care</td><td>Waterproof membrane</td></tr><tr><th scope=\"row\">Hot weather</th><td>Perforated versions</td><td>Mesh panels and vents</td></tr><tr><th scope=\"row\">Cold</th><td>Liner needed</td><td>Removable thermal liner</td></tr><tr><th scope=\"row\">Care</th><td>Clean and condition</td><td>Wash as per label</td></tr></tbody></table></div><h2>Look for the class, not only the material</h2><p>Motorcycle garments are tested to EN 17092 and labelled AAA, AA, A, B or C, from highest to lowest protection. Compare the class first, then choose the material that suits your riding.</p><p class=\"nw-note\">Sport riding and track days: leather. Commuting and touring in all weathers: textile. Many riders own both.</p>"
+  },
+  {
+   "slug": "cutting-room",
+   "title": "A day in our cutting room",
+   "published": true,
+   "category": "Factory",
+   "summary": "From hide selection and fabric checks to pattern pieces, this is where every MECAXE jacket and coverall starts.",
+   "image": "/assets/img/f-cutting.webp",
+   "read_minutes": 3,
+   "publish_date": "2026-10-28",
+   "body": "<p>Every MECAXE jacket, coverall and pair of gloves starts as a flat pattern on the cutting table. This is the step that decides fit, strength and how well the finished garment holds its shape.</p><h2>Checking materials first</h2><p>Before cutting, materials are checked: hide thickness and surface for leather, weight and colour shade for fabrics, and the correct reflective tape and trims for hi-vis orders.</p><h2>Leather is cut piece by piece</h2><p>No two hides are the same. Leather panels are laid out by hand so scars and thin areas stay out of the parts that take the most stress, such as shoulders, elbows and seat.</p><h2>Textiles are cut in layers</h2><p>Fabrics for workwear are spread in layers and cut together, so every size in an order matches. Each bundle is labelled with its size and order before it moves to the stitching lines.</p><ul><li>Patterns graded for every size</li><li>Panels matched by colour shade</li><li>Bundles labelled by size and order</li><li>Checked again before stitching</li></ul>"
+  },
+  {
+   "slug": "en-388-explained",
+   "title": "EN 388 explained: reading the code on a work glove",
+   "published": true,
+   "category": "Guides",
+   "summary": "The shield and numbers on a work glove tell you how it resists abrasion, cuts, tears, punctures and impact. Here is how to read them.",
+   "image": "/assets/img/n-gloves.webp",
+   "read_minutes": 4,
+   "publish_date": "2026-10-18",
+   "body": "<p>The shield pictogram with a row of numbers on a work glove shows its rating to EN 388, the European standard for protection against mechanical risks. The current version uses four digits followed by one or two letters.</p><div class=\"nw-tw\"><table><thead><tr><th scope=\"col\">Position</th><th scope=\"col\">Test</th><th scope=\"col\">Scale</th></tr></thead><tbody><tr><th scope=\"row\">1</th><td>Abrasion resistance</td><td>0 to 4</td></tr><tr><th scope=\"row\">2</th><td>Cut resistance, coupe test</td><td>0 to 5, or X</td></tr><tr><th scope=\"row\">3</th><td>Tear resistance</td><td>0 to 4</td></tr><tr><th scope=\"row\">4</th><td>Puncture resistance</td><td>0 to 4</td></tr><tr><th scope=\"row\">5</th><td>Cut resistance, ISO 13997 (TDM)</td><td>A to F</td></tr><tr><th scope=\"row\">6</th><td>Impact protection (optional)</td><td>P</td></tr></tbody></table></div><p>An X means the test was not done or does not apply. High cut-resistant materials can blunt the blade in the coupe test, so for those gloves the letter from the TDM test is the value to compare.</p><h2>An example</h2><p>A glove marked 4X43C has abrasion level 4, no coupe result, tear level 4, puncture level 3 and cut level C.</p><h2>Matching the glove to the job</h2><ul><li>General handling and construction: look at abrasion and grip first.</li><li>Sheet metal, glass and sharp edges: choose cut level C or higher.</li><li>Demolition, mining and heavy handling: look for the P mark for impact protection.</li></ul><p class=\"nw-note\">Our work gloves show their EN 388 rating in the product specifications.</p>"
+  },
+  {
+   "slug": "armour-level-1-or-2",
+   "title": "Motorcycle armour: Level 1 or Level 2?",
+   "published": true,
+   "category": "Guides",
+   "summary": "What the CE levels on shoulder, elbow, knee and back protectors measure, and how to choose between them.",
+   "image": "/assets/img/n-armour.webp",
+   "read_minutes": 4,
+   "publish_date": "2026-10-09",
+   "body": "<p>Impact protectors in motorcycle clothing are tested by dropping a weight onto them and measuring how much force passes through. The lower the transmitted force, the better the protection.</p><div class=\"nw-tw\"><table><thead><tr><th scope=\"col\">Protector</th><th scope=\"col\">Standard</th><th scope=\"col\">Level 1</th><th scope=\"col\">Level 2</th></tr></thead><tbody><tr><th scope=\"row\">Shoulder, elbow, hip, knee</th><td>EN 1621-1</td><td>Average 35 kN or less</td><td>Average 20 kN or less</td></tr><tr><th scope=\"row\">Back</th><td>EN 1621-2</td><td>Average 18 kN or less</td><td>Average 9 kN or less</td></tr></tbody></table></div><h2>Which one to choose</h2><p>Level 2 absorbs more energy and is the better choice for sport riding, touring at speed and track days. Level 1 protectors are lighter and more flexible, which some riders prefer for city riding and hot weather. Modern Level 2 protectors are thin enough for most jackets and trousers.</p><h2>Fit matters as much as level</h2><ul><li>The protector must sit on the joint when you are in your riding position.</li><li>Check that the pockets hold the protector firmly, without sliding.</li><li>Chest protectors are tested to EN 1621-3 and airbags to EN 1621-4.</li></ul><p class=\"nw-note\">Our jackets, suits and pants list the armour level they take in the product specifications.</p>"
+  },
+  {
+   "slug": "private-label-from-sample-to-shipment",
+   "title": "Private label: from sample to shipment",
+   "published": true,
+   "category": "B2B",
+   "summary": "How a private label order runs with MECAXE International, from your first brief to the cartons that leave our facility.",
+   "image": "/assets/img/w-branding.webp",
+   "read_minutes": 3,
+   "publish_date": "2026-09-30",
+   "body": "<p>Private label means we manufacture the garments and you sell them under your own brand. This is how an order usually runs.</p><ol><li>Brief: tell us the garment, fabric, colours, sizes, quantities and any standard it must meet.</li><li>Sample: we make a sample for you to check fit, materials and finish.</li><li>Approval and branding: you approve the sample and choose embroidery, printing, woven labels, hang tags and packaging.</li><li>Production: the order is cut, stitched and finished in our facility in Sialkot.</li><li>Inspection: garments are checked before packing. Third-party inspection can be arranged if you need it.</li><li>Packing and shipping: cartons are packed and labelled to your instructions and shipped on the agreed terms.</li></ol><p class=\"nw-note\">Send us your brief and we will come back with a quotation and a sample plan.</p>"
+  },
+  {
+   "slug": "layering-for-winter-shifts",
+   "title": "Layering for winter shifts outdoors",
+   "published": true,
+   "category": "Guides",
+   "summary": "Three layers keep outdoor crews warm and dry through a long winter shift. Here is what each layer should do.",
+   "image": "/assets/img/n-winter.webp",
+   "read_minutes": 3,
+   "publish_date": "2026-09-22",
+   "body": "<p>Several thin layers keep workers warmer than one heavy jacket, and they can be adjusted as the weather and the work change.</p><h2>1. Base layer</h2><p>Next to the skin, a base layer should move sweat away from the body. Cotton holds moisture and gets cold, so choose a wicking fabric for heavy work in the cold.</p><h2>2. Mid layer</h2><p>A fleece, softshell or bodywarmer traps warm air. A bodywarmer keeps the core warm and leaves the arms free to move.</p><h2>3. Outer shell</h2><p>The outer layer keeps out wind and rain. A waterproof, breathable parka with taped seams is the most versatile choice. Where hi-vis is required, the outer layer must be the hi-vis garment, so nothing covers the reflective tape.</p><ul><li>Insulated gloves with a good grip</li><li>Thermal socks and a hat or skull cap</li><li>A spare base layer for long or wet shifts</li></ul>"
+  },
+  {
+   "slug": "caring-for-leather-riding-gear",
+   "title": "Caring for leather riding gear",
+   "published": true,
+   "category": "Guides",
+   "summary": "A few minutes of care after riding keeps a leather jacket supple, strong and protective for many seasons.",
+   "image": "/assets/img/n-leathercare.webp",
+   "read_minutes": 3,
+   "publish_date": "2026-09-10",
+   "body": "<p>Leather protects best when it stays supple. Dry, cracked leather tears more easily, so regular care is part of keeping your gear safe.</p><h2>After every ride</h2><ul><li>Wipe off dust and insects with a soft, damp cloth.</li><li>Let wet leather dry at room temperature, never next to a heater or in the sun.</li><li>Hang the jacket on a wide hanger so the shoulders keep their shape.</li></ul><h2>A few times a year</h2><ul><li>Clean with a mild leather cleaner.</li><li>Apply a leather conditioner and let it soak in.</li><li>Remove the armour and liner before cleaning, and wash the liner as per its label.</li></ul><h2>Check before the season</h2><p>Look at the seams, zips and armour pockets. Loose stitching in the shoulders, elbows or seat should be repaired before you ride.</p>"
+  },
+  {
+   "slug": "flame-retardant-workwear-basics",
+   "title": "Flame retardant workwear: EN ISO 11612 basics",
+   "published": true,
+   "category": "Guides",
+   "summary": "What the letters and numbers on FR clothing mean, and how to keep its protection through wear and washing.",
+   "image": "/assets/img/n-fr.webp",
+   "read_minutes": 4,
+   "publish_date": "2026-08-28",
+   "body": "<p>EN ISO 11612 covers clothing that protects against heat and flame. Each garment is marked with codes for the hazards it was tested against.</p><div class=\"nw-tw\"><table><thead><tr><th scope=\"col\">Code</th><th scope=\"col\">Protection against</th><th scope=\"col\">Levels</th></tr></thead><tbody><tr><th scope=\"row\">A1 / A2</th><td>Limited flame spread</td><td>Pass</td></tr><tr><th scope=\"row\">B</th><td>Convective heat</td><td>1 to 3</td></tr><tr><th scope=\"row\">C</th><td>Radiant heat</td><td>1 to 4</td></tr><tr><th scope=\"row\">D</th><td>Molten aluminium splash</td><td>1 to 3</td></tr><tr><th scope=\"row\">E</th><td>Molten iron splash</td><td>1 to 3</td></tr><tr><th scope=\"row\">F</th><td>Contact heat</td><td>1 to 3</td></tr></tbody></table></div><h2>Related standards</h2><ul><li>EN ISO 11611: clothing for welding and allied processes, Class 1 or Class 2.</li><li>IEC 61482-2: protection against the thermal effects of an electric arc.</li></ul><h2>Keep the protection</h2><ul><li>Wear FR garments as a complete outfit and keep them closed.</li><li>Avoid synthetic underwear that can melt onto the skin.</li><li>Wash exactly as the label says. Treated fabrics can lose protection with the wrong washing, while inherent FR fibres keep it for the life of the garment.</li></ul><p class=\"nw-note\">Our FR coveralls, trousers and shirts list the codes they are made to in the specifications.</p>"
+  }
+ ]
+}

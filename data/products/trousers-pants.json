@@ -1,0 +1,1974 @@
+{
+ "products": [
+  {
+   "sku": "MX-1001",
+   "title": "Utility Cargo Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cargo Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cordura® reinforced pockets",
+   "description": "Hard-wearing cargo trousers with deep side pockets, a rule pocket and Cordura® reinforced pocket edges.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Graphite / black",
+     "main": "#4a4d52",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Navy / black",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Two side cargo pockets with flaps",
+    "Cordura® reinforced pocket edges",
+    "Rule and phone pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton canvas, 300 gsm"
+    },
+    {
+     "label": "Reinforcement",
+     "value": "Cordura® pocket edges"
+    },
+    {
+     "label": "Pockets",
+     "value": "8, incl. 2 cargo"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1002",
+   "title": "Stretch Cargo Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cargo Trousers",
+   "also_in": [],
+   "tag": "New",
+   "spec": "4-way stretch panels",
+   "description": "Hard-wearing cargo trousers with four-way stretch panels at the knees and seat, deep flapped cargo pockets and a rule pocket.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Khaki",
+     "main": "#8c7a5b",
+     "trim": "#5f5340",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Four-way stretch panels at the knees and seat",
+    "Flapped side cargo pockets",
+    "Rule and phone pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton-elastane canvas, 280 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Pockets",
+     "value": "8, incl. 2 cargo"
+    },
+    {
+     "label": "Fit",
+     "value": "Athletic"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1003",
+   "title": "Ripstop Cargo Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cargo Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Ripstop · Lightweight",
+   "description": "Hard-wearing cargo trousers with tear-resistant ripstop fabric, deep flapped cargo pockets and a rule pocket.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Graphite",
+     "main": "#4a4d52",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Tear-resistant ripstop fabric",
+    "Flapped side cargo pockets",
+    "Rule and phone pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton ripstop, 240 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Pockets",
+     "value": "8, incl. 2 cargo"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1004",
+   "title": "Winter Lined Cargo Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cargo Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Fleece-lined",
+   "description": "Hard-wearing cargo trousers with a warm brushed fleece lining, deep flapped cargo pockets and a rule pocket.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Khaki",
+     "main": "#8c7a5b",
+     "trim": "#5f5340",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A warm brushed fleece lining",
+    "Flapped side cargo pockets",
+    "Rule and phone pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton canvas, 300 gsm with fleece lining"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Pockets",
+     "value": "8, incl. 2 cargo"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1005",
+   "title": "Slim Fit Cargo Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cargo Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Slim fit · Stretch",
+   "description": "Hard-wearing cargo trousers with a slim, tapered fit, deep flapped cargo pockets and a rule pocket.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    },
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A slim, tapered fit",
+    "Flapped side cargo pockets",
+    "Rule and phone pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton canvas, 300 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Pockets",
+     "value": "8, incl. 2 cargo"
+    },
+    {
+     "label": "Fit",
+     "value": "Slim, tapered"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1006",
+   "title": "Heavy Duty Canvas Cargo Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cargo Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "340 gsm canvas",
+   "description": "Hard-wearing cargo trousers with heavyweight 340 gsm cotton canvas, deep flapped cargo pockets and a rule pocket.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Heavyweight 340 gsm cotton canvas",
+    "Flapped side cargo pockets",
+    "Rule and phone pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "100% cotton canvas, 340 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Pockets",
+     "value": "8, incl. 2 cargo"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1007",
+   "title": "Pro Holster Pocket Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Holster Pocket Trousers",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Holster pockets · Cordura® knees",
+   "description": "Craftsman trousers with detachable holster pockets, knee-pad pockets and Cordura® reinforcement at the knees and pocket edges.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#4a4d52",
+     "image": ""
+    },
+    {
+     "name": "Navy / black",
+     "main": "#1f2a44",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Two detachable holster pockets",
+    "Cordura® reinforced knees with pad pockets",
+    "Hammer loop and rule pocket"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 14404 knee pads"
+    },
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton stretch canvas, 280 gsm"
+    },
+    {
+     "label": "Knees",
+     "value": "Cordura®, pad pockets"
+    },
+    {
+     "label": "Holster pockets",
+     "value": "Detachable"
+    },
+    {
+     "label": "Fit",
+     "value": "Ergonomic, stretch panels"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1008",
+   "title": "Flex Holster Pocket Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Holster Pocket Trousers",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Full stretch",
+   "description": "Craftsman trousers with full stretch fabric for climbing and kneeling, detachable holster pockets and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Khaki",
+     "main": "#8c7a5b",
+     "trim": "#5f5340",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Full stretch fabric for climbing and kneeling",
+    "Detachable holster pockets",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyamide-elastane stretch, 260 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 14404 knee pads"
+    },
+    {
+     "label": "Knees",
+     "value": "Cordura® reinforced"
+    },
+    {
+     "label": "Fit",
+     "value": "Ergonomic"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1009",
+   "title": "Carpenter Holster Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Holster Pocket Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Hammer loop · Rule pocket",
+   "description": "Craftsman trousers with a hammer loop and double rule pocket, detachable holster pockets and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Graphite",
+     "main": "#4a4d52",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A hammer loop and double rule pocket",
+    "Detachable holster pockets",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton stretch canvas, 280 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 14404 knee pads"
+    },
+    {
+     "label": "Knees",
+     "value": "Cordura® reinforced"
+    },
+    {
+     "label": "Pockets",
+     "value": "12, incl. 2 holster"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1010",
+   "title": "Electrician Holster Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Holster Pocket Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Tool loops · Cordura®",
+   "description": "Craftsman trousers with tool loops sized for electricians, detachable holster pockets and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Khaki",
+     "main": "#8c7a5b",
+     "trim": "#5f5340",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Tool loops sized for electricians",
+    "Detachable holster pockets",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton stretch canvas, 280 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 14404 knee pads"
+    },
+    {
+     "label": "Knees",
+     "value": "Cordura® reinforced"
+    },
+    {
+     "label": "Pockets",
+     "value": "14, incl. tool loops"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1011",
+   "title": "Winter Holster Pocket Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Holster Pocket Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Lined · Water-repellent",
+   "description": "Craftsman trousers with a warm lining and water-repellent finish, detachable holster pockets and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    },
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A warm lining and water-repellent finish",
+    "Detachable holster pockets",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Stretch canvas with thermal lining"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 14404 knee pads"
+    },
+    {
+     "label": "Knees",
+     "value": "Cordura® reinforced"
+    },
+    {
+     "label": "Fit",
+     "value": "Ergonomic"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1012",
+   "title": "Lightweight Holster Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Holster Pocket Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Ventilated · 220 gsm",
+   "description": "Craftsman trousers with zip vents and lightweight fabric for summer, detachable holster pockets and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Zip vents and lightweight fabric for summer",
+    "Detachable holster pockets",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton ripstop, 220 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 14404 knee pads"
+    },
+    {
+     "label": "Knees",
+     "value": "Cordura® reinforced"
+    },
+    {
+     "label": "Fit",
+     "value": "Ergonomic"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1013",
+   "title": "Ridgeline Work Trousers",
+   "published": true,
+   "featured": true,
+   "sub_category": "Knee Pad Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Knee-pad pockets",
+   "description": "Hard-wearing work trousers with reinforced knees, pad pockets and reflective bands below the knee.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy / orange",
+     "main": "#1f2a44",
+     "trim": "#ff6a13",
+     "image": ""
+    },
+    {
+     "name": "Black / silver",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Cordura® reinforced knees with pad pockets",
+    "Six pockets including cargo",
+    "Reflective band below the knee"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 14404 type 2"
+    },
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton canvas, 280 gsm"
+    },
+    {
+     "label": "Knees",
+     "value": "Cordura® reinforced, pad pockets"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 front, 2 back, 2 cargo"
+    },
+    {
+     "label": "Tape",
+     "value": "Reflective band"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1014",
+   "title": "Floorlayer Knee Pad Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Knee Pad Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Double knee · Cordura®",
+   "description": "Work trousers with extra-thick double-layer knees for floorlayers, knee-pad pockets and reinforced seams.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Khaki",
+     "main": "#8c7a5b",
+     "trim": "#5f5340",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Extra-thick double-layer knees for floorlayers",
+    "Adjustable knee-pad pockets",
+    "Triple-stitched main seams"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton canvas, 280 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 14404 type 2"
+    },
+    {
+     "label": "Knees",
+     "value": "Double Cordura®, adjustable pad pockets"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1015",
+   "title": "Stretch Knee Pad Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Knee Pad Trousers",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Stretch · Pad pockets",
+   "description": "Work trousers with stretch panels behind the knee, knee-pad pockets and reinforced seams.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Graphite",
+     "main": "#4a4d52",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Stretch panels behind the knee",
+    "Adjustable knee-pad pockets",
+    "Triple-stitched main seams"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton-elastane, 270 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 14404 type 2"
+    },
+    {
+     "label": "Knees",
+     "value": "Cordura® reinforced, pad pockets"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1016",
+   "title": "Tiler Knee Pad Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Knee Pad Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Water-repellent knees",
+   "description": "Work trousers with water-repellent knee panels, knee-pad pockets and reinforced seams.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Khaki",
+     "main": "#8c7a5b",
+     "trim": "#5f5340",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Water-repellent knee panels",
+    "Adjustable knee-pad pockets",
+    "Triple-stitched main seams"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton canvas, 280 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 14404 type 2"
+    },
+    {
+     "label": "Knees",
+     "value": "Coated Cordura®, pad pockets"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1017",
+   "title": "Classic Knee Pad Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Knee Pad Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Poly-cotton · Regular fit",
+   "description": "Work trousers with a classic regular fit, knee-pad pockets and reinforced seams.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    },
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A classic regular fit",
+    "Adjustable knee-pad pockets",
+    "Triple-stitched main seams"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton canvas, 280 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 14404 type 2"
+    },
+    {
+     "label": "Knees",
+     "value": "Cordura® reinforced, pad pockets"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular, straight leg"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1018",
+   "title": "Women's Knee Pad Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Knee Pad Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Women's fit",
+   "description": "Work trousers with a women's fit with higher back rise, knee-pad pockets and reinforced seams.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A women's fit with higher back rise",
+    "Adjustable knee-pad pockets",
+    "Triple-stitched main seams"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton canvas, 280 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 14404 type 2"
+    },
+    {
+     "label": "Knees",
+     "value": "Cordura® reinforced, pad pockets"
+    },
+    {
+     "label": "Fit",
+     "value": "Women's"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1019",
+   "title": "Decorator Painters Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Painters Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Brush pockets · Poly-cotton",
+   "description": "Classic white painters trousers with brush pockets, a rule pocket and a comfortable regular fit.",
+   "images": [],
+   "colors": [
+    {
+     "name": "White",
+     "main": "#f2f1ee",
+     "trim": "#c9ced3",
+     "image": ""
+    },
+    {
+     "name": "Off-white",
+     "main": "#e8e3d6",
+     "trim": "#bdb6a4",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Brush and rule pockets",
+    "Double-layer knees",
+    "Easy-care poly-cotton"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton twill, 245 gsm"
+    },
+    {
+     "label": "Pockets",
+     "value": "Brush, rule, back"
+    },
+    {
+     "label": "Knees",
+     "value": "Double layer"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1020",
+   "title": "Decorator Stretch Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Painters Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Stretch · Knee pockets",
+   "description": "Painters and decorators trousers with stretch panels and knee-pad pockets, brush pockets and a rule pocket.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Off-white",
+     "main": "#e8e3d6",
+     "trim": "#bdb6a4",
+     "image": ""
+    },
+    {
+     "name": "Stone",
+     "main": "#d8d2c2",
+     "trim": "#a39b86",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Stretch panels and knee-pad pockets",
+    "Brush and rule pockets",
+    "Easy-care fabric"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton-elastane, 240 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Pockets",
+     "value": "Brush, rule, back"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1021",
+   "title": "Painters Bib Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Painters Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Bib front · Braces",
+   "description": "Painters and decorators trousers with a bib front and adjustable braces, brush pockets and a rule pocket.",
+   "images": [],
+   "colors": [
+    {
+     "name": "White / grey",
+     "main": "#f2f1ee",
+     "trim": "#8a8f94",
+     "image": ""
+    },
+    {
+     "name": "White",
+     "main": "#f2f1ee",
+     "trim": "#c9ced3",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A bib front and adjustable braces",
+    "Brush and rule pockets",
+    "Easy-care fabric"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton twill, 245 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Pockets",
+     "value": "Bib, brush, rule"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1022",
+   "title": "Painters Holster Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Painters Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Holster pockets",
+   "description": "Painters and decorators trousers with detachable holster pockets, brush pockets and a rule pocket.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Stone",
+     "main": "#d8d2c2",
+     "trim": "#a39b86",
+     "image": ""
+    },
+    {
+     "name": "Off-white",
+     "main": "#e8e3d6",
+     "trim": "#bdb6a4",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Detachable holster pockets",
+    "Brush and rule pockets",
+    "Easy-care fabric"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton twill, 245 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Pockets",
+     "value": "Holster, brush, rule"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1023",
+   "title": "Lightweight Painters Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Painters Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "200 gsm · Summer",
+   "description": "Painters and decorators trousers with lightweight fabric for warm days, brush pockets and a rule pocket.",
+   "images": [],
+   "colors": [
+    {
+     "name": "White",
+     "main": "#f2f1ee",
+     "trim": "#c9ced3",
+     "image": ""
+    },
+    {
+     "name": "White / grey",
+     "main": "#f2f1ee",
+     "trim": "#8a8f94",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Lightweight fabric for warm days",
+    "Brush and rule pockets",
+    "Easy-care fabric"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton twill, 200 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Pockets",
+     "value": "Brush, rule, back"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1024",
+   "title": "Heavy Duty Painters Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Painters Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cordura® knees",
+   "description": "Painters and decorators trousers with Cordura® reinforced knees, brush pockets and a rule pocket.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Off-white",
+     "main": "#e8e3d6",
+     "trim": "#bdb6a4",
+     "image": ""
+    },
+    {
+     "name": "Stone",
+     "main": "#d8d2c2",
+     "trim": "#a39b86",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Cordura® reinforced knees",
+    "Brush and rule pockets",
+    "Easy-care fabric"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Cotton canvas, 300 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Pockets",
+     "value": "Brush, rule, back"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1025",
+   "title": "Bib & Brace Overall",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bib & Brace",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Adjustable braces · Bib pocket",
+   "description": "A bib and brace overall with adjustable braces, a zipped bib pocket and reinforced knees.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy / orange",
+     "main": "#1f2a44",
+     "trim": "#ff6a13",
+     "image": ""
+    },
+    {
+     "name": "Black / silver",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Adjustable elastic braces",
+    "Zipped bib pocket",
+    "Reinforced knees with pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton canvas, 280 gsm"
+    },
+    {
+     "label": "Braces",
+     "value": "Adjustable, elastic"
+    },
+    {
+     "label": "Knees",
+     "value": "Double layer"
+    },
+    {
+     "label": "Pockets",
+     "value": "Bib, hip, back, rule"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1026",
+   "title": "Stretch Bib & Brace",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bib & Brace",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Stretch · Pad pockets",
+   "description": "Bib and brace overalls with stretch panels for easy movement, adjustable braces and reinforced knees.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Khaki",
+     "main": "#8c7a5b",
+     "trim": "#5f5340",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Stretch panels for easy movement",
+    "Adjustable elastic braces",
+    "Zipped bib pocket"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton-elastane, 270 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Knees",
+     "value": "Double layer, pad pockets"
+    },
+    {
+     "label": "Pockets",
+     "value": "Bib, hip, back, rule"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1027",
+   "title": "Holster Bib & Brace",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bib & Brace",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Holster pockets",
+   "description": "Bib and brace overalls with detachable holster pockets, adjustable braces and reinforced knees.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Graphite",
+     "main": "#4a4d52",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Detachable holster pockets",
+    "Adjustable elastic braces",
+    "Zipped bib pocket"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton canvas, 280 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Knees",
+     "value": "Double layer, pad pockets"
+    },
+    {
+     "label": "Pockets",
+     "value": "Bib, holster, hip, rule"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1028",
+   "title": "Winter Bib & Brace",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bib & Brace",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Padded · Water-repellent",
+   "description": "Bib and brace overalls with a padded, water-repellent body, adjustable braces and reinforced knees.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Khaki",
+     "main": "#8c7a5b",
+     "trim": "#5f5340",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A padded, water-repellent body",
+    "Adjustable elastic braces",
+    "Zipped bib pocket"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyester oxford, padded"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Knees",
+     "value": "Double layer, pad pockets"
+    },
+    {
+     "label": "Pockets",
+     "value": "Bib, hip, back, rule"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1029",
+   "title": "Hi-Vis Bib & Brace",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bib & Brace",
+   "also_in": [],
+   "tag": "None",
+   "spec": "EN ISO 20471 · Class 1",
+   "description": "Bib and brace overalls with reflective bands below the knee, adjustable braces and reinforced knees.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    },
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Reflective bands below the knee",
+    "Adjustable elastic braces",
+    "Zipped bib pocket"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton canvas, 280 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 1"
+    },
+    {
+     "label": "Knees",
+     "value": "Double layer, pad pockets"
+    },
+    {
+     "label": "Pockets",
+     "value": "Bib, hip, back, rule"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1030",
+   "title": "Classic Cotton Bib & Brace",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bib & Brace",
+   "also_in": [],
+   "tag": "None",
+   "spec": "100% cotton",
+   "description": "Bib and brace overalls with hard-wearing 100% cotton drill, adjustable braces and reinforced knees.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Hard-wearing 100% cotton drill",
+    "Adjustable elastic braces",
+    "Zipped bib pocket"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "100% cotton drill, 300 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Knees",
+     "value": "Double layer, pad pockets"
+    },
+    {
+     "label": "Pockets",
+     "value": "Bib, hip, back, rule"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  }
+ ]
+}

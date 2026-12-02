@@ -1,0 +1,2758 @@
+{
+ "products": [
+  {
+   "sku": "MX-1031",
+   "title": "Shield Softshell Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Softshell Jackets",
+   "also_in": [
+    "Hi-Vis Jackets"
+   ],
+   "tag": "None",
+   "spec": "Softshell · Class 2",
+   "description": "A stretchy, wind-resistant softshell hi-vis jacket for active work in cool weather.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow / navy",
+     "main": "#efe21c",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Signal orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Wind-resistant, water-repellent softshell",
+    "Fleece-backed for warmth",
+    "Stretch for easy movement"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 2"
+    },
+    {
+     "label": "Fabric",
+     "value": "3-layer softshell, 300 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Cuffs",
+     "value": "Adjustable"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 3,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1032",
+   "title": "Pro Softshell Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Softshell Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "3-layer · 8,000 mm",
+   "description": "A softshell work jacket with a fleece-backed inner face, a wind-resistant membrane and a water-repellent finish.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Olive / black",
+     "main": "#4b5320",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A fleece-backed inner face",
+    "Wind-resistant 3-layer softshell",
+    "Zipped chest and hand pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "3-layer softshell, fleece-backed"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Water column",
+     "value": "8,000 mm"
+    },
+    {
+     "label": "Cuffs",
+     "value": "Adjustable"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1033",
+   "title": "Hooded Softshell Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Softshell Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Detachable hood",
+   "description": "A softshell work jacket with a detachable, adjustable hood, a wind-resistant membrane and a water-repellent finish.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / black",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Royal / navy",
+     "main": "#2448a8",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A detachable, adjustable hood",
+    "Wind-resistant 3-layer softshell",
+    "Zipped chest and hand pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "3-layer softshell, 300 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Water column",
+     "value": "8,000 mm"
+    },
+    {
+     "label": "Hood",
+     "value": "Detachable"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1034",
+   "title": "Lightweight Softshell Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Softshell Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "2-layer · Packable",
+   "description": "A softshell work jacket with a lightweight two-layer construction, a wind-resistant membrane and a water-repellent finish.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive / black",
+     "main": "#4b5320",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Red / black",
+     "main": "#8e2a22",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A lightweight two-layer construction",
+    "Wind-resistant 3-layer softshell",
+    "Zipped chest and hand pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "2-layer softshell, 220 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Water column",
+     "value": "8,000 mm"
+    },
+    {
+     "label": "Cuffs",
+     "value": "Adjustable"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1035",
+   "title": "Winter Softshell Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Softshell Jackets",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Padded · 10,000 mm",
+   "description": "A softshell work jacket with light padding for cold days, a wind-resistant membrane and a water-repellent finish.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Royal / navy",
+     "main": "#2448a8",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Navy / black",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Light padding for cold days",
+    "Wind-resistant 3-layer softshell",
+    "Zipped chest and hand pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "3-layer softshell, 300 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Water column",
+     "value": "10,000 mm"
+    },
+    {
+     "label": "Cuffs",
+     "value": "Adjustable"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1036",
+   "title": "Women's Softshell Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Softshell Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Women's fit",
+   "description": "A softshell work jacket with a shaped women's fit, a wind-resistant membrane and a water-repellent finish.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red / black",
+     "main": "#8e2a22",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A shaped women's fit",
+    "Wind-resistant 3-layer softshell",
+    "Zipped chest and hand pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "3-layer softshell, 300 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Water column",
+     "value": "8,000 mm"
+    },
+    {
+     "label": "Fit",
+     "value": "Women's"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1037",
+   "title": "Nightshift Bomber",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bomber Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Padded · Reflective tape",
+   "description": "A short padded bomber with reflective tape for night shifts and cold mornings.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy / orange",
+     "main": "#1f2a44",
+     "trim": "#ff6a13",
+     "image": ""
+    },
+    {
+     "name": "Black / orange",
+     "main": "#1b1b1d",
+     "trim": "#ff6a13",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Padded body and sleeves",
+    "Rib-knit collar and cuffs",
+    "Reflective tape on chest and sleeves"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 343 class 2"
+    },
+    {
+     "label": "Shell",
+     "value": "Polyester, water-repellent"
+    },
+    {
+     "label": "Padding",
+     "value": "Polyester wadding"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 hand, 1 chest, 1 inner"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 4,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1038",
+   "title": "Pilot Bomber Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bomber Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Padded · Water-repellent",
+   "description": "A padded work bomber with a quilted lining, rib-knit collar and cuffs and reflective piping.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Olive / black",
+     "main": "#4b5320",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A quilted lining",
+    "Rib-knit collar, cuffs and hem",
+    "Reflective piping"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "Polyester oxford, water-repellent"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 343 class 2"
+    },
+    {
+     "label": "Padding",
+     "value": "Quilted polyester wadding"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 hand, 1 chest, 1 inner"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1039",
+   "title": "Hooded Bomber Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bomber Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Concealed hood",
+   "description": "A padded work bomber with a hood that rolls into the collar, rib-knit collar and cuffs and reflective piping.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / black",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Royal / navy",
+     "main": "#2448a8",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A hood that rolls into the collar",
+    "Rib-knit collar, cuffs and hem",
+    "Reflective piping"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "Polyester oxford, water-repellent"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 343 class 2"
+    },
+    {
+     "label": "Padding",
+     "value": "Polyester wadding"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 hand, 1 chest, 1 inner, 1 sleeve"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1040",
+   "title": "Waterproof Bomber Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bomber Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Taped seams",
+   "description": "A padded work bomber with fully taped seams, rib-knit collar and cuffs and reflective piping.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive / black",
+     "main": "#4b5320",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Red / black",
+     "main": "#8e2a22",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Fully taped seams",
+    "Rib-knit collar, cuffs and hem",
+    "Reflective piping"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "Polyester oxford, water-repellent"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 343 class 3"
+    },
+    {
+     "label": "Padding",
+     "value": "Polyester wadding"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 hand, 1 chest, 1 inner"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1041",
+   "title": "Lightweight Bomber Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bomber Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Light padding",
+   "description": "A padded work bomber with light padding for spring and autumn, rib-knit collar and cuffs and reflective piping.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Royal / navy",
+     "main": "#2448a8",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Navy / black",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Light padding for spring and autumn",
+    "Rib-knit collar, cuffs and hem",
+    "Reflective piping"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "Polyester oxford, water-repellent"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 343 class 2"
+    },
+    {
+     "label": "Padding",
+     "value": "Light, 80 gsm"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 hand, 1 chest, 1 inner"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1042",
+   "title": "Two-Tone Bomber Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bomber Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Contrast panels",
+   "description": "A padded work bomber with contrast shoulder panels, rib-knit collar and cuffs and reflective piping.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red / black",
+     "main": "#8e2a22",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Contrast shoulder panels",
+    "Rib-knit collar, cuffs and hem",
+    "Reflective piping"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "Polyester oxford, two-tone"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 343 class 2"
+    },
+    {
+     "label": "Padding",
+     "value": "Polyester wadding"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 hand, 1 chest, 1 inner"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1043",
+   "title": "Suede Leather Work Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Suede Leather Jackets",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Split suede leather · Quilted lining",
+   "description": "A rugged suede leather work jacket with a quilted lining, reinforced shoulders and deep hand pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Tan suede",
+     "main": "#a87a4f",
+     "trim": "#7d5634",
+     "image": ""
+    },
+    {
+     "name": "Brown suede",
+     "main": "#6b4a32",
+     "trim": "#4a3222",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Split suede cowhide leather",
+    "Quilted thermal lining",
+    "Reinforced shoulder yoke"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Leather",
+     "value": "Split suede cowhide, 1.1–1.3 mm"
+    },
+    {
+     "label": "Lining",
+     "value": "Quilted polyester"
+    },
+    {
+     "label": "Closure",
+     "value": "Front zip with storm flap"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 hand, 1 chest, 1 inner"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1044",
+   "title": "Ranch Suede Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Suede Leather Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Sherpa collar",
+   "description": "A suede leather work jacket with a warm sherpa-lined collar, a quilted lining and reinforced shoulders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown suede",
+     "main": "#6b4a32",
+     "trim": "#4a3222",
+     "image": ""
+    },
+    {
+     "name": "Dark brown",
+     "main": "#4a3222",
+     "trim": "#2f2016",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A warm sherpa-lined collar",
+    "Split suede cowhide leather",
+    "Quilted thermal lining"
+   ],
+   "specs": [
+    {
+     "label": "Leather",
+     "value": "Split suede cowhide, 1.1–1.3 mm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Front zip with storm flap"
+    },
+    {
+     "label": "Lining",
+     "value": "Quilted with sherpa collar"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1045",
+   "title": "Suede Welding Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Suede Leather Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Heat-resistant · EN ISO 11611",
+   "description": "A suede leather work jacket with heat-resistant stitching for welding, a quilted lining and reinforced shoulders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Sand suede",
+     "main": "#b9a07a",
+     "trim": "#8a7454",
+     "image": ""
+    },
+    {
+     "name": "Tan suede",
+     "main": "#a87a4f",
+     "trim": "#7d5634",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Heat-resistant stitching for welding",
+    "Split suede cowhide leather",
+    "Quilted thermal lining"
+   ],
+   "specs": [
+    {
+     "label": "Leather",
+     "value": "Split suede cowhide, 1.1–1.3 mm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 11611 class 1"
+    },
+    {
+     "label": "Closure",
+     "value": "Front zip with storm flap"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 hand, 1 chest, 1 inner"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1046",
+   "title": "Suede Trucker Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Suede Leather Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Button front · Chest pockets",
+   "description": "A suede leather work jacket with a button front and flap chest pockets, a quilted lining and reinforced shoulders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Dark brown",
+     "main": "#4a3222",
+     "trim": "#2f2016",
+     "image": ""
+    },
+    {
+     "name": "Brown suede",
+     "main": "#6b4a32",
+     "trim": "#4a3222",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A button front and flap chest pockets",
+    "Split suede cowhide leather",
+    "Quilted thermal lining"
+   ],
+   "specs": [
+    {
+     "label": "Leather",
+     "value": "Split suede cowhide, 1.1–1.3 mm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Press studs"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 hand, 1 chest, 1 inner"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1047",
+   "title": "Suede Bomber Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Suede Leather Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Rib-knit trims",
+   "description": "A suede leather work jacket with rib-knit collar and cuffs, a quilted lining and reinforced shoulders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Tan suede",
+     "main": "#a87a4f",
+     "trim": "#7d5634",
+     "image": ""
+    },
+    {
+     "name": "Sand suede",
+     "main": "#b9a07a",
+     "trim": "#8a7454",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Rib-knit collar and cuffs",
+    "Split suede cowhide leather",
+    "Quilted thermal lining"
+   ],
+   "specs": [
+    {
+     "label": "Leather",
+     "value": "Split suede cowhide, 1.1–1.3 mm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Front zip"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 hand, 1 chest, 1 inner"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1048",
+   "title": "Suede Field Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Suede Leather Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Four pockets",
+   "description": "A suede leather work jacket with four bellow pockets, a quilted lining and reinforced shoulders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown suede",
+     "main": "#6b4a32",
+     "trim": "#4a3222",
+     "image": ""
+    },
+    {
+     "name": "Dark brown",
+     "main": "#4a3222",
+     "trim": "#2f2016",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Four bellow pockets",
+    "Split suede cowhide leather",
+    "Quilted thermal lining"
+   ],
+   "specs": [
+    {
+     "label": "Leather",
+     "value": "Split suede cowhide, 1.1–1.3 mm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Front zip with storm flap"
+    },
+    {
+     "label": "Pockets",
+     "value": "4 bellow, 1 inner"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1049",
+   "title": "Polar Work Fleece",
+   "published": true,
+   "featured": false,
+   "sub_category": "Fleece Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Anti-pill fleece · 320 gsm",
+   "description": "A warm anti-pill work fleece with reinforced shoulders, a full-length zip and a zipped chest pocket.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy / black",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    },
+    {
+     "name": "Grey / black",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Anti-pill polar fleece",
+    "Reinforced shoulder panels",
+    "Zipped chest and hand pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Fabric",
+     "value": "Polyester anti-pill fleece, 320 gsm"
+    },
+    {
+     "label": "Shoulders",
+     "value": "Reinforced panels"
+    },
+    {
+     "label": "Closure",
+     "value": "Full-length zip"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, 2 hand"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1050",
+   "title": "Heavy Fleece Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Fleece Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "400 gsm",
+   "description": "A work fleece jacket with extra-thick 400 gsm fleece, anti-pill fabric and reinforced shoulders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Olive / black",
+     "main": "#4b5320",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Extra-thick 400 gsm fleece",
+    "Anti-pill polar fleece",
+    "Reinforced shoulder panels"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyester anti-pill fleece, 400 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Full-length zip"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, 2 hand"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1051",
+   "title": "Micro Fleece Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Fleece Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Lightweight · 200 gsm",
+   "description": "A work fleece jacket with a lightweight micro fleece, anti-pill fabric and reinforced shoulders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / black",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Royal / navy",
+     "main": "#2448a8",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A lightweight micro fleece",
+    "Anti-pill polar fleece",
+    "Reinforced shoulder panels"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyester micro fleece, 200 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Full-length zip"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, 2 hand"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1052",
+   "title": "Bonded Fleece Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Fleece Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Windproof membrane",
+   "description": "A work fleece jacket with a windproof bonded membrane, anti-pill fabric and reinforced shoulders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive / black",
+     "main": "#4b5320",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Red / black",
+     "main": "#8e2a22",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A windproof bonded membrane",
+    "Anti-pill polar fleece",
+    "Reinforced shoulder panels"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Bonded fleece with windproof membrane"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Full-length zip"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, 2 hand"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1053",
+   "title": "Sherpa Fleece Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Fleece Jackets",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Sherpa lining",
+   "description": "A work fleece jacket with a warm sherpa lining, anti-pill fabric and reinforced shoulders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Royal / navy",
+     "main": "#2448a8",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Navy / black",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A warm sherpa lining",
+    "Anti-pill polar fleece",
+    "Reinforced shoulder panels"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Fleece with sherpa lining"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Full-length zip"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, 2 hand"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1054",
+   "title": "Half-Zip Fleece",
+   "published": true,
+   "featured": false,
+   "sub_category": "Fleece Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Half zip · Pull-over",
+   "description": "A work fleece jacket with a half-zip pull-over design, anti-pill fabric and reinforced shoulders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red / black",
+     "main": "#8e2a22",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A half-zip pull-over design",
+    "Anti-pill polar fleece",
+    "Reinforced shoulder panels"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyester anti-pill fleece, 320 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Half zip"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, 2 hand"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1055",
+   "title": "Quilted Bodywarmer",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bodywarmers / Gilets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Padded · Water-repellent",
+   "description": "A padded bodywarmer that keeps the core warm while leaving the arms free to work.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#2a3550",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Lightweight quilted padding",
+    "Water-repellent shell",
+    "Zipped hand pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Shell",
+     "value": "Ripstop polyester, water-repellent"
+    },
+    {
+     "label": "Padding",
+     "value": "Polyester wadding"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 zipped hand, 1 inner"
+    },
+    {
+     "label": "Collar",
+     "value": "Stand-up, fleece-lined"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1056",
+   "title": "Softshell Bodywarmer",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bodywarmers / Gilets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Softshell · Fleece-backed",
+   "description": "A bodywarmer with a stretchy softshell body, keeping the core warm while leaving the arms free.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Olive / black",
+     "main": "#4b5320",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A stretchy softshell body",
+    "Water-repellent shell",
+    "Zipped hand pockets"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "3-layer softshell"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Padding",
+     "value": "Polyester wadding"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 zipped hand, 1 inner"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1057",
+   "title": "Fleece Bodywarmer",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bodywarmers / Gilets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Anti-pill fleece",
+   "description": "A bodywarmer with an anti-pill fleece body, keeping the core warm while leaving the arms free.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / black",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Royal / navy",
+     "main": "#2448a8",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "An anti-pill fleece body",
+    "Water-repellent shell",
+    "Zipped hand pockets"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "Polyester fleece, 300 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Padding",
+     "value": "Polyester wadding"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 zipped hand, 1 inner"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1058",
+   "title": "Multi-Pocket Gilet",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bodywarmers / Gilets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "10 pockets",
+   "description": "A bodywarmer with ten pockets for tools and devices, keeping the core warm while leaving the arms free.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive / black",
+     "main": "#4b5320",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Red / black",
+     "main": "#8e2a22",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Ten pockets for tools and devices",
+    "Water-repellent shell",
+    "Zipped hand pockets"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "Ripstop polyester, water-repellent"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Padding",
+     "value": "Polyester wadding"
+    },
+    {
+     "label": "Pockets",
+     "value": "10, incl. radio and pen"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1059",
+   "title": "Lightweight Down-Feel Gilet",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bodywarmers / Gilets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Packable",
+   "description": "A bodywarmer with a packable, down-feel filling, keeping the core warm while leaving the arms free.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Royal / navy",
+     "main": "#2448a8",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Navy / black",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A packable, down-feel filling",
+    "Water-repellent shell",
+    "Zipped hand pockets"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "Ripstop polyester, water-repellent"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Padding",
+     "value": "Synthetic down-feel"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 zipped hand, 1 inner"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1060",
+   "title": "Hooded Bodywarmer",
+   "published": true,
+   "featured": false,
+   "sub_category": "Bodywarmers / Gilets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Fixed hood",
+   "description": "A bodywarmer with a fixed, lined hood, keeping the core warm while leaving the arms free.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red / black",
+     "main": "#8e2a22",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A fixed, lined hood",
+    "Water-repellent shell",
+    "Zipped hand pockets"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "Ripstop polyester, water-repellent"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Padding",
+     "value": "Polyester wadding"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 zipped hand, 1 chest"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1061",
+   "title": "Storm Shift Hi-Vis Parka",
+   "published": true,
+   "featured": true,
+   "sub_category": "Parkas",
+   "also_in": [
+    "Hi-Vis Jackets"
+   ],
+   "tag": "New",
+   "spec": "Waterproof · Fleece-lined",
+   "description": "A waterproof, fleece-lined hi-vis parka for long cold shifts. Two-tone body, detachable hood and 50 mm reflective tape sewn on at every edge.",
+   "images": [
+    "/assets/img/p-parka.webp"
+   ],
+   "colors": [
+    {
+     "name": "Hi-vis yellow / navy",
+     "main": "#efe21c",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Signal orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Waterproof, taped seams",
+    "Polar fleece lining and quilted sleeves",
+    "Detachable, roll-away hood"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 3"
+    },
+    {
+     "label": "Shell",
+     "value": "300D Oxford, PU coated"
+    },
+    {
+     "label": "Lining",
+     "value": "Polar fleece, quilted sleeves"
+    },
+    {
+     "label": "Hood",
+     "value": "Detachable"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 5,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1062",
+   "title": "Arctic Parka",
+   "published": true,
+   "featured": false,
+   "sub_category": "Parkas",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Extreme cold · EN 342",
+   "description": "A long, insulated parka with extra-thick insulation for extreme cold, a detachable hood and waterproof shell.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Olive / black",
+     "main": "#4b5320",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Extra-thick insulation for extreme cold",
+    "Waterproof, taped seams",
+    "Detachable hood"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "300D Oxford, PU coated"
+    },
+    {
+     "label": "Standard",
+     "value": "EN 343 class 3 · EN 342"
+    },
+    {
+     "label": "Lining",
+     "value": "Heavy quilted padding, 220 gsm"
+    },
+    {
+     "label": "Length",
+     "value": "Hip length"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 5,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1063",
+   "title": "3-in-1 Parka",
+   "published": true,
+   "featured": false,
+   "sub_category": "Parkas",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Removable fleece",
+   "description": "A long, insulated parka with a removable fleece inner jacket, a detachable hood and waterproof shell.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / black",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Royal / navy",
+     "main": "#2448a8",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A removable fleece inner jacket",
+    "Waterproof, taped seams",
+    "Detachable hood"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "300D Oxford, PU coated"
+    },
+    {
+     "label": "Standard",
+     "value": "EN 343 class 3 · EN 342"
+    },
+    {
+     "label": "Lining",
+     "value": "Removable fleece jacket"
+    },
+    {
+     "label": "Length",
+     "value": "Hip length"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 5,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1064",
+   "title": "Breathable Parka",
+   "published": true,
+   "featured": false,
+   "sub_category": "Parkas",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Breathable membrane",
+   "description": "A long, insulated parka with a breathable waterproof membrane, a detachable hood and waterproof shell.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive / black",
+     "main": "#4b5320",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Red / black",
+     "main": "#8e2a22",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A breathable waterproof membrane",
+    "Waterproof, taped seams",
+    "Detachable hood"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "Polyester with breathable membrane"
+    },
+    {
+     "label": "Standard",
+     "value": "EN 343 class 3 · EN 342"
+    },
+    {
+     "label": "Lining",
+     "value": "Quilted padding"
+    },
+    {
+     "label": "Length",
+     "value": "Hip length"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 5,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1065",
+   "title": "Long Parka",
+   "published": true,
+   "featured": false,
+   "sub_category": "Parkas",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Thigh length",
+   "description": "A long, insulated parka with a longer, thigh-length cut, a detachable hood and waterproof shell.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Royal / navy",
+     "main": "#2448a8",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Navy / black",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A longer, thigh-length cut",
+    "Waterproof, taped seams",
+    "Detachable hood"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "300D Oxford, PU coated"
+    },
+    {
+     "label": "Standard",
+     "value": "EN 343 class 3 · EN 342"
+    },
+    {
+     "label": "Lining",
+     "value": "Quilted padding"
+    },
+    {
+     "label": "Length",
+     "value": "Thigh length"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 5,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1066",
+   "title": "Lightweight Parka",
+   "published": true,
+   "featured": false,
+   "sub_category": "Parkas",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Light padding",
+   "description": "A long, insulated parka with lighter padding for wet, mild days, a detachable hood and waterproof shell.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red / black",
+     "main": "#8e2a22",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Lighter padding for wet, mild days",
+    "Waterproof, taped seams",
+    "Detachable hood"
+   ],
+   "specs": [
+    {
+     "label": "Shell",
+     "value": "300D Oxford, PU coated"
+    },
+    {
+     "label": "Standard",
+     "value": "EN 343 class 3 · EN 342"
+    },
+    {
+     "label": "Lining",
+     "value": "Light padding, 100 gsm"
+    },
+    {
+     "label": "Length",
+     "value": "Hip length"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 5,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1067",
+   "title": "Downpour Rain Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Waterproof Rainwear",
+   "also_in": [
+    "Hi-Vis Jackets"
+   ],
+   "tag": "None",
+   "spec": "Waterproof · Taped seams",
+   "description": "A lightweight waterproof hi-vis rain jacket with taped seams and a hood that rolls into the collar.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow / navy",
+     "main": "#efe21c",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Signal orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Waterproof with taped seams",
+    "Roll-away hood",
+    "Packs small"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 3"
+    },
+    {
+     "label": "Fabric",
+     "value": "PU-coated polyester"
+    },
+    {
+     "label": "Seams",
+     "value": "Fully taped"
+    },
+    {
+     "label": "Hood",
+     "value": "Roll-away"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1068",
+   "title": "PU Rain Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Waterproof Rainwear",
+   "also_in": [],
+   "tag": "None",
+   "spec": "PU · 100% waterproof",
+   "description": "Waterproof rainwear with a soft PU coating, fully taped seams and a roll-away hood.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Olive / black",
+     "main": "#4b5320",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A soft PU coating",
+    "Fully taped seams",
+    "Roll-away hood"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "PU on polyester knit"
+    },
+    {
+     "label": "Standard",
+     "value": "EN 343 class 3"
+    },
+    {
+     "label": "Seams",
+     "value": "Fully taped"
+    },
+    {
+     "label": "Hood",
+     "value": "Roll-away"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1069",
+   "title": "Breathable Rain Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Waterproof Rainwear",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Breathable · Taped",
+   "description": "Waterproof rainwear with a breathable membrane, fully taped seams and a roll-away hood.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / black",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Royal / navy",
+     "main": "#2448a8",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A breathable membrane",
+    "Fully taped seams",
+    "Roll-away hood"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyester with breathable membrane"
+    },
+    {
+     "label": "Standard",
+     "value": "EN 343 class 3"
+    },
+    {
+     "label": "Seams",
+     "value": "Fully taped"
+    },
+    {
+     "label": "Hood",
+     "value": "Roll-away"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1070",
+   "title": "Rain Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Waterproof Rainwear",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Elasticated waist",
+   "description": "Waterproof rainwear with an elasticated waist and ankle studs, fully taped seams and a roll-away hood.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive / black",
+     "main": "#4b5320",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Red / black",
+     "main": "#8e2a22",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "An elasticated waist and ankle studs",
+    "Fully taped seams",
+    "Roll-away hood"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "PU-coated polyester"
+    },
+    {
+     "label": "Standard",
+     "value": "EN 343 class 3"
+    },
+    {
+     "label": "Seams",
+     "value": "Fully taped"
+    },
+    {
+     "label": "Fit",
+     "value": "Elasticated waist"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1071",
+   "title": "Two-Piece Rain Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "Waterproof Rainwear",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Jacket + trousers",
+   "description": "Waterproof rainwear with a matching jacket and trousers, fully taped seams and a roll-away hood.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Royal / navy",
+     "main": "#2448a8",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Navy / black",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A matching jacket and trousers",
+    "Fully taped seams",
+    "Roll-away hood"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "PU-coated polyester"
+    },
+    {
+     "label": "Standard",
+     "value": "EN 343 class 3"
+    },
+    {
+     "label": "Seams",
+     "value": "Fully taped"
+    },
+    {
+     "label": "Contents",
+     "value": "Jacket and trousers"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1072",
+   "title": "Rain Poncho",
+   "published": true,
+   "featured": false,
+   "sub_category": "Waterproof Rainwear",
+   "also_in": [],
+   "tag": "None",
+   "spec": "One size · Hooded",
+   "description": "Waterproof rainwear with a loose, hooded poncho cut, fully taped seams and a roll-away hood.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red / black",
+     "main": "#8e2a22",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A loose, hooded poncho cut",
+    "Fully taped seams",
+    "Roll-away hood"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "PU-coated polyester"
+    },
+    {
+     "label": "Standard",
+     "value": "EN 343 class 3"
+    },
+    {
+     "label": "Seams",
+     "value": "Fully taped"
+    },
+    {
+     "label": "Fit",
+     "value": "One size"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  }
+ ]
+}

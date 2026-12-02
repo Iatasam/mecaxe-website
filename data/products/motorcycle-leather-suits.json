@@ -1,0 +1,802 @@
+{
+ "products": [
+  {
+   "sku": "MX-2001",
+   "title": "Apex One-Piece Suit",
+   "published": true,
+   "featured": true,
+   "sub_category": "1-Piece Racing Suits",
+   "also_in": [],
+   "tag": "Popular",
+   "spec": "Knee sliders · Speed hump",
+   "description": "A one-piece leather suit for track days, with stretch panels, knee sliders and armour pockets throughout.",
+   "images": [],
+   "colors": [
+    {
+     "name": "White / orange",
+     "main": "#f2f1ee",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black / yellow",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "Stretch panels for movement",
+    "Replaceable knee sliders",
+    "Armour pockets throughout"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-2 · Class AAA"
+    },
+    {
+     "label": "Leather",
+     "value": "1.2–1.4 mm cowhide"
+    },
+    {
+     "label": "Stretch",
+     "value": "Back, crotch and knee panels"
+    },
+    {
+     "label": "Sliders",
+     "value": "Replaceable knee sliders"
+    },
+    {
+     "label": "Armour pockets",
+     "value": "Shoulder, elbow, hip, knee, back"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2002",
+   "title": "Apex Pro One-Piece Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "1-Piece Racing Suits",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Kangaroo panels · AAA",
+   "description": "A one-piece leather racing suit with kangaroo leather in the high-impact zones, stretch panels, knee sliders and CE armour.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / yellow",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "White / blue",
+     "main": "#f2f1ee",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "Kangaroo leather in the high-impact zones",
+    "Replaceable knee sliders",
+    "CE level 2 shoulder, elbow and knee armour"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-2 · Class AAA"
+    },
+    {
+     "label": "Leather",
+     "value": "Cowhide with kangaroo panels"
+    },
+    {
+     "label": "Armour",
+     "value": "CE level 2 included"
+    },
+    {
+     "label": "Sliders",
+     "value": "Replaceable knee sliders"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2003",
+   "title": "Circuit Sport One-Piece Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "1-Piece Racing Suits",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Aero hump · AAA",
+   "description": "A one-piece leather racing suit with an aerodynamic speed hump, stretch panels, knee sliders and CE armour.",
+   "images": [
+    "/assets/img/m-suit-front.webp",
+    "/assets/img/m-suit-back.webp",
+    "/assets/img/m-suit-left.webp"
+   ],
+   "colors": [
+    {
+     "name": "Red / white / black",
+     "main": "#c4161c",
+     "trim": "#f2f2f2",
+     "image": "/assets/img/m-suit-front.webp"
+    },
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "An aerodynamic speed hump",
+    "Replaceable knee sliders",
+    "CE level 2 shoulder, elbow and knee armour"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-2 · Class AAA"
+    },
+    {
+     "label": "Leather",
+     "value": "1.2–1.4 mm cowhide"
+    },
+    {
+     "label": "Armour",
+     "value": "CE level 2, back pocket"
+    },
+    {
+     "label": "Sliders",
+     "value": "Replaceable knee sliders"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2004",
+   "title": "Track Day One-Piece Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "1-Piece Racing Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cowhide · AAA",
+   "description": "A one-piece leather racing suit with durable cowhide for regular track days, stretch panels, knee sliders and CE armour.",
+   "images": [],
+   "colors": [
+    {
+     "name": "White / blue",
+     "main": "#f2f1ee",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Red / white",
+     "main": "#c0392b",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "Durable cowhide for regular track days",
+    "Replaceable knee sliders",
+    "CE level 2 shoulder, elbow and knee armour"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-2 · Class AAA"
+    },
+    {
+     "label": "Leather",
+     "value": "1.3 mm cowhide"
+    },
+    {
+     "label": "Armour",
+     "value": "CE level 2 included"
+    },
+    {
+     "label": "Sliders",
+     "value": "Replaceable knee sliders"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2005",
+   "title": "Perforated One-Piece Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "1-Piece Racing Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Perforated · Summer",
+   "description": "A one-piece leather racing suit with perforated panels for hot track days, stretch panels, knee sliders and CE armour.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "White / orange",
+     "main": "#f2f1ee",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "Perforated panels for hot track days",
+    "Replaceable knee sliders",
+    "CE level 2 shoulder, elbow and knee armour"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-2 · Class AAA"
+    },
+    {
+     "label": "Leather",
+     "value": "Perforated 1.2 mm cowhide"
+    },
+    {
+     "label": "Armour",
+     "value": "CE level 2 included"
+    },
+    {
+     "label": "Sliders",
+     "value": "Replaceable knee sliders"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2006",
+   "title": "Airbag-Ready One-Piece Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "1-Piece Racing Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Airbag-ready",
+   "description": "A one-piece leather racing suit with space for an electronic airbag system, stretch panels, knee sliders and CE armour.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red / white",
+     "main": "#c0392b",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black / yellow",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "Space for an electronic airbag system",
+    "Replaceable knee sliders",
+    "CE level 2 shoulder, elbow and knee armour"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-2 · Class AAA"
+    },
+    {
+     "label": "Leather",
+     "value": "1.2–1.4 mm cowhide"
+    },
+    {
+     "label": "Armour",
+     "value": "CE level 2, airbag-ready"
+    },
+    {
+     "label": "Sliders",
+     "value": "Replaceable knee sliders"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2007",
+   "title": "Circuit Two-Piece Suit",
+   "published": true,
+   "featured": true,
+   "sub_category": "2-Piece Racing Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Two-piece · Zip-together",
+   "description": "A two-piece leather suit that zips together for the track and splits for the road.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "White / orange",
+     "main": "#f2f1ee",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "Jacket and pants zip together",
+    "Stretch panels",
+    "Replaceable knee sliders"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-2 · Class AAA"
+    },
+    {
+     "label": "Leather",
+     "value": "1.2–1.4 mm cowhide"
+    },
+    {
+     "label": "Connection",
+     "value": "360° zip"
+    },
+    {
+     "label": "Sliders",
+     "value": "Replaceable knee sliders"
+    },
+    {
+     "label": "Armour pockets",
+     "value": "Shoulder, elbow, hip, knee, back"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2008",
+   "title": "Sport Two-Piece Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "2-Piece Racing Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Sport cut · AAA",
+   "description": "A two-piece leather suit with a sporty, pre-curved cut, a 360° connection zip and knee sliders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / yellow",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "White / blue",
+     "main": "#f2f1ee",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "A sporty, pre-curved cut",
+    "360° jacket-to-pants zip",
+    "Replaceable knee sliders"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-2 · Class AAA"
+    },
+    {
+     "label": "Leather",
+     "value": "1.3 mm cowhide"
+    },
+    {
+     "label": "Connection",
+     "value": "360° zip"
+    },
+    {
+     "label": "Armour",
+     "value": "CE level 2 included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2009",
+   "title": "Road & Track Two-Piece",
+   "published": true,
+   "featured": false,
+   "sub_category": "2-Piece Racing Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Road-friendly · AA",
+   "description": "A two-piece leather suit with a relaxed fit for road and track, a 360° connection zip and knee sliders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "A relaxed fit for road and track",
+    "360° jacket-to-pants zip",
+    "Replaceable knee sliders"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-3 · Class AA"
+    },
+    {
+     "label": "Leather",
+     "value": "1.2–1.4 mm cowhide"
+    },
+    {
+     "label": "Connection",
+     "value": "360° zip"
+    },
+    {
+     "label": "Armour",
+     "value": "CE level 2 included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2010",
+   "title": "Vintage Two-Piece Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "2-Piece Racing Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Vintage · Café style",
+   "description": "A two-piece leather suit with vintage café-racer styling, a 360° connection zip and knee sliders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "White / blue",
+     "main": "#f2f1ee",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Red / white",
+     "main": "#c0392b",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "Vintage café-racer styling",
+    "360° jacket-to-pants zip",
+    "Replaceable knee sliders"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-2 · Class AAA"
+    },
+    {
+     "label": "Leather",
+     "value": "Vintage-finish cowhide"
+    },
+    {
+     "label": "Connection",
+     "value": "360° zip"
+    },
+    {
+     "label": "Armour",
+     "value": "CE level 2 included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2011",
+   "title": "Perforated Two-Piece Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "2-Piece Racing Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Perforated",
+   "description": "A two-piece leather suit with perforated panels for airflow, a 360° connection zip and knee sliders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "White / orange",
+     "main": "#f2f1ee",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "Perforated panels for airflow",
+    "360° jacket-to-pants zip",
+    "Replaceable knee sliders"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-2 · Class AAA"
+    },
+    {
+     "label": "Leather",
+     "value": "Perforated 1.2 mm cowhide"
+    },
+    {
+     "label": "Connection",
+     "value": "360° zip"
+    },
+    {
+     "label": "Armour",
+     "value": "CE level 2 included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2012",
+   "title": "Pro Two-Piece Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "2-Piece Racing Suits",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Kangaroo panels",
+   "description": "A two-piece leather suit with kangaroo leather panels, a 360° connection zip and knee sliders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red / white",
+     "main": "#c0392b",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black / yellow",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "Kangaroo leather panels",
+    "360° jacket-to-pants zip",
+    "Replaceable knee sliders"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 17092-2 · Class AAA"
+    },
+    {
+     "label": "Leather",
+     "value": "Cowhide with kangaroo panels"
+    },
+    {
+     "label": "Connection",
+     "value": "360° zip"
+    },
+    {
+     "label": "Armour",
+     "value": "CE level 2 included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  }
+ ]
+}

@@ -1,0 +1,1258 @@
+{
+ "products": [
+  {
+   "sku": "MX-1097",
+   "title": "MX-1 Lightweight Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "Boiler Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "200 gsm · Reflective bands",
+   "description": "A lighter coverall for warm workshops and summer sites, with reflective bands and plenty of pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy / orange",
+     "main": "#1f2a44",
+     "trim": "#ff6a13",
+     "image": ""
+    },
+    {
+     "name": "Grey / orange",
+     "main": "#5d6166",
+     "trim": "#ff6a13",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Lighter 200 gsm fabric",
+    "Reflective bands on arms and legs",
+    "Two-way front zip"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton, 200 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, hip, rule"
+    },
+    {
+     "label": "Closure",
+     "value": "Two-way zip"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1098",
+   "title": "Heavy Duty Boiler Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "Boiler Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "300 gsm",
+   "description": "A classic boiler suit with heavyweight 300 gsm fabric, plenty of pockets and an elasticated back.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Royal blue",
+     "main": "#2448a8",
+     "trim": "#1a2f6b",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Heavyweight 300 gsm fabric",
+    "Chest, hip and rule pockets",
+    "Elasticated back waist"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton, 300 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Two-way zip"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, hip, rule"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1099",
+   "title": "Cotton Boiler Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "Boiler Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "100% cotton drill",
+   "description": "A classic boiler suit with breathable 100% cotton drill, plenty of pockets and an elasticated back.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Bottle green",
+     "main": "#1e4d36",
+     "trim": "#123222",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Breathable 100% cotton drill",
+    "Chest, hip and rule pockets",
+    "Elasticated back waist"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "100% cotton drill, 280 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Two-way zip"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, hip, rule"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1100",
+   "title": "Knee Pad Boiler Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "Boiler Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Knee-pad pockets",
+   "description": "A classic boiler suit with knee-pad pockets, plenty of pockets and an elasticated back.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Red",
+     "main": "#a3262a",
+     "trim": "#6e1a1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Knee-pad pockets",
+    "Chest, hip and rule pockets",
+    "Elasticated back waist"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton, 245 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Two-way zip"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, hip, rule, knee pad"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1101",
+   "title": "Lined Boiler Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "Boiler Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Quilted lining",
+   "description": "A classic boiler suit with a quilted lining for cold plants, plenty of pockets and an elasticated back.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Bottle green",
+     "main": "#1e4d36",
+     "trim": "#123222",
+     "image": ""
+    },
+    {
+     "name": "Orange",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A quilted lining for cold plants",
+    "Chest, hip and rule pockets",
+    "Elasticated back waist"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton, 245 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Two-way zip"
+    },
+    {
+     "label": "Lining",
+     "value": "Quilted"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1102",
+   "title": "Short Sleeve Boiler Suit",
+   "published": true,
+   "featured": false,
+   "sub_category": "Boiler Suits",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Short sleeves",
+   "description": "A classic boiler suit with short sleeves for hot workshops, plenty of pockets and an elasticated back.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red",
+     "main": "#a3262a",
+     "trim": "#6e1a1d",
+     "image": ""
+    },
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Short sleeves for hot workshops",
+    "Chest, hip and rule pockets",
+    "Elasticated back waist"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton, 245 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Two-way zip"
+    },
+    {
+     "label": "Sleeves",
+     "value": "Short"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1103",
+   "title": "Classic Stud Front Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "Stud Front Coveralls",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Press-stud front · 260 gsm",
+   "description": "A traditional stud-front coverall in hard-wearing poly-cotton, with concealed press studs and plenty of pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    },
+    {
+     "name": "Royal blue",
+     "main": "#2448a8",
+     "trim": "#1a2f6b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Concealed press-stud front",
+    "Chest, hip and rule pockets",
+    "Elasticated back waist"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton, 260 gsm"
+    },
+    {
+     "label": "Closure",
+     "value": "Concealed press studs"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, hip, rule"
+    },
+    {
+     "label": "Back",
+     "value": "Elasticated waist"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1104",
+   "title": "Food Industry Stud Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "Stud Front Coveralls",
+   "also_in": [],
+   "tag": "None",
+   "spec": "No outer pockets",
+   "description": "A stud-front coverall with no outer pockets for food areas, concealed press studs and plenty of pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Royal blue",
+     "main": "#2448a8",
+     "trim": "#1a2f6b",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "No outer pockets for food areas",
+    "Concealed press-stud front",
+    "Elasticated back waist"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton, 260 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Concealed press studs"
+    },
+    {
+     "label": "Pockets",
+     "value": "Inner only"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1105",
+   "title": "Heavy Stud Front Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "Stud Front Coveralls",
+   "also_in": [],
+   "tag": "None",
+   "spec": "300 gsm",
+   "description": "A stud-front coverall with heavyweight 300 gsm fabric, concealed press studs and plenty of pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Bottle green",
+     "main": "#1e4d36",
+     "trim": "#123222",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Heavyweight 300 gsm fabric",
+    "Concealed press-stud front",
+    "Elasticated back waist"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton, 300 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Concealed press studs"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, hip, rule"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1106",
+   "title": "Stud Front Coverall · Reflective",
+   "published": true,
+   "featured": false,
+   "sub_category": "Stud Front Coveralls",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Reflective bands",
+   "description": "A stud-front coverall with reflective bands on arms and legs, concealed press studs and plenty of pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Red",
+     "main": "#a3262a",
+     "trim": "#6e1a1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Reflective bands on arms and legs",
+    "Concealed press-stud front",
+    "Elasticated back waist"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton, 260 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Concealed press studs"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm reflective"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1107",
+   "title": "Cotton Stud Front Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "Stud Front Coveralls",
+   "also_in": [],
+   "tag": "None",
+   "spec": "100% cotton",
+   "description": "A stud-front coverall with breathable 100% cotton, concealed press studs and plenty of pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Bottle green",
+     "main": "#1e4d36",
+     "trim": "#123222",
+     "image": ""
+    },
+    {
+     "name": "Orange",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Breathable 100% cotton",
+    "Concealed press-stud front",
+    "Elasticated back waist"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "100% cotton twill, 280 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Concealed press studs"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, hip, rule"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1108",
+   "title": "Antistatic Stud Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "Stud Front Coveralls",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Antistatic · EN 1149-5",
+   "description": "A stud-front coverall with antistatic carbon-fibre yarn, concealed press studs and plenty of pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red",
+     "main": "#a3262a",
+     "trim": "#6e1a1d",
+     "image": ""
+    },
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Antistatic carbon-fibre yarn",
+    "Concealed press-stud front",
+    "Elasticated back waist"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton, 260 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688 · EN 1149-5"
+    },
+    {
+     "label": "Closure",
+     "value": "Concealed press studs"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, hip, rule"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1109",
+   "title": "MX-3 Hi-Vis Coverall",
+   "published": true,
+   "featured": true,
+   "sub_category": "Zip Front Coveralls",
+   "also_in": [],
+   "tag": "Popular",
+   "spec": "EN ISO 20471 · Class 3",
+   "description": "Our best-selling coverall: hard-wearing poly-cotton, sewn-on reflective tape and a cut that moves with you.",
+   "images": [
+    "/assets/img/cov-front.webp",
+    "/assets/img/cov-back.webp",
+    "/assets/img/cov-left.webp",
+    "/assets/img/cov-right.webp"
+   ],
+   "colors": [
+    {
+     "name": "Signal orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow / navy",
+     "main": "#efe21c",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Navy / orange",
+     "main": "#1f2a44",
+     "trim": "#ff6a13",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Two-way front zip",
+    "Chest, hip and rule pockets",
+    "Double-layer knees with pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 3"
+    },
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton, 260 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "50 mm, sewn both edges"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, hip, rule, knee pad"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1110",
+   "title": "Arctic Insulated Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "Zip Front Coveralls",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Quilted lining · Class 3",
+   "description": "A fully insulated winter coverall for cold stores, outdoor sites and offshore work.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Navy / orange",
+     "main": "#1f2a44",
+     "trim": "#ff6a13",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Quilted insulation throughout",
+    "Storm flap over the zip",
+    "Elastic back for a better fit"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471 · Class 3"
+    },
+    {
+     "label": "Shell",
+     "value": "Polyester oxford, PU coated"
+    },
+    {
+     "label": "Lining",
+     "value": "Quilted padding"
+    },
+    {
+     "label": "Zips",
+     "value": "Two-way front, leg zips"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 5,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1111",
+   "title": "Stretch Zip Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "Zip Front Coveralls",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Stretch panels",
+   "description": "A zip-front coverall with stretch panels at the back and knees, a two-way front zip and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Royal blue",
+     "main": "#2448a8",
+     "trim": "#1a2f6b",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Stretch panels at the back and knees",
+    "Two-way front zip",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton-elastane, 250 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Two-way zip"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, hip, rule, knee pad"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1112",
+   "title": "Mechanic Zip Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "Zip Front Coveralls",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Oil-repellent",
+   "description": "A zip-front coverall with an oil-repellent finish, a two-way front zip and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Bottle green",
+     "main": "#1e4d36",
+     "trim": "#123222",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "An oil-repellent finish",
+    "Two-way front zip",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton, 260 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Two-way zip"
+    },
+    {
+     "label": "Finish",
+     "value": "Oil and water repellent"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1113",
+   "title": "Multi-Pocket Zip Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "Zip Front Coveralls",
+   "also_in": [],
+   "tag": "None",
+   "spec": "14 pockets",
+   "description": "A zip-front coverall with fourteen pockets for tools, a two-way front zip and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Red",
+     "main": "#a3262a",
+     "trim": "#6e1a1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Fourteen pockets for tools",
+    "Two-way front zip",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton, 260 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Two-way zip"
+    },
+    {
+     "label": "Pockets",
+     "value": "14"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1114",
+   "title": "Lightweight Zip Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "Zip Front Coveralls",
+   "also_in": [],
+   "tag": "None",
+   "spec": "200 gsm",
+   "description": "A zip-front coverall with lightweight fabric for summer, a two-way front zip and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Bottle green",
+     "main": "#1e4d36",
+     "trim": "#123222",
+     "image": ""
+    },
+    {
+     "name": "Orange",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Lightweight fabric for summer",
+    "Two-way front zip",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "65/35 poly-cotton, 200 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Two-way zip"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, hip, rule, knee pad"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1115",
+   "title": "Two-Tone Zip Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "Zip Front Coveralls",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Contrast panels",
+   "description": "A zip-front coverall with contrast shoulder and knee panels, a two-way front zip and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red",
+     "main": "#a3262a",
+     "trim": "#6e1a1d",
+     "image": ""
+    },
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Contrast shoulder and knee panels",
+    "Two-way front zip",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton, two-tone"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    },
+    {
+     "label": "Closure",
+     "value": "Two-way zip"
+    },
+    {
+     "label": "Pockets",
+     "value": "Chest, hip, rule, knee pad"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  }
+ ]
+}

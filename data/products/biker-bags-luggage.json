@@ -1,0 +1,1396 @@
+{
+ "products": [
+  {
+   "sku": "MX-2295",
+   "title": "Leather Saddlebags",
+   "published": true,
+   "featured": false,
+   "sub_category": "Saddlebags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cowhide · Pair",
+   "description": "A pair of leather saddlebags with buckled flaps and quick-release fittings.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    },
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Heavy cowhide leather",
+    "Buckled flaps",
+    "Quick-release fittings"
+   ],
+   "specs": [
+    {
+     "label": "Leather",
+     "value": "Cowhide"
+    },
+    {
+     "label": "Capacity",
+     "value": "2 × 15 L"
+    },
+    {
+     "label": "Fittings",
+     "value": "Quick release"
+    },
+    {
+     "label": "Pair",
+     "value": "Left and right"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 3,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2296",
+   "title": "Textile Saddlebags",
+   "published": true,
+   "featured": false,
+   "sub_category": "Saddlebags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Waterproof textile",
+   "description": "Saddlebags with waterproof textile, buckled flaps and quick-release fittings.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / orange",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Waterproof textile",
+    "Buckled flaps",
+    "Quick-release fittings"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "Waterproof textile"
+    },
+    {
+     "label": "Capacity",
+     "value": "2 × 15 L"
+    },
+    {
+     "label": "Fittings",
+     "value": "Quick release"
+    },
+    {
+     "label": "Pair",
+     "value": "Left and right"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 3,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2297",
+   "title": "Expandable Saddlebags",
+   "published": true,
+   "featured": false,
+   "sub_category": "Saddlebags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Expandable",
+   "description": "Saddlebags with an expandable design, buckled flaps and quick-release fittings.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    },
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "An expandable design",
+    "Buckled flaps",
+    "Quick-release fittings"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "Cowhide"
+    },
+    {
+     "label": "Capacity",
+     "value": "2 × 18–24 L"
+    },
+    {
+     "label": "Fittings",
+     "value": "Quick release"
+    },
+    {
+     "label": "Pair",
+     "value": "Left and right"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 3,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2298",
+   "title": "Throw-Over Saddlebags",
+   "published": true,
+   "featured": false,
+   "sub_category": "Saddlebags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Throw-over",
+   "description": "Saddlebags with a throw-over strap system, buckled flaps and quick-release fittings.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / orange",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A throw-over strap system",
+    "Buckled flaps",
+    "Quick-release fittings"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "Cowhide"
+    },
+    {
+     "label": "Capacity",
+     "value": "2 × 15 L"
+    },
+    {
+     "label": "Fittings",
+     "value": "Throw-over straps"
+    },
+    {
+     "label": "Pair",
+     "value": "Left and right"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 3,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2299",
+   "title": "Studded Leather Saddlebags",
+   "published": true,
+   "featured": false,
+   "sub_category": "Saddlebags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Studded",
+   "description": "Saddlebags with studded leather, buckled flaps and quick-release fittings.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Studded leather",
+    "Buckled flaps",
+    "Quick-release fittings"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "Cowhide, studded"
+    },
+    {
+     "label": "Capacity",
+     "value": "2 × 15 L"
+    },
+    {
+     "label": "Fittings",
+     "value": "Quick release"
+    },
+    {
+     "label": "Pair",
+     "value": "Left and right"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 3,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2300",
+   "title": "Hard Shell Saddlebags",
+   "published": true,
+   "featured": false,
+   "sub_category": "Saddlebags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Hard shell",
+   "description": "Saddlebags with a hard shell and lock, buckled flaps and quick-release fittings.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A hard shell and lock",
+    "Buckled flaps",
+    "Quick-release fittings"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "ABS hard shell"
+    },
+    {
+     "label": "Capacity",
+     "value": "2 × 15 L"
+    },
+    {
+     "label": "Fittings",
+     "value": "Quick release"
+    },
+    {
+     "label": "Pair",
+     "value": "Left and right"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 3,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2301",
+   "title": "Magnetic Tank Bag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tank Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Map window · Magnetic base",
+   "description": "A tank bag with a clear map and phone window and a magnetic base.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Clear map and phone window",
+    "Magnetic base",
+    "Expandable"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "12–16 L"
+    },
+    {
+     "label": "Mount",
+     "value": "Magnetic"
+    },
+    {
+     "label": "Window",
+     "value": "Touchscreen compatible"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2302",
+   "title": "Strap-On Tank Bag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tank Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Strap mount",
+   "description": "A tank bag with a strap mount for plastic tanks, a clear map window and rain cover.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / orange",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A strap mount for plastic tanks",
+    "Clear map and phone window",
+    "Rain cover included"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "12–16 L"
+    },
+    {
+     "label": "Mount",
+     "value": "Straps"
+    },
+    {
+     "label": "Window",
+     "value": "Touchscreen compatible"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2303",
+   "title": "Tank Ring Bag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tank Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Quick-lock ring",
+   "description": "A tank bag with a quick-lock tank ring, a clear map window and rain cover.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    },
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A quick-lock tank ring",
+    "Clear map and phone window",
+    "Rain cover included"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "12–16 L"
+    },
+    {
+     "label": "Mount",
+     "value": "Tank ring"
+    },
+    {
+     "label": "Window",
+     "value": "Touchscreen compatible"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2304",
+   "title": "Waterproof Tank Bag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tank Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Waterproof",
+   "description": "A tank bag with a welded waterproof body, a clear map window and rain cover.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / orange",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A welded waterproof body",
+    "Clear map and phone window",
+    "Rain cover included"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "12–16 L"
+    },
+    {
+     "label": "Mount",
+     "value": "Magnetic"
+    },
+    {
+     "label": "Window",
+     "value": "Touchscreen compatible"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Not needed, waterproof"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2305",
+   "title": "Small Tank Bag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tank Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "5 L",
+   "description": "A tank bag with a compact 5 L size, a clear map window and rain cover.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A compact 5 L size",
+    "Clear map and phone window",
+    "Rain cover included"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "5 L"
+    },
+    {
+     "label": "Mount",
+     "value": "Magnetic"
+    },
+    {
+     "label": "Window",
+     "value": "Touchscreen compatible"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2306",
+   "title": "Leather Tank Bag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tank Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Leather",
+   "description": "A tank bag with a leather body, a clear map window and rain cover.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A leather body",
+    "Clear map and phone window",
+    "Rain cover included"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "12–16 L"
+    },
+    {
+     "label": "Mount",
+     "value": "Magnetic, leather"
+    },
+    {
+     "label": "Window",
+     "value": "Touchscreen compatible"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2307",
+   "title": "Expandable Tail Bag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tail Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Expandable · Straps",
+   "description": "An expandable tail bag that straps onto the pillion seat.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Expandable capacity",
+    "Pillion seat straps",
+    "Reflective details"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "25–35 L"
+    },
+    {
+     "label": "Mount",
+     "value": "Straps"
+    },
+    {
+     "label": "Visibility",
+     "value": "Reflective band"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2308",
+   "title": "Roll-Top Dry Bag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tail Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Waterproof · 40 L",
+   "description": "A tail bag with a waterproof roll-top, pillion seat straps and reflective details.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / orange",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A waterproof roll-top",
+    "Pillion seat straps",
+    "Reflective details"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "40 L"
+    },
+    {
+     "label": "Mount",
+     "value": "Straps"
+    },
+    {
+     "label": "Visibility",
+     "value": "Reflective band"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2309",
+   "title": "Sport Tail Bag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tail Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Small · 10 L",
+   "description": "A tail bag with a small sport size, pillion seat straps and reflective details.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    },
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A small sport size",
+    "Pillion seat straps",
+    "Reflective details"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "10 L"
+    },
+    {
+     "label": "Mount",
+     "value": "Straps"
+    },
+    {
+     "label": "Visibility",
+     "value": "Reflective band"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2310",
+   "title": "Leather Tail Bag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tail Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Leather",
+   "description": "A tail bag with a leather body, pillion seat straps and reflective details.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / orange",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A leather body",
+    "Pillion seat straps",
+    "Reflective details"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "20 L"
+    },
+    {
+     "label": "Mount",
+     "value": "Straps"
+    },
+    {
+     "label": "Visibility",
+     "value": "Reflective band"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2311",
+   "title": "Seat Bag with Backpack Straps",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tail Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Backpack straps",
+   "description": "A tail bag with hideaway backpack straps, pillion seat straps and reflective details.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Hideaway backpack straps",
+    "Pillion seat straps",
+    "Reflective details"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "25–35 L"
+    },
+    {
+     "label": "Mount",
+     "value": "Straps, backpack straps"
+    },
+    {
+     "label": "Visibility",
+     "value": "Reflective band"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2312",
+   "title": "Touring Tail Pack",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tail Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Rack mount · 50 L",
+   "description": "A tail bag with a large rack-mount design, pillion seat straps and reflective details.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A large rack-mount design",
+    "Pillion seat straps",
+    "Reflective details"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "50 L"
+    },
+    {
+     "label": "Mount",
+     "value": "Rack"
+    },
+    {
+     "label": "Visibility",
+     "value": "Reflective band"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2313",
+   "title": "Hydro Riding Backpack",
+   "published": true,
+   "featured": false,
+   "sub_category": "Riding Backpacks",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Hydration · Aerodynamic",
+   "description": "A slim riding backpack with a hydration sleeve and a chest strap.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / orange",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Hydration sleeve",
+    "Chest and waist straps",
+    "Reflective details"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "20 L"
+    },
+    {
+     "label": "Hydration",
+     "value": "2 L sleeve"
+    },
+    {
+     "label": "Straps",
+     "value": "Chest and waist"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2314",
+   "title": "Waterproof Riding Backpack",
+   "published": true,
+   "featured": false,
+   "sub_category": "Riding Backpacks",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Waterproof",
+   "description": "A riding backpack with a welded waterproof body, a chest strap and reflective details.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / orange",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A welded waterproof body",
+    "Chest and waist straps",
+    "Reflective details"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "20 L"
+    },
+    {
+     "label": "Hydration",
+     "value": "2 L sleeve"
+    },
+    {
+     "label": "Straps",
+     "value": "Chest and waist"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Not needed, waterproof"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2315",
+   "title": "Laptop Riding Backpack",
+   "published": true,
+   "featured": false,
+   "sub_category": "Riding Backpacks",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Laptop sleeve",
+   "description": "A riding backpack with a padded laptop sleeve, a chest strap and reflective details.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    },
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A padded laptop sleeve",
+    "Chest and waist straps",
+    "Reflective details"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "20 L"
+    },
+    {
+     "label": "Hydration",
+     "value": "Laptop sleeve instead"
+    },
+    {
+     "label": "Straps",
+     "value": "Chest and waist"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2316",
+   "title": "Hard Shell Backpack",
+   "published": true,
+   "featured": false,
+   "sub_category": "Riding Backpacks",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Hard shell",
+   "description": "A riding backpack with a hard aerodynamic shell, a chest strap and reflective details.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / orange",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A hard aerodynamic shell",
+    "Chest and waist straps",
+    "Reflective details"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "22 L, hard shell"
+    },
+    {
+     "label": "Hydration",
+     "value": "2 L sleeve"
+    },
+    {
+     "label": "Straps",
+     "value": "Chest and waist"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2317",
+   "title": "Hydration Pack",
+   "published": true,
+   "featured": false,
+   "sub_category": "Riding Backpacks",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Slim · 3 L",
+   "description": "A riding backpack with a slim 3 L hydration pack, a chest strap and reflective details.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A slim 3 L hydration pack",
+    "Chest and waist straps",
+    "Reflective details"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "5 L"
+    },
+    {
+     "label": "Hydration",
+     "value": "3 L bladder"
+    },
+    {
+     "label": "Straps",
+     "value": "Chest and waist"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2318",
+   "title": "Leather Backpack",
+   "published": true,
+   "featured": false,
+   "sub_category": "Riding Backpacks",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Leather",
+   "description": "A riding backpack with a leather body, a chest strap and reflective details.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A leather body",
+    "Chest and waist straps",
+    "Reflective details"
+   ],
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "18 L, leather"
+    },
+    {
+     "label": "Hydration",
+     "value": "2 L sleeve"
+    },
+    {
+     "label": "Straps",
+     "value": "Chest and waist"
+    },
+    {
+     "label": "Rain cover",
+     "value": "Included"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  }
+ ]
+}

@@ -1,0 +1,1444 @@
+{
+ "products": [
+  {
+   "sku": "MX-2092",
+   "title": "Knuckle-Guard Riding Gloves",
+   "published": true,
+   "featured": true,
+   "sub_category": "Racing Gauntlets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Hard knuckle · Gauntlet cuff",
+   "description": "Leather riding gloves with a hard knuckle guard and a long gauntlet cuff.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#5a5d62",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Hard knuckle guard",
+    "Long gauntlet cuff with closure",
+    "Reinforced palm"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 2 KP"
+    },
+    {
+     "label": "Leather",
+     "value": "Goat and cowhide"
+    },
+    {
+     "label": "Knuckles",
+     "value": "Hard shell guard"
+    },
+    {
+     "label": "Cuff",
+     "value": "Gauntlet with closure"
+    },
+    {
+     "label": "Palm",
+     "value": "Double layer"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2093",
+   "title": "Pro Kangaroo Gauntlets",
+   "published": true,
+   "featured": false,
+   "sub_category": "Racing Gauntlets",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Kangaroo palm",
+   "description": "Racing gauntlets with a kangaroo leather palm, a hard knuckle and palm sliders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A kangaroo leather palm",
+    "Hard knuckle and palm sliders",
+    "Long gauntlet cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 2 KP"
+    },
+    {
+     "label": "Leather",
+     "value": "Kangaroo and cowhide"
+    },
+    {
+     "label": "Knuckles",
+     "value": "Hard shell guard"
+    },
+    {
+     "label": "Palm",
+     "value": "Double layer, sliders"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2094",
+   "title": "Titanium Slider Gauntlets",
+   "published": true,
+   "featured": false,
+   "sub_category": "Racing Gauntlets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Titanium sliders",
+   "description": "Racing gauntlets with titanium knuckle sliders, a hard knuckle and palm sliders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / hi-vis",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Titanium knuckle sliders",
+    "Hard knuckle and palm sliders",
+    "Long gauntlet cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 2 KP"
+    },
+    {
+     "label": "Leather",
+     "value": "Goat and cowhide"
+    },
+    {
+     "label": "Knuckles",
+     "value": "Titanium sliders"
+    },
+    {
+     "label": "Palm",
+     "value": "Double layer, sliders"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2095",
+   "title": "Track Day Gauntlets",
+   "published": true,
+   "featured": false,
+   "sub_category": "Racing Gauntlets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Level 1 KP",
+   "description": "Racing gauntlets with track-ready protection, a hard knuckle and palm sliders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "Black / blue",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Track-ready protection",
+    "Hard knuckle and palm sliders",
+    "Long gauntlet cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1 KP"
+    },
+    {
+     "label": "Leather",
+     "value": "Goat and cowhide"
+    },
+    {
+     "label": "Knuckles",
+     "value": "Hard shell guard"
+    },
+    {
+     "label": "Palm",
+     "value": "Double layer, sliders"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2096",
+   "title": "Perforated Racing Gauntlets",
+   "published": true,
+   "featured": false,
+   "sub_category": "Racing Gauntlets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Perforated",
+   "description": "Racing gauntlets with perforated leather for airflow, a hard knuckle and palm sliders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Perforated leather for airflow",
+    "Hard knuckle and palm sliders",
+    "Long gauntlet cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 2 KP"
+    },
+    {
+     "label": "Leather",
+     "value": "Perforated goatskin"
+    },
+    {
+     "label": "Knuckles",
+     "value": "Hard shell guard"
+    },
+    {
+     "label": "Palm",
+     "value": "Double layer, sliders"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2097",
+   "title": "Women's Racing Gauntlets",
+   "published": true,
+   "featured": false,
+   "sub_category": "Racing Gauntlets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Women's sizing",
+   "description": "Racing gauntlets with women's sizing, a hard knuckle and palm sliders.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / blue",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Women's sizing",
+    "Hard knuckle and palm sliders",
+    "Long gauntlet cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 2 KP"
+    },
+    {
+     "label": "Leather",
+     "value": "Goatskin, women's fit"
+    },
+    {
+     "label": "Knuckles",
+     "value": "Hard shell guard"
+    },
+    {
+     "label": "Palm",
+     "value": "Double layer, sliders"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2098",
+   "title": "Leather Touring Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Touring Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Full leather",
+   "description": "Touring gloves with full-grain leather, a padded palm and touchscreen fingertips.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Full-grain leather",
+    "Padded palm",
+    "Touchscreen fingertips"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1 KP"
+    },
+    {
+     "label": "Shell",
+     "value": "Full-grain cowhide"
+    },
+    {
+     "label": "Insert",
+     "value": "Waterproof"
+    },
+    {
+     "label": "Cuff",
+     "value": "Medium gauntlet"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2099",
+   "title": "Waterproof Touring Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Touring Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Waterproof",
+   "description": "Touring gloves with a waterproof insert, a padded palm and touchscreen fingertips.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / hi-vis",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A waterproof insert",
+    "Padded palm",
+    "Touchscreen fingertips"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1 KP"
+    },
+    {
+     "label": "Shell",
+     "value": "Leather and textile"
+    },
+    {
+     "label": "Insert",
+     "value": "Waterproof, breathable"
+    },
+    {
+     "label": "Cuff",
+     "value": "Medium gauntlet"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2100",
+   "title": "Short Cuff Touring Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Touring Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Short cuff",
+   "description": "Touring gloves with a short cuff for jackets, a padded palm and touchscreen fingertips.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "Black / blue",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A short cuff for jackets",
+    "Padded palm",
+    "Touchscreen fingertips"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1 KP"
+    },
+    {
+     "label": "Shell",
+     "value": "Leather and textile"
+    },
+    {
+     "label": "Insert",
+     "value": "Waterproof"
+    },
+    {
+     "label": "Cuff",
+     "value": "Short"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 4,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2101",
+   "title": "Visor Wiper Touring Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Touring Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Visor wiper",
+   "description": "Touring gloves with a visor wiper on the thumb, a padded palm and touchscreen fingertips.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A visor wiper on the thumb",
+    "Padded palm",
+    "Touchscreen fingertips"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1 KP"
+    },
+    {
+     "label": "Shell",
+     "value": "Leather and textile"
+    },
+    {
+     "label": "Insert",
+     "value": "Waterproof"
+    },
+    {
+     "label": "Cuff",
+     "value": "Medium gauntlet, visor wiper"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 4,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2102",
+   "title": "Women's Touring Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Touring Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Women's sizing",
+   "description": "Touring gloves with women's sizing, a padded palm and touchscreen fingertips.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / blue",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Women's sizing",
+    "Padded palm",
+    "Touchscreen fingertips"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1 KP"
+    },
+    {
+     "label": "Shell",
+     "value": "Leather and textile, women's fit"
+    },
+    {
+     "label": "Insert",
+     "value": "Waterproof"
+    },
+    {
+     "label": "Cuff",
+     "value": "Medium gauntlet"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 4,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2103",
+   "title": "Breeze Summer Gloves",
+   "published": true,
+   "featured": true,
+   "sub_category": "Summer Mesh Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Perforated · Short cuff",
+   "description": "Short summer riding gloves with perforated leather and knuckle protection.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#5a5d62",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Perforated leather for airflow",
+    "Knuckle protection",
+    "Short cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1"
+    },
+    {
+     "label": "Leather",
+     "value": "Perforated goatskin"
+    },
+    {
+     "label": "Knuckles",
+     "value": "Padded guard"
+    },
+    {
+     "label": "Cuff",
+     "value": "Short, hook and loop"
+    },
+    {
+     "label": "Season",
+     "value": "Summer"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2104",
+   "title": "Air Mesh Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Summer Mesh Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Full mesh",
+   "description": "Summer riding gloves with a full mesh back, knuckle protection and a short cuff.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Blue / white",
+     "main": "#2448a8",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A full mesh back",
+    "Knuckle protection",
+    "Short cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1"
+    },
+    {
+     "label": "Shell",
+     "value": "Polyester mesh, leather palm"
+    },
+    {
+     "label": "Knuckles",
+     "value": "Padded guard"
+    },
+    {
+     "label": "Season",
+     "value": "Summer"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2105",
+   "title": "Perforated Leather Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Summer Mesh Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Perforated",
+   "description": "Summer riding gloves with perforated goatskin, knuckle protection and a short cuff.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red / white",
+     "main": "#c0392b",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Green / black",
+     "main": "#2e9e44",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Perforated goatskin",
+    "Knuckle protection",
+    "Short cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1"
+    },
+    {
+     "label": "Shell",
+     "value": "Perforated goatskin"
+    },
+    {
+     "label": "Knuckles",
+     "value": "Padded guard"
+    },
+    {
+     "label": "Season",
+     "value": "Summer"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2106",
+   "title": "Hard Knuckle Mesh Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Summer Mesh Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Hard knuckle · KP",
+   "description": "Summer riding gloves with a hard knuckle guard, knuckle protection and a short cuff.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Yellow / black",
+     "main": "#efe21c",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A hard knuckle guard",
+    "Knuckle protection",
+    "Short cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1 KP"
+    },
+    {
+     "label": "Shell",
+     "value": "Perforated leather and mesh"
+    },
+    {
+     "label": "Knuckles",
+     "value": "Padded guard"
+    },
+    {
+     "label": "Season",
+     "value": "Summer"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2107",
+   "title": "Vintage Summer Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Summer Mesh Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Vintage style",
+   "description": "Summer riding gloves with vintage styling, knuckle protection and a short cuff.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Green / black",
+     "main": "#2e9e44",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Orange / black",
+     "main": "#ff6a13",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Vintage styling",
+    "Knuckle protection",
+    "Short cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1"
+    },
+    {
+     "label": "Shell",
+     "value": "Perforated cowhide"
+    },
+    {
+     "label": "Knuckles",
+     "value": "Padded guard"
+    },
+    {
+     "label": "Season",
+     "value": "Summer"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2108",
+   "title": "Women's Summer Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Summer Mesh Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Women's sizing",
+   "description": "Summer riding gloves with women's sizing, knuckle protection and a short cuff.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Blue / white",
+     "main": "#2448a8",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Women's sizing",
+    "Knuckle protection",
+    "Short cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1"
+    },
+    {
+     "label": "Shell",
+     "value": "Mesh and leather, women's fit"
+    },
+    {
+     "label": "Knuckles",
+     "value": "Padded guard"
+    },
+    {
+     "label": "Season",
+     "value": "Summer"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2109",
+   "title": "Polar Touring Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Winter Riding Gloves",
+   "also_in": [
+    "Touring Gloves"
+   ],
+   "tag": "None",
+   "spec": "Waterproof · Insulated",
+   "description": "Insulated waterproof gloves for winter touring, with a long gauntlet to seal out the cold.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "Black / yellow",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Waterproof insert",
+    "Thermal insulation",
+    "Long gauntlet"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1 KP"
+    },
+    {
+     "label": "Shell",
+     "value": "Leather and textile"
+    },
+    {
+     "label": "Insert",
+     "value": "Waterproof"
+    },
+    {
+     "label": "Insulation",
+     "value": "Thermal lining"
+    },
+    {
+     "label": "Cuff",
+     "value": "Long gauntlet"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 5,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2110",
+   "title": "Extreme Cold Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Winter Riding Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Heavy insulation",
+   "description": "Winter riding gloves with heavy insulation for sub-zero riding, thermal insulation and a long gauntlet.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Heavy insulation for sub-zero riding",
+    "Thermal insulation",
+    "Long gauntlet"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1 KP"
+    },
+    {
+     "label": "Shell",
+     "value": "Leather and textile"
+    },
+    {
+     "label": "Insert",
+     "value": "Waterproof"
+    },
+    {
+     "label": "Insulation",
+     "value": "Heavy thermal lining"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 5,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2111",
+   "title": "Leather Winter Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Winter Riding Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Full leather",
+   "description": "Winter riding gloves with full-grain leather, thermal insulation and a long gauntlet.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / hi-vis",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Full-grain leather",
+    "Thermal insulation",
+    "Long gauntlet"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1 KP"
+    },
+    {
+     "label": "Shell",
+     "value": "Full-grain cowhide"
+    },
+    {
+     "label": "Insert",
+     "value": "Waterproof"
+    },
+    {
+     "label": "Insulation",
+     "value": "Thermal lining"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 5,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2112",
+   "title": "Two-Finger Winter Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Winter Riding Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Lobster style",
+   "description": "Winter riding gloves with a two-finger lobster design, thermal insulation and a long gauntlet.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "Black / blue",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A two-finger lobster design",
+    "Thermal insulation",
+    "Long gauntlet"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1 KP"
+    },
+    {
+     "label": "Shell",
+     "value": "Textile, lobster style"
+    },
+    {
+     "label": "Insert",
+     "value": "Waterproof"
+    },
+    {
+     "label": "Insulation",
+     "value": "Thermal lining"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 5,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2113",
+   "title": "Waterproof Winter Gauntlets",
+   "published": true,
+   "featured": false,
+   "sub_category": "Winter Riding Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Laminated",
+   "description": "Winter riding gloves with a laminated waterproof shell, thermal insulation and a long gauntlet.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A laminated waterproof shell",
+    "Thermal insulation",
+    "Long gauntlet"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1 KP"
+    },
+    {
+     "label": "Shell",
+     "value": "Leather and textile"
+    },
+    {
+     "label": "Insert",
+     "value": "Laminated waterproof"
+    },
+    {
+     "label": "Insulation",
+     "value": "Thermal lining"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 5,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2114",
+   "title": "Women's Winter Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Winter Riding Gloves",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Women's sizing",
+   "description": "Winter riding gloves with women's sizing, thermal insulation and a long gauntlet.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / blue",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    },
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#45474b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Women's sizing",
+    "Thermal insulation",
+    "Long gauntlet"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 13594 · Level 1 KP"
+    },
+    {
+     "label": "Shell",
+     "value": "Leather and textile, women's fit"
+    },
+    {
+     "label": "Insert",
+     "value": "Waterproof"
+    },
+    {
+     "label": "Insulation",
+     "value": "Thermal lining"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 5,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  }
+ ]
+}

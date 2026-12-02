@@ -1,0 +1,160 @@
+{
+ "products": [
+  {
+   "sku": "MX-3037",
+   "title": "Knight Tunic & Tabard",
+   "published": true,
+   "featured": false,
+   "sub_category": "Knight & Warrior Costumes",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Tabard + tunic + belt",
+   "description": "A knight costume with a tunic, printed tabard and belt, for re-enactment and events.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red / white",
+     "main": "#c0262d",
+     "trim": "#f2f1ee",
+     "image": ""
+    },
+    {
+     "name": "Blue / gold",
+     "main": "#1e4fd6",
+     "trim": "#f2b51d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "bullets": [
+    "Tunic, tabard and belt",
+    "Crest printed or embroidered",
+    "Mail-look hood available"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Cotton and polyester"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 3,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-3038",
+   "title": "Medieval Lady Dress",
+   "published": true,
+   "featured": false,
+   "sub_category": "Medieval Dresses & Tunics",
+   "also_in": [],
+   "tag": "Popular",
+   "spec": "Laced · Long sleeves",
+   "description": "A medieval dress with lacing and long flared sleeves.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Green",
+     "main": "#2f5d3a",
+     "trim": "#244a2e",
+     "image": ""
+    },
+    {
+     "name": "Burgundy",
+     "main": "#6b1f2a",
+     "trim": "#4a1520",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "bullets": [
+    "Front lacing",
+    "Flared sleeves",
+    "Floor length"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Cotton and velvet"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 3,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-3039",
+   "title": "Hooded Wool Cloak",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cloaks & Capes",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Wool blend · Hood",
+   "description": "A full-length hooded cloak in wool blend with a metal clasp.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    },
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3a2618",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#6b7076",
+     "trim": "#4a4d52",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size",
+    "XL"
+   ],
+   "bullets": [
+    "Full length with hood",
+    "Metal clasp",
+    "Lined option"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Wool blend"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 4,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  }
+ ]
+}

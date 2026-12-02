@@ -1,0 +1,154 @@
+{
+ "products": [
+  {
+   "sku": "MX-3028",
+   "title": "Theatre Production Costume",
+   "published": true,
+   "featured": false,
+   "sub_category": "Theatre Costumes",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Made to your brief",
+   "description": "Costumes made to your designer's brief for theatre, opera and film productions.",
+   "images": [],
+   "colors": [
+    {
+     "name": "To your design",
+     "main": "#7a5ea8",
+     "trim": "#f2b51d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "Made to measure"
+   ],
+   "bullets": [
+    "Made to your design brief",
+    "Measured per performer",
+    "Hand-finished trims"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Chosen to suit the design"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 5,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-3029",
+   "title": "Sequin Performance Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Performance Costumes",
+   "also_in": [],
+   "tag": "Popular",
+   "spec": "Sequins · Stage lights",
+   "description": "A sequin jacket made to shine under stage lights, for singers, hosts and bands.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Gold",
+     "main": "#f2b51d",
+     "trim": "#b8860b",
+     "image": ""
+    },
+    {
+     "name": "Silver",
+     "main": "#c9ced3",
+     "trim": "#9aa0a6",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "bullets": [
+    "Full sequin front",
+    "Lined for comfort",
+    "Matching trousers available"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Sequin on mesh, satin lining"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 3,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-3030",
+   "title": "Marching Band Uniform",
+   "published": true,
+   "featured": false,
+   "sub_category": "Marching Band Uniforms",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Jacket + trousers + shako",
+   "description": "A marching band uniform with a braided jacket, stripe trousers and shako hat.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Royal / white",
+     "main": "#1e4fd6",
+     "trim": "#f2f1ee",
+     "image": ""
+    },
+    {
+     "name": "Red / gold",
+     "main": "#c0262d",
+     "trim": "#f2b51d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL"
+   ],
+   "bullets": [
+    "Braided jacket with epaulettes",
+    "Stripe trousers",
+    "Shako hat and plume available"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyester gabardine"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 3,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  }
+ ]
+}

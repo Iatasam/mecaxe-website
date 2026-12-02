@@ -1,0 +1,792 @@
+{
+ "products": [
+  {
+   "sku": "MX-2205",
+   "title": "E-Airbag Riding Vest",
+   "published": true,
+   "featured": false,
+   "sub_category": "Electronic Airbag Systems",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Electronic sensor · Rechargeable",
+   "description": "An airbag vest with an electronic crash sensor that inflates around the neck, chest and back.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / yellow",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Electronic crash detection",
+    "Neck, chest and back protection",
+    "Rechargeable battery"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 1621-4 · Level 2"
+    },
+    {
+     "label": "Trigger",
+     "value": "Electronic sensor"
+    },
+    {
+     "label": "Coverage",
+     "value": "Neck, chest, back"
+    },
+    {
+     "label": "Power",
+     "value": "Rechargeable battery"
+    },
+    {
+     "label": "Wear",
+     "value": "Under or over the jacket"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 1,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2206",
+   "title": "Track Airbag Vest",
+   "published": true,
+   "featured": false,
+   "sub_category": "Electronic Airbag Systems",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Track mode",
+   "description": "An electronic airbag system with a dedicated track algorithm, protecting the neck, chest and back.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A dedicated track algorithm",
+    "Electronic crash detection",
+    "Rechargeable battery"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 1621-4 · Level 2"
+    },
+    {
+     "label": "Trigger",
+     "value": "Electronic sensor"
+    },
+    {
+     "label": "Coverage",
+     "value": "Neck, chest, back, hips"
+    },
+    {
+     "label": "Power",
+     "value": "Rechargeable battery"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2207",
+   "title": "Touring Airbag Vest",
+   "published": true,
+   "featured": false,
+   "sub_category": "Electronic Airbag Systems",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Touring mode",
+   "description": "An electronic airbag system with a touring detection algorithm, protecting the neck, chest and back.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A touring detection algorithm",
+    "Electronic crash detection",
+    "Rechargeable battery"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 1621-4 · Level 2"
+    },
+    {
+     "label": "Trigger",
+     "value": "Electronic sensor"
+    },
+    {
+     "label": "Coverage",
+     "value": "Neck, chest, back"
+    },
+    {
+     "label": "Power",
+     "value": "Rechargeable, 25 h"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 1,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2208",
+   "title": "Airbag Jacket Insert",
+   "published": true,
+   "featured": false,
+   "sub_category": "Electronic Airbag Systems",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Jacket insert",
+   "description": "An electronic airbag system with a slim insert for compatible jackets, protecting the neck, chest and back.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A slim insert for compatible jackets",
+    "Electronic crash detection",
+    "Rechargeable battery"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 1621-4 · Level 2"
+    },
+    {
+     "label": "Trigger",
+     "value": "Electronic sensor"
+    },
+    {
+     "label": "Coverage",
+     "value": "Neck, chest, back"
+    },
+    {
+     "label": "Power",
+     "value": "Rechargeable battery"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 1,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2209",
+   "title": "Hi-Vis Electronic Airbag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Electronic Airbag Systems",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Hi-vis",
+   "description": "An electronic airbag system with a hi-vis outer shell, protecting the neck, chest and back.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / yellow",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A hi-vis outer shell",
+    "Electronic crash detection",
+    "Rechargeable battery"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 1621-4 · Level 2"
+    },
+    {
+     "label": "Trigger",
+     "value": "Electronic sensor"
+    },
+    {
+     "label": "Coverage",
+     "value": "Neck, chest, back"
+    },
+    {
+     "label": "Power",
+     "value": "Rechargeable battery"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2210",
+   "title": "Women's Electronic Airbag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Electronic Airbag Systems",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Women's fit",
+   "description": "An electronic airbag system with a women's fit, protecting the neck, chest and back.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A women's fit",
+    "Electronic crash detection",
+    "Rechargeable battery"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 1621-4 · Level 2"
+    },
+    {
+     "label": "Trigger",
+     "value": "Electronic sensor"
+    },
+    {
+     "label": "Coverage",
+     "value": "Neck, chest, back"
+    },
+    {
+     "label": "Power",
+     "value": "Rechargeable battery"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 1,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2211",
+   "title": "Tethered Airbag Vest",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tethered Airbag Systems",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Lanyard trigger · Reusable",
+   "description": "An airbag vest triggered by a lanyard attached to the bike, with replaceable gas cartridges.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Lanyard trigger",
+    "Replaceable CO2 cartridge",
+    "Neck, chest and back protection"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 1621-4 · Level 1"
+    },
+    {
+     "label": "Trigger",
+     "value": "Lanyard to bike"
+    },
+    {
+     "label": "Coverage",
+     "value": "Neck, chest, back"
+    },
+    {
+     "label": "Cartridge",
+     "value": "Replaceable CO2"
+    },
+    {
+     "label": "Wear",
+     "value": "Over the jacket"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2212",
+   "title": "Mesh Tethered Airbag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tethered Airbag Systems",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Mesh",
+   "description": "A tethered airbag vest with a breathable mesh shell, triggered by a lanyard attached to the bike.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A breathable mesh shell",
+    "Lanyard trigger",
+    "Replaceable CO2 cartridge"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 1621-4 · Level 1"
+    },
+    {
+     "label": "Trigger",
+     "value": "Lanyard to bike"
+    },
+    {
+     "label": "Coverage",
+     "value": "Neck, chest, back"
+    },
+    {
+     "label": "Cartridge",
+     "value": "Replaceable CO2"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2213",
+   "title": "Leather Tethered Airbag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tethered Airbag Systems",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Leather",
+   "description": "A tethered airbag vest with a leather outer shell, triggered by a lanyard attached to the bike.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A leather outer shell",
+    "Lanyard trigger",
+    "Replaceable CO2 cartridge"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 1621-4 · Level 1"
+    },
+    {
+     "label": "Trigger",
+     "value": "Lanyard to bike"
+    },
+    {
+     "label": "Coverage",
+     "value": "Neck, chest, back, hips"
+    },
+    {
+     "label": "Cartridge",
+     "value": "Replaceable CO2"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2214",
+   "title": "Hi-Vis Tethered Airbag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tethered Airbag Systems",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Hi-vis",
+   "description": "A tethered airbag vest with a hi-vis outer shell, triggered by a lanyard attached to the bike.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A hi-vis outer shell",
+    "Lanyard trigger",
+    "Replaceable CO2 cartridge"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 1621-4 · EN ISO 20471"
+    },
+    {
+     "label": "Trigger",
+     "value": "Lanyard to bike"
+    },
+    {
+     "label": "Coverage",
+     "value": "Neck, chest, back"
+    },
+    {
+     "label": "Cartridge",
+     "value": "Replaceable CO2"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 1,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2215",
+   "title": "Equestrian-Style Tethered Vest",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tethered Airbag Systems",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Slim",
+   "description": "A tethered airbag vest with a slim profile, triggered by a lanyard attached to the bike.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black / yellow",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A slim profile",
+    "Lanyard trigger",
+    "Replaceable CO2 cartridge"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 1621-4 · Level 1"
+    },
+    {
+     "label": "Trigger",
+     "value": "Lanyard to bike"
+    },
+    {
+     "label": "Coverage",
+     "value": "Chest, back"
+    },
+    {
+     "label": "Cartridge",
+     "value": "Replaceable CO2"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2216",
+   "title": "Women's Tethered Airbag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tethered Airbag Systems",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Women's fit",
+   "description": "A tethered airbag vest with a women's fit, triggered by a lanyard attached to the bike.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / white",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A women's fit",
+    "Lanyard trigger",
+    "Replaceable CO2 cartridge"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN 1621-4 · Level 1"
+    },
+    {
+     "label": "Trigger",
+     "value": "Lanyard to bike"
+    },
+    {
+     "label": "Coverage",
+     "value": "Neck, chest, back"
+    },
+    {
+     "label": "Cartridge",
+     "value": "Replaceable CO2"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  }
+ ]
+}

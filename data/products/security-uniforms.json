@@ -1,0 +1,170 @@
+{
+ "products": [
+  {
+   "sku": "MX-3007",
+   "title": "Security Officer Shirt",
+   "published": true,
+   "featured": false,
+   "sub_category": "Security Shirts",
+   "also_in": [],
+   "tag": "Best seller",
+   "spec": "Epaulettes · SECURITY print",
+   "description": "A security officer shirt with epaulettes, a badge tab and SECURITY print or patch.",
+   "images": [],
+   "colors": [
+    {
+     "name": "White",
+     "main": "#f2f1ee",
+     "trim": "#d9d6cf",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    },
+    {
+     "name": "Light blue",
+     "main": "#9cc3e6",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "bullets": [
+    "Epaulettes and badge tab",
+    "SECURITY print or patch option",
+    "Two chest pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 5,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-3008",
+   "title": "Security Bomber Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Security Jackets",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Padded · Reflective",
+   "description": "A padded bomber jacket for security teams, with reflective trim and an ID pocket.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    },
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#2f4a6b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL"
+   ],
+   "bullets": [
+    "Padded and water-repellent",
+    "Reflective trim",
+    "ID pocket on sleeve"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyester with padding"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 5,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-3009",
+   "title": "Security Combat Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Security Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Stretch · Cargo pockets",
+   "description": "Comfortable stretch combat trousers for long security shifts.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#2a2a2c",
+     "image": ""
+    },
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#2f4a6b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "28",
+    "30",
+    "32",
+    "34",
+    "36",
+    "38",
+    "40",
+    "42",
+    "44"
+   ],
+   "bullets": [
+    "Stretch fabric",
+    "Cargo pockets",
+    "Belt loops for duty belts"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Poly-cotton with elastane"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 5,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  }
+ ]
+}

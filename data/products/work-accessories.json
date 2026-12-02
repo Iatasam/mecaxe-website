@@ -1,0 +1,1780 @@
+{
+ "products": [
+  {
+   "sku": "MX-1230",
+   "title": "Pro Leather Tool Belt",
+   "published": true,
+   "featured": true,
+   "sub_category": "Tool Belts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Split leather · 2 pouches",
+   "description": "A leather tool belt with two multi-pocket pouches, a hammer loop and a padded belt.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Tan",
+     "main": "#c49a6c",
+     "trim": "#5a3a26",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#2a2c2f",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Two multi-pocket pouches",
+    "Hammer loop and tape clip",
+    "Padded, adjustable belt"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "Split cowhide leather"
+    },
+    {
+     "label": "Pouches",
+     "value": "2, with 11 pockets"
+    },
+    {
+     "label": "Belt",
+     "value": "Padded, quick-release"
+    },
+    {
+     "label": "Fits",
+     "value": "Waist 76–132 cm"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1231",
+   "title": "Electricians Tool Belt",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tool Belts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Tool loops",
+   "description": "A tool belt with tool loops sized for electricians, multi-pocket pouches and a hammer loop.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    },
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Tool loops sized for electricians",
+    "Multi-pocket pouches",
+    "Hammer loop and tape clip"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "Split cowhide leather"
+    },
+    {
+     "label": "Pouches",
+     "value": "2, with 14 pockets"
+    },
+    {
+     "label": "Belt",
+     "value": "Padded, quick-release"
+    },
+    {
+     "label": "Fits",
+     "value": "Waist 76–132 cm"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1232",
+   "title": "Carpenter Tool Belt",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tool Belts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Nail pouches",
+   "description": "A tool belt with deep nail pouches, multi-pocket pouches and a hammer loop.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Tan",
+     "main": "#c49a6c",
+     "trim": "#5a3a26",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Deep nail pouches",
+    "Multi-pocket pouches",
+    "Hammer loop and tape clip"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "Split cowhide leather"
+    },
+    {
+     "label": "Pouches",
+     "value": "2 nail, 1 tool"
+    },
+    {
+     "label": "Belt",
+     "value": "Padded, quick-release"
+    },
+    {
+     "label": "Fits",
+     "value": "Waist 76–132 cm"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1233",
+   "title": "Nylon Tool Belt",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tool Belts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Ballistic nylon",
+   "description": "A tool belt with tough ballistic nylon, multi-pocket pouches and a hammer loop.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    },
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Tough ballistic nylon",
+    "Multi-pocket pouches",
+    "Hammer loop and tape clip"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "1680D ballistic nylon"
+    },
+    {
+     "label": "Pouches",
+     "value": "2, with 11 pockets"
+    },
+    {
+     "label": "Belt",
+     "value": "Padded, quick-release"
+    },
+    {
+     "label": "Fits",
+     "value": "Waist 76–132 cm"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1234",
+   "title": "Suspender Tool Rig",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tool Belts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "With braces",
+   "description": "A tool belt with padded braces to spread the load, multi-pocket pouches and a hammer loop.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Padded braces to spread the load",
+    "Multi-pocket pouches",
+    "Hammer loop and tape clip"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "Split cowhide leather"
+    },
+    {
+     "label": "Pouches",
+     "value": "2, with 11 pockets"
+    },
+    {
+     "label": "Belt",
+     "value": "Padded, with braces"
+    },
+    {
+     "label": "Fits",
+     "value": "Waist 76–132 cm"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1235",
+   "title": "Single Pouch Tool Belt",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tool Belts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Compact",
+   "description": "A tool belt with a compact single pouch, multi-pocket pouches and a hammer loop.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    },
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A compact single pouch",
+    "Multi-pocket pouches",
+    "Hammer loop and tape clip"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "Split cowhide leather"
+    },
+    {
+     "label": "Pouches",
+     "value": "1, with 6 pockets"
+    },
+    {
+     "label": "Belt",
+     "value": "Padded, quick-release"
+    },
+    {
+     "label": "Fits",
+     "value": "Waist 76–132 cm"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1236",
+   "title": "Heavy Duty Work Belt",
+   "published": true,
+   "featured": false,
+   "sub_category": "Heavy Duty Belts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "45 mm webbing · Steel buckle",
+   "description": "A heavy duty 45 mm work belt with a steel buckle, built to carry tool pouches and holsters.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "bullets": [
+    "45 mm heavy webbing",
+    "Steel roller buckle",
+    "Fits trousers and tool belts"
+   ],
+   "specs": [
+    {
+     "label": "Width",
+     "value": "45 mm"
+    },
+    {
+     "label": "Material",
+     "value": "Polyester webbing"
+    },
+    {
+     "label": "Buckle",
+     "value": "Steel roller"
+    },
+    {
+     "label": "Sizes",
+     "value": "S–2XL"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1237",
+   "title": "Leather Work Belt",
+   "published": true,
+   "featured": false,
+   "sub_category": "Heavy Duty Belts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Full-grain leather",
+   "description": "A heavy duty work belt with full-grain leather, built to carry tool pouches and holsters.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    },
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "bullets": [
+    "Full-grain leather",
+    "Heavy webbing or leather",
+    "Fits trousers and tool belts"
+   ],
+   "specs": [
+    {
+     "label": "Width",
+     "value": "45 mm"
+    },
+    {
+     "label": "Material",
+     "value": "Full-grain cowhide"
+    },
+    {
+     "label": "Buckle",
+     "value": "Steel roller"
+    },
+    {
+     "label": "Sizes",
+     "value": "S–2XL"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1238",
+   "title": "Stretch Work Belt",
+   "published": true,
+   "featured": false,
+   "sub_category": "Heavy Duty Belts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Elastic webbing",
+   "description": "A heavy duty work belt with elastic stretch webbing, built to carry tool pouches and holsters.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Tan",
+     "main": "#c49a6c",
+     "trim": "#5a3a26",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "bullets": [
+    "Elastic stretch webbing",
+    "Heavy webbing or leather",
+    "Fits trousers and tool belts"
+   ],
+   "specs": [
+    {
+     "label": "Width",
+     "value": "45 mm"
+    },
+    {
+     "label": "Material",
+     "value": "Elastic webbing"
+    },
+    {
+     "label": "Buckle",
+     "value": "Steel roller"
+    },
+    {
+     "label": "Sizes",
+     "value": "S–2XL"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1239",
+   "title": "Metal-Free Work Belt",
+   "published": true,
+   "featured": false,
+   "sub_category": "Heavy Duty Belts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Plastic buckle",
+   "description": "A heavy duty work belt with a metal-free buckle for detectors, built to carry tool pouches and holsters.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    },
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "bullets": [
+    "A metal-free buckle for detectors",
+    "Heavy webbing or leather",
+    "Fits trousers and tool belts"
+   ],
+   "specs": [
+    {
+     "label": "Width",
+     "value": "45 mm"
+    },
+    {
+     "label": "Material",
+     "value": "Polyester webbing"
+    },
+    {
+     "label": "Buckle",
+     "value": "Polymer"
+    },
+    {
+     "label": "Sizes",
+     "value": "S–2XL"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1240",
+   "title": "Quick-Release Belt",
+   "published": true,
+   "featured": false,
+   "sub_category": "Heavy Duty Belts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Quick release",
+   "description": "A heavy duty work belt with a quick-release buckle, built to carry tool pouches and holsters.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "bullets": [
+    "A quick-release buckle",
+    "Heavy webbing or leather",
+    "Fits trousers and tool belts"
+   ],
+   "specs": [
+    {
+     "label": "Width",
+     "value": "45 mm"
+    },
+    {
+     "label": "Material",
+     "value": "Polyester webbing"
+    },
+    {
+     "label": "Buckle",
+     "value": "Quick-release aluminium"
+    },
+    {
+     "label": "Sizes",
+     "value": "S–2XL"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1241",
+   "title": "Padded Support Belt",
+   "published": true,
+   "featured": false,
+   "sub_category": "Heavy Duty Belts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Padded back",
+   "description": "A heavy duty work belt with a padded back support, built to carry tool pouches and holsters.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    },
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "bullets": [
+    "A padded back support",
+    "Heavy webbing or leather",
+    "Fits trousers and tool belts"
+   ],
+   "specs": [
+    {
+     "label": "Width",
+     "value": "100 mm back"
+    },
+    {
+     "label": "Material",
+     "value": "Polyester webbing"
+    },
+    {
+     "label": "Buckle",
+     "value": "Steel roller"
+    },
+    {
+     "label": "Sizes",
+     "value": "S–2XL"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1242",
+   "title": "Hi-Vis Work Braces",
+   "published": true,
+   "featured": false,
+   "sub_category": "Braces / Suspenders",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Elastic · Metal clips",
+   "description": "Adjustable elastic work braces with strong metal clips, available in hi-vis or black.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "40 mm elastic straps",
+    "Strong metal clips",
+    "Fully adjustable length"
+   ],
+   "specs": [
+    {
+     "label": "Width",
+     "value": "40 mm"
+    },
+    {
+     "label": "Clips",
+     "value": "Metal, 4 clips"
+    },
+    {
+     "label": "Back",
+     "value": "Y-back, leather patch"
+    },
+    {
+     "label": "Size",
+     "value": "One size, adjustable"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1243",
+   "title": "Heavy Duty Work Braces",
+   "published": true,
+   "featured": false,
+   "sub_category": "Braces / Suspenders",
+   "also_in": [],
+   "tag": "None",
+   "spec": "50 mm",
+   "description": "Adjustable work braces with extra-wide 50 mm straps and strong clips.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Extra-wide 50 mm straps",
+    "Fully adjustable length",
+    "Strong clips"
+   ],
+   "specs": [
+    {
+     "label": "Width",
+     "value": "50 mm"
+    },
+    {
+     "label": "Clips",
+     "value": "Metal, 4 clips"
+    },
+    {
+     "label": "Back",
+     "value": "Y-back, leather patch"
+    },
+    {
+     "label": "Size",
+     "value": "One size, adjustable"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1244",
+   "title": "Button-On Braces",
+   "published": true,
+   "featured": false,
+   "sub_category": "Braces / Suspenders",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Button loops",
+   "description": "Adjustable work braces with leather button loops and strong clips.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red",
+     "main": "#a3262a",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Leather button loops",
+    "Fully adjustable length",
+    "Strong clips"
+   ],
+   "specs": [
+    {
+     "label": "Width",
+     "value": "40 mm"
+    },
+    {
+     "label": "Clips",
+     "value": "Leather button loops"
+    },
+    {
+     "label": "Back",
+     "value": "Y-back, leather patch"
+    },
+    {
+     "label": "Size",
+     "value": "One size, adjustable"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1245",
+   "title": "X-Back Braces",
+   "published": true,
+   "featured": false,
+   "sub_category": "Braces / Suspenders",
+   "also_in": [],
+   "tag": "None",
+   "spec": "X-back",
+   "description": "Adjustable work braces with an X-back design and strong clips.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "An X-back design",
+    "Fully adjustable length",
+    "Strong clips"
+   ],
+   "specs": [
+    {
+     "label": "Width",
+     "value": "40 mm"
+    },
+    {
+     "label": "Clips",
+     "value": "Metal, 4 clips"
+    },
+    {
+     "label": "Back",
+     "value": "X-back"
+    },
+    {
+     "label": "Size",
+     "value": "One size, adjustable"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1246",
+   "title": "Tool Belt Braces",
+   "published": true,
+   "featured": false,
+   "sub_category": "Braces / Suspenders",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Padded",
+   "description": "Adjustable work braces with padded straps for tool belts and strong clips.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Signal orange",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Hi-vis yellow",
+     "main": "#efe21c",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Padded straps for tool belts",
+    "Fully adjustable length",
+    "Strong clips"
+   ],
+   "specs": [
+    {
+     "label": "Width",
+     "value": "50 mm, padded"
+    },
+    {
+     "label": "Clips",
+     "value": "Metal, 4 clips"
+    },
+    {
+     "label": "Back",
+     "value": "Y-back, leather patch"
+    },
+    {
+     "label": "Size",
+     "value": "One size, adjustable"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1247",
+   "title": "Reflective Braces",
+   "published": true,
+   "featured": false,
+   "sub_category": "Braces / Suspenders",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Reflective tape",
+   "description": "Adjustable work braces with reflective tape and strong clips.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Reflective tape",
+    "Fully adjustable length",
+    "Strong clips"
+   ],
+   "specs": [
+    {
+     "label": "Width",
+     "value": "40 mm, reflective"
+    },
+    {
+     "label": "Clips",
+     "value": "Metal, 4 clips"
+    },
+    {
+     "label": "Back",
+     "value": "Y-back, leather patch"
+    },
+    {
+     "label": "Size",
+     "value": "One size, adjustable"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 1,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1248",
+   "title": "Cushioned Work Socks · 3 Pack",
+   "published": true,
+   "featured": false,
+   "sub_category": "Work Socks",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cushioned sole · 3 pairs",
+   "description": "Hard-wearing work socks with a cushioned sole and reinforced heel and toe, for long days in safety boots.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#2a2c2f",
+     "trim": "#5d6166",
+     "image": ""
+    },
+    {
+     "name": "Grey / orange",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "39–42",
+    "43–46",
+    "47–50"
+   ],
+   "bullets": [
+    "Cushioned sole",
+    "Reinforced heel and toe",
+    "Pack of 3 pairs"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "Cotton, polyamide, elastane"
+    },
+    {
+     "label": "Sole",
+     "value": "Cushioned terry"
+    },
+    {
+     "label": "Heel and toe",
+     "value": "Reinforced"
+    },
+    {
+     "label": "Pack",
+     "value": "3 pairs"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 3,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1249",
+   "title": "Merino Work Socks",
+   "published": true,
+   "featured": false,
+   "sub_category": "Work Socks",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Merino wool",
+   "description": "Hard-wearing work socks with warm merino wool, a cushioned sole and reinforced heel and toe.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey / orange",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Charcoal / yellow",
+     "main": "#3a3d42",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "39–42",
+    "43–46",
+    "47–50"
+   ],
+   "bullets": [
+    "Warm merino wool",
+    "Reinforced heel and toe",
+    "Pack of 3 pairs"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "Merino wool blend"
+    },
+    {
+     "label": "Sole",
+     "value": "Cushioned terry"
+    },
+    {
+     "label": "Heel and toe",
+     "value": "Reinforced"
+    },
+    {
+     "label": "Pack",
+     "value": "3 pairs"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 3,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1250",
+   "title": "Coolmax Work Socks",
+   "published": true,
+   "featured": false,
+   "sub_category": "Work Socks",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Moisture-wicking",
+   "description": "Hard-wearing work socks with moisture-wicking yarn, a cushioned sole and reinforced heel and toe.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy / grey",
+     "main": "#1f2a44",
+     "trim": "#3a3b3e",
+     "image": ""
+    },
+    {
+     "name": "Brown / tan",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "39–42",
+    "43–46",
+    "47–50"
+   ],
+   "bullets": [
+    "Moisture-wicking yarn",
+    "Reinforced heel and toe",
+    "Pack of 3 pairs"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "Coolmax®-type polyester blend"
+    },
+    {
+     "label": "Sole",
+     "value": "Cushioned terry"
+    },
+    {
+     "label": "Heel and toe",
+     "value": "Reinforced"
+    },
+    {
+     "label": "Pack",
+     "value": "3 pairs"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 3,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1251",
+   "title": "Thermal Work Socks",
+   "published": true,
+   "featured": false,
+   "sub_category": "Work Socks",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Thermal",
+   "description": "Hard-wearing work socks with a thick thermal knit, a cushioned sole and reinforced heel and toe.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Charcoal / yellow",
+     "main": "#3a3d42",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Olive / black",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "39–42",
+    "43–46",
+    "47–50"
+   ],
+   "bullets": [
+    "A thick thermal knit",
+    "Reinforced heel and toe",
+    "Pack of 3 pairs"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "Cotton, polyamide, elastane"
+    },
+    {
+     "label": "Sole",
+     "value": "Full terry thermal"
+    },
+    {
+     "label": "Heel and toe",
+     "value": "Reinforced"
+    },
+    {
+     "label": "Pack",
+     "value": "3 pairs"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 3,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1252",
+   "title": "Bamboo Work Socks",
+   "published": true,
+   "featured": false,
+   "sub_category": "Work Socks",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Bamboo",
+   "description": "Hard-wearing work socks with soft bamboo fibre, a cushioned sole and reinforced heel and toe.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown / tan",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    },
+    {
+     "name": "Black / grey",
+     "main": "#2a2c2f",
+     "trim": "#5d6166",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "39–42",
+    "43–46",
+    "47–50"
+   ],
+   "bullets": [
+    "Soft bamboo fibre",
+    "Reinforced heel and toe",
+    "Pack of 3 pairs"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "Bamboo blend"
+    },
+    {
+     "label": "Sole",
+     "value": "Cushioned terry"
+    },
+    {
+     "label": "Heel and toe",
+     "value": "Reinforced"
+    },
+    {
+     "label": "Pack",
+     "value": "3 pairs"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 3,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1253",
+   "title": "Knee-High Work Socks",
+   "published": true,
+   "featured": false,
+   "sub_category": "Work Socks",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Knee length",
+   "description": "Hard-wearing work socks with a knee-high length for rigger boots, a cushioned sole and reinforced heel and toe.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive / black",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    },
+    {
+     "name": "Grey / orange",
+     "main": "#6b6f74",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "39–42",
+    "43–46",
+    "47–50"
+   ],
+   "bullets": [
+    "A knee-high length for rigger boots",
+    "Reinforced heel and toe",
+    "Pack of 3 pairs"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "Cotton, polyamide, elastane"
+    },
+    {
+     "label": "Sole",
+     "value": "Cushioned terry"
+    },
+    {
+     "label": "Heel and toe",
+     "value": "Reinforced"
+    },
+    {
+     "label": "Pack",
+     "value": "3 pairs, knee length"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 3,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1254",
+   "title": "Canvas Tool Bag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tool Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cordura® panels · Open top",
+   "description": "An open-top tool bag with Cordura® reinforced panels, a waterproof base and plenty of inner and outer pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#2a2c2f",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Tan / black",
+     "main": "#b08a5a",
+     "trim": "#2a2c2f",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Cordura® reinforced panels",
+    "Waterproof moulded base",
+    "Padded shoulder strap"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "1680D polyester, Cordura® panels"
+    },
+    {
+     "label": "Base",
+     "value": "Waterproof, moulded"
+    },
+    {
+     "label": "Pockets",
+     "value": "20 inner and outer"
+    },
+    {
+     "label": "Carry",
+     "value": "Handles and shoulder strap"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1255",
+   "title": "Wide Mouth Tool Bag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tool Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Wide mouth · 22\"",
+   "description": "A tool bag with a wide steel-framed mouth, a waterproof base and plenty of pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    },
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A wide steel-framed mouth",
+    "Waterproof moulded base",
+    "Padded shoulder strap"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "1680D polyester, Cordura® panels"
+    },
+    {
+     "label": "Base",
+     "value": "Waterproof, moulded"
+    },
+    {
+     "label": "Pockets",
+     "value": "24 inner and outer"
+    },
+    {
+     "label": "Carry",
+     "value": "Handles and shoulder strap"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1256",
+   "title": "Tool Backpack",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tool Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Backpack · 40 pockets",
+   "description": "A tool bag with a backpack design with 40 pockets, a waterproof base and plenty of pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Tan",
+     "main": "#c49a6c",
+     "trim": "#5a3a26",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A backpack design with 40 pockets",
+    "Waterproof moulded base",
+    "Padded shoulder strap"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "1680D polyester, Cordura® panels"
+    },
+    {
+     "label": "Base",
+     "value": "Waterproof, moulded"
+    },
+    {
+     "label": "Pockets",
+     "value": "20 inner and outer"
+    },
+    {
+     "label": "Carry",
+     "value": "Padded backpack straps"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1257",
+   "title": "Leather Tool Bag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tool Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cowhide",
+   "description": "A tool bag with heavy cowhide leather, a waterproof base and plenty of pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Olive",
+     "main": "#4b5320",
+     "trim": "#2f3514",
+     "image": ""
+    },
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Heavy cowhide leather",
+    "Waterproof moulded base",
+    "Padded shoulder strap"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "Cowhide leather"
+    },
+    {
+     "label": "Base",
+     "value": "Waterproof, moulded"
+    },
+    {
+     "label": "Pockets",
+     "value": "20 inner and outer"
+    },
+    {
+     "label": "Carry",
+     "value": "Handles and shoulder strap"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1258",
+   "title": "Electricians Tool Bag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tool Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Meter pocket",
+   "description": "A tool bag with a meter pocket and tool wall, a waterproof base and plenty of pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Black",
+     "main": "#1b1b1d",
+     "trim": "#3a3b3e",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "A meter pocket and tool wall",
+    "Waterproof moulded base",
+    "Padded shoulder strap"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "1680D polyester, Cordura® panels"
+    },
+    {
+     "label": "Base",
+     "value": "Waterproof, moulded"
+    },
+    {
+     "label": "Pockets",
+     "value": "30, incl. tool wall"
+    },
+    {
+     "label": "Carry",
+     "value": "Handles and shoulder strap"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1259",
+   "title": "Rolling Tool Bag",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tool Bags",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Wheels · Handle",
+   "description": "A tool bag with wheels and a telescopic handle, a waterproof base and plenty of pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    },
+    {
+     "name": "Brown",
+     "main": "#5a3a26",
+     "trim": "#3b2a1c",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "One size"
+   ],
+   "bullets": [
+    "Wheels and a telescopic handle",
+    "Waterproof moulded base",
+    "Padded shoulder strap"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "1680D polyester, Cordura® panels"
+    },
+    {
+     "label": "Base",
+     "value": "Waterproof, moulded"
+    },
+    {
+     "label": "Pockets",
+     "value": "20 inner and outer"
+    },
+    {
+     "label": "Carry",
+     "value": "Wheels and telescopic handle"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 1,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  }
+ ]
+}

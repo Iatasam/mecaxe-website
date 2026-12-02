@@ -1,0 +1,1564 @@
+{
+ "products": [
+  {
+   "sku": "MX-1146",
+   "title": "FlameGuard FR Coverall",
+   "published": true,
+   "featured": true,
+   "sub_category": "FR Coveralls",
+   "also_in": [],
+   "tag": "None",
+   "spec": "EN ISO 11612 · FR cotton",
+   "description": "A flame retardant coverall for oil and gas, utilities and metal work, with FR reflective tape and a concealed front zip.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy / silver",
+     "main": "#1f2a44",
+     "trim": "#ff6a13",
+     "image": ""
+    },
+    {
+     "name": "Orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Flame retardant fabric",
+    "FR reflective tape",
+    "Concealed front zip"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612"
+    },
+    {
+     "label": "Fabric",
+     "value": "FR cotton, 330 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "FR reflective"
+    },
+    {
+     "label": "Closure",
+     "value": "Concealed zip"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1147",
+   "title": "Multinorm FR Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "FR Coveralls",
+   "also_in": [],
+   "tag": "New",
+   "spec": "EN ISO 11612 · 11611 · 1149-5",
+   "description": "A flame retardant coverall with multinorm protection for welding and antistatic areas, FR reflective tape and a concealed front zip.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Khaki",
+     "main": "#8c7a5b",
+     "trim": "#5f5340",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Multinorm protection for welding and antistatic areas",
+    "Flame retardant fabric",
+    "FR reflective tape"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612 · EN ISO 11611 · EN 1149-5"
+    },
+    {
+     "label": "Fabric",
+     "value": "FR cotton, 330 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "FR reflective"
+    },
+    {
+     "label": "Closure",
+     "value": "Concealed zip"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1148",
+   "title": "Inherent FR Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "FR Coveralls",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Inherent FR fibre",
+   "description": "A flame retardant coverall with inherent flame retardant fibres, FR reflective tape and a concealed front zip.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Royal / silver",
+     "main": "#2448a8",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Inherent flame retardant fibres",
+    "Flame retardant fabric",
+    "FR reflective tape"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612 (A1 B1 C1)"
+    },
+    {
+     "label": "Fabric",
+     "value": "Inherent FR blend, 250 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "FR reflective"
+    },
+    {
+     "label": "Closure",
+     "value": "Concealed zip"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1149",
+   "title": "Hi-Vis FR Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "FR Coveralls",
+   "also_in": [],
+   "tag": "None",
+   "spec": "EN ISO 20471 · 11612",
+   "description": "A flame retardant coverall with hi-vis fabric with FR tape, FR reflective tape and a concealed front zip.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Khaki",
+     "main": "#8c7a5b",
+     "trim": "#5f5340",
+     "image": ""
+    },
+    {
+     "name": "Red",
+     "main": "#a3262a",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Hi-vis fabric with FR tape",
+    "Flame retardant fabric",
+    "FR reflective tape"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612 · EN ISO 20471 class 3"
+    },
+    {
+     "label": "Fabric",
+     "value": "FR cotton, 330 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "FR reflective"
+    },
+    {
+     "label": "Closure",
+     "value": "Concealed zip"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 2,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1150",
+   "title": "Lightweight FR Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "FR Coveralls",
+   "also_in": [],
+   "tag": "None",
+   "spec": "260 gsm",
+   "description": "A flame retardant coverall with lighter FR fabric for hot climates, FR reflective tape and a concealed front zip.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Navy / silver",
+     "main": "#1f2a44",
+     "trim": "#ff6a13",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Lighter FR fabric for hot climates",
+    "Flame retardant fabric",
+    "FR reflective tape"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612 (A1 B1 C1)"
+    },
+    {
+     "label": "Fabric",
+     "value": "FR cotton, 260 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "FR reflective"
+    },
+    {
+     "label": "Closure",
+     "value": "Concealed zip"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1151",
+   "title": "Arc Rated FR Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "FR Coveralls",
+   "also_in": [],
+   "tag": "None",
+   "spec": "IEC 61482-2",
+   "description": "A flame retardant coverall with arc flash protection, FR reflective tape and a concealed front zip.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red",
+     "main": "#a3262a",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Arc flash protection",
+    "Flame retardant fabric",
+    "FR reflective tape"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612 · IEC 61482-2 class 1"
+    },
+    {
+     "label": "Fabric",
+     "value": "FR cotton, 330 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "FR reflective"
+    },
+    {
+     "label": "Closure",
+     "value": "Concealed zip"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1152",
+   "title": "FlameGuard FR Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "FR Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "EN ISO 11612 · FR tape",
+   "description": "Flame retardant work trousers with FR reflective tape and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    },
+    {
+     "name": "Orange",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Flame retardant fabric",
+    "FR reflective tape below the knee",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612"
+    },
+    {
+     "label": "Fabric",
+     "value": "FR cotton, 330 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "FR reflective"
+    },
+    {
+     "label": "Knees",
+     "value": "Pad pockets"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1153",
+   "title": "Multinorm FR Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "FR Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "11612 · 11611 · 1149-5",
+   "description": "Flame retardant work trousers with multinorm protection, FR tape and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Khaki",
+     "main": "#8c7a5b",
+     "trim": "#5f5340",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Multinorm protection",
+    "Flame retardant fabric",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612 · EN ISO 11611 · EN 1149-5"
+    },
+    {
+     "label": "Fabric",
+     "value": "FR cotton, 330 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "FR reflective"
+    },
+    {
+     "label": "Knees",
+     "value": "Pad pockets"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1154",
+   "title": "FR Cargo Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "FR Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Cargo pockets",
+   "description": "Flame retardant work trousers with FR cargo pockets, FR tape and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Royal / silver",
+     "main": "#2448a8",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "FR cargo pockets",
+    "Flame retardant fabric",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612 (A1 B1 C1)"
+    },
+    {
+     "label": "Fabric",
+     "value": "FR cotton, 330 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "FR reflective"
+    },
+    {
+     "label": "Knees",
+     "value": "Cargo and pad pockets"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1155",
+   "title": "Hi-Vis FR Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "FR Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "EN ISO 20471 · 11612",
+   "description": "Flame retardant work trousers with hi-vis FR fabric, FR tape and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Khaki",
+     "main": "#8c7a5b",
+     "trim": "#5f5340",
+     "image": ""
+    },
+    {
+     "name": "Red",
+     "main": "#a3262a",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Hi-vis FR fabric",
+    "Flame retardant fabric",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612 · EN ISO 20471 class 1"
+    },
+    {
+     "label": "Fabric",
+     "value": "FR cotton, 330 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "FR reflective"
+    },
+    {
+     "label": "Knees",
+     "value": "Pad pockets"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 2,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1156",
+   "title": "FR Bib & Brace",
+   "published": true,
+   "featured": false,
+   "sub_category": "FR Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Bib front",
+   "description": "Flame retardant work trousers with a bib front and braces, FR tape and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Navy / silver",
+     "main": "#1f2a44",
+     "trim": "#ff6a13",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A bib front and braces",
+    "Flame retardant fabric",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612 (A1 B1 C1)"
+    },
+    {
+     "label": "Fabric",
+     "value": "FR cotton, 330 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "FR reflective"
+    },
+    {
+     "label": "Knees",
+     "value": "Bib, pad pockets"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1157",
+   "title": "Inherent FR Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "FR Trousers",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Inherent FR fibre",
+   "description": "Flame retardant work trousers with inherent FR fibres, FR tape and knee-pad pockets.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red",
+     "main": "#a3262a",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Inherent FR fibres",
+    "Flame retardant fabric",
+    "Knee-pad pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612 (A1 B1 C1)"
+    },
+    {
+     "label": "Fabric",
+     "value": "Inherent FR blend, 250 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "FR reflective"
+    },
+    {
+     "label": "Knees",
+     "value": "Pad pockets"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1158",
+   "title": "FlameGuard FR Shirt",
+   "published": true,
+   "featured": false,
+   "sub_category": "FR Shirts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "EN ISO 11612 · Button front",
+   "description": "A flame retardant work shirt with two flap chest pockets and button cuffs.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    },
+    {
+     "name": "Khaki",
+     "main": "#8c7a5b",
+     "trim": "#5f5340",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Flame retardant fabric",
+    "Two flap chest pockets",
+    "Button cuffs"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612"
+    },
+    {
+     "label": "Fabric",
+     "value": "FR cotton, 220 gsm"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 chest, button flaps"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1159",
+   "title": "Lightweight FR Shirt",
+   "published": true,
+   "featured": false,
+   "sub_category": "FR Shirts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "180 gsm",
+   "description": "A flame retardant work shirt with lightweight FR fabric for hot climates, two flap chest pockets and FR buttons.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Khaki",
+     "main": "#8c7a5b",
+     "trim": "#5f5340",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Lightweight FR fabric for hot climates",
+    "Flame retardant fabric",
+    "Two flap chest pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612 (A1 B1 C1)"
+    },
+    {
+     "label": "Fabric",
+     "value": "FR cotton, 180 gsm"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 chest, button flaps"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1160",
+   "title": "Multinorm FR Shirt",
+   "published": true,
+   "featured": false,
+   "sub_category": "FR Shirts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "11612 · 1149-5",
+   "description": "A flame retardant work shirt with antistatic multinorm protection, two flap chest pockets and FR buttons.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Royal / silver",
+     "main": "#2448a8",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Antistatic multinorm protection",
+    "Flame retardant fabric",
+    "Two flap chest pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612 · EN 1149-5"
+    },
+    {
+     "label": "Fabric",
+     "value": "FR cotton, 220 gsm"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 chest, button flaps"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1161",
+   "title": "Hi-Vis FR Shirt",
+   "published": true,
+   "featured": false,
+   "sub_category": "FR Shirts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "EN ISO 20471 · 11612",
+   "description": "A flame retardant work shirt with hi-vis FR fabric with tape, two flap chest pockets and FR buttons.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Khaki",
+     "main": "#8c7a5b",
+     "trim": "#5f5340",
+     "image": ""
+    },
+    {
+     "name": "Red",
+     "main": "#a3262a",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Hi-vis FR fabric with tape",
+    "Flame retardant fabric",
+    "Two flap chest pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612 · EN ISO 20471 class 2"
+    },
+    {
+     "label": "Fabric",
+     "value": "FR cotton, 220 gsm"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 chest, button flaps"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1162",
+   "title": "FR Polo Shirt",
+   "published": true,
+   "featured": false,
+   "sub_category": "FR Shirts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Knitted FR",
+   "description": "A flame retardant work shirt with knitted FR fabric, two flap chest pockets and FR buttons.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Navy / silver",
+     "main": "#1f2a44",
+     "trim": "#ff6a13",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Knitted FR fabric",
+    "Flame retardant fabric",
+    "Two flap chest pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612 (A1 B1 C1)"
+    },
+    {
+     "label": "Fabric",
+     "value": "FR knit, 200 gsm"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 chest, button flaps"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1163",
+   "title": "FR Henley Shirt",
+   "published": true,
+   "featured": false,
+   "sub_category": "FR Shirts",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Henley neck",
+   "description": "A flame retardant work shirt with a henley neck, two flap chest pockets and FR buttons.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red",
+     "main": "#a3262a",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A henley neck",
+    "Flame retardant fabric",
+    "Two flap chest pockets"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612 (A1 B1 C1)"
+    },
+    {
+     "label": "Fabric",
+     "value": "FR cotton, 220 gsm"
+    },
+    {
+     "label": "Pockets",
+     "value": "1 chest"
+    },
+    {
+     "label": "Fit",
+     "value": "Regular"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 2,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1164",
+   "title": "ArcShield Arc Flash Jacket",
+   "published": true,
+   "featured": false,
+   "sub_category": "Arc Flash Gear",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Arc rated · EN ISO 11612",
+   "description": "An arc-rated jacket for electrical work, combining flame retardant fabric with FR reflective tape.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Navy / silver",
+     "main": "#1f2a44",
+     "trim": "#16161a",
+     "image": ""
+    },
+    {
+     "name": "Orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Arc-rated, flame retardant fabric",
+    "FR reflective tape",
+    "Storm flap over the front zip"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612 · IEC 61482-2"
+    },
+    {
+     "label": "Fabric",
+     "value": "Inherent FR blend, 280 gsm"
+    },
+    {
+     "label": "Tape",
+     "value": "FR reflective"
+    },
+    {
+     "label": "Closure",
+     "value": "Zip with storm flap"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1165",
+   "title": "Arc Flash Coverall",
+   "published": true,
+   "featured": false,
+   "sub_category": "Arc Flash Gear",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Class 2 · 25 cal/cm²",
+   "description": "Arc-rated protective clothing with a one-piece arc-rated coverall, FR reflective tape and concealed closures.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Khaki",
+     "main": "#8c7a5b",
+     "trim": "#5f5340",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A one-piece arc-rated coverall",
+    "Arc-rated, flame retardant fabric",
+    "FR reflective tape"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "IEC 61482-2 · EN ISO 11612"
+    },
+    {
+     "label": "Fabric",
+     "value": "Inherent FR blend, 280 gsm"
+    },
+    {
+     "label": "Arc rating",
+     "value": "ATPV 25 cal/cm²"
+    },
+    {
+     "label": "Closure",
+     "value": "Zip with storm flap"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1166",
+   "title": "Arc Flash Hood",
+   "published": true,
+   "featured": false,
+   "sub_category": "Arc Flash Gear",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Hood with visor",
+   "description": "Arc-rated protective clothing with a hood with arc-rated visor, FR reflective tape and concealed closures.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Royal / silver",
+     "main": "#2448a8",
+     "trim": "#1f2a44",
+     "image": ""
+    },
+    {
+     "name": "Grey",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A hood with arc-rated visor",
+    "Arc-rated, flame retardant fabric",
+    "FR reflective tape"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "IEC 61482-2 · EN ISO 11612"
+    },
+    {
+     "label": "Fabric",
+     "value": "Inherent FR blend, 280 gsm"
+    },
+    {
+     "label": "Arc rating",
+     "value": "ATPV 40 cal/cm²"
+    },
+    {
+     "label": "Closure",
+     "value": "Zip with storm flap"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1167",
+   "title": "Arc Flash Parka",
+   "published": true,
+   "featured": false,
+   "sub_category": "Arc Flash Gear",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Insulated · Class 2",
+   "description": "Arc-rated protective clothing with arc-rated insulation for winter, FR reflective tape and concealed closures.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Khaki",
+     "main": "#8c7a5b",
+     "trim": "#5f5340",
+     "image": ""
+    },
+    {
+     "name": "Red",
+     "main": "#a3262a",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Arc-rated insulation for winter",
+    "Arc-rated, flame retardant fabric",
+    "FR reflective tape"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "IEC 61482-2 · EN ISO 11612"
+    },
+    {
+     "label": "Fabric",
+     "value": "Inherent FR blend, 280 gsm"
+    },
+    {
+     "label": "Arc rating",
+     "value": "ATPV 30 cal/cm²"
+    },
+    {
+     "label": "Closure",
+     "value": "Zip with storm flap"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1168",
+   "title": "Arc Flash Trousers",
+   "published": true,
+   "featured": false,
+   "sub_category": "Arc Flash Gear",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Class 1",
+   "description": "Arc-rated protective clothing with arc-rated trousers, FR reflective tape and concealed closures.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Grey",
+     "main": "#5d6166",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Navy / silver",
+     "main": "#1f2a44",
+     "trim": "#ff6a13",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Arc-rated trousers",
+    "Arc-rated, flame retardant fabric",
+    "FR reflective tape"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "IEC 61482-2 · EN ISO 11612"
+    },
+    {
+     "label": "Fabric",
+     "value": "Inherent FR blend, 280 gsm"
+    },
+    {
+     "label": "Arc rating",
+     "value": "ATPV 12 cal/cm²"
+    },
+    {
+     "label": "Closure",
+     "value": "Zip with storm flap"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-1169",
+   "title": "Arc Flash Bib Overall",
+   "published": true,
+   "featured": false,
+   "sub_category": "Arc Flash Gear",
+   "also_in": [],
+   "tag": "None",
+   "spec": "Class 2",
+   "description": "Arc-rated protective clothing with a bib overall with braces, FR reflective tape and concealed closures.",
+   "images": [],
+   "colors": [
+    {
+     "name": "Red",
+     "main": "#a3262a",
+     "trim": "#1b1b1d",
+     "image": ""
+    },
+    {
+     "name": "Orange / navy",
+     "main": "#ff6a13",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "A bib overall with braces",
+    "Arc-rated, flame retardant fabric",
+    "FR reflective tape"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "IEC 61482-2 · EN ISO 11612"
+    },
+    {
+     "label": "Fabric",
+     "value": "Inherent FR blend, 280 gsm"
+    },
+    {
+     "label": "Arc rating",
+     "value": "ATPV 25 cal/cm²"
+    },
+    {
+     "label": "Closure",
+     "value": "Zip with storm flap"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  }
+ ]
+}
