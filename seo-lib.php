@@ -64,38 +64,73 @@ function mx_pages($html) {
     return $pages;
 }
 
+function mx_page_seo() {   // CMS: Google title / description of other pages, by page name
+    $map = ['About Us' => 'about-us', 'Our Strength' => 'strength', 'Our Commitment' => 'commitment', 'Brands' => 'brands', 'Certificates' => 'certificates',
+            'Exhibitions' => 'exhibitions', 'Catalogs' => 'catalogs', 'Size Chart' => 'size-chart', 'News' => 'news', 'Contact Us' => 'contact-us'];
+    $out = [];
+    foreach ((mx_json('data/site.json')['seo']['pages'] ?? []) as $x) {
+        $id = $map[$x['page'] ?? ''] ?? null;
+        if ($id) $out[$id] = ['title' => trim($x['title'] ?? ''), 'desc' => trim($x['description'] ?? '')];
+    }
+    return $out;
+}
+
 function mx_aliases() {
     return ['past-exhibitions' => 'exhibitions', 'safety-catalog' => 'catalogs', 'motorbike-catalog' => 'catalogs', 'strength-and-commitment' => 'strength'];
 }
 
 // Collections: "All" pages, main categories and their sub categories (same links as the website menu).
-function mx_collections() {
+function mx_groups() {   // the three product lines: their "All" link and their name
     $cats = mx_json('data/categories.json');
-    $gslug = ['workwear' => 'all-workwear', 'moto' => 'all-motorbike-wear', 'uniform' => 'all-uniforms-costumes'];
-    $all = ['workwear' => 'All Workwear', 'moto' => 'All Motorbike Wear', 'uniform' => 'All Uniforms & Costumes'];
-    $cols = [];
-    foreach ($gslug as $g => $slug) {
+    $out = [];
+    foreach (['workwear' => ['all-workwear', 'All Workwear', 'Safety Workwear'], 'moto' => ['all-motorbike-wear', 'All Motorbike Wear', 'Motorbike Wear'],
+              'uniform' => ['all-uniforms-costumes', 'All Uniforms & Costumes', 'Uniforms & Costumes']] as $g => $d) {
         $o = $cats[$g] ?? [];
-        $name = trim($o['all'] ?? '') ?: $all[$g];
-        $cols[$slug] = ['name' => $name, 'desc' => $o['description'] ?? '', 'list' => true];
-        $s2 = mx_slugify($name);
-        if (!isset($cols[$s2])) $cols[$s2] = $cols[$slug] + ['canon' => $slug];
+        $cs = [];
+        foreach (($o['categories'] ?? []) as $c) if (is_array($c) && trim($c['name'] ?? '') !== '' && empty($c['hidden'])) $cs[] = $c;
+        $out[$g] = ['slug' => $d[0], 'all' => trim($o['all'] ?? '') ?: $d[1], 'name' => trim($o['name'] ?? '') ?: $d[2], 'desc' => $o['description'] ?? '', 'cats' => $cs];
     }
-    foreach ($gslug as $g => $slug) {
-        foreach (($cats[$g]['categories'] ?? []) as $c) {
-            $s = mx_slugify($c['name'] ?? '');
-            if ($s === '' || isset($cols[$s])) continue;
-            $cols[$s] = ['name' => $c['name'], 'desc' => $c['description'] ?? '', 'list' => empty($c['hidden'])];
-        }
+    return $out;
+}
+
+function mx_hidden_files() {   // product lists of hidden categories (their products are hidden too)
+    $h = [];
+    foreach (mx_json('data/categories.json') as $o) foreach ((is_array($o) ? ($o['categories'] ?? []) : []) as $c) {
+        if (!empty($c['hidden']) && !empty($c['file'])) $h[preg_replace('/[^a-z0-9-]/', '', $c['file'])] = true;
     }
-    foreach ($gslug as $g => $slug) {
-        foreach (($cats[$g]['categories'] ?? []) as $c) {
-            foreach (($c['subs'] ?? []) as $sub) {
-                $s = mx_slugify($sub);
-                if ($s === '' || isset($cols[$s])) continue;
-                $cols[$s] = ['name' => $sub, 'desc' => $sub . ', part of our ' . ($c['name'] ?? '') . ' range, made in our own factory in Sialkot, Pakistan.', 'list' => empty($c['hidden'])];
-            }
-        }
+    return $h;
+}
+
+// Collections: "All" pages, main categories and their sub categories (same links and names as the website menu).
+// 'title' is the Google title; 'count' is how many products it shows (empty ones are kept out of Google).
+function mx_collections($prods = null) {
+    $prods = $prods ?? mx_products();
+    $groups = mx_groups();
+    $cols = [];
+    foreach ($groups as $g => $o) {
+        $c = ['name' => $o['all'], 'title' => $o['name'] . ' Manufacturer', 'desc' => $o['desc'], 'count' => 0, 'group' => $g];
+        $cols[$o['slug']] = $c;
+        $s2 = mx_slugify($o['all']);
+        if (!isset($cols[$s2])) $cols[$s2] = $c + ['canon' => $o['slug']];
+    }
+    foreach ($groups as $g => $o) foreach ($o['cats'] as $c) {
+        $s = mx_slugify($c['name']);
+        if (isset($cols[$s])) continue;
+        $cols[$s] = ['name' => $c['name'], 'title' => trim($c['seo_title'] ?? '') ?: $c['name'] . ' Manufacturer', 'full' => trim($c['seo_title'] ?? '') !== '',
+            'desc' => trim($c['seo_description'] ?? '') ?: ($c['description'] ?? ''), 'count' => 0, 'file' => preg_replace('/[^a-z0-9-]/', '', $c['file'] ?? ''), 'group' => $g];
+    }
+    foreach ($groups as $g => $o) foreach ($o['cats'] as $c) foreach (($c['subs'] ?? []) as $sub) {
+        $s = mx_slugify($sub);
+        if ($s === '' || isset($cols[$s])) continue;
+        $cols[$s] = ['name' => $sub, 'title' => $sub . ' Manufacturer', 'desc' => $sub . ', part of our ' . $c['name'] . ' range, made in our own factory in Sialkot, Pakistan.', 'count' => 0, 'group' => $g];
+    }
+    $bySub = [];
+    foreach ($cols as $s => $c) $bySub[strtolower($c['name'])] = $s;
+    foreach ($prods as $p) {
+        foreach (array_merge([$p['cat']], $p['also']) as $sub) { $k = strtolower(trim($sub)); if (isset($bySub[$k])) $cols[$bySub[$k]]['count']++; }
+        foreach ($cols as $s => &$c) { if (!empty($c['file']) && $c['file'] === $p['file']) $c['count']++; }
+        unset($c);
+        foreach ($groups as $g => $o) if (($p['group'] ?? '') === $g) $cols[$o['slug']]['count']++;
     }
     return $cols;
 }
@@ -103,7 +138,12 @@ function mx_collections() {
 // Products from every data/products/*.json file (published ones only), by their id ("mx-1109").
 function mx_products() {
     $out = [];
+    $hidden = mx_hidden_files();
+    $fileGroup = [];
+    foreach (mx_json('data/categories.json') as $g => $o) foreach ((is_array($o) ? ($o['categories'] ?? []) : []) as $c) if (!empty($c['file'])) $fileGroup[preg_replace('/[^a-z0-9-]/', '', $c['file'])] = $g;
     foreach (glob(__DIR__ . '/data/products/*.json') ?: [] as $f) {
+        $file = basename($f, '.json');
+        if (isset($hidden[$file])) continue;
         $d = json_decode(@file_get_contents($f), true);
         foreach ((is_array($d) ? ($d['products'] ?? []) : []) as $r) {
             if (!is_array($r) || empty($r['sku']) || (isset($r['published']) && $r['published'] === false)) continue;
@@ -114,7 +154,10 @@ function mx_products() {
             foreach (($r['images'] ?? []) as $im) { if (trim((string)$im) !== '') { $img = $im; break; } }
             if ($img === '') foreach (($r['colors'] ?? []) as $c) { if (!empty($c['image'])) { $img = $c['image']; break; } }
             $out[$id] = ['id' => $id, 'sku' => trim($r['sku']), 'name' => $name, 'path' => mx_slugify($name) . '-' . $id,
-                'desc' => trim(($r['description'] ?? '') . ' ' . ($r['spec'] ?? '')), 'image' => $img, 'cat' => $r['sub_category'] ?? '', 'mtime' => filemtime($f)];
+                'title' => trim($r['seo_title'] ?? '') ?: $name . ' (' . trim($r['sku']) . ')', 'full' => trim($r['seo_title'] ?? '') !== '',
+                'desc' => trim($r['seo_description'] ?? '') ?: trim(($r['description'] ?? '') . ' ' . ($r['spec'] ?? '')), 'image' => $img,
+                'cat' => trim($r['sub_category'] ?? ''), 'also' => array_values(array_filter(array_map('trim', (array)($r['also_in'] ?? [])))),
+                'file' => $file, 'group' => $fileGroup[$file] ?? '', 'mtime' => filemtime($f)];
         }
     }
     return $out;

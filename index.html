@@ -2606,6 +2606,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
 <main id="main">
 <span id="top"></span>
 <div id="view-home">
+  <h1 id="home-h1" class="visually-hidden">MECAXE INTERNATIONAL: safety workwear, motorbike wear, uniforms and costumes manufacturer in Sialkot, Pakistan</h1>
 
 <!-- Hero slider -->
 <section class="hero" id="hero" aria-roledescription="carousel" aria-label="Featured products">
@@ -2621,7 +2622,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     </div>
     <svg class="float blur b2" viewBox="0 0 30 70" style="width:2.6%;right:31%;top:12%;--r:28deg" aria-hidden="true"><use href="#d-zip"/></svg>
     <div class="hcopy">
-      <h1>Storm Shift</h1>
+      <h2>Storm Shift</h2>
       <p>A waterproof, fleece-lined hi-vis parka engineered for long winter shifts, with a two-tone body, detachable hood and 50&nbsp;mm reflective tape stitched at every edge.</p>
       <a class="pill pill-light" href="#product-mx-1061">Explore Storm Shift</a>
     </div>
@@ -4190,7 +4191,7 @@ function MXBOOT(DATA){
       if (!Array.isArray(o.categories)) return;
       A[g] = o.categories.filter(function(c){ return c && c.name && String(c.name).trim() && !c.hidden; }).map(function(c){
         var subs = []; (c.subs || []).forEach(function(x){ x = String(x || '').trim(); if (x && subs.indexOf(x) < 0) subs.push(x); });
-        return {name:String(c.name).trim(), subs:subs, file:String(c.file || '').replace(/[^a-z0-9-]/g, ''), desc:String(c.description || '').trim(), image:mxPath(c.picture), video:c.video || ''};
+        return {name:String(c.name).trim(), subs:subs, file:String(c.file || '').replace(/[^a-z0-9-]/g, ''), desc:String(c.description || '').trim(), image:mxPath(c.picture), video:c.video || '', seoTitle:String(c.seo_title || '').trim()};
       });
     });
     WW = A.workwear; MW = A.moto; UW = A.uniform;
@@ -4358,7 +4359,7 @@ function MXBOOT(DATA){
   [['workwear', WW], ['moto', MW], ['uniform', UW]].forEach(function(gw){
     gw[1].forEach(function(c){
       if (c.desc) COL_DESC[c.name] = c.desc;
-      if (!COLS[slugify(c.name)]) COLS[slugify(c.name)] = {name:c.name, group:gw[0], kind:'cat', subs:c.subs};
+      if (!COLS[slugify(c.name)]) COLS[slugify(c.name)] = {name:c.name, group:gw[0], kind:'cat', subs:c.subs, seoTitle:c.seoTitle};
     });
   });
   [['workwear', WW], ['moto', MW], ['uniform', UW]].forEach(function(gw){
@@ -4400,7 +4401,7 @@ function MXBOOT(DATA){
       specs:(r.specs || []).filter(function(x){ return x && (x.label || x.value); }).map(function(x){ return [x.label || '', x.value || '']; }),
       sizes:(r.sizes || []).filter(Boolean).map(String), colors:cols, c:cols[0] ? cols[0].c : ['#8a8f94','#c9ced3','#1f2a44'],
       images:(r.images || []).filter(Boolean).map(mxPath), notes:[+rt.rating_1 || 3, +rt.rating_2 || 3, +rt.rating_3 || 3],
-      featured:!!r.featured, main:fm ? fm.cat.name : '', v360:mxPath(r.video_360), theme:(r.theme && r.theme !== 'auto') ? String(r.theme) : '', price:0};
+      featured:!!r.featured, seoTitle:String(r.seo_title || '').trim(), main:fm ? fm.cat.name : '', v360:mxPath(r.video_360), theme:(r.theme && r.theme !== 'auto') ? String(r.theme) : '', price:0};
     var ALLSUBS = ALLSUBS_ || (ALLSUBS_ = WW.concat(MW, UW).reduce(function(a, c){ return a.concat(c.subs); }, []));
     var also = (r.also_in || []).filter(Boolean).map(function(x){ return matchSub(ALLSUBS, x) || String(x).trim(); }); if (also.length) p.also = also;
     ALL[p.id] = p;
@@ -5797,7 +5798,7 @@ function MXBOOT(DATA){
   // ---------- News page ----------
   var newsCat = 'All';
   var NW_GO = '<svg viewBox="0 0 16 10" aria-hidden="true"><path d="M0 5h14M10 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>';
-  function nwArt(A){ var im = A.img || NW_IMG[A.slug]; return im ? '<img src="' + (im.indexOf('/') > -1 ? im : 'assets/img/' + im + '.webp') + '" alt="" loading="lazy" decoding="async">' : '<svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + A.art + '</svg>'; }
+  function nwArt(A){ var im = A.img || NW_IMG[A.slug]; return im ? '<img src="' + (im.indexOf('/') > -1 ? im : 'assets/img/' + im + '.webp') + '" alt="' + esc(A.title || '') + '" loading="lazy" decoding="async">' : '<svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + A.art + '</svg>'; }
   function nwMeta(A){ return '<span class="nw-meta"><span class="nw-cat">'+esc(A.cat)+'</span></span>'; }
   function nwCard(A, i){
     return '<article class="nw-card" style="--i:'+i+'"><a class="nw-cart" href="#news-'+A.slug+'" tabindex="-1" aria-hidden="true">'+nwArt(A)+'</a>'+
@@ -5873,6 +5874,19 @@ function MXBOOT(DATA){
     if (A && A.vid){ var na = $('#news-root .nw-aart'); if (na) addVideo(na, A.vid); }
     return A;
   }
+  // Google title of each page: the same text the server (index.php) puts in the page, or the one set in the CMS
+  var SEO_PAGES = {}, SFX = ' | MECAXE INTERNATIONAL';
+  (((DATA.site || {}).seo || {}).pages || []).forEach(function(x){
+    var id = {'About Us':'about-us', 'Our Strength':'strength', 'Our Commitment':'commitment', 'Brands':'brands', 'Certificates':'certificates', 'Exhibitions':'exhibitions', 'Catalogs':'catalogs', 'Size Chart':'size-chart', 'News':'news', 'Contact Us':'contact-us'}[x && x.page];
+    if (id && String(x.title || '').trim()) SEO_PAGES[id] = String(x.title).trim();
+  });
+  function seoTitle(prod, col, art, page){
+    if (prod){ var p = ALL[prod]; return p.seoTitle || p.name + ' (' + p.sku + ')' + SFX; }
+    if (col){ var c = COLS[col]; return c.kind === 'all' ? GNAME[c.group] + ' Manufacturer' + SFX : (c.seoTitle || c.name + ' Manufacturer' + SFX); }
+    if (art) return art.title + SFX;
+    if (page) return SEO_PAGES[page] || $('#page-' + page).dataset.title + SFX;
+    return HOME_TITLE;
+  }
   function route(){
     var h = curToken();
     if (PATHMODE && !decodeURIComponent(location.pathname).slice(BASE.length) && h && pathFor(h)){ history.replaceState(null, '', BASE + pathFor(h)); }   // an old #link: show its clean link
@@ -5905,7 +5919,9 @@ function MXBOOT(DATA){
     $('.top', megas[0]).classList.toggle('current', grp === 'workwear');
     $('.top', megas[1]).classList.toggle('current', grp === 'moto');
     $('.top', megas[2]).classList.toggle('current', grp === 'uniform');
-    document.title = prod ? ALL[prod].name + ' | MECAXE INTERNATIONAL' : col ? COLS[col].name + ' | MECAXE INTERNATIONAL' : newsArt ? newsArt.title + ' | MECAXE INTERNATIONAL' : (page ? $('#page-' + page).dataset.title + ' | MECAXE INTERNATIONAL' : HOME_TITLE);
+    document.title = seoTitle(prod, col, newsArt, page);
+    if (PATHMODE && window.gtag && route.done) window.gtag('event', 'page_view', {page_location:location.href, page_title:document.title});
+    route.done = true;
     closeMega(); closeMenu();
     if (page){
       if (anchor) setTimeout(function(){ var t = document.getElementById(anchor); if (t) t.scrollIntoView(); }, 0);
@@ -5922,6 +5938,7 @@ function MXBOOT(DATA){
   (function(S){
     var seo = S.seo || {};
     if (String(seo.title || '').trim()) HOME_TITLE = String(seo.title).trim();
+    if (String(seo.home_h1 || '').trim()){ var hh = $('#home-h1'); if (hh) hh.textContent = String(seo.home_h1).trim(); }
     if (String(seo.description || '').trim()){ var md = $('meta[name="description"]'); if (md) md.setAttribute('content', String(seo.description).trim()); }
     var TX = {}, nT = 0;
     (S.text_changes || []).forEach(function(x){ var o = x && String(x.old_text || '').replace(/\s+/g, ' ').trim(); if (o && x.new_text != null){ TX[o] = String(x.new_text); nT++; } });

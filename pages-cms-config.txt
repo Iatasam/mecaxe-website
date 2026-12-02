@@ -96,6 +96,56 @@ content:
     - name: description
       label: Home page description (the short text under the title in Google)
       type: text
+    - name: home_h1
+      label: Home page main heading for Google
+      type: string
+      description: One line that says what the company does. Google reads it; it is not shown on the screen (the banners are). Leave empty for the standard line.
+    - name: pages
+      label: Google title and description of other pages (optional)
+      type: object
+      list:
+        min: 0
+        max: 12
+        collapsible:
+          collapsed: true
+          summary: '{page}'
+      description: Products and categories have their own Google fields. Here you can set them for the other pages.
+      fields:
+      - name: page
+        label: Page
+        type: select
+        options:
+          values:
+          - About Us
+          - Our Strength
+          - Our Commitment
+          - Brands
+          - Certificates
+          - Exhibitions
+          - Catalogs
+          - Size Chart
+          - News
+          - Contact Us
+      - name: title
+        label: Google title
+        type: string
+        description: Shown exactly as written. Best under 60 letters.
+      - name: description
+        label: Google description
+        type: text
+        description: Best 120 to 160 letters.
+    - name: google_verification
+      label: Google Search Console code (optional)
+      type: string
+      description: 'Only if Search Console asks for an "HTML tag": paste the content="..." part, e.g. abc123XYZ.'
+    - name: bing_verification
+      label: Bing Webmaster code (optional)
+      type: string
+      description: Only the content="..." part of the Bing meta tag.
+    - name: ga4_id
+      label: Google Analytics ID (optional)
+      type: string
+      description: Measurement ID starting with G-, e.g. G-AB12CD34EF. Leave empty for no analytics.
   - name: text_changes
     label: Change any text on the website
     type: object
@@ -1355,6 +1405,14 @@ content:
       - name: description
         label: Text on the category page
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'Leave empty to use: Category name Manufacturer | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: Leave empty to use the text on the category page.
       - name: subs
         label: Sub-categories (drag to change the order)
         type: string
@@ -1410,6 +1468,14 @@ content:
       - name: description
         label: Text on the category page
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'Leave empty to use: Category name Manufacturer | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: Leave empty to use the text on the category page.
       - name: subs
         label: Sub-categories (drag to change the order)
         type: string
@@ -1465,6 +1531,14 @@ content:
       - name: description
         label: Text on the category page
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'Leave empty to use: Category name Manufacturer | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: Leave empty to use the text on the category page.
       - name: subs
         label: Sub-categories (drag to change the order)
         type: string
@@ -2955,6 +3029,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -3103,6 +3185,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -3251,6 +3341,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -3399,6 +3497,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -3547,6 +3653,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -3695,6 +3809,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -3844,6 +3966,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -3992,6 +4122,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -4144,6 +4282,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -4292,6 +4438,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -4440,6 +4594,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -4588,6 +4750,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -4736,6 +4906,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -4884,6 +5062,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -5032,6 +5218,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -5180,6 +5374,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -5328,6 +5530,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -5476,6 +5686,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -5624,6 +5842,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -5772,6 +5998,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -5920,6 +6154,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -6068,6 +6310,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -6216,6 +6466,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -6364,6 +6622,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -6512,6 +6778,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -6660,6 +6934,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -6812,6 +7094,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -6960,6 +7250,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -7108,6 +7406,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -7256,6 +7562,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -7404,6 +7718,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -7552,6 +7874,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -7700,6 +8030,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -7848,6 +8186,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -7996,6 +8342,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -8144,6 +8498,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -8292,6 +8654,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -8440,6 +8810,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -8588,6 +8966,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -8736,6 +9122,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -8884,6 +9278,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -9036,6 +9438,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -9184,6 +9594,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -9332,6 +9750,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -9480,6 +9906,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -9628,6 +10062,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -9776,6 +10218,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -9924,6 +10374,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -10072,6 +10530,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -10220,6 +10686,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -10368,6 +10842,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -10516,6 +10998,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
@@ -10664,6 +11154,14 @@ content:
       - name: description
         label: Description
         type: text
+      - name: seo_title
+        label: Google title (optional)
+        type: string
+        description: 'What Google shows as the blue link. Leave empty to use: Product name (SKU) | MECAXE INTERNATIONAL. Best under 60 letters.'
+      - name: seo_description
+        label: Google description (optional)
+        type: text
+        description: The short text under the link in Google. Leave empty to use the description above. Best 120 to 160 letters.
       - name: video_360
         label: 360° video (optional)
         type: file
