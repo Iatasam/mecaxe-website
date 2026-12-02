@@ -2010,7 +2010,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     <div class="mi-load" aria-hidden="true"><i></i></div>
     <div class="mi-pct" aria-hidden="true">0%</div>
   </div>
-  <button class="mi-snd" type="button" aria-pressed="false" aria-label="Sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path class="w1" d="M15.5 9a4 4 0 0 1 0 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="w2" d="M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="x" d="M16 9.5l5 5M21 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Sound</span></button>
+  <button class="mi-snd" type="button" aria-pressed="true" aria-label="Sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path class="w1" d="M15.5 9a4 4 0 0 1 0 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="w2" d="M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="x" d="M16 9.5l5 5M21 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Sound</span></button>
 </div>
 <script>
 (function(){   // opening animation: plays in full (about 6 s), waits for the page if needed (at most ~8 s), then the logo flies forward and the page comes in
@@ -2050,6 +2050,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
   }
   function env(g, at, peak, a, hold, rel){ g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(peak, at + a); g.gain.setValueAtTime(peak, at + a + hold); g.gain.exponentialRampToValueAtTime(0.0001, at + a + hold + rel); }
   function hiss(kind, f0, f1, q, at, peak, a, hold, rel, p0, p1){   // filtered air; it can glide across the speakers from p0 to p1
+    at = Math.max(ac.currentTime + .01, at);   // never schedule in the past (a fresh audio clock starts at 0)
     var n = ac.createBufferSource(), f = ac.createBiquadFilter(), g = ac.createGain(), end = at + a + hold + rel, last = g; n.buffer = noise; n.loop = true;
     f.type = kind; f.Q.value = q; f.frequency.setValueAtTime(f0, at); f.frequency.exponentialRampToValueAtTime(f1, end);
     env(g, at, peak, a, hold, rel); n.connect(f); f.connect(g);
@@ -2070,17 +2071,26 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     hiss('highpass', 7000, 3800, .5, t + .02, .03, .25, .02, .6, .5, -.5);
     setTimeout(function(){ try { ac.close(); } catch (e) {} }, 3000);
   }
-  function play(){
-    if (played || done || soundOff || !audio()) return;
-    var go = function(){ if (ac.state !== 'running' || played) return; played = true; playedAt = performance.now(); snd.setAttribute('aria-pressed', 'true'); schedule(); };
+  // Sound is ON by default. Browsers only let a page make sound after the visitor's first click, tap or key press, so if
+  // it is blocked at first it starts with that first touch. The visitor can switch it off with the button; that choice is remembered.
+  var GEST = ['pointerup', 'touchend', 'mousedown', 'keydown', 'click'];
+  try { if (localStorage.getItem('mxSound') === 'off') muted = true; } catch (e) {}
+  snd.setAttribute('aria-pressed', muted ? 'false' : 'true');
+  function unhook(){ GEST.forEach(function(ev){ window.removeEventListener(ev, play, true); }); }
+  function play(e){
+    if (e && e.target && e.target.closest && e.target.closest('.mi-snd')) return;   // the sound button handles its own clicks
+    if (played || done || soundOff || muted || !audio()) return;
+    var go = function(){ if (ac.state !== 'running' || played) return; played = true; playedAt = performance.now(); unhook(); schedule(); };
     if (ac.state === 'suspended'){ var r = ac.resume(); if (r && r.then) r.then(go, function(){}); } else go();
   }
   snd.addEventListener('click', function(e){
     e.stopPropagation();
-    if (!played || performance.now() - playedAt < 600){ play(); return; }   // the tap that switched the sound on is not also a mute
-    muted = !muted; out.gain.setTargetAtTime(muted ? 0 : .85, ac.currentTime, .05); snd.setAttribute('aria-pressed', muted ? 'false' : 'true');
+    muted = !muted; snd.setAttribute('aria-pressed', muted ? 'false' : 'true');
+    try { localStorage.setItem('mxSound', muted ? 'off' : 'on'); } catch (er) {}
+    if (!played){ if (!muted) play(); return; }
+    out.gain.setTargetAtTime(muted ? 0 : .85, ac.currentTime, .05);
   });
-  ['pointerdown', 'keydown', 'touchstart'].forEach(function(ev){ window.addEventListener(ev, play, {once:true, passive:true}); });
+  GEST.forEach(function(ev){ window.addEventListener(ev, play, {capture:true, passive:true}); });
   if (window.MXDATA && window.MXDATA.then) window.MXDATA.then(function(D){   // CMS: Site settings > Opening animation
     var I = (D && D.site && D.site.intro) || {};
     if (I.sound === false){ soundOff = true; snd.style.display = 'none'; if (out) out.gain.value = 0; }
