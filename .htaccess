@@ -1,0 +1,26 @@
+# MECAXE INTERNATIONAL: clean links for every page and product (served by index.php), sitemap and robots.txt.
+DirectoryIndex index.php index.html
+Options -Indexes
+RewriteEngine On
+
+# keep the .git folder and settings files private
+RewriteRule (^|/)\.(?!well-known/) - [F,L]
+RewriteRule ^seo-lib\.php$ - [F,L]
+
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+RewriteRule ^robots\.txt$ robots.php [L]
+
+# pictures, videos, data and scripts are sent as they are
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
+# every other link is a page of the website
+RewriteRule ^ index.php [L]
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 7 days"
+  ExpiresByType image/png "access plus 7 days"
+  ExpiresByType image/jpeg "access plus 7 days"
+  ExpiresByType video/mp4 "access plus 7 days"
+</IfModule>

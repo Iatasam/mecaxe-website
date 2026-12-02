@@ -4,13 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="MECAXE International, Sialkot, Pakistan: manufacturer and exporter of safety workwear, hi-vis clothing, work gloves, motorbike leather suits and riding gear, uniforms and costumes. Wholesale, private label and custom orders since 2010.">
-<link rel="canonical" href="https://mecaxeinternational.com/">
 <meta name="theme-color" content="#13233a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MECAXE INTERNATIONAL">
 <meta property="og:title" content="MECAXE INTERNATIONAL | Safety Workwear, Motorbike Wear, Uniforms &amp; Costumes">
 <meta property="og:description" content="MECAXE International, Sialkot, Pakistan: manufacturer and exporter of safety workwear, hi-vis clothing, work gloves, motorbike leather suits and riding gear, uniforms and costumes. Wholesale, private label and custom orders since 2010.">
-<meta property="og:url" content="https://mecaxeinternational.com/">
 <meta property="og:image" content="https://mecaxeinternational.com/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -5713,7 +5711,7 @@ function MXBOOT(DATA){
       var touch = btn._pt === 'touch' || btn._pt === 'pen';
       if (href && (!touch || btn._wasOpen)){
         closeMega(); btn.blur();
-        if (location.hash === href) route(); else location.hash = href;
+        go(href.replace(/^#/, ''));
       } else if (li.classList.contains('open') && !href) closeMega();
       else open();
       btn._pt = null; btn._wasOpen = false;
@@ -5744,6 +5742,49 @@ function MXBOOT(DATA){
   // ---------- Pages ----------
   var PAGES = ['about-us', 'contact-us', 'strength', 'commitment', 'brands', 'certificates', 'exhibitions', 'catalogs', 'size-chart', 'news'];
   var ALIAS = {'past-exhibitions':['exhibitions','ex-past'], 'safety-catalog':['catalogs','cat-safety'], 'motorbike-catalog':['catalogs','cat-moto'], 'strength-and-commitment':['strength',null]};
+  // ---------- Clean links (mecaxe.com/about-us, mecaxe.com/storm-shift-hi-vis-parka-mx-1109) ----------
+  // On the real hosting the server (index.php) marks the page with <meta name="mx-route" content="path">. Then every page and
+  // product has its own link for Google. Without it (a plain file host) the site keeps the older #links.
+  var PATHMODE = !!$('meta[name="mx-route"][content="path"]');
+  var BASE = ((($('meta[name="mx-base"]') || {}).content) || '/').replace(/\/?$/, '/');
+  function prodPath(id){ var p = ALL[id]; return p ? slugify(p.name) + '-' + id : null; }
+  function pathFor(tok){   // a page token ("about-us", "product-mx-1109", "collection-work-gloves") -> its link, or null for an anchor on the page
+    if (!tok) return '';
+    if (PAGES.indexOf(tok) > -1 || ALIAS[tok]) return tok;
+    if (tok.indexOf('product-') === 0 && ALL[tok.slice(8)]) return prodPath(tok.slice(8));
+    if (tok.indexOf('collection-') === 0){ var c = tok.slice(11); if (!COLS[c] && OLDCOL[c]) c = OLDCOL[c]; if (COLS[c]) return c; }
+    if (tok.indexOf('news-') === 0 && ARTICLES.some(function(A){ return A.slug === tok.slice(5); })) return tok;
+    return null;
+  }
+  function tokenFromPath(p){   // a link -> the page token the router understands
+    p = p.replace(/^\/+|\/+$/g, '');
+    if (!p) return '';
+    if (PAGES.indexOf(p) > -1 || ALIAS[p] || p.indexOf('news-') === 0 || p.indexOf('collection-') === 0) return p;
+    if (COLS[p] || OLDCOL[p]) return 'collection-' + p;
+    if (p.indexOf('product-') === 0 && ALL[p.slice(8)]) return p;
+    if (ALL[p]) return 'product-' + p;
+    for (var id in ALL) if (p.length > id.length && p.slice(-id.length - 1) === '-' + id) return 'product-' + id;
+    return p;
+  }
+  function curToken(){
+    if (!PATHMODE) return decodeURIComponent(location.hash.slice(1));
+    var p = decodeURIComponent(location.pathname);
+    p = p.indexOf(BASE) === 0 ? p.slice(BASE.length) : p.replace(/^\//, '');
+    return p ? tokenFromPath(p) : decodeURIComponent(location.hash.slice(1));
+  }
+  function go(tok){   // open a page by its token
+    if (!PATHMODE){ if (location.hash === '#' + tok) route(); else location.hash = tok; return; }
+    var p = pathFor(tok);
+    history.pushState(null, '', BASE + (p !== null ? p : '#' + tok));   // anything else (#top, #collections) is a place on the home page, as before
+    route();
+  }
+  function linkify(root){   // turn #page links into real links, so search engines can follow them
+    if (!PATHMODE || !root || !root.querySelectorAll) return;
+    (root.matches && root.matches('a[href^="#"]') ? [root] : []).concat($$('a[href^="#"]', root)).forEach(function(a){
+      var p = pathFor(decodeURIComponent(a.getAttribute('href').slice(1)));
+      if (p !== null) a.setAttribute('href', BASE + p);
+    });
+  }
   function jumpToProducts(){
     var cs = $('#collection-root .col-section'), el = document.documentElement;
     if (!cs){ window.scrollTo(0, 0); return; }
@@ -5833,7 +5874,8 @@ function MXBOOT(DATA){
     return A;
   }
   function route(){
-    var h = decodeURIComponent(location.hash.slice(1));
+    var h = curToken();
+    if (PATHMODE && !decodeURIComponent(location.pathname).slice(BASE.length) && h && pathFor(h)){ history.replaceState(null, '', BASE + pathFor(h)); }   // an old #link: show its clean link
     var page = PAGES.indexOf(h) > -1 ? h : null, anchor = null, prod = null;
     if (ALIAS[h]){ page = ALIAS[h][0]; anchor = ALIAS[h][1]; }
     if (h.indexOf('product-') === 0 && ALL[h.slice(8)]){ prod = h.slice(8); page = 'product'; renderProduct(prod); }
@@ -5871,6 +5913,7 @@ function MXBOOT(DATA){
       else window.scrollTo(0, 0);
     }
     else if (h){ var t = document.getElementById(h); if (t) setTimeout(function(){ t.scrollIntoView(); }, 0); }
+    if (PATHMODE && page && location.hash.length > 1 && !anchor){ var ta = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (ta) setTimeout(function(){ ta.scrollIntoView(); }, 0); }
     requestAnimationFrame(onScroll);
   }
 
@@ -5904,11 +5947,37 @@ function MXBOOT(DATA){
     new MutationObserver(function(ms){ ms.forEach(function(m){ m.addedNodes.forEach(function(nd){ if (nd.nodeType === 1){ texts(nd); pics(nd); } else if (nd.nodeType === 3 && nd.parentNode) texts(nd.parentNode); }); }); })
       .observe(document.body, {childList:true, subtree:true});
   })(DATA.site || {});
-  window.addEventListener('hashchange', route);
-  document.addEventListener('click', function(e){
-    var a = e.target.closest('a[href^="#"]');
-    if (a && a.getAttribute('href') === location.hash) setTimeout(route, 0);
-  });
+  if (!PATHMODE){
+    window.addEventListener('hashchange', route);
+    document.addEventListener('click', function(e){
+      var a = e.target.closest('a[href^="#"]');
+      if (a && a.getAttribute('href') === location.hash) setTimeout(route, 0);
+    });
+  } else {
+    window.addEventListener('popstate', route);
+    window.addEventListener('hashchange', function(){   // #anchor on the same page: just scroll; an old #page link: open it
+      var h = decodeURIComponent(location.hash.slice(1)), p = pathFor(h);
+      if (p !== null && h){ history.replaceState(null, '', BASE + p); route(); return; }
+      route();
+    });
+    document.addEventListener('click', function(e){
+      if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      var a = e.target.closest('a[href]'); if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+      var raw = a.getAttribute('href');
+      if (raw.charAt(0) === '#'){
+        var tk = decodeURIComponent(raw.slice(1)), el = tk && document.getElementById(tk);
+        if (!tk || (tk !== 'top' && el && !el.closest('#view-home') && el.getClientRects().length)) return;   // a place on this page (skip link, contact band): scroll as usual
+        e.preventDefault(); go(tk); return;
+      }
+      var u; try { u = new URL(a.href); } catch (er) { return; }
+      if (u.origin !== location.origin || decodeURIComponent(u.pathname).indexOf(BASE) !== 0 || /\.[a-z0-9]{2,5}$/i.test(u.pathname)) return;   // other sites and files open normally
+      e.preventDefault();
+      if (u.pathname + u.search !== location.pathname + location.search || !u.hash) history.pushState(null, '', u.pathname + u.search + u.hash);
+      route();
+    });
+    linkify(document.body);
+    new MutationObserver(function(ms){ ms.forEach(function(m){ m.addedNodes.forEach(function(nd){ if (nd.nodeType === 1) linkify(nd); }); }); }).observe(document.body, {childList:true, subtree:true});
+  }
 
   // ---------- Size chart units ----------
   var unit = 'cm';
