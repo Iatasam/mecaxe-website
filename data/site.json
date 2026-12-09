@@ -260,33 +260,8 @@
       "image": ""
     },
     {
-      "name": "Welding",
-      "standard": "EN ISO 11611",
-      "image": ""
-    },
-    {
-      "name": "Protective Clothing",
-      "standard": "EN ISO 13688",
-      "image": ""
-    },
-    {
       "name": "Motorcycle Garments",
       "standard": "EN 17092",
-      "image": ""
-    },
-    {
-      "name": "Impact Protection",
-      "standard": "EN 1621",
-      "image": ""
-    },
-    {
-      "name": "Motorcycle Gloves",
-      "standard": "EN 13594",
-      "image": ""
-    },
-    {
-      "name": "Arc Flash",
-      "standard": "IEC 61482-2",
       "image": ""
     }
   ]
