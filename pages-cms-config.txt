@@ -7,6 +7,7 @@ media:
   categories:
   - image
   - video
+  - document
 content:
 - name: settings
   label: Website settings
@@ -150,6 +151,38 @@ content:
       label: Meta (Facebook / Instagram) Pixel ID (optional)
       type: string
       description: 'Only the number, e.g. 1234567890123456. From Meta Events Manager. Leave empty for no pixel.'
+  - name: certificates
+    label: Certificates (PDF), shown on the Certificates page
+    type: object
+    list: true
+    description: Add one entry per certificate. Upload the PDF; the cover picture is optional (a neat document picture is shown when it is empty).
+    fields:
+    - name: name
+      label: Certificate name
+      type: string
+      description: e.g. CE Type-Examination Certificate
+    - name: standard
+      label: Standard / number
+      type: string
+      description: e.g. EN 388:2016+A1:2018 · Certificate no. 1234
+    - name: issued_by
+      label: Issued by (optional)
+      type: string
+    - name: year
+      label: Year (optional)
+      type: string
+    - name: pdf
+      label: PDF file
+      type: file
+      options:
+        path: assets/uploads
+        extensions:
+        - pdf
+    - name: cover
+      label: Cover picture (optional)
+      type: image
+      options:
+        path: assets/uploads
   - name: text_changes
     label: Change any text on the website
     type: object
@@ -2581,6 +2614,12 @@ content:
     - name: t49
       label: 'Link / button: Contact Our Team'
       type: string
+    - name: t50
+      label: 'Heading: CE-compliant protective equipment'
+      type: string
+    - name: t51
+      label: 'Text: CE statement under that heading'
+      type: text
   - name: pg_exhibitions
     label: Exhibitions page (every text on it)
     type: object

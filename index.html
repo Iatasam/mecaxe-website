@@ -2063,6 +2063,30 @@ html .rich.fx .rich-facts span{font-size:11.5px;font-weight:600;letter-spacing:.
 /* Footer company text */
 html .f-about p[data-cms="footer.text"]{font-size:15.5px;font-weight:400;line-height:1.75;color:rgba(255,255,255,.78);max-width:42ch}
 html .f-about p[data-cms="footer.text_2"]{display:inline-block;margin-top:4px;padding-top:12px;border-top:1px solid rgba(255,255,255,.14);font-size:11.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+/* Certificates page */
+.ce-band{display:grid;grid-template-columns:auto 1fr;gap:22px 28px;align-items:center;margin:0 0 56px;padding:26px 30px;border-radius:14px;background:linear-gradient(135deg,#1b3150 0%,#13233a 100%);color:#fff}
+.ce-mark{display:grid;place-items:center;width:86px;height:86px;border-radius:50%;border:2px solid rgba(255,255,255,.85);font:800 34px/1 var(--font-head);letter-spacing:.02em}
+.ce-band h2{font-size:clamp(22px,2vw,28px);font-weight:600;color:#fff;margin-bottom:6px}
+.ce-band p{margin:0;color:rgba(255,255,255,.75);font-size:15.5px;line-height:1.65;max-width:78ch}
+.certs2{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+.cert2{display:grid;grid-template-rows:auto 1fr;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.cert2:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(15,23,42,.45)}
+.cert2-doc{position:relative;display:block;aspect-ratio:4/5;background:linear-gradient(160deg,#f4f3ef,#e6e4dd);overflow:hidden}
+.cert2-doc img{width:100%;height:100%;object-fit:cover;display:block}
+.cert2-ph{position:absolute;inset:14% 16%;display:grid;align-content:start;gap:10px;padding:18px 16px;background:#fff;border-radius:4px;box-shadow:0 14px 30px -18px rgba(0,0,0,.45)}
+.cert2-ph img{width:38px;height:auto}
+.cert2-ph i{display:block;height:6px;border-radius:3px;background:#e7e5df}
+.cert2-ph i:nth-child(3){width:70%}.cert2-ph i:nth-child(4){width:85%}.cert2-ph i:nth-child(5){width:55%}
+.cert2-tag{position:absolute;top:12px;inset-inline-end:12px;padding:4px 9px;border-radius:6px;background:#c62f2f;color:#fff;font:700 11px/1 var(--font-body);letter-spacing:.06em}
+.cert2-body{display:grid;align-content:start;gap:6px;padding:16px 18px 18px}
+.cert2-body h3{font-size:19px;font-weight:600;line-height:1.2}
+.cert2-body p{margin:0;font-size:13.5px;color:var(--muted)}
+.cert2-btns{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.cert2-btns a,.cert2-btns button{padding:8px 14px;border-radius:20px;font:600 13px var(--font-body);cursor:pointer;text-decoration:none}
+.cert2-btns .v{background:linear-gradient(135deg,#2c4a72,#13233a);color:#fff;border:0}
+.cert2-btns .d{border:1px solid #cfccc4;color:var(--ink);background:#fff}
+.cert2-empty{grid-column:1/-1;padding:28px;border:1px dashed #cfccc4;border-radius:12px;text-align:center;color:var(--muted)}
+@media (max-width:600px){.ce-band{grid-template-columns:1fr;padding:22px}.ce-mark{width:64px;height:64px;font-size:26px}}
 </style>
 <style id="mx-look">
 /* Industrial look (CMS: Website settings > Look > Fonts). Headings: Big Shoulders, a condensed gothic made for city signage.
@@ -3306,14 +3330,13 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
 
   <section class="page-section">
     <div class="container">
-      <div class="cert-intro"><span class="cert-intro-k" data-cms="pg_certificates.t04">Our commitment to quality</span><p data-cms="pg_certificates.t05">Since 2010, MECAXE INTERNATIONAL has been dedicated to delivering excellence through superior product quality, responsible manufacturing, and ethical business practices. Our commitment to international standards, quality assurance, and sustainability guides every stage of our operations, from sourcing materials to final production. Across our diverse product range, including gloves, apparel, socks, and home textiles, we prioritize consistency, reliability, and customer satisfaction. Through continuous improvement, modern manufacturing practices, and a strong focus on quality, we strive to build lasting partnerships and deliver trusted products to customers worldwide.</p></div>
-      <div class="head-row"><h2 data-cms="pg_certificates.t06">Certificates</h2><p data-cms="pg_certificates.t07">Click a certificate to request a copy.</p></div>
-      <div class="certs">
-        <div class="cert"><span class="cert-seal" aria-hidden="true"><svg><use href="#i-shield"/></svg></span><h3 class="todo" data-cms="pg_certificates.t08">[Certificate name]</h3><p class="todo" data-cms="pg_certificates.t09">[Standard / number]</p><button class="pill pill-ink" type="button" data-open-quote data-quote-msg="Please send me a copy of your certificates." data-cms="pg_certificates.t10">Request a Copy</button></div>
-        <div class="cert"><span class="cert-seal" aria-hidden="true"><svg><use href="#i-shield"/></svg></span><h3 class="todo" data-cms="pg_certificates.t11">[Certificate name]</h3><p class="todo" data-cms="pg_certificates.t12">[Standard / number]</p><button class="pill pill-ink" type="button" data-open-quote data-quote-msg="Please send me a copy of your certificates." data-cms="pg_certificates.t13">Request a Copy</button></div>
-        <div class="cert"><span class="cert-seal" aria-hidden="true"><svg><use href="#i-shield"/></svg></span><h3 class="todo" data-cms="pg_certificates.t14">[Certificate name]</h3><p class="todo" data-cms="pg_certificates.t15">[Standard / number]</p><button class="pill pill-ink" type="button" data-open-quote data-quote-msg="Please send me a copy of your certificates." data-cms="pg_certificates.t16">Request a Copy</button></div>
-        <div class="cert"><span class="cert-seal" aria-hidden="true"><svg><use href="#i-shield"/></svg></span><h3 class="todo" data-cms="pg_certificates.t17">[Certificate name]</h3><p class="todo" data-cms="pg_certificates.t18">[Standard / number]</p><button class="pill pill-ink" type="button" data-open-quote data-quote-msg="Please send me a copy of your certificates." data-cms="pg_certificates.t19">Request a Copy</button></div>
+      <div class="cert-intro"><span class="cert-intro-k" data-cms="pg_certificates.t04">Our commitment to quality</span><p data-cms="pg_certificates.t05">Since 2010, MECAXE INTERNATIONAL has been dedicated to delivering excellence through superior product quality, responsible manufacturing, and ethical business practices. Our commitment to international standards, quality assurance, and sustainability guides every stage of our operations, from sourcing materials to final production. Across our safety workwear, work gloves, motorbike apparel, uniforms and costumes, we prioritize consistency, reliability, and customer satisfaction. Through continuous improvement, modern manufacturing practices, and a strong focus on quality, we strive to build lasting partnerships and deliver trusted products to customers worldwide.</p></div>
+      <div class="ce-band">
+        <span class="ce-mark" aria-hidden="true">CE</span>
+        <div><h2 data-cms="pg_certificates.t50">CE-compliant protective equipment</h2><p data-cms="pg_certificates.t51">Our personal protective equipment is designed and manufactured to meet the requirements of Regulation (EU) 2016/425 and the applicable harmonised EN standards, and carries the CE marking.</p></div>
       </div>
+      <div class="head-row"><h2 data-cms="pg_certificates.t06">Certificates</h2><p data-cms="pg_certificates.t07">Open any certificate to view or download it as a PDF.</p></div>
+      <div class="certs2" id="certs2"></div>
     </div>
   </section>
 
@@ -6183,6 +6206,26 @@ function MXBOOT(DATA){
   }
   $$('.unit-toggle button').forEach(function(b){ b.addEventListener('click', function(){ unit = b.dataset.unit; renderSizes(); }); });
   renderSizes();
+
+  // ---------- Certificates page: list from the CMS (Website settings > Certificates) ----------
+  (function(){
+    var box = $('#certs2'); if (!box) return;
+    var list = (SITE.certificates || []).filter(function(c){ return c && (c.name || c.pdf); });
+    if (!list.length){
+      box.innerHTML = '<div class="cert2-empty">Certificate copies are shared together with your quotation. <button class="pill pill-ink" type="button" data-open-quote data-quote-msg="Please send me a copy of your certificates.">Request certificates</button></div>';
+      return;
+    }
+    box.innerHTML = list.map(function(c){
+      var pdf = mxPath(c.pdf || ''), cover = mxPath(c.cover || ''), name = String(c.name || 'Certificate');
+      var doc = cover ? '<img src="' + esc(cover) + '" alt="" loading="lazy" decoding="async">' :
+        '<span class="cert2-ph" aria-hidden="true"><img src="assets/emblem-dark.webp" alt=""><i></i><i></i><i></i><i></i></span>';
+      var meta = [c.standard, [c.issued_by, c.year].filter(Boolean).join(' · ')].filter(Boolean).map(function(t){ return '<p>' + esc(t) + '</p>'; }).join('');
+      var btns = pdf ? '<a class="v" href="' + esc(pdf) + '" target="_blank" rel="noopener">View PDF</a><a class="d" href="' + esc(pdf) + '" download>Download</a>' :
+        '<button class="d" type="button" data-open-quote data-quote-msg="Please send me a copy of your ' + esc(name) + '.">Request a copy</button>';
+      return '<article class="cert2">' + (pdf ? '<a class="cert2-doc" href="' + esc(pdf) + '" target="_blank" rel="noopener" aria-label="Open ' + esc(name) + '">' : '<span class="cert2-doc">') + doc +
+        (pdf ? '<span class="cert2-tag">PDF</span></a>' : '</span>') + '<div class="cert2-body"><h3>' + esc(name) + '</h3>' + meta + '<div class="cert2-btns">' + btns + '</div></div></article>';
+    }).join('');
+  })();
 
   // ---------- Contact page: suggested questions ----------
   (function(){

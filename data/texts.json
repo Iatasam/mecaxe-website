@@ -297,9 +297,9 @@
   "t02": "Our certificates",
   "t03": "Certificates and test reports covering our facility and our products. Copies of any document are available on request.",
   "t04": "Our commitment to quality",
-  "t05": "Since 2010, MECAXE INTERNATIONAL has been dedicated to delivering excellence through superior product quality, responsible manufacturing, and ethical business practices. Our commitment to international standards, quality assurance, and sustainability guides every stage of our operations, from sourcing materials to final production. Across our diverse product range, including gloves, apparel, socks, and home textiles, we prioritize consistency, reliability, and customer satisfaction. Through continuous improvement, modern manufacturing practices, and a strong focus on quality, we strive to build lasting partnerships and deliver trusted products to customers worldwide.",
+  "t05": "Since 2010, MECAXE INTERNATIONAL has been dedicated to delivering excellence through superior product quality, responsible manufacturing, and ethical business practices. Our commitment to international standards, quality assurance, and sustainability guides every stage of our operations, from sourcing materials to final production. Across our safety workwear, work gloves, motorbike apparel, uniforms and costumes, we prioritize consistency, reliability, and customer satisfaction. Through continuous improvement, modern manufacturing practices, and a strong focus on quality, we strive to build lasting partnerships and deliver trusted products to customers worldwide.",
   "t06": "Certificates",
-  "t07": "Click a certificate to request a copy.",
+  "t07": "Open any certificate to view or download it as a PDF.",
   "t08": "[Certificate name]",
   "t09": "[Standard / number]",
   "t10": "Request a Copy",
@@ -341,7 +341,9 @@
   "t46": "Need documentation for a tender?",
   "t47": "Certificates and test reports can be provided together with your quotation.",
   "t48": "Request certificates",
-  "t49": "Contact Our Team"
+  "t49": "Contact Our Team",
+  "t50": "CE-compliant protective equipment",
+  "t51": "Our personal protective equipment is designed and manufactured to meet the requirements of Regulation (EU) 2016/425 and the applicable harmonised EN standards, and carries the CE marking."
  },
  "pg_exhibitions": {
   "t01": "Expo",
@@ -476,7 +478,7 @@
   "t27": "Follow us",
   "t28": "Request a Quotation",
   "t29": "© 2026 MECAXE INTERNATIONAL. All rights reserved.",
-    "t30": "Designed by Iatasam · Made in Pakistan"
+  "t30": "Designed by Iatasam · Made in Pakistan"
  },
  "topbar": {
   "m1": "Manufacturer & exporter · Worldwide",

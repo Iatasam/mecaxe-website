@@ -232,5 +232,6 @@
     "file": "/assets/brand-video.mp4",
     "poster": "/assets/brand-video-poster.webp"
   },
-  "video_dim": 30
+  "video_dim": 30,
+  "certificates": []
 }
