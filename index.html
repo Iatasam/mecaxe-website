@@ -282,9 +282,9 @@ p{margin:0}
 .kg-cap.swap > *,.kr-cap.swap > *{animation:kxUp .7s cubic-bezier(.2,.8,.2,1) both}
 .kg-cap.swap b,.kr-cap.swap b{animation-delay:.07s}
 @keyframes kxUp{from{opacity:0;transform:translate3d(0,10px,0)}}
-.kg-sweep{position:absolute;inset:0 0 12% 0;background:linear-gradient(100deg,transparent 40%,rgba(255,255,240,.16) 50%,transparent 60%) 160% 0/250% 100% no-repeat;pointer-events:none;opacity:0;-webkit-mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 55%,transparent 100%)}
+.kg-sweep{position:absolute;inset:0 0 12% 0;background:linear-gradient(100deg,transparent 40%,rgba(255,255,240,.16) 50%,transparent 60%) 160% 0/250% 100% no-repeat;pointer-events:none;opacity:0;-webkit-mask-image:radial-gradient(ellipse 48% 52% at 50% 52%,#000 15%,rgba(0,0,0,.5) 55%,transparent 88%);mask-image:radial-gradient(ellipse 48% 52% at 50% 52%,#000 15%,rgba(0,0,0,.5) 55%,transparent 88%)}
 .kshow.in .kg-sweep{animation:kgSweep 2.4s ease .7s both}
-@keyframes kgSweep{0%{opacity:1;background-position:160% 0}100%{opacity:1;background-position:-60% 0}}
+@keyframes kgSweep{0%{opacity:0;background-position:160% 0}22%{opacity:1}78%{opacity:1}100%{opacity:0;background-position:-60% 0}}
 /* --- Runway: the products glide past like on a production line; the one in the middle comes forward --- */
 .kr-floor{position:absolute;left:50%;bottom:7%;width:70%;height:16%;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,var(--gc),transparent);opacity:.22;transition:background .8s;pointer-events:none}
 .kr-track{position:absolute;inset:0 0 13% 0;-webkit-mask:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent);mask:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent)}
