@@ -146,6 +146,10 @@ content:
       label: Google Analytics ID (optional)
       type: string
       description: Measurement ID starting with G-, e.g. G-AB12CD34EF. Leave empty for no analytics.
+    - name: meta_pixel_id
+      label: Meta (Facebook / Instagram) Pixel ID (optional)
+      type: string
+      description: 'Only the number, e.g. 1234567890123456. From Meta Events Manager. Leave empty for no pixel.'
   - name: text_changes
     label: Change any text on the website
     type: object

@@ -115,11 +115,7 @@ foreach (['google_verification' => 'google-site-verification', 'bing_verificatio
     $v = trim(preg_replace('/^.*content="([^"]*)".*$/s', '$1', (string)($seo[$k] ?? '')));
     if ($v !== '' && $rel === '') $add .= "\n" . '<meta name="' . $n . '" content="' . $e($v) . '">';
 }
-$ga = strtoupper(trim($seo['ga4_id'] ?? ''));
-if (preg_match('/^G-[A-Z0-9]{4,16}$/', $ga)) {
-    $add .= "\n" . '<script async src="https://www.googletagmanager.com/gtag/js?id=' . $ga . '"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","' . $ga . '");</script>';
-}
-else $add .= "\n" . '<link rel="canonical" href="' . $e($url) . '">' . "\n" . '<meta property="og:url" content="' . $e($url) . '">';
+if ($status !== 404) $add .= "\n" . '<link rel="canonical" href="' . $e($url) . '">' . "\n" . '<meta property="og:url" content="' . $e($url) . '">';
 if ($status === 200 && $crumbs) {
     $items = [['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => $origin . $base]];
     foreach ($crumbs as $i => $c) $items[] = ['@type' => 'ListItem', 'position' => $i + 2, 'name' => $c[0], 'item' => $origin . $base . $c[1]];

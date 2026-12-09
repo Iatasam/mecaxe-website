@@ -1992,6 +1992,16 @@ img.pimg,.pimg-ph{aspect-ratio:200/220;object-fit:contain;height:auto}
 @media (max-width:760px){.fp-track .fp-card{width:78vw}}
 .f-bottom{flex-direction:column;gap:8px}
 .f-bottom>.f-credit{font-family:var(--font-body);font-weight:600;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+/* Cookie consent banner (only when Analytics or Meta Pixel is set in the CMS) */
+.mx-consent{position:fixed;left:50%;bottom:18px;z-index:9000;transform:translateX(-50%);width:min(560px,calc(100% - 24px));display:flex;align-items:center;gap:14px 18px;flex-wrap:wrap;padding:16px 18px;border-radius:16px;background:#14161a;color:#fff;box-shadow:0 22px 50px -18px rgba(0,0,0,.6);font-size:13.5px;line-height:1.45}
+.mx-consent p{flex:1 1 260px;margin:0;color:rgba(255,255,255,.85)}
+.mx-consent div{display:flex;gap:8px}
+.mx-consent button{padding:9px 16px;border-radius:30px;border:1px solid rgba(255,255,255,.35);background:none;color:#fff;font:600 13px var(--font-body);cursor:pointer}
+.mx-consent button.ok{border-color:var(--gold);background:var(--gold);color:var(--ink)}
+.q-send{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
+.c-msg .q-send{margin-top:10px}
+#q-form[hidden]{display:none!important}
+.q-send .pill-light{border:1px solid var(--ink);background:#fff;color:var(--ink)}
 </style>
 <style id="mx-look">
 /* Industrial look (CMS: Website settings > Look > Fonts). Headings: Big Shoulders, a condensed gothic made for city signage.
@@ -3832,6 +3842,58 @@ function MXBOOT(DATA){
     while (one.length && (one.match(/<li>/g) || []).length < 8) one += one;   // a short list is repeated so the reel stays full
     tr.innerHTML = one + one.replace(/<li>/g, '<li aria-hidden="true">').replace(/<a class="cr-a"/g, '<a class="cr-a" tabindex="-1"');
   }
+  // ---------- Analytics, Meta Pixel, leads and cookie consent (IDs are set in the CMS) ----------
+  var MXT = (function(){
+    var seo = SITE.seo || {}, api = {lead:function(){}};
+    var ga = String(seo.ga4_id || '').trim().toUpperCase(); if (!/^G-[A-Z0-9]{4,16}$/.test(ga)) ga = '';
+    var px = String(seo.meta_pixel_id || '').replace(/[^0-9]/g, ''); if (px.length < 8) px = '';
+    if (!ga && !px) return api;
+    var KEY = 'mx-consent', choice = null, tz = '', on = false;
+    try { choice = localStorage.getItem(KEY); } catch(e){}
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch(e){}
+    var ask = /^Europe\//.test(tz) || /^Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe)$/.test(tz);   // Europe: ask first (GDPR)
+    function start(){
+      if (on) return; on = true;
+      if (ga){
+        var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ga; document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || []; window.gtag = function(){ window.dataLayer.push(arguments); };
+        window.gtag('js', new Date()); window.gtag('config', ga);
+      }
+      if (px){
+        (function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)})(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        window.fbq('init', px); window.fbq('track', 'PageView');
+      }
+      var last = location.href;
+      function pv(){ if (location.href === last) return; last = location.href;
+        setTimeout(function(){ if (window.gtag && ga) window.gtag('event', 'page_view', {page_location:location.href, page_title:document.title}); if (window.fbq) window.fbq('track', 'PageView'); }, 300); }
+      window.addEventListener('hashchange', pv); window.addEventListener('popstate', pv);
+      var ps = history.pushState; history.pushState = function(){ var r = ps.apply(this, arguments); pv(); return r; };
+    }
+    function save(v){ try { localStorage.setItem(KEY, v); } catch(e){} }
+    function banner(){
+      var b = document.createElement('div'); b.className = 'mx-consent'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'Cookies');
+      b.innerHTML = '<p>We use cookies to understand how visitors use this website and to improve our ads. Is that OK with you?</p><div><button type="button" class="no">Decline</button><button type="button" class="ok">Accept</button></div>';
+      document.body.appendChild(b);
+      b.querySelector('.ok').addEventListener('click', function(){ save('yes'); b.remove(); start(); });
+      b.querySelector('.no').addEventListener('click', function(){ save('no'); b.remove(); });
+    }
+    if (choice === 'yes' || (!ask && choice !== 'no')) start();
+    else if (choice !== 'no') banner();
+    api.lead = function(how){
+      if (!on) return;
+      if (window.gtag && ga) window.gtag('event', 'generate_lead', {method:how});
+      if (window.fbq) window.fbq('track', 'Lead', {content_name:how});
+    };
+    // WhatsApp, phone and e-mail clicks anywhere on the site count as leads
+    document.addEventListener('click', function(e){
+      var a = e.target.closest && e.target.closest('a[href*="wa.me/"], a[href^="tel:"], a[href^="mailto:"], #cb-wa');
+      if (!a) return;
+      var h = a.getAttribute('href') || '';
+      api.lead(a.id === 'cb-wa' || h.indexOf('wa.me/') > -1 ? 'whatsapp' : (h.indexOf('tel:') === 0 ? 'phone' : 'email'));
+    }, true);
+    return api;
+  })();
+
   // ---------- Site settings edited in the CMS (data/site.json) ----------
   var WA_NUM = '923037007998', EMAIL1 = 'info@mecaxeinternational.com';
   (function(S){
@@ -5645,10 +5707,17 @@ function MXBOOT(DATA){
   $('#q-close').addEventListener('click', closeQuote);
   $('#q-done-close').addEventListener('click', closeQuote);
   dlg.addEventListener('click', function(e){ if (e.target === dlg) closeQuote(); });
+  function sendLinks(subject, body){
+    return '<span class="q-send"><a class="pill pill-dark" href="' + esc(waLink('Hello MECAXE International,\n\n' + body)) + '" target="_blank" rel="noopener">Send on WhatsApp</a>' +
+      '<a class="pill pill-light" href="mailto:' + esc(EMAIL1) + '?subject=' + encodeURIComponent(subject) + '&amp;body=' + encodeURIComponent(body) + '">Send by e-mail</a></span>';
+  }
   $('#q-form').addEventListener('submit', function(e){
     e.preventDefault();
     if (!e.target.checkValidity()){ e.target.reportValidity(); return; }
-    $('#q-done-text').textContent = 'Thanks, ' + $('#q-name').value.trim() + '. Your request is filled in, but this preview is not connected to an inbox yet, so nothing was sent. Connect this form to your email or store before going live.';
+    var qv = function(id){ return $('#' + id).value.trim(); };
+    var qb = 'Quotation request\nName: ' + qv('q-name') + (qv('q-company') ? '\nCompany: ' + qv('q-company') : '') + '\nEmail: ' + qv('q-email') + (qv('q-country') ? '\nCountry: ' + qv('q-country') : '') +
+      '\nProduct line: ' + qv('q-line') + (qv('q-qty') ? '\nQuantity: ' + qv('q-qty') + ' pcs' : '') + (qv('q-msg') ? '\n\n' + qv('q-msg') : '');
+    $('#q-done-text').innerHTML = 'Thanks, ' + esc(qv('q-name')) + '. Your request is ready. Choose how to send it to us:' + sendLinks('Quotation request from ' + qv('q-name'), qb);
     e.target.hidden = true; $('#q-done').hidden = false; $('#q-done-close').focus();
   });
 
@@ -5670,7 +5739,7 @@ function MXBOOT(DATA){
     f.addEventListener('submit', function(e){
       e.preventDefault();
       if (!ok(['cb-name', 'cb-email', 'cb-text'])) return;
-      location.href = 'mailto:' + EMAIL1 + '?subject=' + encodeURIComponent('Inquiry from ' + $('#cb-name').value.trim()) + '&body=' + encodeURIComponent(text());
+      MXT.lead('email'); location.href = 'mailto:' + EMAIL1 + '?subject=' + encodeURIComponent('Inquiry from ' + $('#cb-name').value.trim()) + '&body=' + encodeURIComponent(text());
       msg.textContent = T('Your email app has opened with your message. Press Send to deliver it.');
     });
     $('#cb-wa').addEventListener('click', function(){
@@ -6020,7 +6089,9 @@ function MXBOOT(DATA){
   $('#c-form').addEventListener('submit', function(e){
     e.preventDefault();
     if (!e.target.checkValidity()){ e.target.reportValidity(); return; }
-    $('#c-status').textContent = 'Thanks, ' + $('#c-name').value.trim() + '. This preview form is not connected to an inbox yet, so the message was not sent. Connect it to your email before going live.';
+    var cv = function(id){ return $('#' + id).value.trim(); };
+    var cb = 'Name: ' + cv('c-name') + (cv('c-company') ? '\nCompany: ' + cv('c-company') : '') + '\nEmail: ' + cv('c-email') + (cv('c-phone') ? '\nPhone: ' + cv('c-phone') : '') + '\nAbout: ' + cv('c-type') + '\n\n' + cv('c-msg');
+    $('#c-status').innerHTML = 'Thanks, ' + esc(cv('c-name')) + '. Your message is ready. Choose how to send it to us:' + sendLinks(cv('c-type') + ' from ' + cv('c-name'), cb);
   });
 
   // ---------- Languages: English + 10 ----------
