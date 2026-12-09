@@ -2098,6 +2098,50 @@ html .f-about p[data-cms="footer.text_2"]{display:inline-block;margin-top:4px;pa
 .vbtn:hover{border-color:#13233a}
 .vbtn-main{border-color:transparent;background:linear-gradient(135deg,#2c4a72,#13233a);color:#fff}
 .vbtn-main:hover{filter:brightness(1.15)}
+/* Contact Us: animated background + modern info cards */
+.c-live{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(165deg,#eef2f8 0%,#f6f7fa 45%,#e8eef6 100%)}
+.c-live>.container{position:relative;z-index:1}
+.c-bg{position:absolute;inset:0;z-index:0;pointer-events:none}
+.c-bg::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(19,35,58,.13) 1.2px,transparent 1.6px) 0 0/26px 26px;-webkit-mask-image:radial-gradient(ellipse 75% 70% at 50% 40%,#000 20%,transparent 80%);mask-image:radial-gradient(ellipse 75% 70% at 50% 40%,#000 20%,transparent 80%)}
+.c-blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55}
+.c-blob.b1{width:520px;height:520px;left:-140px;top:-120px;background:#bcd0ea;animation:cBlob 18s ease-in-out infinite alternate}
+.c-blob.b2{width:440px;height:440px;right:-120px;top:30%;background:#d6e3a2;opacity:.35;animation:cBlob 22s ease-in-out -6s infinite alternate-reverse}
+.c-blob.b3{width:380px;height:380px;left:35%;bottom:-160px;background:#c7d6ee;animation:cBlob 20s ease-in-out -3s infinite alternate}
+@keyframes cBlob{0%{transform:translate(0,0) scale(1)}50%{transform:translate(60px,40px) scale(1.12)}100%{transform:translate(-40px,70px) scale(.95)}}
+.c-route{position:absolute;inset:0;width:100%;height:100%}
+.c-route path{fill:none;stroke:#2c4a72;stroke-width:1.5;stroke-opacity:.22;stroke-dasharray:6 10;animation:cDash 30s linear infinite}
+.c-route path+path{stroke:#8ea400;stroke-opacity:.25;animation-duration:38s;animation-direction:reverse}
+@keyframes cDash{to{stroke-dashoffset:-800}}
+.c-fl{position:absolute;width:46px;height:46px;color:#2c4a72;opacity:.18;animation:cFloat 9s ease-in-out infinite}
+.c-fl svg{width:100%;height:100%}
+.c-fl.f1{left:4%;top:16%}.c-fl.f2{left:46%;top:6%;animation-delay:-2s;width:38px;height:38px}.c-fl.f3{right:5%;top:58%;animation-delay:-4s}
+.c-fl.f4{left:8%;bottom:10%;animation-delay:-6s;width:56px;height:56px}.c-fl.f5{right:16%;top:8%;animation-delay:-3s;width:36px;height:36px;color:#8ea400;opacity:.3}
+@keyframes cFloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-18px) rotate(6deg)}}
+.c-live .cform{border-radius:16px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 30px 60px -40px rgba(19,35,58,.45);border:1px solid rgba(255,255,255,.9)}
+.c-live .cinfo{grid-template-columns:1fr 1fr}
+.c-live .cinfo>.ccard:not(.cc-x){grid-column:1/-1}
+.c-live .ccard{border-radius:14px;border-color:rgba(19,35,58,.08);background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.c-live .ccard.dark{background:linear-gradient(135deg,#1b3150,#0e1828);border-color:transparent}
+.ccard.cc-x{position:relative;align-content:start;gap:6px;padding:20px 20px 18px;overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .35s}
+.ccard.cc-x::after{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#2c4a72,#8ea400);transform:scaleX(0);transform-origin:left;transition:transform .45s ease}
+.ccard.cc-x:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(19,35,58,.55);border-color:rgba(19,35,58,.16)}
+.ccard.cc-x:hover::after{transform:scaleX(1)}
+.cc-ic{display:grid;place-items:center;width:42px;height:42px;margin-bottom:6px;border-radius:12px;background:linear-gradient(135deg,#2c4a72,#13233a);color:#fff;box-shadow:0 8px 16px -8px rgba(19,35,58,.7);transition:transform .35s}
+.cc-ic svg{width:21px;height:21px}
+.ccard.cc-x:hover .cc-ic{transform:rotate(-6deg) scale(1.06)}
+.ccard.cc-x small{font-size:11.5px;font-weight:700;letter-spacing:.14em;color:#6b7280}
+.ccard.cc-x strong{font-size:15px;line-height:1.45;overflow-wrap:break-word}
+.c-live .cinfo>.ccard{order:5}
+.c-live .cinfo>.ccard.cc-x:nth-child(1){order:1;grid-column:1/-1}
+.c-live .cinfo>.ccard.cc-x:nth-child(2){order:2}
+.c-live .cinfo>.ccard.cc-x:nth-child(4){order:3}
+.c-live .cinfo>.ccard.cc-x:nth-child(3){order:4;grid-column:1/-1}
+.c-live .cinfo>.ccard.cc-x:nth-child(1),.c-live .cinfo>.ccard.cc-x:nth-child(3){grid-template-columns:auto 1fr;column-gap:16px;align-items:center}
+.c-live .cinfo>.ccard.cc-x:nth-child(1) .cc-ic,.c-live .cinfo>.ccard.cc-x:nth-child(3) .cc-ic{grid-row:span 3;margin:0}
+.ccard.cc-x a{color:inherit;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .3s}
+.ccard.cc-x a:hover{background-size:100% 1px}
+@media (max-width:600px){.c-live .cinfo{grid-template-columns:1fr}.c-fl{display:none}}
+@media (prefers-reduced-motion:reduce){.c-blob,.c-route path,.c-fl{animation:none}}
 </style>
 <style id="mx-look">
 /* Industrial look (CMS: Website settings > Look > Fonts). Headings: Big Shoulders, a condensed gothic made for city signage.
@@ -3512,7 +3556,16 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     </div>
   </header>
 
-  <section class="page-section">
+  <section class="page-section c-live">
+    <div class="c-bg" aria-hidden="true">
+      <svg class="c-route" viewBox="0 0 1200 600" preserveAspectRatio="none"><path d="M-20 470 C 220 300, 420 520, 640 330 S 1040 160, 1230 260"/><path d="M-20 140 C 260 240, 480 60, 720 170 S 1060 420, 1230 360"/></svg>
+      <span class="c-blob b1"></span><span class="c-blob b2"></span><span class="c-blob b3"></span>
+      <span class="c-fl f1"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m4 7.5 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+      <span class="c-fl f2"><svg viewBox="0 0 24 24"><path d="M4 6.5C4 5.1 5.1 4 6.5 4h11C18.9 4 20 5.1 20 6.5v8c0 1.4-1.1 2.5-2.5 2.5H10l-4.5 3.5V17C4.7 16.8 4 15.9 4 14.9Z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+      <span class="c-fl f3"><svg viewBox="0 0 24 24"><path d="M6 4h3l1.6 4-2 1.3a11 11 0 0 0 6.1 6.1l1.3-2 4 1.6v3c0 1-1 2-2 2A16 16 0 0 1 4 6c0-1 1-2 2-2Z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+      <span class="c-fl f4"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+      <span class="c-fl f5"><svg viewBox="0 0 24 24"><path d="m3 11 18-7-7 18-2.5-7.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+    </div>
     <div class="container contact-grid">
       <form class="cform" id="c-form">
         <h2 data-cms="pg_contact_us.t05">Send us a message</h2>
@@ -3525,10 +3578,10 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
         <p class="c-msg" id="c-status" aria-live="polite"></p>
       </form>
       <div class="cinfo">
-        <div class="ccard"><small data-cms="pg_contact_us.t07">Email</small><strong><a href="mailto:info@mecaxeinternational.com">info@mecaxeinternational.com</a></strong><strong><a href="mailto:export@mecaxeinternational.com">export@mecaxeinternational.com</a></strong></div>
-        <div class="ccard"><small data-cms="pg_contact_us.t08">Phone</small><strong><a href="tel:+923037007998">+92-303-7007998</a></strong><strong><a href="tel:+92523037007">+92-52-3037007</a></strong></div>
-        <div class="ccard"><small data-cms="pg_contact_us.t09">Address</small><strong>1-KM Daska Road, Pakki Kotli, Sialkot - 51310 Punjab - Pakistan</strong></div>
-        <div class="ccard"><small data-cms="pg_contact_us.t10">Business hours</small><strong>Monday – Saturday</strong><strong>8:00 AM – 6:00 PM</strong></div>
+        <div class="ccard cc-x"><span class="cc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7.5 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><small data-cms="pg_contact_us.t07">Email</small><strong><a href="mailto:info@mecaxeinternational.com">info@mecaxeinternational.com</a></strong><strong><a href="mailto:export@mecaxeinternational.com">export@mecaxeinternational.com</a></strong></div>
+        <div class="ccard cc-x"><span class="cc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4h3l1.6 4-2 1.3a11 11 0 0 0 6.1 6.1l1.3-2 4 1.6v3c0 1-1 2-2 2A16 16 0 0 1 4 6c0-1 1-2 2-2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><small data-cms="pg_contact_us.t08">Phone</small><strong><a href="tel:+923037007998">+92-303-7007998</a></strong><strong><a href="tel:+92523037007">+92-52-3037007</a></strong></div>
+        <div class="ccard cc-x"><span class="cc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21.5s-7-6.4-7-12a7 7 0 0 1 14 0c0 5.6-7 12-7 12Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><small data-cms="pg_contact_us.t09">Address</small><strong>1-KM Daska Road, Pakki Kotli, Sialkot - 51310 Punjab - Pakistan</strong></div>
+        <div class="ccard cc-x"><span class="cc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><small data-cms="pg_contact_us.t10">Business hours</small><strong>Monday – Saturday</strong><strong>8:00 AM – 6:00 PM</strong></div>
         <div class="ccard vcard-box"><small>Our business card</small><span class="vcard-wrap"><canvas class="vcard" id="vcard" width="1712" height="940" role="img" aria-label="MECAXE INTERNATIONAL business card"></canvas></span><div class="vcard-btns"><button class="vbtn vbtn-main" type="button" id="vcard-dl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Save card</button><button class="vbtn" type="button" id="vcard-share"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="18.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m8.2 10.8 7.6-4.1M8.2 13.2l7.6 4.1" stroke="currentColor" stroke-width="1.8"/></svg>Share</button></div></div>
 <div class="ccard c-social"><small data-cms="pg_contact_us.t11">Follow us</small><ul class="c-social-list"></ul></div>
         <div class="ccard dark"><small data-cms="pg_contact_us.t12">Buying in volume?</small><strong data-cms="pg_contact_us.t13">Request wholesale pricing for your order.</strong><button class="pill pill-gold" type="button" data-open-quote data-cms="pg_contact_us.t14">Request a Quotation</button></div>
