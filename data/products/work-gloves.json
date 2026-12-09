@@ -1258,21 +1258,25 @@
   },
   {
    "sku": "MX-1190",
-   "title": "Cut Level F Impact Gloves",
+   "title": "Impact Grip Cut-Resistant Gloves",
    "published": true,
-   "featured": false,
-   "sub_category": "Mechanic & Impact Gloves",
-   "also_in": [],
+   "featured": true,
+   "sub_category": "Cut-Resistant Gloves",
+   "also_in": [
+    "Mechanic & Impact Gloves"
+   ],
    "tag": "None",
-   "spec": "Cut level F",
-   "description": "Mechanic gloves with a cut level F liner, TPR impact guards and a synthetic leather palm.",
-   "images": [],
+   "spec": "Cut level F · TPR impact guards",
+   "description": "Hi-vis cut-resistant mechanic gloves with a cut level F liner, TPR impact guards on the knuckles and fingers, and a textured synthetic leather grip palm.",
+   "images": [
+    "/assets/img/glove3d-front.webp"
+   ],
    "colors": [
     {
-     "name": "Black / hi-vis",
-     "main": "#1b1b1d",
-     "trim": "#3a3b3e",
-     "image": ""
+     "name": "Hi-vis yellow / black",
+     "main": "#d9e021",
+     "trim": "#1b1b1d",
+     "image": "/assets/img/glove3d-front.webp"
     },
     {
      "name": "Brown",
