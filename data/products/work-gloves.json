@@ -1269,7 +1269,9 @@
    "spec": "Cut level F · TPR impact guards",
    "description": "Hi-vis cut-resistant mechanic gloves with a cut level F liner, TPR impact guards on the knuckles and fingers, and a textured synthetic leather grip palm.",
    "images": [
-    "/assets/img/glove3d-front.webp"
+    "/assets/img/glove3d-front.webp",
+    "/assets/img/glove3d-palm.webp",
+    "/assets/img/glove3d-side.webp"
    ],
    "colors": [
     {
