@@ -1993,15 +1993,41 @@ img.pimg,.pimg-ph{aspect-ratio:200/220;object-fit:contain;height:auto}
 .f-bottom{flex-direction:column;gap:8px}
 .f-bottom>.f-credit{font-family:var(--font-body);font-weight:600;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.55)}
 /* Cookie consent banner (only when Analytics or Meta Pixel is set in the CMS) */
-.mx-consent{position:fixed;left:50%;bottom:18px;z-index:9000;transform:translateX(-50%);width:min(560px,calc(100% - 24px));display:flex;align-items:center;gap:14px 18px;flex-wrap:wrap;padding:16px 18px;border-radius:16px;background:#14161a;color:#fff;box-shadow:0 22px 50px -18px rgba(0,0,0,.6);font-size:13.5px;line-height:1.45}
-.mx-consent p{flex:1 1 260px;margin:0;color:rgba(255,255,255,.85)}
-.mx-consent div{display:flex;gap:8px}
-.mx-consent button{padding:9px 16px;border-radius:30px;border:1px solid rgba(255,255,255,.35);background:none;color:#fff;font:600 13px var(--font-body);cursor:pointer}
-.mx-consent button.ok{border-color:var(--gold);background:var(--gold);color:var(--ink)}
+.mx-consent{position:fixed;left:50%;bottom:20px;z-index:9000;transform:translateX(-50%);width:min(470px,calc(100% - 24px));display:flex;align-items:center;gap:10px 16px;padding:12px 14px 12px 18px;border-radius:14px;background:#fff;border:1px solid #e7e5df;box-shadow:0 16px 40px -18px rgba(15,23,42,.35);font:400 12.5px/1.45 var(--font-body);color:#4a4945}
+.mx-consent p{flex:1 1 auto;margin:0}
+.mx-consent div{display:flex;align-items:center;gap:6px;flex:none}
+.mx-consent button{padding:6px 14px;border:0;border-radius:20px;background:none;color:#7a7872;font:600 12px var(--font-body);cursor:pointer;transition:color .2s,filter .2s}
+.mx-consent button.no:hover{color:#1d1c1a}
+.mx-consent button.ok{background:linear-gradient(135deg,#2c4a72 0%,#13233a 100%);color:#fff;box-shadow:0 4px 10px -4px rgba(19,35,58,.6)}
+.mx-consent button.ok:hover{filter:brightness(1.15)}
+@media (max-width:480px){.mx-consent{flex-wrap:wrap;bottom:90px}.mx-consent div{margin-left:auto}}
 .q-send{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
 .c-msg .q-send{margin-top:10px}
 #q-form[hidden]{display:none!important}
 .q-send .pill-light{border:1px solid var(--ink);background:#fff;color:var(--ink)}
+/* Contact form: suggested questions */
+.c-sugg{display:grid;gap:8px;margin-top:-4px}
+.c-sugg small{font-size:12px;color:#8a8780}
+.c-sugg div{display:flex;flex-wrap:wrap;gap:6px}
+.c-sugg button{padding:6px 12px;border:1px solid #e4e1da;border-radius:18px;background:#faf9f6;color:#6f6d67;font:400 13px/1.3 var(--font-body);text-align:left;cursor:pointer;transition:border-color .2s,color .2s,background .2s}
+.c-sugg button:hover,.c-sugg button[aria-pressed="true"]{border-color:#13233a;color:#13233a;background:#fff}
+/* Register page */
+.acc-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:start}
+.acc-side h2{font-size:clamp(28px,2.6vw,38px);font-weight:600;margin-bottom:12px}
+.acc-side p{color:var(--muted);margin-bottom:18px}
+.acc-side ul{display:grid;gap:10px;padding:0;list-style:none}
+.acc-side li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.acc-side li::before{content:"";flex:none;width:8px;height:8px;margin-top:8px;border-radius:50%;background:linear-gradient(135deg,#2c4a72,#13233a)}
+.acc-roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border:0;padding:0;margin:0}
+.acc-roles legend{font-size:14px;font-weight:500;margin-bottom:8px}
+.acc-roles label{position:relative;display:grid;gap:4px;padding:14px;border:1px solid #dcd9d2;border-radius:10px;cursor:pointer;transition:border-color .2s,box-shadow .2s}
+.acc-roles input{position:absolute;opacity:0;pointer-events:none}
+.acc-roles strong{font-size:15px}
+.acc-roles span{font-size:12.5px;color:var(--muted);font-weight:400}
+.acc-roles label:has(input:checked){border-color:#13233a;box-shadow:0 0 0 1px #13233a inset}
+.acc-check{display:flex!important;align-items:center;gap:10px;font-weight:400!important}
+.acc-check input{width:18px;height:18px}
+@media (max-width:860px){.acc-wrap{grid-template-columns:1fr}.acc-roles{grid-template-columns:1fr}}
 </style>
 <style id="mx-look">
 /* Industrial look (CMS: Website settings > Look > Fonts). Headings: Big Shoulders, a condensed gothic made for city signage.
@@ -2595,7 +2621,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     </nav>
     <div class="header-actions">
       <button class="icon-btn" type="button" id="search-open" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 L21 21"/></svg></button>
-      <a class="icon-btn" href="#newsletter" aria-label="Account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21 C5 16 8.5 14 12 14 C15.5 14 19 16 20 21"/></svg></a>
+      <a class="icon-btn" href="#account" aria-label="Account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21 C5 16 8.5 14 12 14 C15.5 14 19 16 20 21"/></svg></a>
       <button class="icon-btn" type="button" id="cart-open" aria-label="Open inquiry list, 0 items"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 8 H19 L18 21 H6 Z"/><path d="M9 8 V6 A3 3 0 0 1 15 6 V8"/></svg><span class="cart-dot" id="cart-dot">0</span></button>
       <div class="lang" id="lang"><button class="icon-btn lang-btn" type="button" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12 H21 M12 3 C8.5 6.5 8.5 17.5 12 21 M12 3 C15.5 6.5 15.5 17.5 12 21"/></svg><span id="lang-code">EN</span></button><ul class="lang-menu" id="lang-menu" role="menu" aria-label="Choose language" hidden></ul></div>
     </div>
@@ -3434,7 +3460,8 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
         <div class="row2"><label for="c-name">Name *<input id="c-name" required autocomplete="name"></label><label for="c-company">Company<input id="c-company" autocomplete="organization"></label></div>
         <div class="row2"><label for="c-email">Email *<input id="c-email" type="email" required autocomplete="email"></label><label for="c-phone">Phone<input id="c-phone" type="tel" autocomplete="tel"></label></div>
         <label for="c-type">What is it about?<select id="c-type"><option>Retail order</option><option>Wholesale / bulk order</option><option>Private label / OEM</option><option>Catalog request</option><option>Other enquiry</option></select></label>
-        <label for="c-msg">Message *<textarea id="c-msg" required></textarea></label>
+        <label for="c-msg">Message *<textarea id="c-msg" required placeholder="Type your message, or tap a question below"></textarea></label>
+        <div class="c-sugg" id="c-sugg"><small>Common questions: tap one to use it</small><div></div></div>
         <div><button class="pill pill-dark" type="submit" data-cms="pg_contact_us.t06">Send message</button></div>
         <p class="c-msg" id="c-status" aria-live="polite"></p>
       </form>
@@ -3459,6 +3486,46 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
           <a class="pill pill-gold map-go" href="https://www.google.com/maps" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.6-7-12.3A7 7 0 0 1 19 9.7C19 15.4 12 22 12 22Z" fill="currentColor"/><circle cx="12" cy="9.6" r="2.6" fill="#111"/></svg><span data-cms="pg_contact_us.t17">Get Directions</span></a>
         </div>
       </div>
+    </div>
+  </section>
+</article>
+
+<article class="page" id="page-account" data-title="Register" hidden>
+  <header class="page-hero">
+    <span class="ghost" aria-hidden="true">Register</span>
+    <div class="container page-hero-inner">
+      <small>Your MECAXE account</small>
+      <h1>Register with MECAXE</h1>
+      <p>Customers, vendors and suppliers: tell us who you are and our team will set up your account.</p>
+    </div>
+  </header>
+  <section class="page-section">
+    <div class="container acc-wrap">
+      <div class="acc-side">
+        <h2>Why register?</h2>
+        <p>One account for everything you do with MECAXE INTERNATIONAL.</p>
+        <ul>
+          <li>Wholesale prices and lead times sent to you directly</li>
+          <li>New products, catalogs and exhibition news first</li>
+          <li>A direct contact person for your orders</li>
+          <li>Vendors and suppliers: become part of our supply network</li>
+        </ul>
+      </div>
+      <form class="cform" id="acc-form" novalidate>
+        <fieldset class="acc-roles">
+          <legend>I am a *</legend>
+          <label><input type="radio" name="acc-role" value="Customer" checked><strong>Customer</strong><span>I buy for my company or shop</span></label>
+          <label><input type="radio" name="acc-role" value="Vendor"><strong>Vendor</strong><span>I resell or distribute products</span></label>
+          <label><input type="radio" name="acc-role" value="Supplier"><strong>Supplier</strong><span>I supply materials or services</span></label>
+        </fieldset>
+        <div class="row2"><label for="acc-name">Full name *<input id="acc-name" required autocomplete="name"></label><label for="acc-company">Company<input id="acc-company" autocomplete="organization"></label></div>
+        <div class="row2"><label for="acc-email">Email *<input id="acc-email" type="email" required autocomplete="email"></label><label for="acc-phone">Phone / WhatsApp<input id="acc-phone" type="tel" autocomplete="tel"></label></div>
+        <div class="row2"><label for="acc-country">Country *<input id="acc-country" required autocomplete="country-name"></label><label for="acc-web">Website<input id="acc-web" type="url" placeholder="https://"></label></div>
+        <label for="acc-about"><span id="acc-about-l">What products are you interested in?</span><textarea id="acc-about" placeholder="e.g. hi-vis jackets, work gloves, motorbike suits"></textarea></label>
+        <label class="acc-check"><input type="checkbox" id="acc-news" checked>Send me new products and catalog updates</label>
+        <div><button class="pill pill-dark" type="submit">Register</button></div>
+        <p class="c-msg" id="acc-status" aria-live="polite"></p>
+      </form>
     </div>
   </section>
 </article>
@@ -3872,7 +3939,7 @@ function MXBOOT(DATA){
     function save(v){ try { localStorage.setItem(KEY, v); } catch(e){} }
     function banner(){
       var b = document.createElement('div'); b.className = 'mx-consent'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'Cookies');
-      b.innerHTML = '<p>We use cookies to understand how visitors use this website and to improve our ads. Is that OK with you?</p><div><button type="button" class="no">Decline</button><button type="button" class="ok">Accept</button></div>';
+      b.innerHTML = '<p>We use cookies to improve this website and our ads.</p><div><button type="button" class="no">Decline</button><button type="button" class="ok">Accept</button></div>';
       document.body.appendChild(b);
       b.querySelector('.ok').addEventListener('click', function(){ save('yes'); b.remove(); start(); });
       b.querySelector('.no').addEventListener('click', function(){ save('no'); b.remove(); });
@@ -5818,7 +5885,7 @@ function MXBOOT(DATA){
   fitNav();
 
   // ---------- Pages ----------
-  var PAGES = ['about-us', 'contact-us', 'strength', 'commitment', 'brands', 'certificates', 'exhibitions', 'catalogs', 'size-chart', 'news'];
+  var PAGES = ['about-us', 'contact-us', 'account', 'strength', 'commitment', 'brands', 'certificates', 'exhibitions', 'catalogs', 'size-chart', 'news'];
   var ALIAS = {'past-exhibitions':['exhibitions','ex-past'], 'safety-catalog':['catalogs','cat-safety'], 'motorbike-catalog':['catalogs','cat-moto'], 'strength-and-commitment':['strength',null]};
   // ---------- Clean links (mecaxe.com/about-us, mecaxe.com/storm-shift-hi-vis-parka-mx-1109) ----------
   // On the real hosting the server (index.php) marks the page with <meta name="mx-route" content="path">. Then every page and
@@ -6084,6 +6151,51 @@ function MXBOOT(DATA){
   }
   $$('.unit-toggle button').forEach(function(b){ b.addEventListener('click', function(){ unit = b.dataset.unit; renderSizes(); }); });
   renderSizes();
+
+  // ---------- Contact page: suggested questions ----------
+  (function(){
+    var box = $('#c-sugg'), ta = $('#c-msg'), type = $('#c-type'); if (!box || !ta || !type) return;
+    var Q = {
+      'Retail order': ['What is the minimum order quantity?', 'Can I mix sizes and colours in one order?', 'How long does delivery to my country take?', 'Can you send photos or a video of the product?'],
+      'Wholesale / bulk order': ['Please send your wholesale price list and MOQ.', 'What is the lead time for 1,000 pieces?', 'Can I get samples before the bulk order?', 'What is your monthly production capacity?'],
+      'Private label / OEM': ['Can you add my logo and brand labels?', 'Can you make it from my own design or tech pack?', 'What is the sample cost and sample time?', 'Which standards can your products meet (EN ISO, CE)?'],
+      'Catalog request': ['Please send your full product catalog.', 'Please send the safety workwear catalog.', 'Please send the motorbike wear catalog.', 'Please send the uniforms & costumes catalog.'],
+      'Other enquiry': ['I would like to visit your factory in Sialkot.', 'I want to become your distributor in my country.', 'I want to become your supplier.', 'Please call me back.']
+    };
+    var used = [];
+    function draw(){
+      var list = Q[type.value] || Q['Other enquiry'];
+      $('div', box).innerHTML = list.map(function(q){ return '<button type="button" aria-pressed="' + (used.indexOf(q) > -1) + '">' + esc(q) + '</button>'; }).join('');
+    }
+    box.addEventListener('click', function(e){
+      var b = e.target.closest('button'); if (!b) return;
+      var q = b.textContent, v = ta.value.trim();
+      if (used.indexOf(q) > -1) return ta.focus();
+      var mine = v && !used.some(function(u){ return v.indexOf(u) > -1; }) ? v : '';
+      ta.value = v && !mine ? v + '\n' + q : (mine ? mine + '\n' + q : q);
+      used.push(q); b.setAttribute('aria-pressed', 'true'); ta.focus();
+    });
+    ta.addEventListener('input', function(){ used = used.filter(function(u){ return ta.value.indexOf(u) > -1; }); draw(); });
+    type.addEventListener('change', draw); draw();
+  })();
+
+  // ---------- Register page (customer / vendor / supplier) ----------
+  (function(){
+    var f = $('#acc-form'); if (!f) return;
+    var L = {Customer:'What products are you interested in?', Vendor:'Which products do you sell, and in which markets?', Supplier:'What materials or services do you supply?'};
+    function role(){ var r = $('input[name="acc-role"]:checked', f); return r ? r.value : 'Customer'; }
+    $$('input[name="acc-role"]', f).forEach(function(r){ r.addEventListener('change', function(){ $('#acc-about-l').textContent = L[role()]; }); });
+    f.addEventListener('submit', function(e){
+      e.preventDefault();
+      var bad = ['acc-name', 'acc-email', 'acc-country'].filter(function(id){ return !$('#' + id).checkValidity(); });
+      if (bad.length){ $('#' + bad[0]).focus(); $('#acc-status').textContent = 'Please fill in your name, email and country.'; return; }
+      var v = function(id){ return $('#' + id).value.trim(); };
+      var body = 'New registration: ' + role() + '\nName: ' + v('acc-name') + (v('acc-company') ? '\nCompany: ' + v('acc-company') : '') + '\nEmail: ' + v('acc-email') +
+        (v('acc-phone') ? '\nPhone / WhatsApp: ' + v('acc-phone') : '') + '\nCountry: ' + v('acc-country') + (v('acc-web') ? '\nWebsite: ' + v('acc-web') : '') +
+        (v('acc-about') ? '\n\n' + L[role()] + '\n' + v('acc-about') : '') + '\n\nUpdates by email: ' + ($('#acc-news').checked ? 'yes' : 'no');
+      $('#acc-status').innerHTML = 'Thanks, ' + esc(v('acc-name')) + '. Send your registration to us and our team will set up your account:' + sendLinks(role() + ' registration: ' + v('acc-name'), body);
+    });
+  })();
 
   // ---------- Contact form ----------
   $('#c-form').addEventListener('submit', function(e){
