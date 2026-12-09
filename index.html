@@ -2028,6 +2028,11 @@ img.pimg,.pimg-ph{aspect-ratio:200/220;object-fit:contain;height:auto}
 .acc-check{display:flex!important;align-items:center;gap:10px;font-weight:400!important}
 .acc-check input{width:18px;height:18px}
 @media (max-width:860px){.acc-wrap{grid-template-columns:1fr}.acc-roles{grid-template-columns:1fr}}
+/* Register pop-up */
+.quote .acc-roles input,.quote .acc-check input{padding:0}
+#acc-dlg .cform{padding:10px 26px 26px;background:none}
+#acc-dlg .acc-roles label{padding:12px}
+#acc-dlg textarea{min-height:80px}
 </style>
 <style id="mx-look">
 /* Industrial look (CMS: Website settings > Look > Fonts). Headings: Big Shoulders, a condensed gothic made for city signage.
@@ -3640,6 +3645,13 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
   </div>
 </div>
 
+<dialog class="quote" id="acc-dlg" aria-labelledby="acc-dlg-title">
+  <div class="q-head">
+    <div><h2 id="acc-dlg-title">Register with MECAXE</h2><p>Customer, vendor or supplier: share your details and our team will set up your account.</p></div>
+    <button class="icon-btn" type="button" id="acc-close" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 5 L19 19 M19 5 L5 19"/></svg></button>
+  </div>
+  <div id="acc-dlg-body"></div>
+</dialog>
 <dialog class="quote" id="quote" aria-labelledby="q-title">
   <div class="q-head">
     <div><h2 id="q-title">Request a Quotation</h2><p>Wholesale supply, private label, supply agreements or custom manufacturing. Our team will respond with pricing and lead times.</p></div>
@@ -6182,6 +6194,25 @@ function MXBOOT(DATA){
   // ---------- Register page (customer / vendor / supplier) ----------
   (function(){
     var f = $('#acc-form'); if (!f) return;
+    // the Account icon (and any #account link) opens the form as a pop-up over the current page; the page /account stays for Google
+    var home = f.parentNode, dl = $('#acc-dlg'), back = null;
+    function openAcc(){
+      if (!dl) return;
+      back = document.activeElement; $('#acc-dlg-body').appendChild(f); $('#acc-status').textContent = '';
+      if (typeof dl.showModal === 'function'){ try { dl.showModal(); } catch(e){ dl.setAttribute('open', ''); } } else dl.setAttribute('open', '');
+      setTimeout(function(){ $('#acc-name').focus(); }, 30);
+    }
+    function closeAcc(){ if (dl.open) dl.close(); }
+    if (dl){
+      dl.addEventListener('close', function(){ home.appendChild(f); if (back && back.focus) back.focus(); });
+      $('#acc-close').addEventListener('click', closeAcc);
+      dl.addEventListener('click', function(e){ if (e.target === dl) closeAcc(); });
+      document.addEventListener('click', function(e){
+        var a = e.target.closest && e.target.closest('a[href="#account"], a[href$="/account"], [data-open-account]');
+        if (!a || $('#page-account').hidden === false) return;
+        e.preventDefault(); e.stopPropagation(); openAcc();
+      }, true);
+    }
     var L = {Customer:'What products are you interested in?', Vendor:'Which products do you sell, and in which markets?', Supplier:'What materials or services do you supply?'};
     function role(){ var r = $('input[name="acc-role"]:checked', f); return r ? r.value : 'Customer'; }
     $$('input[name="acc-role"]', f).forEach(function(r){ r.addEventListener('change', function(){ $('#acc-about-l').textContent = L[role()]; }); });
