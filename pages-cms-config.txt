@@ -2970,7 +2970,7 @@ content:
       label: 'Label: © 2026 MECAXE INTERNATIONAL. All rights reserved.'
       type: string
     - name: t30
-      label: 'Label: Designed by Iatasan. Made in Pakistan. (second line at the very bottom)'
+      label: 'Label: Designed by Iatasam · Made in Pakistan (second line at the very bottom)'
       type: string
 - name: workwear
   label: 'Products: Safety Workwear'
