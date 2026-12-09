@@ -3466,7 +3466,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
         <div class="row2"><label for="c-email">Email *<input id="c-email" type="email" required autocomplete="email"></label><label for="c-phone">Phone<input id="c-phone" type="tel" autocomplete="tel"></label></div>
         <label for="c-type">What is it about?<select id="c-type"><option>Retail order</option><option>Wholesale / bulk order</option><option>Private label / OEM</option><option>Catalog request</option><option>Other enquiry</option></select></label>
         <label for="c-msg">Message *<textarea id="c-msg" required placeholder="Type your message, or tap a question below"></textarea></label>
-        <div class="c-sugg" id="c-sugg"><small>Common questions: tap one to use it</small><div></div></div>
+        <div class="c-sugg" id="c-sugg"><div></div></div>
         <div><button class="pill pill-dark" type="submit" data-cms="pg_contact_us.t06">Send message</button></div>
         <p class="c-msg" id="c-status" aria-live="polite"></p>
       </form>
@@ -6168,7 +6168,7 @@ function MXBOOT(DATA){
   (function(){
     var box = $('#c-sugg'), ta = $('#c-msg'), type = $('#c-type'); if (!box || !ta || !type) return;
     var Q = {
-      'Retail order': ['What is the minimum order quantity?', 'Can I mix sizes and colours in one order?', 'How long does delivery to my country take?', 'Can you send photos or a video of the product?'],
+      'Retail order': ['What is the minimum order quantity?', 'Can I mix sizes and colours in one order?', 'How long does delivery to my country take?'],
       'Wholesale / bulk order': ['Please send your wholesale price list and MOQ.', 'What is the lead time for 1,000 pieces?', 'Can I get samples before the bulk order?', 'What is your monthly production capacity?'],
       'Private label / OEM': ['Can you add my logo and brand labels?', 'Can you make it from my own design or tech pack?', 'What is the sample cost and sample time?', 'Which standards can your products meet (EN ISO, CE)?'],
       'Catalog request': ['Please send your full product catalog.', 'Please send the safety workwear catalog.', 'Please send the motorbike wear catalog.', 'Please send the uniforms & costumes catalog.'],
@@ -6213,9 +6213,10 @@ function MXBOOT(DATA){
         e.preventDefault(); e.stopPropagation(); openAcc();
       }, true);
     }
-    var L = {Customer:'What products are you interested in?', Vendor:'Which products do you sell, and in which markets?', Supplier:'What materials or services do you supply?'};
+    var L = {Customer:'What products are you interested in?', Vendor:'Which products do you sell, and in which markets?', Supplier:'Which materials, components or services can your company offer?'};
+    var P = {Customer:'e.g. hi-vis jackets, work gloves, motorbike suits', Vendor:'e.g. safety workwear for shops in Germany and Austria', Supplier:'e.g. cowhide leather, reflective tape, YKK zips, embroidery'};
     function role(){ var r = $('input[name="acc-role"]:checked', f); return r ? r.value : 'Customer'; }
-    $$('input[name="acc-role"]', f).forEach(function(r){ r.addEventListener('change', function(){ $('#acc-about-l').textContent = L[role()]; }); });
+    $$('input[name="acc-role"]', f).forEach(function(r){ r.addEventListener('change', function(){ $('#acc-about-l').textContent = L[role()]; $('#acc-about').placeholder = P[role()]; }); });
     f.addEventListener('submit', function(e){
       e.preventDefault();
       var bad = ['acc-name', 'acc-email', 'acc-country'].filter(function(id){ return !$('#' + id).checkValidity(); });
