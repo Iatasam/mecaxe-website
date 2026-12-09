@@ -1983,6 +1983,13 @@ img.pimg,.pimg-ph{aspect-ratio:200/220;object-fit:contain;height:auto}
 .pmedia .pimg-ph,.pp-main .pimg-ph,.pp-thumb .pimg-ph,[data-th="studio"] .pimg-ph,.citem .thumb .pimg-ph,.s-results .pimg-ph{background-image:url(assets/emblem-dark.webp);opacity:.12}
 .pp-sku{display:block;margin:-4px 0 10px;font-size:13px;letter-spacing:.06em;color:#6b6962}
 .pp-sku b{color:var(--ink,#110b00);font-weight:700}
+/* Featured products: plain white background, bigger product picture */
+.fp-track .fp-card{width:clamp(290px,25vw,350px)}
+.fp .fp-media[data-th]{background:linear-gradient(180deg,#ffffff 0%,#f3f2ee 100%)!important;border:1px solid #e9e7e1;box-shadow:0 20px 36px -30px rgba(0,0,0,.45)}
+.fp .fp-media .fp-fx{display:none}
+.fp .fp-media .garment{width:90%;max-height:88%;object-fit:contain;filter:drop-shadow(0 14px 14px rgba(0,0,0,.16))}
+.fp .fp-media::after{background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.5) 50%,transparent 65%)}
+@media (max-width:760px){.fp-track .fp-card{width:78vw}}
 </style>
 <style id="mx-look">
 /* Industrial look (CMS: Website settings > Look > Fonts). Headings: Big Shoulders, a condensed gothic made for city signage.
