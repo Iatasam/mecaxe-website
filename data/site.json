@@ -233,5 +233,61 @@
     "poster": "/assets/brand-video-poster.webp"
   },
   "video_dim": 30,
-  "certificates": []
+  "certificates": [
+    {
+      "name": "FBR Pakistan",
+      "standard": "Registered taxpayer",
+      "image": ""
+    },
+    {
+      "name": "Registered Factory",
+      "standard": "Factory registration",
+      "image": ""
+    },
+    {
+      "name": "High Visibility",
+      "standard": "EN ISO 20471",
+      "image": ""
+    },
+    {
+      "name": "Work Gloves",
+      "standard": "EN 388",
+      "image": ""
+    },
+    {
+      "name": "Heat & Flame",
+      "standard": "EN ISO 11612",
+      "image": ""
+    },
+    {
+      "name": "Welding",
+      "standard": "EN ISO 11611",
+      "image": ""
+    },
+    {
+      "name": "Protective Clothing",
+      "standard": "EN ISO 13688",
+      "image": ""
+    },
+    {
+      "name": "Motorcycle Garments",
+      "standard": "EN 17092",
+      "image": ""
+    },
+    {
+      "name": "Impact Protection",
+      "standard": "EN 1621",
+      "image": ""
+    },
+    {
+      "name": "Motorcycle Gloves",
+      "standard": "EN 13594",
+      "image": ""
+    },
+    {
+      "name": "Arc Flash",
+      "standard": "IEC 61482-2",
+      "image": ""
+    }
+  ]
 }

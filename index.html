@@ -2072,21 +2072,23 @@ html .f-about p[data-cms="footer.text_2"]{display:inline-block;margin-top:4px;pa
 .cert2{display:grid;grid-template-rows:auto 1fr;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:transform .3s,box-shadow .3s}
 .cert2:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(15,23,42,.45)}
 .cert2-doc{position:relative;display:block;aspect-ratio:4/5;background:linear-gradient(160deg,#f4f3ef,#e6e4dd);overflow:hidden}
-.cert2-doc img{width:100%;height:100%;object-fit:cover;display:block}
+.cert2-doc>img{width:100%;height:100%;object-fit:contain;display:block;padding:10px;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;pointer-events:none}
+.cert2-shield{position:absolute;inset:0;z-index:2}
+.cert2{margin:0;-webkit-user-select:none;user-select:none}
 .cert2-ph{position:absolute;inset:14% 16%;display:grid;align-content:start;gap:10px;padding:18px 16px;background:#fff;border-radius:4px;box-shadow:0 14px 30px -18px rgba(0,0,0,.45)}
 .cert2-ph img{width:38px;height:auto}
 .cert2-ph i{display:block;height:6px;border-radius:3px;background:#e7e5df}
 .cert2-ph i:nth-child(3){width:70%}.cert2-ph i:nth-child(4){width:85%}.cert2-ph i:nth-child(5){width:55%}
-.cert2-tag{position:absolute;top:12px;inset-inline-end:12px;padding:4px 9px;border-radius:6px;background:#c62f2f;color:#fff;font:700 11px/1 var(--font-body);letter-spacing:.06em}
 .cert2-body{display:grid;align-content:start;gap:6px;padding:16px 18px 18px}
 .cert2-body h3{font-size:19px;font-weight:600;line-height:1.2}
 .cert2-body p{margin:0;font-size:13.5px;color:var(--muted)}
-.cert2-btns{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
-.cert2-btns a,.cert2-btns button{padding:8px 14px;border-radius:20px;font:600 13px var(--font-body);cursor:pointer;text-decoration:none}
-.cert2-btns .v{background:linear-gradient(135deg,#2c4a72,#13233a);color:#fff;border:0}
-.cert2-btns .d{border:1px solid #cfccc4;color:var(--ink);background:#fff}
 .cert2-empty{grid-column:1/-1;padding:28px;border:1px dashed #cfccc4;border-radius:12px;text-align:center;color:var(--muted)}
 @media (max-width:600px){.ce-band{grid-template-columns:1fr;padding:22px}.ce-mark{width:64px;height:64px;font-size:26px}}
+/* Virtual business card (Contact page) */
+.vcard-box{display:grid;gap:14px}
+.vcard{display:block;width:100%;max-width:520px;aspect-ratio:85.6/54;height:auto;border-radius:16px;box-shadow:0 24px 44px -24px rgba(19,35,58,.65)}
+.vcard-btns{display:flex;gap:10px;flex-wrap:wrap}
+.vcard-btns .pill{padding:10px 20px;font-size:14px}
 </style>
 <style id="mx-look">
 /* Industrial look (CMS: Website settings > Look > Fonts). Headings: Big Shoulders, a condensed gothic made for city signage.
@@ -3335,7 +3337,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
         <span class="ce-mark" aria-hidden="true">CE</span>
         <div><h2 data-cms="pg_certificates.t50">CE-compliant protective equipment</h2><p data-cms="pg_certificates.t51">Our personal protective equipment is designed and manufactured to meet the requirements of Regulation (EU) 2016/425 and the applicable harmonised EN standards, and carries the CE marking.</p></div>
       </div>
-      <div class="head-row"><h2 data-cms="pg_certificates.t06">Certificates</h2><p data-cms="pg_certificates.t07">Open any certificate to view or download it as a PDF.</p></div>
+      <div class="head-row"><h2 data-cms="pg_certificates.t06">Certificates</h2><p data-cms="pg_certificates.t07">Copies of any certificate are available with your quotation.</p></div>
       <div class="certs2" id="certs2"></div>
     </div>
   </section>
@@ -3518,7 +3520,8 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
         <div class="ccard"><small data-cms="pg_contact_us.t08">Phone</small><strong><a href="tel:+923037007998">+92-303-7007998</a></strong><strong><a href="tel:+92523037007">+92-52-3037007</a></strong></div>
         <div class="ccard"><small data-cms="pg_contact_us.t09">Address</small><strong>1-KM Daska Road, Pakki Kotli, Sialkot - 51310 Punjab - Pakistan</strong></div>
         <div class="ccard"><small data-cms="pg_contact_us.t10">Business hours</small><strong>Monday – Saturday</strong><strong>8:00 AM – 6:00 PM</strong></div>
-        <div class="ccard c-social"><small data-cms="pg_contact_us.t11">Follow us</small><ul class="c-social-list"></ul></div>
+        <div class="ccard vcard-box"><small>Our business card</small><canvas class="vcard" id="vcard" width="1712" height="1080" role="img" aria-label="MECAXE INTERNATIONAL business card"></canvas><div class="vcard-btns"><button class="pill pill-dark" type="button" id="vcard-dl">Download card</button><button class="pill pill-ink" type="button" id="vcard-share">Share</button></div></div>
+<div class="ccard c-social"><small data-cms="pg_contact_us.t11">Follow us</small><ul class="c-social-list"></ul></div>
         <div class="ccard dark"><small data-cms="pg_contact_us.t12">Buying in volume?</small><strong data-cms="pg_contact_us.t13">Request wholesale pricing for your order.</strong><button class="pill pill-gold" type="button" data-open-quote data-cms="pg_contact_us.t14">Request a Quotation</button></div>
       </div>
     </div>
@@ -6207,24 +6210,67 @@ function MXBOOT(DATA){
   $$('.unit-toggle button').forEach(function(b){ b.addEventListener('click', function(){ unit = b.dataset.unit; renderSizes(); }); });
   renderSizes();
 
-  // ---------- Certificates page: list from the CMS (Website settings > Certificates) ----------
+  // ---------- Certificates page: pictures only (no links, no download), from the CMS ----------
   (function(){
     var box = $('#certs2'); if (!box) return;
-    var list = (SITE.certificates || []).filter(function(c){ return c && (c.name || c.pdf); });
-    if (!list.length){
-      box.innerHTML = '<div class="cert2-empty">Certificate copies are shared together with your quotation. <button class="pill pill-ink" type="button" data-open-quote data-quote-msg="Please send me a copy of your certificates.">Request certificates</button></div>';
-      return;
-    }
+    var list = (SITE.certificates || []).filter(function(c){ return c && (c.name || c.image); });
+    if (!list.length){ box.innerHTML = '<div class="cert2-empty">Certificate copies are shared together with your quotation.</div>'; return; }
     box.innerHTML = list.map(function(c){
-      var pdf = mxPath(c.pdf || ''), cover = mxPath(c.cover || ''), name = String(c.name || 'Certificate');
-      var doc = cover ? '<img src="' + esc(cover) + '" alt="" loading="lazy" decoding="async">' :
-        '<span class="cert2-ph" aria-hidden="true"><img src="assets/emblem-dark.webp" alt=""><i></i><i></i><i></i><i></i></span>';
-      var meta = [c.standard, [c.issued_by, c.year].filter(Boolean).join(' · ')].filter(Boolean).map(function(t){ return '<p>' + esc(t) + '</p>'; }).join('');
-      var btns = pdf ? '<a class="v" href="' + esc(pdf) + '" target="_blank" rel="noopener">View PDF</a><a class="d" href="' + esc(pdf) + '" download>Download</a>' :
-        '<button class="d" type="button" data-open-quote data-quote-msg="Please send me a copy of your ' + esc(name) + '.">Request a copy</button>';
-      return '<article class="cert2">' + (pdf ? '<a class="cert2-doc" href="' + esc(pdf) + '" target="_blank" rel="noopener" aria-label="Open ' + esc(name) + '">' : '<span class="cert2-doc">') + doc +
-        (pdf ? '<span class="cert2-tag">PDF</span></a>' : '</span>') + '<div class="cert2-body"><h3>' + esc(name) + '</h3>' + meta + '<div class="cert2-btns">' + btns + '</div></div></article>';
+      var img = mxPath(c.image || ''), name = String(c.name || '');
+      var pic = img ? '<img src="' + esc(img) + '" alt="' + esc(name) + '" loading="lazy" decoding="async" draggable="false">' :
+        '<span class="cert2-ph" aria-hidden="true"><img src="assets/emblem-dark.webp" alt="" draggable="false"><i></i><i></i><i></i><i></i></span>';
+      return '<figure class="cert2"><span class="cert2-doc">' + pic + '<span class="cert2-shield" aria-hidden="true"></span></span>' +
+        '<figcaption class="cert2-body"><h3>' + esc(name) + '</h3>' + (c.standard ? '<p>' + esc(c.standard) + '</p>' : '') + '</figcaption></figure>';
     }).join('');
+    // keep the pictures on the page: no right-click menu, no dragging, no saving by long-press
+    ['contextmenu', 'dragstart', 'selectstart'].forEach(function(ev){ box.addEventListener(ev, function(e){ e.preventDefault(); }); });
+  })();
+
+  // ---------- Contact page: virtual business card (drawn on a canvas, downloadable and shareable) ----------
+  (function(){
+    var cv = $('#vcard'); if (!cv || !cv.getContext) return;
+    var c = SITE.contact || {}, W = cv.width, H = cv.height, x = cv.getContext('2d');
+    var email = String(c.email_1 || EMAIL1 || '').trim(), email2 = String(c.email_2 || 'export@mecaxeinternational.com').trim();
+    var phone = String(c.phone_1 || '+92-303-7007998').trim(), web = 'www.mecaxe.com';
+    var logo = new Image(); logo.src = 'assets/logo-light.webp';
+    function rr(X, Y, w, h, r){ x.beginPath(); x.moveTo(X + r, Y); x.arcTo(X + w, Y, X + w, Y + h, r); x.arcTo(X + w, Y + h, X, Y + h, r); x.arcTo(X, Y + h, X, Y, r); x.arcTo(X, Y, X + w, Y, r); x.closePath(); }
+    function font(w, px, fam){ return w + ' ' + px + 'px ' + fam; }
+    function draw(){
+      var head = getComputedStyle(document.documentElement).getPropertyValue('--font-head') || 'sans-serif', body = getComputedStyle(document.documentElement).getPropertyValue('--font-body') || 'sans-serif';
+      x.clearRect(0, 0, W, H); x.save(); rr(0, 0, W, H, 64); x.clip();
+      var g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#2f5687'); g.addColorStop(.55, '#1b3557'); g.addColorStop(1, '#0d1a2c'); x.fillStyle = g; x.fillRect(0, 0, W, H);
+      var r = x.createRadialGradient(W * .85, H * .1, 10, W * .85, H * .1, W * .6); r.addColorStop(0, 'rgba(255,255,255,.16)'); r.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = r; x.fillRect(0, 0, W, H);
+      x.strokeStyle = 'rgba(255,255,255,.06)'; x.lineWidth = 2; for (var i = -H; i < W; i += 46){ x.beginPath(); x.moveTo(i, H); x.lineTo(i + H * .9, 0); x.stroke(); }
+      if (logo.complete && logo.naturalWidth){ var lw = 640, lh = lw * logo.naturalHeight / logo.naturalWidth; x.drawImage(logo, 110, 100, lw, lh); }
+      x.fillStyle = '#d9e021'; x.fillRect(110, 330, 90, 6);
+      x.fillStyle = 'rgba(255,255,255,.8)'; x.font = font(600, 34, body); x.fillText('MANUFACTURER & EXPORTER  ·  SINCE 2010', 110, 400);
+      var rows = [['Email', email], ['Export', email2], ['Phone / WhatsApp', phone], ['Web', web], ['Location', 'Sialkot, Pakistan']];
+      rows.forEach(function(row, k){ var y = 520 + k * 92;
+        x.fillStyle = 'rgba(255,255,255,.55)'; x.font = font(600, 26, body); x.fillText(row[0].toUpperCase(), 110, y);
+        x.fillStyle = '#ffffff'; x.font = font(600, 40, body); x.fillText(row[1], 110, y + 46); });
+      x.textAlign = 'right';
+      x.fillStyle = 'rgba(255,255,255,.9)'; x.font = font(700, 30, body); x.fillText('SAFETY WORKWEAR', W - 110, 560);
+      x.fillText('MOTORBIKE APPAREL', W - 110, 610); x.fillText('UNIFORMS & COSTUMES', W - 110, 660);
+      rr(W - 110 - 300, 730, 300, 92, 46); x.strokeStyle = 'rgba(255,255,255,.7)'; x.lineWidth = 3; x.stroke();
+      x.fillStyle = '#fff'; x.font = font(700, 40, head); x.textAlign = 'center'; x.fillText('CE  ·  40+', W - 260, 790);
+      x.fillStyle = 'rgba(255,255,255,.55)'; x.font = font(600, 22, body); x.fillText('CERTIFIED PPE · EXPORT COUNTRIES', W - 260, 860);
+      x.textAlign = 'left'; x.restore();
+    }
+    logo.onload = draw; draw();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
+    function blob(cb){ if (cv.toBlob) cv.toBlob(cb, 'image/png'); else cb(null); }
+    $('#vcard-dl').addEventListener('click', function(){
+      var a = document.createElement('a'); a.download = 'MECAXE-International-card.png'; a.href = cv.toDataURL('image/png'); document.body.appendChild(a); a.click(); a.remove();
+    });
+    $('#vcard-share').addEventListener('click', function(){
+      var txt = 'MECAXE INTERNATIONAL: manufacturer & exporter of safety workwear, motorbike apparel and uniforms. ' + email + ' · ' + phone + ' · ' + location.origin + '/';
+      blob(function(b){
+        var f = b && window.File ? new File([b], 'MECAXE-International-card.png', {type:'image/png'}) : null;
+        if (f && navigator.canShare && navigator.canShare({files:[f]})){ navigator.share({files:[f], title:'MECAXE INTERNATIONAL', text:txt}).catch(function(){}); }
+        else if (navigator.share){ navigator.share({title:'MECAXE INTERNATIONAL', text:txt, url:location.origin + '/'}).catch(function(){}); }
+        else window.open('https://wa.me/?text=' + encodeURIComponent(txt), '_blank', 'noopener');
+      });
+    });
   })();
 
   // ---------- Contact page: suggested questions ----------
