@@ -2099,16 +2099,13 @@ html .f-about p[data-cms="footer.text_2"]{display:inline-block;margin-top:4px;pa
 .vbtn-main{border-color:transparent;background:linear-gradient(135deg,#2c4a72,#13233a);color:#fff}
 .vbtn-main:hover{filter:brightness(1.15)}
 /* Contact Us: animated background + modern info cards */
-.c-live{position:relative;overflow:hidden;isolation:isolate;background:#e8ecf1}
+.c-live{position:relative;overflow:hidden;isolation:isolate;background:#0b1220}
 .c-live>.container{position:relative;z-index:1}
-.c-bg{position:absolute;inset:0;z-index:0;pointer-events:none}
-.c-bg svg{width:100%;height:100%;display:block}
-.c-bg g,.c-bg path,.c-bg circle,.c-bg ellipse,.c-bg rect{fill:none;stroke:#13233a;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.c-globe{opacity:.09}
-.c-path{opacity:.22;stroke-dasharray:2 12;stroke-width:2.4!important}
-.c-plane{opacity:.25}
-.c-pin,.c-env{opacity:.14}
-@media (max-width:760px){.c-bg{display:none}}
+.c-bg{position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(rgba(8,12,20,.58),rgba(8,12,20,.66)),url(assets/img/contact-bg.webp) center/cover no-repeat}
+@media (max-width:900px){.c-bg{background-image:linear-gradient(rgba(8,12,20,.6),rgba(8,12,20,.68)),url(assets/img/contact-bg-sm.webp)}}
+#page-contact-us .cmap-sec{background:#0b1220 linear-gradient(rgba(8,12,20,.66),rgba(8,12,20,.66));padding-top:0;padding-bottom:clamp(48px,6vw,90px)}
+.c-left{display:grid;gap:18px;align-content:start}
+.c-left .c-bulk{border-radius:14px;background:linear-gradient(135deg,rgba(44,74,114,.55),rgba(19,35,58,.55));border:1px solid rgba(255,255,255,.16);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 24px 50px -30px rgba(0,0,0,.8)}
 .c-live .cform{border-radius:16px;background:#fff;box-shadow:0 30px 60px -36px rgba(13,26,44,.55);border:1px solid rgba(19,35,58,.06)}
 .c-live .cinfo{grid-template-columns:1fr 1fr}
 .c-live .cinfo>.ccard:not(.cc-x){grid-column:1/-1}
@@ -3547,16 +3544,9 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
   </header>
 
   <section class="page-section c-live">
-    <div class="c-bg" aria-hidden="true"><svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
-      <g class="c-globe" transform="translate(150 760)"><circle r="330"/><ellipse rx="330" ry="120"/><ellipse rx="330" ry="235"/><ellipse rx="120" ry="330"/><ellipse rx="235" ry="330"/><path d="M-330 0H330M0-330V330"/></g>
-      <path class="c-path" d="M300 560 C 560 250, 900 160, 1230 210"/>
-      <g class="c-plane" transform="translate(1236 206) rotate(8)"><path d="M0 0 -46 -16 -38 0 -46 16Z"/><path d="M-38 0 -20 0"/></g>
-      <g class="c-pin" transform="translate(300 560)"><path d="M0 0C-14-18-20-28-20-38a20 20 0 0 1 40 0c0 10-6 20-20 38Z"/><circle cy="-38" r="7"/></g>
-      <g class="c-pin" transform="translate(760 262) scale(.8)"><path d="M0 0C-14-18-20-28-20-38a20 20 0 0 1 40 0c0 10-6 20-20 38Z"/><circle cy="-38" r="7"/></g>
-      <g class="c-env" transform="translate(1180 640) rotate(-10)"><rect x="-70" y="-46" width="140" height="92" rx="10"/><path d="M-62-38 0 8 62-38"/></g>
-      <g class="c-env" transform="translate(1310 470) rotate(12) scale(.6)"><rect x="-70" y="-46" width="140" height="92" rx="10"/><path d="M-62-38 0 8 62-38"/></g>
-    </svg></div>
+    <div class="c-bg" aria-hidden="true"></div>
     <div class="container contact-grid">
+      <div class="c-left">
       <form class="cform" id="c-form">
         <h2 data-cms="pg_contact_us.t05">Send us a message</h2>
         <div class="row2"><label for="c-name">Name *<input id="c-name" required autocomplete="name"></label><label for="c-company">Company<input id="c-company" autocomplete="organization"></label></div>
@@ -3567,6 +3557,8 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
         <div><button class="pill pill-dark" type="submit" data-cms="pg_contact_us.t06">Send message</button></div>
         <p class="c-msg" id="c-status" aria-live="polite"></p>
       </form>
+        <div class="ccard dark c-bulk"><small data-cms="pg_contact_us.t12">Buying in volume?</small><strong data-cms="pg_contact_us.t13">Request wholesale pricing for your order.</strong><button class="pill pill-gold" type="button" data-open-quote data-cms="pg_contact_us.t14">Request a Quotation</button></div>
+      </div>
       <div class="cinfo">
         <div class="ccard cc-x"><span class="cc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7.5 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><small data-cms="pg_contact_us.t07">Email</small><strong><a href="mailto:info@mecaxeinternational.com">info@mecaxeinternational.com</a></strong><strong><a href="mailto:export@mecaxeinternational.com">export@mecaxeinternational.com</a></strong></div>
         <div class="ccard cc-x"><span class="cc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4h3l1.6 4-2 1.3a11 11 0 0 0 6.1 6.1l1.3-2 4 1.6v3c0 1-1 2-2 2A16 16 0 0 1 4 6c0-1 1-2 2-2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><small data-cms="pg_contact_us.t08">Phone</small><strong><a href="tel:+923037007998">+92-303-7007998</a></strong><strong><a href="tel:+92523037007">+92-52-3037007</a></strong></div>
@@ -3574,7 +3566,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
         <div class="ccard cc-x"><span class="cc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><small data-cms="pg_contact_us.t10">Business hours</small><strong>Monday – Saturday</strong><strong>8:00 AM – 6:00 PM</strong></div>
         <div class="ccard vcard-box"><small>Our business card</small><span class="vcard-wrap"><canvas class="vcard" id="vcard" width="1712" height="940" role="img" aria-label="MECAXE INTERNATIONAL business card"></canvas></span><div class="vcard-btns"><button class="vbtn vbtn-main" type="button" id="vcard-dl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Save card</button><button class="vbtn" type="button" id="vcard-share"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="18.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m8.2 10.8 7.6-4.1M8.2 13.2l7.6 4.1" stroke="currentColor" stroke-width="1.8"/></svg>Share</button></div></div>
 <div class="ccard c-social"><small data-cms="pg_contact_us.t11">Follow us</small><ul class="c-social-list"></ul></div>
-        <div class="ccard dark"><small data-cms="pg_contact_us.t12">Buying in volume?</small><strong data-cms="pg_contact_us.t13">Request wholesale pricing for your order.</strong><button class="pill pill-gold" type="button" data-open-quote data-cms="pg_contact_us.t14">Request a Quotation</button></div>
+
       </div>
     </div>
   </section>
