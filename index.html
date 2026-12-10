@@ -2129,7 +2129,41 @@ html .f-about p[data-cms="footer.text_2"]{display:inline-block;margin-top:4px;pa
 .c-live .cinfo>.ccard.cc-x:nth-child(1) .cc-ic,.c-live .cinfo>.ccard.cc-x:nth-child(3) .cc-ic{grid-row:span 3;margin:0}
 .ccard.cc-x a{color:inherit;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .3s}
 .ccard.cc-x a:hover{background-size:100% 1px}
-@media (max-width:600px){.c-live .cinfo{grid-template-columns:1fr}@media (prefers-reduced-motion:reduce){</style>
+@media (max-width:600px){.c-live .cinfo{grid-template-columns:1fr}}
+/* About Us: What we make / Mission, vision, values / How we work */
+.ab-make .lines{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.ab-make .lines>.line-card:nth-child(3){grid-column:auto}
+.ab-make .line-card{display:grid;grid-template-columns:1fr!important;grid-template-rows:auto 1fr;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 24px 50px -38px rgba(13,26,44,.6);transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s}
+.ab-make .line-card:hover{transform:translateY(-6px);box-shadow:0 34px 60px -36px rgba(13,26,44,.7)}
+.ab-make .line-art{position:relative;display:block!important;aspect-ratio:4/3;min-height:0!important;padding:0!important;overflow:hidden;background:#13233a}
+.ab-make .line-art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.ab-make .line-card:hover .line-art img{transform:scale(1.06)}
+.ab-make .line-art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,26,44,0) 45%,rgba(13,26,44,.75))}
+.line-no{position:absolute;left:22px;bottom:14px;z-index:1;font:700 44px/1 var(--font-head);color:#fff;letter-spacing:.02em}
+.ab-make .line-body{padding:24px 26px 28px!important;display:grid;align-content:start;gap:14px}
+.ab-make .line-body h3{font-size:26px}
+.ab-make .ticks.two{grid-template-columns:1fr 1fr;gap:6px 14px;font-size:14px}
+.ab-make .line-body .pill{justify-self:start;margin-top:6px;border-radius:10px;background:linear-gradient(135deg,#2c4a72,#13233a);color:#fff}
+.ab-mvv{background:linear-gradient(135deg,#1b3150 0%,#13233a 55%,#0d1a2c 100%);color:#fff}
+.ab-mvv .head-row h2{color:#fff}.ab-mvv .head-row p{color:rgba(255,255,255,.7)}
+.sc-x{position:relative;display:grid;align-content:start;gap:10px;padding:30px 28px 30px!important;border:0!important;border-radius:16px;overflow:hidden;transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s,border-color .4s}
+.sc-x .num{position:absolute;top:14px;right:20px;font-size:64px!important;line-height:1;opacity:.12;color:currentColor!important}
+.sc-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;margin-bottom:6px}
+.sc-ic svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.mvv-x .sc-x{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.12)!important;color:#fff;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.mvv-x .sc-x h3{color:#fff}.mvv-x .sc-x p{color:rgba(255,255,255,.75)}
+.mvv-x .sc-ic{background:rgba(217,224,33,.14);color:#d9e021;box-shadow:0 0 0 1px rgba(217,224,33,.35) inset}
+.mvv-x .sc-x:hover{transform:translateY(-5px);border-color:rgba(217,224,33,.45)!important}
+.ab-how .sc-x{background:#fff!important;box-shadow:0 22px 46px -36px rgba(13,26,44,.6)}
+.ab-how .sc-x::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#2c4a72,#a7bd05)}
+.ab-how .sc-x .num{color:#13233a!important;opacity:.07}
+.ab-how .sc-ic{background:linear-gradient(135deg,#2c4a72,#13233a);color:#fff;box-shadow:0 10px 20px -10px rgba(19,35,58,.8)}
+.ab-how .sc-x:hover{transform:translateY(-5px);box-shadow:0 30px 56px -34px rgba(13,26,44,.7)}
+.ab-how .sc-x:hover .sc-ic{transform:rotate(-6deg)}
+.sc-ic{transition:transform .35s}
+@media (max-width:1000px){.ab-make .lines{grid-template-columns:1fr 1fr}.ab-make .lines>.line-card:nth-child(3){grid-column:1/-1}}
+@media (max-width:640px){.ab-make .lines{grid-template-columns:1fr}.ab-make .ticks.two{grid-template-columns:1fr}}
+</style>
 <style id="mx-look">
 /* Industrial look (CMS: Website settings > Look > Fonts). Headings: Big Shoulders, a condensed gothic made for city signage.
    Text: Fira Sans. Labels in sentence case without wide spacing; buttons squarer, like a sewn-in label. */
@@ -3087,12 +3121,12 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     </div>
   </section>
 
-  <section class="page-section alt">
+  <section class="page-section alt ab-make">
     <div class="container">
       <div class="head-row"><h2 data-cms="pg_about_us.t04">What we make</h2><p data-cms="pg_about_us.t05">Three specialist product lines, manufactured in one facility.</p></div>
       <div class="lines">
         <div class="line-card">
-          <div class="line-art" style="background:linear-gradient(160deg,#ff8a3d,#d44c0c)" aria-hidden="true"><svg viewBox="0 0 200 220" style="--g1:#efe21c;--g2:#c9ced3;--g3:#1f2a44"><use href="#g-vest"/></svg><svg viewBox="0 0 200 220" style="--g1:#1f2a44;--g2:#c9ced3;--g3:#ff6a13"><use href="#g-coverall"/></svg></div>
+          <div class="line-art"><img src="assets/img/w-crew.webp" alt="Safety workwear in use on a construction site" loading="lazy" decoding="async"><span class="line-no">01</span></div>
           <div class="line-body">
             <h3 data-cms="pg_about_us.t06">Safety Workwear</h3>
             <ul class="ticks two"><li data-cms="pg_about_us.t07">Trousers &amp; pants</li><li data-cms="pg_about_us.t08">Jackets &amp; outerwear</li><li data-cms="pg_about_us.t09">Tops &amp; shirts</li><li data-cms="pg_about_us.t10">Coveralls &amp; overalls</li><li data-cms="pg_about_us.t11">Hi-vis workwear</li><li data-cms="pg_about_us.t12">Flame retardant (FR)</li><li data-cms="pg_about_us.t13">Work gloves</li><li data-cms="pg_about_us.t14">Work accessories</li></ul>
@@ -3100,7 +3134,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
           </div>
         </div>
         <div class="line-card">
-          <div class="line-art" style="background:linear-gradient(160deg,#4b4f56,#1c1e22)" aria-hidden="true"><svg viewBox="0 0 200 220" style="--g1:#1b1b1d;--g2:#7a1f1f;--g3:#3a3b3e"><use href="#g-moto"/></svg><svg viewBox="0 0 200 220" style="--g1:#f2f1ee;--g2:#a7bd05;--g3:#1b1b1d"><use href="#g-suit"/></svg></div>
+          <div class="line-art"><img src="assets/img/w-rider-2.webp" alt="Rider in MECAXE motorbike suit" loading="lazy" decoding="async"><span class="line-no">02</span></div>
           <div class="line-body">
             <h3 data-cms="pg_about_us.t16">Motorbike Wear</h3>
             <ul class="ticks two"><li data-cms="pg_about_us.t17">Leather racing suits</li><li data-cms="pg_about_us.t18">Jackets</li><li data-cms="pg_about_us.t19">Pants &amp; jeans</li><li data-cms="pg_about_us.t20">Gloves</li><li data-cms="pg_about_us.t21">Boots &amp; shoes</li><li data-cms="pg_about_us.t22">MX / motocross gear</li><li data-cms="pg_about_us.t23">Airbag &amp; heated gear</li><li data-cms="pg_about_us.t24">Armour, bags &amp; custom gear</li></ul>
@@ -3108,7 +3142,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
           </div>
         </div>
         <div class="line-card">
-          <div class="line-art" style="background:linear-gradient(160deg,#5b4a8a,#221a3a)" aria-hidden="true"><svg viewBox="0 0 200 220" style="--g1:#1f2a44;--g2:#c9ced3;--g3:#f2b51d"><use href="#g-shirt"/></svg><svg viewBox="0 0 200 220" style="--g1:#5a3a26;--g2:#f2f1ee;--g3:#2f5d3a"><use href="#g-lvest"/></svg></div>
+          <div class="line-art"><img src="assets/img/w-branding.webp" alt="Uniform embroidery in production" loading="lazy" decoding="async"><span class="line-no">03</span></div>
           <div class="line-body">
             <h3 data-cms="pg_about_us.t26">Uniforms &amp; Costumes</h3>
             <ul class="ticks two"><li data-cms="pg_about_us.t27">Police &amp; military uniforms</li><li data-cms="pg_about_us.t28">Security &amp; tactical uniforms</li><li data-cms="pg_about_us.t29">Pilot uniforms</li><li data-cms="pg_about_us.t30">Bavarian garments</li><li data-cms="pg_about_us.t31">Historical &amp; medieval costumes</li><li data-cms="pg_about_us.t32">Stage &amp; dance costumes</li><li data-cms="pg_about_us.t33">Western &amp; traditional costumes</li><li data-cms="pg_about_us.t34">Uniform &amp; costume accessories</li></ul>
@@ -3119,23 +3153,23 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     </div>
   </section>
 
-  <section class="page-section">
+  <section class="page-section ab-mvv">
     <div class="container">
       <div class="head-row"><h2 data-cms="pg_about_us.t36">Mission, vision and values</h2><p data-cms="pg_about_us.t37">The principles that guide every decision we make.</p></div>
-      <div class="grid3c mvv">
-        <div class="scard"><span class="num">01</span><h3 data-cms="pg_about_us.t38">Our mission</h3><p data-cms="about.mission">To engineer protective clothing that keeps people safe at work and on the road, delivered with uncompromising quality, transparent communication and dependable lead times.</p></div>
-        <div class="scard"><span class="num">02</span><h3 data-cms="pg_about_us.t39">Our vision</h3><p data-cms="about.vision">To be the partner of choice for global brands and distributors seeking safety workwear, motorbike apparel and uniforms manufactured to world-class standards in Pakistan.</p></div>
-        <div class="scard"><span class="num">03</span><h3 data-cms="pg_about_us.t40">Our values</h3><p data-cms="about.values">Quality without compromise. Integrity in every transaction. Respect for our people. Long-term partnership with every customer.</p></div>
+      <div class="grid3c mvv mvv-x">
+        <div class="scard sc-x"><span class="sc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg></span><span class="num">01</span><h3 data-cms="pg_about_us.t38">Our mission</h3><p data-cms="about.mission">To engineer protective clothing that keeps people safe at work and on the road, delivered with uncompromising quality, transparent communication and dependable lead times.</p></div>
+        <div class="scard sc-x"><span class="sc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="num">02</span><h3 data-cms="pg_about_us.t39">Our vision</h3><p data-cms="about.vision">To be the partner of choice for global brands and distributors seeking safety workwear, motorbike apparel and uniforms manufactured to world-class standards in Pakistan.</p></div>
+        <div class="scard sc-x"><span class="sc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4h12l3.5 5L12 20.5 2.5 9Z"/><path d="M2.5 9h19M9 4l3 16.5L15 4"/></svg></span><span class="num">03</span><h3 data-cms="pg_about_us.t40">Our values</h3><p data-cms="about.values">Quality without compromise. Integrity in every transaction. Respect for our people. Long-term partnership with every customer.</p></div>
       </div>
     </div>
   </section>
-  <section class="page-section alt">
+  <section class="page-section alt ab-how">
     <div class="container">
       <div class="head-row"><h2 data-cms="pg_about_us.t41">How we work with you</h2><p data-cms="pg_about_us.t42">Flexible supply models for every type of customer.</p></div>
       <div class="grid3c">
-        <div class="scard"><span class="num">01</span><h3 data-cms="pg_about_us.t43">Retail</h3><p data-cms="pg_about_us.t44">Individual customers can order single pieces directly from the manufacturer.</p></div>
-        <div class="scard"><span class="num">02</span><h3 data-cms="pg_about_us.t45">Wholesale</h3><p data-cms="pg_about_us.t46">Volume supply for distributors and contractors, with competitive rates across sizes and colours.</p></div>
-        <div class="scard"><span class="num">03</span><h3 data-cms="pg_about_us.t47">Private label</h3><p data-cms="pg_about_us.t48">Your brand, colours, labels and packaging, manufactured to your exact specifications.</p></div>
+        <div class="scard sc-x"><span class="sc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></svg></span><span class="num">01</span><h3 data-cms="pg_about_us.t43">Retail</h3><p data-cms="pg_about_us.t44">Individual customers can order single pieces directly from the manufacturer.</p></div>
+        <div class="scard sc-x"><span class="sc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 13h8v7H3zM13 13h8v7h-8zM8 4h8v7H8z"/></svg></span><span class="num">02</span><h3 data-cms="pg_about_us.t45">Wholesale</h3><p data-cms="pg_about_us.t46">Volume supply for distributors and contractors, with competitive rates across sizes and colours.</p></div>
+        <div class="scard sc-x"><span class="sc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 12.5V4.5h8l9 9-8 8Z"/><circle cx="8" cy="9" r="1.6"/></svg></span><span class="num">03</span><h3 data-cms="pg_about_us.t47">Private label</h3><p data-cms="pg_about_us.t48">Your brand, colours, labels and packaging, manufactured to your exact specifications.</p></div>
       </div>
     </div>
   </section>
@@ -3537,7 +3571,6 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
   <header class="page-hero">
     <span class="ghost" aria-hidden="true" data-cms="pg_contact_us.t01">Contact</span>
     <div class="container page-hero-inner">
-      <small data-cms="pg_contact_us.t02">Contact us</small>
       <h1 data-cms="pg_contact_us.t03">Get in touch</h1>
       <p data-cms="pg_contact_us.t04">For product information, wholesale supply or private label manufacturing, send us a message and our team will respond promptly.</p>
     </div>
@@ -3650,7 +3683,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
         <a class="f-logo" href="#top" aria-label="MECAXE INTERNATIONAL home"><img src="assets/logo-full-light.webp" alt="MECAXE INTERNATIONAL" width="560" height="480" loading="lazy"></a>
         <h3 data-cms="footer.title">Built for Performance, Engineered for Safety</h3>
         <p data-cms="footer.text">Since 2010, MECAXE International has engineered protective workwear, performance riding gear and professional uniforms within its own vertically integrated facility in Pakistan, partnering with leading distributors and brands across more than 40 countries.</p>
-        <p data-cms="footer.text_2">Wholesale · Private Label · Custom Manufacturing</p>
+        
       </div>
       <div><h3><a class="f-hl" href="#shop" data-cms="footer_more.t01">Shop</a></h3><ul>
         <li><a href="#collection-all-workwear" data-cms="footer_more.t02">Safety Workwear</a></li><li><a href="#collection-all-motorbike-wear" data-cms="footer_more.t03">Motorbike Wear</a></li><li><a href="#collection-all-uniforms-costumes" data-cms="footer_more.t04">Uniforms &amp; Costumes</a></li><li><a href="#collection-hi-vis-workwear" data-cms="footer_more.t05">Hi-Vis Workwear</a></li><li><a href="#collection-flame-retardant-fr" data-cms="footer_more.t06">Flame Retardant (FR)</a></li><li><a href="#collection-work-gloves" data-cms="footer_more.t07">Work Gloves</a></li><li><a href="#catalogs" data-cms="footer_more.t08">Catalogs</a></li><li><a href="#size-chart" data-cms="footer_more.t09">Size Chart</a></li></ul></div>
