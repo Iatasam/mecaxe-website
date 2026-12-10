@@ -2099,11 +2099,16 @@ html .f-about p[data-cms="footer.text_2"]{display:inline-block;margin-top:4px;pa
 .vbtn-main{border-color:transparent;background:linear-gradient(135deg,#2c4a72,#13233a);color:#fff}
 .vbtn-main:hover{filter:brightness(1.15)}
 /* Contact Us: animated background + modern info cards */
-.c-live{position:relative;overflow:hidden;isolation:isolate;background:#eef1f5}
+.c-live{position:relative;overflow:hidden;isolation:isolate;background:#e8ecf1}
 .c-live>.container{position:relative;z-index:1}
-.c-bg{position:absolute;left:0;right:0;top:0;height:min(420px,60%);z-index:0;pointer-events:none;background:linear-gradient(120deg,#1b3150 0%,#13233a 55%,#0e1828 100%)}
-.c-bg::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.09) 1.2px,transparent 1.6px) 0 0/24px 24px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent);mask-image:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent)}
-.c-bg::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(90deg,#2c4a72,#8ea400 50%,#2c4a72)}
+.c-bg{position:absolute;inset:0;z-index:0;pointer-events:none}
+.c-bg svg{width:100%;height:100%;display:block}
+.c-bg g,.c-bg path,.c-bg circle,.c-bg ellipse,.c-bg rect{fill:none;stroke:#13233a;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.c-globe{opacity:.09}
+.c-path{opacity:.22;stroke-dasharray:2 12;stroke-width:2.4!important}
+.c-plane{opacity:.25}
+.c-pin,.c-env{opacity:.14}
+@media (max-width:760px){.c-bg{display:none}}
 .c-live .cform{border-radius:16px;background:#fff;box-shadow:0 30px 60px -36px rgba(13,26,44,.55);border:1px solid rgba(19,35,58,.06)}
 .c-live .cinfo{grid-template-columns:1fr 1fr}
 .c-live .cinfo>.ccard:not(.cc-x){grid-column:1/-1}
@@ -3536,13 +3541,21 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     <span class="ghost" aria-hidden="true" data-cms="pg_contact_us.t01">Contact</span>
     <div class="container page-hero-inner">
       <small data-cms="pg_contact_us.t02">Contact us</small>
-      <h1 data-cms="pg_contact_us.t03">Let's discuss your requirements</h1>
+      <h1 data-cms="pg_contact_us.t03">From first enquiry to final shipment</h1>
       <p data-cms="pg_contact_us.t04">For product information, wholesale supply or private label manufacturing, send us a message and our team will respond promptly.</p>
     </div>
   </header>
 
   <section class="page-section c-live">
-    <div class="c-bg" aria-hidden="true"></div>
+    <div class="c-bg" aria-hidden="true"><svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <g class="c-globe" transform="translate(150 760)"><circle r="330"/><ellipse rx="330" ry="120"/><ellipse rx="330" ry="235"/><ellipse rx="120" ry="330"/><ellipse rx="235" ry="330"/><path d="M-330 0H330M0-330V330"/></g>
+      <path class="c-path" d="M300 560 C 560 250, 900 160, 1230 210"/>
+      <g class="c-plane" transform="translate(1236 206) rotate(8)"><path d="M0 0 -46 -16 -38 0 -46 16Z"/><path d="M-38 0 -20 0"/></g>
+      <g class="c-pin" transform="translate(300 560)"><path d="M0 0C-14-18-20-28-20-38a20 20 0 0 1 40 0c0 10-6 20-20 38Z"/><circle cy="-38" r="7"/></g>
+      <g class="c-pin" transform="translate(760 262) scale(.8)"><path d="M0 0C-14-18-20-28-20-38a20 20 0 0 1 40 0c0 10-6 20-20 38Z"/><circle cy="-38" r="7"/></g>
+      <g class="c-env" transform="translate(1180 640) rotate(-10)"><rect x="-70" y="-46" width="140" height="92" rx="10"/><path d="M-62-38 0 8 62-38"/></g>
+      <g class="c-env" transform="translate(1310 470) rotate(12) scale(.6)"><rect x="-70" y="-46" width="140" height="92" rx="10"/><path d="M-62-38 0 8 62-38"/></g>
+    </svg></div>
     <div class="container contact-grid">
       <form class="cform" id="c-form">
         <h2 data-cms="pg_contact_us.t05">Send us a message</h2>
