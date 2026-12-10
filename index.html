@@ -2165,12 +2165,12 @@ html .f-about p[data-cms="footer.text_2"]{display:inline-block;margin-top:4px;pa
 @media (max-width:640px){.ab-make .lines{grid-template-columns:1fr}.ab-make .ticks.two{grid-template-columns:1fr}}
 /* About: Who we are with blurred factory and slow-motion video */
 .who-x{position:relative;overflow:hidden;isolation:isolate;background:#0d1a2c}
-.who-bg{position:absolute;inset:-60px;z-index:-1;background:url(assets/img/factory-front.webp) center/cover no-repeat;filter:blur(18px) saturate(1.05)}
+.who-bg{position:absolute;inset:-30px;z-index:-1;background:url(assets/img/factory-front.webp) center/cover no-repeat;filter:blur(9px) saturate(1.05)}
 .who-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,18,32,.88) 0%,rgba(10,18,32,.72) 55%,rgba(10,18,32,.5) 100%)}
 .who-x .prose h2{color:#fff}.who-x .prose p{color:rgba(255,255,255,.82)}
 .who-x .pill-dark{background:var(--gold);color:var(--ink)}
 .who-vid{aspect-ratio:4/5!important;max-height:640px;justify-self:center;width:min(100%,520px);border-radius:16px;overflow:hidden;background:#0d1a2c;box-shadow:0 34px 70px -30px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.12)}
-.who-vid video{width:100%;height:100%;object-fit:cover;display:block}
+.who-vid img{width:100%;height:100%;object-fit:cover;display:block}
 /* About: Mission / vision / values in a split layout */
 .ab-mvv .container{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
 .ab-mvv .head-row{display:grid;gap:14px;justify-items:start;align-content:start;margin:0;position:sticky;top:120px}
@@ -3136,7 +3136,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
         <p data-cms="about.who_3">Today our portfolio spans three specialist divisions: safety workwear, from hi-vis, flame-retardant and waterproof garments to coveralls and work gloves for industrial, welding, oil and gas, and logistics professionals; protective motorbike apparel engineered for riders on road and track; and uniforms and costumes for police, security, aviation, tactical and stage use. Every programme, from private-label development to an individual order, is delivered to the same uncompromising standard of quality, transparency and on-time delivery.</p>
         <a class="pill pill-dark" href="#strength" data-cms="pg_about_us.t03">Our Strengths</a>
       </div>
-      <div class="art-box who-vid"><video src="assets/img/who-video.mp4?v=2" poster="assets/img/who-video-poster.jpg?v=2" autoplay muted loop playsinline preload="metadata" aria-label="Stitching in the MECAXE factory"></video></div>
+      <div class="art-box who-vid"><img src="assets/img/who-photo.webp" width="1440" height="1800" alt="Stitching on an industrial sewing machine at MECAXE International" loading="lazy" decoding="async"></div>
     </div>
   </section>
 
