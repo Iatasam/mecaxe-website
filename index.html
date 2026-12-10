@@ -2163,6 +2163,32 @@ html .f-about p[data-cms="footer.text_2"]{display:inline-block;margin-top:4px;pa
 .sc-ic{transition:transform .35s}
 @media (max-width:1000px){.ab-make .lines{grid-template-columns:1fr 1fr}.ab-make .lines>.line-card:nth-child(3){grid-column:1/-1}}
 @media (max-width:640px){.ab-make .lines{grid-template-columns:1fr}.ab-make .ticks.two{grid-template-columns:1fr}}
+/* About: Who we are with blurred factory and slow-motion video */
+.who-x{position:relative;overflow:hidden;isolation:isolate;background:#0d1a2c}
+.who-bg{position:absolute;inset:-60px;z-index:-1;background:url(assets/img/factory-front.webp) center/cover no-repeat;filter:blur(18px) saturate(1.05)}
+.who-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,18,32,.88) 0%,rgba(10,18,32,.72) 55%,rgba(10,18,32,.5) 100%)}
+.who-x .prose h2{color:#fff}.who-x .prose p{color:rgba(255,255,255,.82)}
+.who-x .pill-dark{background:var(--gold);color:var(--ink)}
+.who-vid{aspect-ratio:4/5!important;max-height:640px;justify-self:center;width:min(100%,520px);border-radius:16px;overflow:hidden;background:#0d1a2c;box-shadow:0 34px 70px -30px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.12)}
+.who-vid video{width:100%;height:100%;object-fit:cover;display:block}
+/* About: Mission / vision / values in a split layout */
+.ab-mvv .container{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
+.ab-mvv .head-row{display:grid;gap:14px;justify-items:start;align-content:start;margin:0;position:sticky;top:120px}
+.ab-mvv .head-row h2{font-size:clamp(34px,3.4vw,52px);line-height:1.02}
+.ab-mvv .head-row::after{content:"";width:64px;height:3px;border-radius:2px;background:var(--gold)}
+.ab-mvv .mvv-x{grid-template-columns:1fr!important;gap:0!important}
+.ab-mvv .mvv-x .sc-x{grid-template-columns:auto 1fr;column-gap:22px;row-gap:6px;padding:28px 0!important;background:none!important;border:0!important;border-bottom:1px solid rgba(255,255,255,.14)!important;border-radius:0;-webkit-backdrop-filter:none;backdrop-filter:none}
+.ab-mvv .mvv-x .sc-x:first-child{border-top:1px solid rgba(255,255,255,.14)!important}
+.ab-mvv .mvv-x .sc-x:hover{transform:none}
+.ab-mvv .mvv-x .sc-ic{grid-row:span 2;margin:0}
+.ab-mvv .mvv-x .sc-x .num{top:24px;right:0;font-size:46px!important;opacity:.14}
+.ab-mvv .mvv-x .sc-x h3{font-size:24px;padding-right:70px}
+.ab-mvv .mvv-x .sc-x p{grid-column:2;max-width:56ch}
+@media (max-width:900px){.ab-mvv .container{grid-template-columns:1fr}.ab-mvv .head-row{position:static}}
+/* How we work: no hover motion */
+.ab-how .sc-x,.ab-how .sc-x:hover{transform:none!important;transition:none}
+.ab-how .sc-x:hover{box-shadow:0 22px 46px -36px rgba(13,26,44,.6)}
+.ab-how .sc-x:hover .sc-ic{transform:none}
 </style>
 <style id="mx-look">
 /* Industrial look (CMS: Website settings > Look > Fonts). Headings: Big Shoulders, a condensed gothic made for city signage.
@@ -3101,7 +3127,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     </div>
   </section>
 
-  <section class="page-section">
+  <section class="page-section who-x"><div class="who-bg" aria-hidden="true"></div>
     <div class="container two-col">
       <div class="prose">
         <h2 data-cms="about.who_title">Who we are</h2>
@@ -3110,14 +3136,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
         <p data-cms="about.who_3">Today our portfolio spans three specialist divisions: safety workwear, from hi-vis, flame-retardant and waterproof garments to coveralls and work gloves for industrial, welding, oil and gas, and logistics professionals; protective motorbike apparel engineered for riders on road and track; and uniforms and costumes for police, security, aviation, tactical and stage use. Every programme, from private-label development to an individual order, is delivered to the same uncompromising standard of quality, transparency and on-time delivery.</p>
         <a class="pill pill-dark" href="#strength" data-cms="pg_about_us.t03">Our Strengths</a>
       </div>
-      <div class="art-box" aria-hidden="true">
-        <svg viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice">
-          <rect width="500" height="400" fill="#13233a"/>
-          <use href="#g-parka" x="10" y="90" width="200" height="220" style="--g1:#efe21c;--g2:#c9ced3;--g3:#1f2a44" transform="rotate(-10 110 200)"/>
-          <use href="#g-moto" x="290" y="90" width="200" height="220" style="--g1:#1b1b1d;--g2:#7a1f1f;--g3:#3a3b3e" transform="rotate(10 390 200)"/>
-          <image href="assets/emblem-light.webp" x="170" y="110" width="160" height="156"/>
-        </svg>
-      </div>
+      <div class="art-box who-vid"><video src="assets/img/who-video.mp4" poster="assets/img/who-video-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Stitching in the MECAXE factory"></video></div>
     </div>
   </section>
 
