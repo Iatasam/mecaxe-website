@@ -2189,6 +2189,13 @@ html .f-about p[data-cms="footer.text_2"]{display:inline-block;margin-top:4px;pa
 .ab-how .sc-x,.ab-how .sc-x:hover{transform:none!important;transition:none}
 .ab-how .sc-x:hover{box-shadow:0 22px 46px -36px rgba(13,26,44,.6)}
 .ab-how .sc-x:hover .sc-ic{transform:none}
+/* Contact Us: social icons as a vertical rail on the right */
+.c-rail{position:absolute;z-index:2;right:clamp(16px,2.2vw,36px);top:clamp(70px,8vw,110px);bottom:clamp(70px,8vw,110px);display:flex}
+.c-rail::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;transform:translateX(-50%);background:linear-gradient(180deg,transparent,rgba(255,255,255,.28) 12%,rgba(255,255,255,.28) 88%,transparent)}
+.c-rail .c-social-list{position:relative;margin:0;flex-direction:column;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:14px}
+.c-rail .c-social-list a[data-empty]{opacity:.6}
+.c-rail .c-social-list a{width:44px;height:44px;box-shadow:0 10px 22px -10px rgba(0,0,0,.8),0 0 0 3px rgba(11,18,32,.9)}
+@media (max-width:1320px){.c-rail{position:static;justify-content:center;margin-top:28px}.c-rail::before{display:none}.c-rail .c-social-list{flex-direction:row;flex-wrap:wrap;justify-content:center}}
 </style>
 <style id="mx-look">
 /* Industrial look (CMS: Website settings > Look > Fonts). Headings: Big Shoulders, a condensed gothic made for city signage.
@@ -3585,10 +3592,11 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
         <div class="ccard cc-x"><span class="cc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21.5s-7-6.4-7-12a7 7 0 0 1 14 0c0 5.6-7 12-7 12Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><small data-cms="pg_contact_us.t09">Address</small><strong>1-KM Daska Road, Pakki Kotli, Sialkot - 51310 Punjab - Pakistan</strong></div>
         <div class="ccard cc-x"><span class="cc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><small data-cms="pg_contact_us.t10">Business hours</small><strong>Monday – Saturday</strong><strong>8:00 AM – 6:00 PM</strong></div>
         <div class="ccard vcard-box"><small>Our business card</small><span class="vcard-wrap"><canvas class="vcard" id="vcard" width="1712" height="940" role="img" aria-label="MECAXE INTERNATIONAL business card"></canvas></span><div class="vcard-btns"><button class="vbtn vbtn-main" type="button" id="vcard-dl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>Save card</button><button class="vbtn" type="button" id="vcard-share"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="18.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m8.2 10.8 7.6-4.1M8.2 13.2l7.6 4.1" stroke="currentColor" stroke-width="1.8"/></svg>Share</button></div></div>
-<div class="ccard c-social"><small data-cms="pg_contact_us.t11">Follow us</small><ul class="c-social-list"></ul></div>
+
 
       </div>
     </div>
+    <div class="c-rail" aria-label="Follow us"><ul class="c-social-list"></ul></div>
   </section>
   <section class="page-section cmap-sec" aria-label="Location">
     <div class="container">
