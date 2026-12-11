@@ -2231,7 +2231,7 @@ html .f-about p[data-cms="footer.text_2"]{display:inline-block;margin-top:4px;pa
 .fq-cta h3{color:#fff;font-size:24px;margin-bottom:4px}.fq-cta p{color:rgba(255,255,255,.75);margin:0}
 @media (max-width:900px){.fq-row{grid-template-columns:1fr}.fq-side{position:static}.fq-grid{grid-template-columns:1fr}}
 /* Live chat present: keep the back-to-top button clear of the chat bubble */
-html.has-chat .to-top{bottom:96px}
+html.has-chat .to-top{bottom:92px}
 html.has-chat body.pp-sticky-on .to-top{bottom:150px}
 </style>
 <style id="mx-look">
@@ -4159,6 +4159,17 @@ function MXBOOT(DATA){
     window.Tawk_API = window.Tawk_API || {}; window.Tawk_LoadStart = new Date();
     window.Tawk_API.customStyle = {visibility:{desktop:{position:'br', xOffset:20, yOffset:20}, mobile:{position:'br', xOffset:12, yOffset:12}}};
     window.Tawk_API.onChatStarted = function(){ try { MXT.lead('live chat'); } catch(e){} };
+    // smaller chat button and message preview (tawk.to has no size setting for these)
+    var shrink = function(){
+      [['min-widget', .8], ['message-preview', .85]].forEach(function(x){
+        var w = document.getElementById(x[0]), f = w && w.querySelector('iframe');
+        if (f && f.style.getPropertyValue('transform') === '') {
+          f.style.setProperty('transform', 'scale(' + x[1] + ')', 'important');
+          f.style.setProperty('transform-origin', '100% 100%', 'important');
+        }
+      });
+    };
+    window.Tawk_API.onLoad = function(){ shrink(); setInterval(shrink, 1000); };
     var go = function(){
       var s1 = document.createElement('script'); s1.async = true; s1.charset = 'UTF-8';
       s1.src = 'https://embed.tawk.to/' + m[1] + '/' + m[2]; s1.setAttribute('crossorigin', '*');
