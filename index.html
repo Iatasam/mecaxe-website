@@ -2198,6 +2198,31 @@ html .f-about p[data-cms="footer.text_2"]{display:inline-block;margin-top:4px;pa
 .c-rail .c-social-list a[data-net="x"]{box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
 .c-rail .c-social-list a[data-net="yt"] path{fill:#FF0000}
 @media (max-width:1320px){.c-rail{position:static;transform:none;justify-content:center;margin-top:28px}.c-rail .c-social-list{flex-direction:row;flex-wrap:wrap;justify-content:center}}
+/* Certificates page: dark themed background (blurred stitching + navy), glass cards */
+#page-certificates .cert-x{position:relative;isolation:isolate;overflow:hidden;background:#0b1424;color:#fff}
+#page-certificates .cert-x::before{content:"";position:absolute;inset:-40px;z-index:-2;background:url(assets/img/who-photo.webp) center 30%/cover no-repeat;filter:blur(14px) saturate(1.1);opacity:.55}
+#page-certificates .cert-x::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle,rgba(255,255,255,.07) 1.1px,transparent 1.5px) 0 0/22px 22px,linear-gradient(160deg,rgba(13,26,44,.82),rgba(11,20,36,.94))}
+#page-certificates .cert-x2::before{background-position:center 80%;opacity:.35}
+#page-certificates .cert-x .cert-intro{color:rgba(255,255,255,.82)}
+#page-certificates .cert-x .cert-intro p{color:rgba(255,255,255,.8)}
+#page-certificates .cert-x .cert-intro-k{color:var(--gold)}
+#page-certificates .cert-x .head-row h2{color:#fff}#page-certificates .cert-x .head-row p{color:rgba(255,255,255,.7)}
+#page-certificates .cert-x .ce-band{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#page-certificates .cert-x .cert2{border-color:rgba(255,255,255,.1);box-shadow:0 26px 50px -30px rgba(0,0,0,.8)}
+#page-certificates .cert-x .size-wrap{background:#fff;border-radius:14px;padding:6px 10px;box-shadow:0 26px 50px -30px rgba(0,0,0,.8)}
+#page-certificates .cert-x .size-wrap tbody th,#page-certificates .cert-x .size-wrap td{color:var(--ink)}
+#page-certificates .cert-x .size-wrap thead th{color:#fff}
+#page-certificates .cert-x .cert2,#page-certificates .cert-x .cert2 h3{color:var(--ink)}
+/* Privacy policy page */
+.legal{max-width:820px}
+.legal h2{font-size:clamp(20px,1.8vw,24px);font-weight:600;margin:34px 0 10px}
+.legal h2:first-child{margin-top:0}
+.legal p,.legal li{font-size:16px;line-height:1.75;color:#3d3c39}
+.legal ul{padding-left:20px;display:grid;gap:8px}
+.legal a{color:#13233a;text-decoration:underline}
+.f-bottom .f-legal{font-size:13px;color:rgba(255,255,255,.65);text-decoration:none}
+.f-bottom .f-legal:hover{color:#fff;text-decoration:underline}
+.mx-consent p a{color:#13233a;text-decoration:underline}
 </style>
 <style id="mx-look">
 /* Industrial look (CMS: Website settings > Look > Fonts). Headings: Big Shoulders, a condensed gothic made for city signage.
@@ -3400,7 +3425,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     </div>
   </header>
 
-  <section class="page-section">
+  <section class="page-section cert-x">
     <div class="container">
       <div class="cert-intro"><span class="cert-intro-k" data-cms="pg_certificates.t04">Our commitment to quality</span><p data-cms="pg_certificates.t05">Since 2010, MECAXE INTERNATIONAL has been dedicated to delivering excellence through superior product quality, responsible manufacturing, and ethical business practices. Our commitment to international standards, quality assurance, and sustainability guides every stage of our operations, from sourcing materials to final production. Across our safety workwear, work gloves, motorbike apparel, uniforms and costumes, we prioritize consistency, reliability, and customer satisfaction. Through continuous improvement, modern manufacturing practices, and a strong focus on quality, we strive to build lasting partnerships and deliver trusted products to customers worldwide.</p></div>
       <div class="ce-band">
@@ -3412,7 +3437,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     </div>
   </section>
 
-  <section class="page-section alt">
+  <section class="page-section alt cert-x cert-x2">
     <div class="container">
       <div class="head-row"><h2 data-cms="pg_certificates.t20">Standards for our product types</h2><p data-cms="pg_certificates.t21">Ask us which standard each product is tested to.</p></div>
       <div class="size-wrap"><table class="size std">
@@ -3430,13 +3455,6 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     </div>
   </section>
 
-  <section class="cta-band">
-    <div class="container">
-      <h2 data-cms="pg_certificates.t46">Need documentation for a tender?</h2>
-      <p data-cms="pg_certificates.t47">Certificates and test reports can be provided together with your quotation.</p>
-      <div class="cta-btns"><button class="pill pill-gold" type="button" data-open-quote data-quote-msg="Please send me a copy of your certificates." data-cms="pg_certificates.t48">Request certificates</button><a class="pill pill-light" href="#contact-us" data-cms="pg_certificates.t49">Contact Our Team</a></div>
-    </div>
-  </section>
 </article>
 
 <!-- ===== Page: Collection (filled by script) ===== -->
@@ -3655,6 +3673,52 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
   </section>
 </article>
 
+<article class="page" id="page-privacy-policy" data-title="Privacy Policy" hidden>
+  <header class="page-hero">
+    <span class="ghost" aria-hidden="true">Privacy</span>
+    <div class="container page-hero-inner">
+      <h1>Privacy Policy</h1>
+      <p>How MECAXE INTERNATIONAL collects, uses and protects your information. Last updated: 11 December 2026.</p>
+    </div>
+  </header>
+  <section class="page-section">
+    <div class="container legal">
+      <h2>1. Who we are</h2>
+      <p>This website is operated by MECAXE INTERNATIONAL, 1-KM Daska Road, Pakki Kotli, Sialkot - 51310, Punjab, Pakistan ("we", "us"). For any question about your personal data, write to <a href="mailto:info@mecaxeinternational.com">info@mecaxeinternational.com</a>.</p>
+      <h2>2. Information we collect</h2>
+      <ul>
+        <li><strong>Information you give us:</strong> your name, company, email address, phone or WhatsApp number, country, website and your message, when you use our contact, quotation or registration forms or write to us by email or WhatsApp.</li>
+        <li><strong>Usage information:</strong> if analytics are switched on, pages visited, approximate location (country or city), device and browser type, and how you arrived at our website.</li>
+        <li><strong>Advertising information:</strong> if the Meta (Facebook and Instagram) Pixel is switched on, information about visits and actions such as contacting us, used to measure and improve our advertising.</li>
+      </ul>
+      <h2>3. How we use your information</h2>
+      <ul>
+        <li>To answer your enquiries and prepare quotations, samples and orders.</li>
+        <li>To set up and manage your customer, vendor or supplier account.</li>
+        <li>To send product and catalog updates, only if you asked for them. You can stop them at any time.</li>
+        <li>To understand how visitors use our website and to improve it and our advertising.</li>
+        <li>To meet legal, tax and export obligations.</li>
+      </ul>
+      <h2>4. Legal basis (visitors in the EU, EEA and UK)</h2>
+      <p>We process your data to take steps you ask for before entering into a contract, for our legitimate interest in answering business enquiries and running our website, to comply with legal obligations, and with your consent for analytics and advertising cookies. You can withdraw your consent at any time.</p>
+      <h2>5. Cookies and similar technologies</h2>
+      <p>We use small files stored in your browser to remember your language, your cookie choice and items in your enquiry cart. With your consent (for visitors in Europe) we also use Google Analytics and the Meta Pixel. You can decline these in the cookie banner, clear your browser storage at any time, or block cookies in your browser settings.</p>
+      <h2>6. Who we share data with</h2>
+      <p>We do not sell your personal data. We share it only with service providers that help us run our business, such as our website hosting and email providers, Google (analytics), Meta (WhatsApp and advertising measurement), and logistics partners when we ship your order. These providers may process data outside your country, including in the United States and Pakistan, with appropriate safeguards where the law requires them.</p>
+      <h2>7. How long we keep it</h2>
+      <p>We keep enquiry and customer records for as long as needed to serve you and to meet legal and tax requirements, and then delete or anonymise them.</p>
+      <h2>8. Your rights</h2>
+      <p>Depending on where you live, you can ask to access, correct or delete your data, object to or restrict its use, receive a copy of it, and withdraw consent. To use these rights, email <a href="mailto:info@mecaxeinternational.com">info@mecaxeinternational.com</a>. Visitors in the EU, EEA and UK may also complain to their local data protection authority.</p>
+      <h2>9. Security</h2>
+      <p>We take reasonable technical and organisational measures to protect your data. No method of transmission over the internet is completely secure.</p>
+      <h2>10. Children</h2>
+      <p>Our website is intended for businesses and adults. We do not knowingly collect data from children.</p>
+      <h2>11. Changes to this policy</h2>
+      <p>We may update this policy from time to time. The date at the top shows when it was last changed.</p>
+    </div>
+  </section>
+</article>
+
 <!-- Newsletter -->
 <section class="newsletter cband" id="newsletter" aria-labelledby="cb-title">
   <div class="container">
@@ -3706,7 +3770,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
       <button class="pill pill-gold" type="button" data-open-quote data-cms="footer_more.t28">Request a Quotation</button>
     </div>
   </div>
-  <div class="f-bottom"><span data-cms="footer_more.t29">© 2026 MECAXE INTERNATIONAL. All rights reserved.</span><span class="f-credit" data-cms="footer_more.t30">Designed by Iatasam · Made in Pakistan</span></div>
+  <div class="f-bottom"><span data-cms="footer_more.t29">© 2026 MECAXE INTERNATIONAL. All rights reserved.</span><a class="f-legal" href="#privacy-policy">Privacy Policy</a><span class="f-credit" data-cms="footer_more.t30">Designed by Iatasam · Made in Pakistan</span></div>
 </footer>
 
 <button class="to-top" type="button" id="to-top" aria-label="Back to top"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 9 L7 4 L12 9" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
@@ -4071,7 +4135,7 @@ function MXBOOT(DATA){
     function save(v){ try { localStorage.setItem(KEY, v); } catch(e){} }
     function banner(){
       var b = document.createElement('div'); b.className = 'mx-consent'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'Cookies');
-      b.innerHTML = '<p>We use cookies to improve this website and our ads.</p><div><button type="button" class="no">Decline</button><button type="button" class="ok">Accept</button></div>';
+      b.innerHTML = '<p>We use cookies to improve this website and our ads. <a href="#privacy-policy">Privacy Policy</a></p><div><button type="button" class="no">Decline</button><button type="button" class="ok">Accept</button></div>';
       document.body.appendChild(b);
       b.querySelector('.ok').addEventListener('click', function(){ save('yes'); b.remove(); start(); });
       b.querySelector('.no').addEventListener('click', function(){ save('no'); b.remove(); });
@@ -6017,7 +6081,7 @@ function MXBOOT(DATA){
   fitNav();
 
   // ---------- Pages ----------
-  var PAGES = ['about-us', 'contact-us', 'account', 'strength', 'commitment', 'brands', 'certificates', 'exhibitions', 'catalogs', 'size-chart', 'news'];
+  var PAGES = ['about-us', 'contact-us', 'account', 'privacy-policy', 'strength', 'commitment', 'brands', 'certificates', 'exhibitions', 'catalogs', 'size-chart', 'news'];
   var ALIAS = {'past-exhibitions':['exhibitions','ex-past'], 'safety-catalog':['catalogs','cat-safety'], 'motorbike-catalog':['catalogs','cat-moto'], 'strength-and-commitment':['strength',null]};
   // ---------- Clean links (mecaxe.com/about-us, mecaxe.com/storm-shift-hi-vis-parka-mx-1109) ----------
   // On the real hosting the server (index.php) marks the page with <meta name="mx-route" content="path">. Then every page and
