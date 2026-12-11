@@ -2230,6 +2230,9 @@ html .f-about p[data-cms="footer.text_2"]{display:inline-block;margin-top:4px;pa
 .fq-cta{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:clamp(30px,4vw,50px);padding:30px 34px;border-radius:16px;background:linear-gradient(135deg,#1b3150,#13233a);color:#fff}
 .fq-cta h3{color:#fff;font-size:24px;margin-bottom:4px}.fq-cta p{color:rgba(255,255,255,.75);margin:0}
 @media (max-width:900px){.fq-row{grid-template-columns:1fr}.fq-side{position:static}.fq-grid{grid-template-columns:1fr}}
+/* Live chat present: keep the back-to-top button clear of the chat bubble */
+html.has-chat .to-top{bottom:96px}
+html.has-chat body.pp-sticky-on .to-top{bottom:150px}
 </style>
 <style id="mx-look">
 /* Industrial look (CMS: Website settings > Look > Fonts). Headings: Big Shoulders, a condensed gothic made for city signage.
@@ -3673,6 +3676,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
       <ul>
         <li><strong>Information you give us:</strong> your name, company, email address, phone or WhatsApp number, country, website and your message, when you use our contact, quotation or registration forms or write to us by email or WhatsApp.</li>
         <li><strong>Usage information:</strong> if analytics are switched on, pages visited, approximate location (country or city), device and browser type, and how you arrived at our website.</li>
+        <li><strong>Live chat:</strong> if you use the chat on our website, the messages you write and the details you choose to share, kept by our chat provider so our team can reply.</li>
         <li><strong>Advertising information:</strong> if the Meta (Facebook and Instagram) Pixel is switched on, information about visits and actions such as contacting us, used to measure and improve our advertising.</li>
       </ul>
       <h2>3. How we use your information</h2>
@@ -3688,7 +3692,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
       <h2>5. Cookies and similar technologies</h2>
       <p>We use small files stored in your browser to remember your language, your cookie choice and items in your enquiry cart. With your consent (for visitors in Europe) we also use Google Analytics and the Meta Pixel. You can decline these in the cookie banner, clear your browser storage at any time, or block cookies in your browser settings.</p>
       <h2>6. Who we share data with</h2>
-      <p>We do not sell your personal data. We share it only with service providers that help us run our business, such as our website hosting and email providers, Google (analytics), Meta (WhatsApp and advertising measurement), and logistics partners when we ship your order. These providers may process data outside your country, including in the United States and Pakistan, with appropriate safeguards where the law requires them.</p>
+      <p>We do not sell your personal data. We share it only with service providers that help us run our business, such as our website hosting and email providers, Google (analytics), Meta (WhatsApp and advertising measurement), tawk.to (website live chat, when switched on), and logistics partners when we ship your order. These providers may process data outside your country, including in the United States and Pakistan, with appropriate safeguards where the law requires them.</p>
       <h2>7. How long we keep it</h2>
       <p>We keep enquiry and customer records for as long as needed to serve you and to meet legal and tax requirements, and then delete or anonymise them.</p>
       <h2>8. Your rights</h2>
@@ -4144,6 +4148,24 @@ function MXBOOT(DATA){
       api.lead(a.id === 'cb-wa' || h.indexOf('wa.me/') > -1 ? 'whatsapp' : (h.indexOf('tel:') === 0 ? 'phone' : 'email'));
     }, true);
     return api;
+  })();
+
+  // ---------- Live chat (tawk.to): paste the Direct Chat Link in the CMS (Website settings > Google and browser tab) ----------
+  (function(){
+    var raw = String((SITE.seo || {}).live_chat || '').trim();
+    var m = raw.match(/tawk\.to\/chat\/([a-z0-9]+)\/([a-z0-9]+)/i) || raw.match(/^([a-f0-9]{16,})\/([a-z0-9]+)$/i);
+    if (!m) return;
+    document.documentElement.classList.add('has-chat');
+    window.Tawk_API = window.Tawk_API || {}; window.Tawk_LoadStart = new Date();
+    window.Tawk_API.customStyle = {visibility:{desktop:{position:'br', xOffset:20, yOffset:20}, mobile:{position:'br', xOffset:12, yOffset:12}}};
+    window.Tawk_API.onChatStarted = function(){ try { MXT.lead('live chat'); } catch(e){} };
+    var go = function(){
+      var s1 = document.createElement('script'); s1.async = true; s1.charset = 'UTF-8';
+      s1.src = 'https://embed.tawk.to/' + m[1] + '/' + m[2]; s1.setAttribute('crossorigin', '*');
+      document.body.appendChild(s1);
+    };
+    // load after the page has settled, so the chat never slows the first view
+    if (document.readyState === 'complete') setTimeout(go, 1500); else window.addEventListener('load', function(){ setTimeout(go, 1500); });
   })();
 
   // ---------- Site settings edited in the CMS (data/site.json) ----------

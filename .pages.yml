@@ -151,6 +151,10 @@ content:
       label: Meta (Facebook / Instagram) Pixel ID (optional)
       type: string
       description: 'Only the number, e.g. 1234567890123456. From Meta Events Manager. Leave empty for no pixel.'
+    - name: live_chat
+      label: Live chat (tawk.to) Direct Chat Link (optional)
+      type: string
+      description: 'Paste the Direct Chat Link from tawk.to, e.g. https://tawk.to/chat/abc123.../1abcd... Leave empty for no live chat.'
   - name: certificates
     label: Certificates (pictures), shown on the Certificates page
     type: object
