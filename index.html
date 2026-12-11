@@ -2220,7 +2220,7 @@ html .f-about p[data-cms="footer.text_2"]{display:inline-block;margin-top:4px;pa
 .fq-row{display:grid;grid-template-columns:minmax(220px,.75fr) minmax(0,2.25fr);gap:clamp(24px,4vw,64px);padding:clamp(34px,4vw,54px) 0;border-top:1px solid #e2dfd8}
 .fq-row:first-child{border-top:0;padding-top:0}
 .fq-side{position:sticky;top:120px;align-self:start}
-.fq-n{display:block;font:700 15px var(--font-body);letter-spacing:.16em;color:#8ea400;margin-bottom:8px}
+.fq-n{display:none!important;font:700 15px var(--font-body);letter-spacing:.16em;color:#8ea400;margin-bottom:8px}
 .fq-side h2{font-size:clamp(24px,2.2vw,32px);line-height:1.1;margin-bottom:6px}
 .fq-side p{margin:0;color:var(--muted);font-size:15px}
 .fq-grid{display:grid;grid-template-columns:1fr;gap:26px}
@@ -3229,33 +3229,10 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     </div>
   </section>
 
-  <section class="page-section">
-    <div class="container">
-      <div class="head-row"><h2 data-cms="pg_strength.t04">Why customers choose us</h2><p data-cms="pg_strength.t05">Six reasons businesses and riders partner with MECAXE International.</p></div>
-      <div class="grid3c">
-        <div class="scard"><span class="num">01</span><h3 data-cms="pg_strength.t06">In-house manufacturing</h3><p data-cms="pg_strength.t07">Cutting, stitching, finishing and inspection all take place in our own 85,000 sq ft facility, keeping quality and lead times under our direct control.</p></div>
-        <div class="scard"><span class="num">02</span><h3 data-cms="pg_strength.t08">Specialist expertise</h3><p data-cms="pg_strength.t09">More than 350 skilled workers, with experience built up since 2010. We focus exclusively on safety workwear and motorbike wear, giving our team in-depth knowledge of both categories.</p></div>
-        <div class="scard"><span class="num">03</span><h3 data-cms="pg_strength.t10">B2B and B2C supply</h3><p data-cms="pg_strength.t11">One facility serves volume buyers and individual customers, with identical quality standards for both.</p></div>
-        <div class="scard"><span class="num">04</span><h3 data-cms="pg_strength.t12">Custom &amp; private label</h3><p data-cms="pg_strength.t13">Custom colours, sizing, branding, woven labels and packaging, produced to your specifications.</p></div>
-        <div class="scard"><span class="num">05</span><h3 data-cms="pg_strength.t14">Rigorous quality control</h3><p data-cms="pg_strength.t15">Seams, reflective tape, zips, leather and armour pockets are inspected before any order is packed.</p></div>
-        <div class="scard"><span class="num">06</span><h3 data-cms="pg_strength.t16">Export-ready logistics</h3><p data-cms="pg_strength.t17">Orders are packed, labelled and documented for delivery to customers in Pakistan and worldwide.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="page-section alt">
-    <div class="container">
-      <div class="head-row"><h2 data-cms="pg_strength.t18">Built in-house, start to finish</h2><p data-cms="pg_strength.t19">Every order follows the same five-stage production process.</p></div>
-      <ol class="steps">
-        <li><span>01</span><b data-cms="pg_strength.t20">Cutting</b>Fabrics and leather are inspected, then precision-cut to pattern.</li>
-        <li><span>02</span><b data-cms="pg_strength.t21">Stitching</b>Panels are assembled by skilled operators, with stress points reinforced.</li>
-        <li><span>03</span><b data-cms="pg_strength.t22">Taping &amp; finishing</b>Reflective tape, zips, armour pockets and labels are applied.</li>
-        <li><span>04</span><b data-cms="pg_strength.t23">Quality inspection</b>Every piece is inspected against the approved specification.</li>
-        <li><span>05</span><b data-cms="pg_strength.t24">Packing &amp; dispatch</b>Garments are folded, bagged, cartoned and labelled for shipment.</li>
-      </ol>
-    </div>
-  </section>
-
+  <section class="page-section"><div class="container fq">
+    <div class="fq-row"><div class="fq-side"><span class="fq-n">01</span><h2 data-cms="pg_strength.t04">Why customers choose us</h2><p data-cms="pg_strength.t05">Six reasons businesses and riders partner with MECAXE International.</p></div><div class="fq-grid"><div class="fq-card"><h3 data-cms="pg_strength.t06">In-house manufacturing</h3><p data-cms="pg_strength.t07">Cutting, stitching, finishing and inspection all take place in our own 85,000 sq ft facility, keeping quality and lead times under our direct control.</p></div><div class="fq-card"><h3 data-cms="pg_strength.t08">Specialist expertise</h3><p data-cms="pg_strength.t09">More than 350 skilled workers, with experience built up since 2010. We specialise in safety workwear, motorbike apparel and uniforms, giving our team in-depth knowledge of every category we make.</p></div><div class="fq-card"><h3 data-cms="pg_strength.t10">B2B and B2C supply</h3><p data-cms="pg_strength.t11">One facility serves volume buyers and individual customers, with identical quality standards for both.</p></div><div class="fq-card"><h3 data-cms="pg_strength.t12">Custom &amp; private label</h3><p data-cms="pg_strength.t13">Custom colours, sizing, branding, woven labels and packaging, produced to your specifications.</p></div><div class="fq-card"><h3 data-cms="pg_strength.t14">Rigorous quality control</h3><p data-cms="pg_strength.t15">Seams, reflective tape, zips, leather and armour pockets are inspected before any order is packed.</p></div><div class="fq-card"><h3 data-cms="pg_strength.t16">Export-ready logistics</h3><p data-cms="pg_strength.t17">Orders are packed, labelled and documented for delivery to customers in Pakistan and worldwide.</p></div></div></div>
+    <div class="fq-row"><div class="fq-side"><span class="fq-n">02</span><h2 data-cms="pg_strength.t18">Built in-house, start to finish</h2><p data-cms="pg_strength.t19">Every order follows the same five-stage production process.</p></div><div class="fq-grid"><div class="fq-card"><h3 data-cms="pg_strength.t20">Cutting</h3><p>Fabrics and leather are inspected, then precision-cut to pattern.</p></div><div class="fq-card"><h3 data-cms="pg_strength.t21">Stitching</h3><p>Panels are assembled by skilled operators, with stress points reinforced.</p></div><div class="fq-card"><h3 data-cms="pg_strength.t22">Taping &amp; finishing</h3><p>Reflective tape, zips, armour pockets and labels are applied.</p></div><div class="fq-card"><h3 data-cms="pg_strength.t23">Quality inspection</h3><p>Every piece is inspected against the approved specification.</p></div><div class="fq-card"><h3 data-cms="pg_strength.t24">Packing &amp; dispatch</h3><p>Garments are folded, bagged, cartoned and labelled for shipment.</p></div></div></div>
+  </div></section>
   <section class="cta-band">
     <div class="container">
       <h2 data-cms="pg_strength.t25">Experience the quality first-hand</h2>
