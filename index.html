@@ -2192,8 +2192,10 @@ html .f-about p[data-cms="footer.text_2"]{display:inline-block;margin-top:4px;pa
 /* Contact Us: social icons as a vertical rail on the right */
 .c-rail{position:absolute;z-index:2;right:clamp(16px,2.2vw,36px);top:50%;transform:translateY(-50%);display:flex}
 .c-rail .c-social-list{position:relative;margin:0;flex-direction:column;flex-wrap:nowrap;align-items:center;gap:12px}
-.c-rail .c-social-list a[data-empty]{opacity:.6}
-.c-rail .c-social-list a{width:44px;height:44px;box-shadow:0 10px 22px -10px rgba(0,0,0,.8),0 0 0 3px rgba(11,18,32,.9)}
+.c-rail .c-social-list a[data-empty]{opacity:1}
+.c-rail .c-social-list a{width:42px;height:42px;border:0;box-shadow:none;transition:transform .2s,filter .2s}
+.c-rail .c-social-list a:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.c-rail .c-social-list a[data-net="x"]{box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
 @media (max-width:1320px){.c-rail{position:static;transform:none;justify-content:center;margin-top:28px}.c-rail .c-social-list{flex-direction:row;flex-wrap:wrap;justify-content:center}}
 </style>
 <style id="mx-look">
