@@ -4163,7 +4163,7 @@ function MXBOOT(DATA){
     var shrink = function(){
       [['min-widget', .8], ['message-preview', .85]].forEach(function(x){
         var w = document.getElementById(x[0]), f = w && w.querySelector('iframe');
-        if (f && f.style.getPropertyValue('transform') === '') {
+        if (f && f.style.getPropertyValue('transform').indexOf('scale') < 0) {
           f.style.setProperty('transform', 'scale(' + x[1] + ')', 'important');
           f.style.setProperty('transform-origin', '100% 100%', 'important');
         }
