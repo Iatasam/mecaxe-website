@@ -1774,6 +1774,70 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1268",
+   "title": "Saddle Grip Precision Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Assembly & Precision Gloves",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Tan Amara palm · Neoprene cuff",
+   "description": "Precision gloves with a tan Amara synthetic suede palm for a soft, close feel on small parts and tools, with Amara also on the thumb and fingertips. The black four-way stretch back moves with the hand and carries an orange stitched grid design and an embroidered logo, and a neoprene cuff with a hook-and-loop strap keeps the fit snug.",
+   "images": [
+    "/assets/img/mx1268-front.webp",
+    "/assets/img/mx1268-palm.webp",
+    "/assets/img/mx1268-angle.webp"
+   ],
+   "colors": [
+    {
+     "name": "Black / tan",
+     "main": "#1b1b1d",
+     "trim": "#f0b866",
+     "image": "/assets/img/mx1268-front.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Tan Amara palm, thumb and fingertips",
+    "Four-way stretch back with orange stitched design",
+    "Neoprene cuff with hook-and-loop strap"
+   ],
+   "specs": [
+    {
+     "label": "Palm",
+     "value": "Tan Amara synthetic suede"
+    },
+    {
+     "label": "Back",
+     "value": "Black four-way stretch fabric"
+    },
+    {
+     "label": "Design",
+     "value": "Orange stitched grid and embroidered logo on the back"
+    },
+    {
+     "label": "Cuff",
+     "value": "Neoprene with hook-and-loop strap"
+    },
+    {
+     "label": "Use",
+     "value": "Assembly, maintenance, warehousing, light handling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1267",
    "title": "Dura-G Hi-Vis Dexterity Gloves",
    "published": true,
