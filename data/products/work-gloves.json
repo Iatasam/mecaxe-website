@@ -1129,6 +1129,70 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1260",
+   "title": "Titan Impact Mechanic Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Mechanic & Impact Gloves",
+   "also_in": [],
+   "tag": "New",
+   "spec": "TPR impact guards · Reinforced palm",
+   "description": "Heavy-duty mechanic gloves with flexible TPR impact guards over the knuckles, fingers and thumb, a reinforced double-stitched palm for grip and wear, a breathable stretch back, and a hook-and-loop wrist strap for a secure, adjustable fit.",
+   "images": [
+    "/assets/img/mx1260-front.webp",
+    "/assets/img/mx1260-palm.webp",
+    "/assets/img/mx1260-side.webp"
+   ],
+   "colors": [
+    {
+     "name": "Black / yellow",
+     "main": "#1b1b1d",
+     "trim": "#f2c81e",
+     "image": "/assets/img/mx1260-front.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "TPR impact guards on knuckles, fingers and thumb",
+    "Reinforced, double-stitched palm",
+    "Hook-and-loop wrist strap with pull tab"
+   ],
+   "specs": [
+    {
+     "label": "Back",
+     "value": "Breathable stretch fabric with TPR impact guards"
+    },
+    {
+     "label": "Palm",
+     "value": "Reinforced synthetic suede, double stitched"
+    },
+    {
+     "label": "Cuff",
+     "value": "Hook-and-loop strap with pull tab"
+    },
+    {
+     "label": "Branding",
+     "value": "3D rubber logo, custom logo on request"
+    },
+    {
+     "label": "Use",
+     "value": "Mechanics, construction, rigging and maintenance"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1188",
    "title": "Impact Mechanic Gloves",
    "published": true,
