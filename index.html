@@ -2259,6 +2259,15 @@ html.has-chat body.pp-sticky-on .to-top{bottom:150px}
   table.std td:nth-of-type(1){font-weight:600;color:var(--ink);white-space:nowrap;text-align:right}
   table.std td:last-child{grid-column:1 / -1;min-width:0;color:var(--muted);font-size:14px;line-height:1.5}
 }
+
+/* Product photo magnifier */
+.pp-lens{position:absolute;left:0;top:0;width:190px;height:190px;border-radius:50%;pointer-events:none;z-index:6;opacity:0;scale:.6;transition:opacity .18s,scale .18s;border:3px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.12),0 14px 34px rgba(0,0,0,.35),inset 0 0 24px rgba(0,0,0,.12);will-change:transform}
+.pp-lens.on{opacity:1;scale:1}
+.pp-main.zooming{cursor:none}
+.pp-main.zooming .pp-zoomhint{opacity:0}
+.pp-zoomhint{position:absolute;right:12px;bottom:12px;z-index:5;display:inline-flex;align-items:center;gap:6px;padding:6px 11px 6px 9px;border-radius:30px;background:rgba(255,255,255,.88);color:#141516;font-size:12px;font-weight:600;pointer-events:none;transition:opacity .2s;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.pp-zoomhint svg{width:15px;height:15px}
+@media (hover:none),(pointer:coarse){ .pp-lens{width:150px;height:150px} .pp-main{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none} }
 </style>
 <style id="mx-look">
 /* Industrial look (CMS: Website settings > Look > Fonts). Headings: Big Shoulders, a condensed gothic made for city signage.
@@ -4480,6 +4489,52 @@ function MXBOOT(DATA){
     $$('#pp-swatches .pp-sw').forEach(function(b){ b.setAttribute('aria-pressed', +b.dataset.ci === ppState.ci ? 'true' : 'false'); });
     $$('#pp-sizes .pp-size').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.size === ppState.size ? 'true' : 'false'); });
     var th = $('#pp-sticky-thumb'); if (th) th.innerHTML = pimg(p, ppState.ci);
+    if (!v3) ppLoupe(main);
+  }
+  // Product photo magnifier: a round lens follows the cursor over the photo and shows that spot enlarged.
+  // Zoom is limited (at most 2.6x, and never past the photo's own pixels) so it stays sharp.
+  // Phones: press and hold on the photo, then slide the finger; the lens sits above the finger.
+  function ppLoupe(main){
+    var img = $('img.pimg', main); if (!img) return;
+    var fine = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    var lens = document.createElement('div'); lens.className = 'pp-lens'; lens.setAttribute('aria-hidden', 'true');
+    var hint = document.createElement('span'); hint.className = 'pp-zoomhint'; hint.setAttribute('aria-hidden', 'true');
+    hint.innerHTML = '<svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21M10.5 7.5v6M7.5 10.5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>' + (fine ? 'Hover to zoom' : 'Press and hold to zoom') + '</span>';
+    main.appendChild(lens); main.appendChild(hint);
+    var on = false, holdT = 0, start = null, Z = 2.2;
+    function show(v){ on = v; lens.classList.toggle('on', v); main.classList.toggle('zooming', v); }
+    function place(x, y, touch){
+      var r = img.getBoundingClientRect(), m = main.getBoundingClientRect();
+      if (x < r.left || x > r.right || y < r.top || y > r.bottom){ if (!touch){ show(false); return; } x = Math.max(r.left, Math.min(r.right, x)); y = Math.max(r.top, Math.min(r.bottom, y)); }
+      if (!on) show(true);
+      var nat = img.naturalWidth ? img.naturalWidth / r.width : 2;
+      Z = Math.max(1.6, Math.min(2.6, nat * 1.15));
+      var L = lens.offsetWidth, cx = x - m.left, cy = (touch ? y - L * 0.75 : y) - m.top;
+      lens.style.transform = 'translate(' + (cx - L / 2) + 'px,' + (cy - L / 2) + 'px)';
+      var ix = (x - r.left) * Z, iy = (y - r.top) * Z;
+      // two layers: the enlarged photo, and the panel's own background exactly as it is under the lens
+      var mb = getComputedStyle(main).backgroundImage, lx = cx - L / 2, ly = cy - L / 2;
+      lens.style.backgroundImage = 'url("' + img.currentSrc.replace(/"/g, '%22') + '")' + (mb && mb !== 'none' ? ', ' + mb : '');
+      lens.style.backgroundSize = (r.width * Z) + 'px ' + (r.height * Z) + 'px' + (mb && mb !== 'none' ? ', ' + m.width + 'px ' + m.height + 'px' : '');
+      lens.style.backgroundPosition = (L / 2 - ix) + 'px ' + (L / 2 - iy) + 'px' + (mb && mb !== 'none' ? ', ' + (-lx) + 'px ' + (-ly) + 'px' : '');
+      lens.style.backgroundColor = getComputedStyle(main).backgroundColor;
+    }
+    lens.style.backgroundRepeat = 'no-repeat';
+    main.addEventListener('pointermove', function(e){
+      if (e.pointerType === 'mouse' || e.pointerType === 'pen'){ place(e.clientX, e.clientY, false); return; }
+      if (on){ place(e.clientX, e.clientY, true); return; }
+      if (start && Math.hypot(e.clientX - start.x, e.clientY - start.y) > 10){ clearTimeout(holdT); start = null; }
+    });
+    main.addEventListener('pointerleave', function(e){ if (e.pointerType === 'mouse' || e.pointerType === 'pen') show(false); });
+    main.addEventListener('pointerdown', function(e){
+      if (e.pointerType !== 'touch') return;
+      start = {x:e.clientX, y:e.clientY}; clearTimeout(holdT);
+      holdT = setTimeout(function(){ if (start){ place(start.x, start.y, true); } }, 260);
+    });
+    function endTouch(){ clearTimeout(holdT); start = null; if (on) show(false); }
+    main.addEventListener('pointerup', endTouch); main.addEventListener('pointercancel', endTouch);
+    main.addEventListener('touchmove', function(e){ if (on) e.preventDefault(); }, {passive:false});
+    main.addEventListener('contextmenu', function(e){ if (on || start) e.preventDefault(); });
   }
   var stickyObs = null;
   function bindProduct(p){
