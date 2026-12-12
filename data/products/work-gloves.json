@@ -2907,8 +2907,8 @@
     "Mechanic & Impact Gloves"
    ],
    "tag": "New",
-   "spec": "Leather · Gel-padded palm · TPR guards",
-   "description": "Leather impact gloves with gel padding in the palm that absorbs vibration and shock from power tools and heavy equipment. TPR guards protect the fingers, knuckles and thumb, padded fingers add comfort on long shifts, and an elasticated wrist with a bound leather cuff keeps the fit snug.",
+   "spec": "Cow grain leather · Gel-padded palm",
+   "description": "Genuine cow grain leather impact gloves with gel padding in the palm that absorbs vibration and shock from power tools and heavy equipment. TPR guards protect the fingers, knuckles and thumb, padded fingers add comfort on long shifts, and an elasticated wrist with a bound leather cuff keeps the fit snug.",
    "images": [
     "/assets/img/mx1263-front.webp",
     "/assets/img/mx1263-palm.webp",
@@ -2930,14 +2930,14 @@
     "11"
    ],
    "bullets": [
-    "Full leather construction",
+    "Genuine cow grain leather",
     "Gel-padded palm for vibration and shock absorption",
     "TPR impact guards on fingers, knuckles and thumb"
    ],
    "specs": [
     {
      "label": "Material",
-     "value": "Leather"
+     "value": "Genuine cow grain leather"
     },
     {
      "label": "Palm",
