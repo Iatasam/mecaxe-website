@@ -4414,9 +4414,10 @@ function MXBOOT(DATA){
   }
   function ppView(p, ci, n){
     var moto = p.nk === 'm';
-    var bgs = moto ? ['linear-gradient(160deg,#4b4f56,#1c1e22)','#ebe9e3','linear-gradient(160deg,#6b2a26,#2a1312)'] : p.nk === 'u' ? ['linear-gradient(160deg,#4e4278,#1d1833)','#ebe9e3','linear-gradient(160deg,#2f6fe4,#0f2a66)'] : ['linear-gradient(160deg,#3b5578,#14233a)','#ebe9e3','linear-gradient(160deg,#ff8a3d,#d44c0c)'];
+    // 1st and 2nd photo on the same light panel; the 3rd onwards keep the coloured panels
+    var bgs = moto ? ['#ebe9e3','#ebe9e3','linear-gradient(160deg,#6b2a26,#2a1312)','linear-gradient(160deg,#4b4f56,#1c1e22)'] : p.nk === 'u' ? ['#ebe9e3','#ebe9e3','linear-gradient(160deg,#2f6fe4,#0f2a66)','linear-gradient(160deg,#4e4278,#1d1833)'] : ['#ebe9e3','#ebe9e3','linear-gradient(160deg,#ff8a3d,#d44c0c)','linear-gradient(160deg,#3b5578,#14233a)'];
     var src = ppImgs(p, ci)[n] || '';
-    return {bg:bgs[n % 3], label:'Image ' + (n + 1), svg: src ? '<img class="garment pimg" src="'+esc(src)+'" alt="'+esc(p.name)+'" decoding="async">' : '<span class="garment pimg-ph" aria-hidden="true"></span>'};
+    return {bg:bgs[n < 2 ? n : 2 + ((n - 2) % 2)], label:'Image ' + (n + 1), svg: src ? '<img class="garment pimg" src="'+esc(src)+'" alt="'+esc(p.name)+'" decoding="async">' : '<span class="garment pimg-ph" aria-hidden="true"></span>'};
   }
   function renderProduct(id){
     var p = ALL[id];
