@@ -1774,6 +1774,74 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1266",
+   "title": "Nimbus Touch Precision Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Assembly & Precision Gloves",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Touchscreen tips · Silicone grip",
+   "description": "Lightweight precision gloves for assembly and fine handling. Silicone printing on the fingertips and palm gives a secure, non-slip grip on small parts and tools, and the touchscreen-capable fingertips let you use phones and tablets without taking the gloves off. A reinforced thumb crotch and a hook-and-loop wrist strap complete the fit.",
+   "images": [
+    "/assets/img/mx1266-front.webp",
+    "/assets/img/mx1266-palm.webp",
+    "/assets/img/mx1266-side.webp"
+   ],
+   "colors": [
+    {
+     "name": "Black / orange",
+     "main": "#1b1b1d",
+     "trim": "#ff5a1f",
+     "image": "/assets/img/mx1266-front.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Touchscreen-capable fingertips",
+    "Silicone printing on fingertips and palm for grip",
+    "Reinforced thumb crotch, hook-and-loop wrist strap"
+   ],
+   "specs": [
+    {
+     "label": "Grip",
+     "value": "Silicone printing on fingertips and palm"
+    },
+    {
+     "label": "Fingertips",
+     "value": "Touchscreen capable"
+    },
+    {
+     "label": "Back",
+     "value": "Black stretch fabric with synthetic leather overlay"
+    },
+    {
+     "label": "Reinforcement",
+     "value": "Perforated thumb crotch patch"
+    },
+    {
+     "label": "Cuff",
+     "value": "Hook-and-loop wrist strap"
+    },
+    {
+     "label": "Use",
+     "value": "Assembly, warehousing, maintenance, light handling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1194",
    "title": "Grip-Line Work Gloves",
    "published": true,
