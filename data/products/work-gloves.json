@@ -2832,6 +2832,72 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1263",
+   "title": "Shield Leather Anti-Vibration Impact Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Anti-Vibration Gloves",
+   "also_in": [
+    "Mechanic & Impact Gloves"
+   ],
+   "tag": "New",
+   "spec": "Leather · Gel-padded palm · TPR guards",
+   "description": "Leather impact gloves with gel padding in the palm that absorbs vibration and shock from power tools and heavy equipment. TPR guards protect the fingers, knuckles and thumb, padded fingers add comfort on long shifts, and an elasticated wrist with a bound leather cuff keeps the fit snug.",
+   "images": [
+    "/assets/img/mx1263-front.webp",
+    "/assets/img/mx1263-palm.webp",
+    "/assets/img/mx1263-side.webp"
+   ],
+   "colors": [
+    {
+     "name": "White / black",
+     "main": "#f2f1ee",
+     "trim": "#1b1b1d",
+     "image": "/assets/img/mx1263-front.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Full leather construction",
+    "Gel-padded palm for vibration and shock absorption",
+    "TPR impact guards on fingers, knuckles and thumb"
+   ],
+   "specs": [
+    {
+     "label": "Material",
+     "value": "Leather"
+    },
+    {
+     "label": "Palm",
+     "value": "Gel padding for vibration and shock absorption"
+    },
+    {
+     "label": "Back",
+     "value": "TPR impact guards on fingers, knuckles and thumb"
+    },
+    {
+     "label": "Cuff",
+     "value": "Elasticated wrist, bound leather cuff"
+    },
+    {
+     "label": "Use",
+     "value": "Power tools, heavy equipment, construction, oil and gas"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 3,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1212",
    "title": "AV Anti-Vibration Gloves",
    "published": true,
