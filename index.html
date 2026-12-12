@@ -2233,6 +2233,32 @@ html .f-about p[data-cms="footer.text_2"]{display:inline-block;margin-top:4px;pa
 /* Live chat present: keep the back-to-top button clear of the chat bubble */
 html.has-chat .to-top{bottom:92px}
 html.has-chat body.pp-sticky-on .to-top{bottom:150px}
+
+/* WhatsApp buttons on products */
+.qwa{position:absolute;right:42px;bottom:8px;width:30px;height:30px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;transition:transform .2s,box-shadow .2s;z-index:2}
+.qwa svg{width:18px;height:18px}
+.qwa:hover{transform:scale(1.08);box-shadow:0 4px 12px rgba(37,211,102,.35)}
+.qwa svg path:last-child{fill:#25D366}
+.pill-wa{background:#25D366;border-color:#25D366;color:#fff;display:inline-flex;align-items:center;gap:7px}
+.pill-wa svg{width:17px;height:17px}.pill-wa svg path:last-child{fill:#25D366}
+.pill-wa:hover{background:#1ebe5b;border-color:#1ebe5b;color:#fff}
+.pp-wa{width:100%;padding:15px;margin-top:10px;background:#fff;border:1.5px solid #25D366;color:#128C4A;display:flex;align-items:center;justify-content:center;gap:9px}
+.pp-wa svg{width:20px;height:20px;color:#25D366}
+.pp-wa:hover{background:#25D366;color:#fff}.pp-wa:hover svg{color:#fff}.pp-wa:hover svg path:last-child{fill:#25D366}
+.rc-foot{gap:8px}.rc-dots{margin-right:auto}
+.rc-wa{width:36px;height:36px;border-radius:50%;border:1px solid rgba(37,211,102,.55);color:#25D366;display:grid;place-items:center;transition:background .25s,color .25s}
+.rc-wa svg{width:18px;height:18px}.rc-wa svg path:last-child{fill:#0f1114}
+.rc-wa:hover{background:#25D366;color:#fff}.rc-wa:hover svg path:last-child{fill:#25D366}
+
+/* Standards table on phones: each product type becomes a small card, nothing is cut off */
+@media (max-width:640px){
+  table.std thead{display:none}
+  table.std, table.std tbody{display:block;width:100%}
+  table.std tr{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:14px 16px;border-bottom:1px solid rgba(0,0,0,.08)}
+  table.std th, table.std td{display:block;padding:0;border:0;background:none;text-align:left}
+  table.std td:nth-of-type(1){font-weight:600;color:var(--ink);white-space:nowrap;text-align:right}
+  table.std td:last-child{grid-column:1 / -1;min-width:0;color:var(--muted);font-size:14px;line-height:1.5}
+}
 </style>
 <style id="mx-look">
 /* Industrial look (CMS: Website settings > Look > Fonts). Headings: Big Shoulders, a condensed gothic made for city signage.
@@ -3857,6 +3883,17 @@ function MXBOOT(DATA){
   function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   var NW_IMG = {"hi-vis-classes": "n-hivis", "leather-or-textile": "n-jackets", "cutting-room": "f-cutting", "en-388-explained": "n-gloves", "armour-level-1-or-2": "n-armour", "private-label-from-sample-to-shipment": "w-branding", "layering-for-winter-shifts": "n-winter", "caring-for-leather-riding-gear": "n-leathercare", "flame-retardant-workwear-basics": "n-fr"};
   function mxPath(u){ return u ? String(u).trim().replace(/^\/+/, '') : ''; }
+  // WhatsApp link for one product: its name and code are written in the message already
+  var WA_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6A9.4 9.4 0 0 0 3.9 16.7L2.6 21.4L7.5 20.1A9.4 9.4 0 1 0 12 2.6Z" fill="currentColor"/><path d="M9 7.9C9.3 7.3 9.8 7.3 10.1 7.6L10.9 9.4C11 9.7 10.9 10 10.7 10.2L10.2 10.7C10.7 11.9 11.7 12.9 12.9 13.5L13.4 13C13.6 12.8 13.9 12.7 14.2 12.8L15.9 13.6C16.2 13.8 16.2 14.3 15.7 14.7C15.1 15.3 14.2 15.6 13.3 15.4C11 14.5 9.2 12.7 8.4 10.4C8.1 9.5 8.4 8.5 9 7.9Z" fill="#fff"/></svg>';
+  function waProduct(p){
+    var code = p.sku || String(p.id || '').toUpperCase();
+    var url = location.href.split('#')[0] + '#product-' + p.id;
+    var msg = 'Hello MECAXE International, I am interested in this product:\n' + p.name + (code ? ' (Code: ' + code + ')' : '') + '\n' + url + '\nPlease share the price and MOQ.';
+    return 'https://wa.me/' + (typeof WA_NUM !== 'undefined' ? WA_NUM : '923037007998') + '?text=' + encodeURIComponent(msg);
+  }
+  function waProdBtn(p, cls, label){
+    return '<a class="'+cls+'" href="'+esc(waProduct(p))+'" target="_blank" rel="noopener" aria-label="Ask about '+esc(p.name)+' on WhatsApp">'+WA_ICON+(label ? '<span>'+label+'</span>' : '')+'</a>';
+  }
   function pimg(p, ci, cls){
     var c = p && p.colors && p.colors[ci || 0];
     var src = (c && c.image) || (p && p.images && p.images[0]) || '';
@@ -4343,7 +4380,7 @@ function MXBOOT(DATA){
     var tag = p.was ? '<span class="ptag">Bundle</span>' : (p.tag ? '<span class="ptag">'+esc(p.tag)+'</span>' : '');
     var price = p.was ? '<span class="sale" data-usd="'+p.price+'" data-suffix="1"></span><s data-usd="'+p.was+'"></s>' : '<span>From <span data-usd="'+p.price+'" data-suffix="1"></span></span>';
     return '<article class="pcard"><div class="pmedia">'+tag+'<a class="pm-link" href="#product-'+p.id+'" aria-label="'+esc(p.name)+'">'+pimg(p)+'</a>'+
-      '<button class="qadd" type="button" data-add="'+p.id+'" aria-label="Add '+esc(p.name)+' to inquiry list">+</button></div>'+
+      waProdBtn(p, 'qwa')+'<button class="qadd" type="button" data-add="'+p.id+'" aria-label="Add '+esc(p.name)+' to inquiry list">+</button></div>'+
       '<a class="pname" href="#product-'+p.id+'">'+esc(p.name)+'</a><span class="pspec">'+esc(p.spec)+'</span></article>';
   }
 
@@ -4393,6 +4430,7 @@ function MXBOOT(DATA){
             '<div class="pp-opt"><span class="pp-label">Quantity</span><div class="pp-qty"><button type="button" id="pp-minus" aria-label="Decrease quantity">−</button><input id="pp-qty" type="number" min="1" value="1" aria-label="Quantity"><button type="button" id="pp-plus" aria-label="Increase quantity">+</button></div></div>'+
             '<button class="pill pill-dark pp-add" type="button" id="pp-add">Add to inquiry</button>'+
             '<button class="pill pp-buy" type="button" id="pp-buy">Request a Quotation</button>'+
+            waProdBtn(p, 'pill pp-wa', 'Ask about this product on WhatsApp')+
             '<div class="pp-notes"><h3>Product notes</h3>'+notes+'</div>'+
           '</div>'+
         '</div>'+
@@ -4782,11 +4820,11 @@ function MXBOOT(DATA){
         '<p>'+esc(p.desc || '')+'</p>'+
         '<dl class="prow-specs">'+(p.specs || []).map(function(s){ return '<div><dt>'+esc(s[0])+'</dt><dd>'+esc(s[1])+'</dd></div>'; }).join('')+'</dl>'+
         '<div class="prow-meta"><span><b>Colours</b> '+(p.colors || []).map(function(c){ return '<i class="dot" title="'+esc(c.name)+'" style="--a:'+c.c[0]+';--b:'+c.c[2]+'"></i>'; }).join('')+'</span><span><b>Sizes</b> '+esc(sizeRange(p))+'</span></div>'+
-        '<div class="prow-actions"><button class="pill pill-dark" type="button" data-add="'+p.id+'">Add to inquiry</button><a class="pill pill-ink" href="#product-'+p.id+'">View details</a></div>'+
+        '<div class="prow-actions"><button class="pill pill-dark" type="button" data-add="'+p.id+'">Add to inquiry</button><a class="pill pill-ink" href="#product-'+p.id+'">View details</a>'+waProdBtn(p, 'pill pill-wa', 'WhatsApp')+'</div>'+
       '</div></article>';
   }
-  var colState = {slug:null, sort:'featured', view:'list', shown:24};
-  try { colState.view = localStorage.getItem('mecaxe-colview') || 'list'; } catch(e){}
+  var colState = {slug:null, sort:'featured', view:'grid', shown:24};   // every visit opens in grid view; a switch to list lasts for that visit
+  try { colState.view = sessionStorage.getItem('mecaxe-colview') || 'grid'; localStorage.removeItem('mecaxe-colview'); } catch(e){}
   function sortItems(items){
     var a = items.slice();
     if (colState.sort === 'price-asc') a.sort(function(x, y){ return x.price - y.price; });
@@ -4938,6 +4976,30 @@ function MXBOOT(DATA){
     });
     clPop = {list: list, place: place};
   }
+  // Similar products for a collection: nearest ranges first (sister sub-categories, then the same category,
+  // then the same product line), products with real photos first, one range at a time so the row stays varied
+  function similarFor(c, items){
+    var pool = Object.keys(ALL).map(function(k){ return ALL[k]; }).filter(function(p){ return items.indexOf(p) < 0; });
+    var words = c.name.toLowerCase().split(/[^a-z]+/).filter(function(w){ return w.length > 2 && ['and','the','for','with'].indexOf(w) < 0; });
+    var parent = c.kind === 'sub' ? c.parent : (c.kind === 'cat' ? c.name : null);
+    function score(p){
+      var sc = 0, txt = ((p.cat || '') + ' ' + p.name).toLowerCase();
+      if (parent && mainOf(p) === parent) sc += 6;
+      if (groupOf(p) === c.group) sc += 3;
+      words.forEach(function(w){ if (txt.indexOf(w.replace(/s$/, '')) > -1) sc += 2; });
+      if (p.images && p.images.length) sc += 1;
+      return sc;
+    }
+    var ranked = pool.map(function(p){ return {p:p, s:score(p)}; }).filter(function(o){ return o.s >= 3; })
+      .sort(function(a, b){ return b.s - a.s; });
+    var byCat = {}, order = [];
+    ranked.forEach(function(o){ var k = o.p.cat || ''; if (!byCat[k]){ byCat[k] = []; order.push(k); } byCat[k].push(o.p); });
+    var out = [];
+    for (var round = 0; out.length < 14 && round < 6; round++){
+      order.forEach(function(k){ if (out.length < 14 && byCat[k][round]) out.push(byCat[k][round]); });
+    }
+    return out;
+  }
   function renderCollection(slug){
     var c = COLS[slug], g = GROUPS[c.group], items = colItems(slug);
     colState.slug = slug;
@@ -4961,9 +5023,7 @@ function MXBOOT(DATA){
       var sl = slugify(name);
       return '<a class="cc'+(sl === slug ? ' on' : '')+(i === 0 ? ' cc-all' : '')+'" href="#collection-'+sl+'"'+(sl === slug ? ' aria-current="page"' : '')+'><span>'+esc(name)+'</span><small>'+colItems(sl).length+'</small></a>';
     }).join('')+'</nav>' : '';
-    var others = Object.keys(ALL).map(function(k){ return ALL[k]; }).filter(function(p){ return items.indexOf(p) < 0 && groupOf(p) === c.group; });
-    others = others.filter(function(p, i){ return i % Math.max(1, Math.floor(others.length / 14)) === 0; }).slice(0, 14);
-    if (others.length < 6) others = others.concat(Object.keys(ALL).map(function(k){ return ALL[k]; }).filter(function(p){ return items.indexOf(p) < 0 && others.indexOf(p) < 0; }).slice(0, 8 - others.length));
+    var others = similarFor(c, items);
     $('#collection-root').innerHTML =
       '<header class="page-hero col-hero"><span class="ghost" aria-hidden="true">'+esc(c.kind === 'all' ? g.ghost : c.name.split(' ')[0])+'</span>'+
         '<div class="container page-hero-inner">'+
@@ -4986,12 +5046,12 @@ function MXBOOT(DATA){
           '<div class="col-more-wrap" id="col-more" hidden><span id="col-more-n"></span><button class="pill pill-dark" type="button" id="col-more-btn">Show more products</button></div>'+
         '</div>'+
       '</div></section>'+
-      railHTML({eyebrow:'Picked for you', title:'Customers also viewed', items:others});
+      railHTML({eyebrow:'Picked for you', title:'Similar products', items:others});
     colState.shown = 24;
     $('#col-more-btn').addEventListener('click', function(){ colState.shown += 24; renderColItems(); });
     $('#col-sort').value = colState.sort;
     $('#col-sort').addEventListener('change', function(e){ colState.sort = e.target.value; renderColItems(); });
-    $$('.col-view button').forEach(function(b){ b.addEventListener('click', function(){ colState.view = b.dataset.view; try { localStorage.setItem('mecaxe-colview', colState.view); } catch(e){} renderColItems(); }); });
+    $$('.col-view button').forEach(function(b){ b.addEventListener('click', function(){ colState.view = b.dataset.view; try { sessionStorage.setItem('mecaxe-colview', colState.view); } catch(e){} renderColItems(); }); });
     $$('.ct-toggle', $('#collection-root')).forEach(function(b){
       b.addEventListener('click', function(){
         var li = b.closest('.ct'), open = !li.classList.contains('open');
@@ -5017,7 +5077,7 @@ function MXBOOT(DATA){
     return '<article class="rc">'+
       '<a class="rc-media" href="#product-'+p.id+'" style="background:'+bg+'" aria-label="'+esc(p.name)+'" draggable="false">'+(p.tag ? '<span class="rc-tag">'+esc(p.tag)+'</span>' : '')+pimg(p)+'</a>'+
       '<div class="rc-body"><span class="rc-cat">'+esc(p.cat || '')+'</span><a class="rc-name" href="#product-'+p.id+'" draggable="false">'+esc(p.name)+'</a><span class="rc-spec">'+esc(p.spec || '')+'</span>'+
-      '<div class="rc-foot"><span class="rc-dots">'+dots+'</span><button class="rc-add" type="button" data-add="'+p.id+'" aria-label="Add '+esc(p.name)+' to inquiry list">+</button></div></div></article>';
+      '<div class="rc-foot"><span class="rc-dots">'+dots+'</span>'+waProdBtn(p, 'rc-wa')+'<button class="rc-add" type="button" data-add="'+p.id+'" aria-label="Add '+esc(p.name)+' to inquiry list">+</button></div></div></article>';
   }
   function railHTML(o){
     if (!o.items.length) return '';
@@ -5283,11 +5343,16 @@ function MXBOOT(DATA){
         gl.clear(gl.COLOR_BUFFER_BIT); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
         if (!live){ live = true; sp.classList.add('live360'); }
       }
-      var all = $$('#hero .hslide'), a0 = 0; all.forEach(function(x, k){ if (x.classList.contains('active')) a0 = k; });
-      var wait = 1200 + ((Math.max(0, all.indexOf(slide)) - a0 + all.length) % all.length) * 2300;
-      if (document.readyState === 'complete') setTimeout(load, wait); else window.addEventListener('load', function(){ setTimeout(load, wait); });
+      // Speed: a turntable video is fetched only when it is needed. The first banner's video waits until the page has
+      // finished loading; every other banner's video is fetched while the banner before it is on screen.
+      var all = $$('#hero .hslide'), a0 = 0, idx = Math.max(0, all.indexOf(slide)); all.forEach(function(x, k){ if (x.classList.contains('active')) a0 = k; });
+      var prevSl = all[(idx - 1 + all.length) % all.length], allowed = idx !== a0, preT = 0;
+      function allow(){ allowed = true; }
+      if (idx === a0){ if (document.readyState === 'complete') setTimeout(allow, 1200); else window.addEventListener('load', function(){ setTimeout(allow, 1200); }); }
       function tick(){
         var on = slide.classList.contains('active') && !document.hidden && !!sp.dataset.video && !HERO.classList.contains('hero-off');
+        if (!vid && !preT && prevSl !== slide && prevSl.classList.contains('active') && !document.hidden && !HERO.classList.contains('hero-off')) preT = setTimeout(load, 2500);
+        if (on && !allowed && !vid){ requestAnimationFrame(tick); return; }
         if (on){
           load();
           if (!wasOn){ clearTimeout(rew); var pp = vid.play(); if (pp && pp.catch) pp.catch(function(){}); }   // no seeking here: it starts at once, already rewound
