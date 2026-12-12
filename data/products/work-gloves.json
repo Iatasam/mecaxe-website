@@ -1321,6 +1321,72 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1261",
+   "title": "Blaze Grip Cut-Resistant Impact Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cut-Resistant Gloves",
+   "also_in": [
+    "Mechanic & Impact Gloves"
+   ],
+   "tag": "New",
+   "spec": "Full grip palm · TPR impact guards",
+   "description": "Hi-vis orange cut-resistant impact gloves with a palm made entirely of textured, grippy material for a sure hold on tools and wet or oily parts. TPR guards protect the fingers and knuckles, and an elasticated wrist with a pull-on cuff and tab keeps the fit secure.",
+   "images": [
+    "/assets/img/mx1261-front.webp",
+    "/assets/img/mx1261-palm.webp",
+    "/assets/img/mx1261-side.webp"
+   ],
+   "colors": [
+    {
+     "name": "Hi-vis orange / black",
+     "main": "#ff4a12",
+     "trim": "#1b1b1d",
+     "image": "/assets/img/mx1261-front.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Full grip palm in textured, grippy material",
+    "TPR impact guards on fingers and knuckles",
+    "Hi-vis orange back with elasticated wrist"
+   ],
+   "specs": [
+    {
+     "label": "Palm",
+     "value": "Full grip palm, textured grippy material, reinforced stitching"
+    },
+    {
+     "label": "Back",
+     "value": "Hi-vis orange knit with TPR finger and knuckle guards"
+    },
+    {
+     "label": "Cuff",
+     "value": "Elasticated wrist, pull-on cuff with pull tab"
+    },
+    {
+     "label": "Branding",
+     "value": "Logo patch on the cuff, custom logo on request"
+    },
+    {
+     "label": "Use",
+     "value": "Oil and gas, mechanics, construction and heavy handling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1190",
    "title": "Impact Grip Cut-Resistant Gloves",
    "published": true,
