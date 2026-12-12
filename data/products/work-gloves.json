@@ -1774,6 +1774,71 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1270",
+   "title": "Voltline Hi-Vis Assembly Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Assembly & Precision Gloves",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Grey synthetic leather palm · Hi-vis yellow",
+   "description": "High-visibility assembly gloves with a grey synthetic leather palm for a soft, close feel and steady grip on parts and tools. The royal blue knit back is breathable and flexible, with bright fluorescent yellow fingertips, thumb and raised bars across the back that keep hands easy to see on site. A black hook-and-loop wrist strap with a pull tab gives a quick, secure fit.",
+   "images": [
+    "/assets/img/mx1270-front.webp",
+    "/assets/img/mx1270-palm.webp",
+    "/assets/img/mx1270-side.webp"
+   ],
+   "colors": [
+    {
+     "name": "Blue / fluorescent yellow / grey",
+     "main": "#1f4fd1",
+     "trim": "#e3f72a",
+     "image": "/assets/img/mx1270-front.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Grey synthetic leather palm",
+    "Breathable blue knit back",
+    "Fluorescent yellow fingertips, thumb and back bars for visibility",
+    "Hook-and-loop wrist strap with pull tab"
+   ],
+   "specs": [
+    {
+     "label": "Palm",
+     "value": "Grey synthetic leather"
+    },
+    {
+     "label": "Back",
+     "value": "Blue breathable knit fabric"
+    },
+    {
+     "label": "Hi-vis",
+     "value": "Fluorescent yellow fingertips, thumb and raised back bars"
+    },
+    {
+     "label": "Cuff",
+     "value": "Hook-and-loop wrist strap with pull tab"
+    },
+    {
+     "label": "Use",
+     "value": "Assembly, maintenance, warehousing, light handling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1269",
    "title": "Redline AirMesh Assembly Gloves",
    "published": true,
