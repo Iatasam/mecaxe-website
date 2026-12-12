@@ -1388,6 +1388,72 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1264",
+   "title": "Apex Grip Cut-Resistant Impact Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Cut-Resistant Gloves",
+   "also_in": [
+    "Mechanic & Impact Gloves"
+   ],
+   "tag": "New",
+   "spec": "Cut-resistant · TPR impact guards · Grip palm",
+   "description": "Hi-vis cut-resistant impact gloves with TPR guards on every finger, the knuckles, the back of the hand and the thumb. A textured grip palm with reinforced stitching holds firmly on tools and wet or oily surfaces, and a slip-on neoprene cuff with a pull tab makes them quick to put on and take off.",
+   "images": [
+    "/assets/img/mx1264-front.webp",
+    "/assets/img/mx1264-palm.webp",
+    "/assets/img/mx1264-side.webp"
+   ],
+   "colors": [
+    {
+     "name": "Hi-vis yellow / black",
+     "main": "#d9f21c",
+     "trim": "#1b1b1d",
+     "image": "/assets/img/mx1264-front.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Cut-resistant construction",
+    "TPR impact guards on fingers, knuckles, hand and thumb",
+    "Textured grip palm with reinforced stitching"
+   ],
+   "specs": [
+    {
+     "label": "Back",
+     "value": "Hi-vis yellow knit with TPR impact guards"
+    },
+    {
+     "label": "Palm",
+     "value": "Textured grip palm, reinforced stitching"
+    },
+    {
+     "label": "Protection",
+     "value": "Cut resistance and impact protection"
+    },
+    {
+     "label": "Cuff",
+     "value": "Slip-on neoprene cuff with pull tab"
+    },
+    {
+     "label": "Use",
+     "value": "Oil and gas, mining, construction, heavy handling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 2,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1261",
    "title": "Blaze Grip Cut-Resistant Impact Gloves",
    "published": true,
