@@ -2898,6 +2898,76 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1265",
+   "title": "Raptor Goatskin Anti-Vibration Impact Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Anti-Vibration Gloves",
+   "also_in": [
+    "Mechanic & Impact Gloves"
+   ],
+   "tag": "New",
+   "spec": "Goatskin · Padded palm · Rubber knuckles",
+   "description": "Anti-vibration impact gloves built from goatskin leather, Amara synthetic suede and breathable four-way stretch fabric. A padded palm softens vibration and shock from tools, rubber guards protect the knuckles and fingers, and a hook-and-loop wrist strap gives a secure, adjustable fit.",
+   "images": [
+    "/assets/img/mx1265-front.webp",
+    "/assets/img/mx1265-palm.webp",
+    "/assets/img/mx1265-side.webp"
+   ],
+   "colors": [
+    {
+     "name": "Red / black / white",
+     "main": "#d42a1f",
+     "trim": "#1b1b1d",
+     "image": "/assets/img/mx1265-front.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Padded palm for vibration and shock absorption",
+    "Goatskin leather, Amara suede and four-way stretch fabric",
+    "Rubber knuckle and finger guards"
+   ],
+   "specs": [
+    {
+     "label": "Leather",
+     "value": "Goatskin leather (white panels)"
+    },
+    {
+     "label": "Palm",
+     "value": "Amara synthetic suede with padding"
+    },
+    {
+     "label": "Back",
+     "value": "Breathable four-way stretch fabric"
+    },
+    {
+     "label": "Protection",
+     "value": "Rubber knuckle and finger guards"
+    },
+    {
+     "label": "Cuff",
+     "value": "Hook-and-loop wrist strap, bound edge"
+    },
+    {
+     "label": "Use",
+     "value": "Power tools, heavy equipment, construction, maintenance"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 3,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1263",
    "title": "Shield Leather Anti-Vibration Impact Gloves",
    "published": true,
