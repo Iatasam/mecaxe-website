@@ -1774,6 +1774,74 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1267",
+   "title": "Dura-G Hi-Vis Dexterity Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Assembly & Precision Gloves",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Amara palm · Reflective · Neoprene cuff",
+   "description": "High-visibility dexterity gloves for assembly and precise handling. A soft pink Amara palm gives close feel and grip, the fluorescent mesh back keeps hands cool and easy to see, and grey reflective panels on the fingertips and back shine under light at night. Black Amara reinforces the thumb and fingers, and a black neoprene cuff with a hook-and-loop strap gives a snug fit.",
+   "images": [
+    "/assets/img/mx1267-front.webp",
+    "/assets/img/mx1267-palm.webp",
+    "/assets/img/mx1267-angle.webp"
+   ],
+   "colors": [
+    {
+     "name": "Fluorescent yellow / pink / black",
+     "main": "#e6ff1f",
+     "trim": "#ff5a6e",
+     "image": "/assets/img/mx1267-front.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Pink Amara palm for feel and grip",
+    "Fluorescent mesh back with reflective grey panels",
+    "Black neoprene cuff with hook-and-loop strap"
+   ],
+   "specs": [
+    {
+     "label": "Palm",
+     "value": "Pink Amara synthetic suede"
+    },
+    {
+     "label": "Back",
+     "value": "Fluorescent yellow breathable mesh fabric"
+    },
+    {
+     "label": "Reflective",
+     "value": "Grey hi-vis reflective fabric on fingertips and back"
+    },
+    {
+     "label": "Reinforcement",
+     "value": "Black Amara on thumb and fingers"
+    },
+    {
+     "label": "Cuff",
+     "value": "Black neoprene with hook-and-loop strap"
+    },
+    {
+     "label": "Use",
+     "value": "Assembly, logistics, roadside and low-light work"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1266",
    "title": "Nimbus Touch Precision Gloves",
    "published": true,
