@@ -1774,6 +1774,71 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1269",
+   "title": "Redline AirMesh Assembly Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Assembly & Precision Gloves",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Breathable mesh back · Reflective strap",
+   "description": "Assembly gloves with a breathable mesh back that lets air through and keeps hands cool on long shifts. The black synthetic leather palm has red stitching and reinforced fingertips for steady grip and feel on small parts and tools, and red mesh fabric on the thumb and finger sides adds airflow and flex. A wide hook-and-loop wrist strap with a reflective strip gives a secure fit and stays visible in low light.",
+   "images": [
+    "/assets/img/mx1269-front.webp",
+    "/assets/img/mx1269-palm.webp",
+    "/assets/img/mx1269-use.webp"
+   ],
+   "colors": [
+    {
+     "name": "Black / red",
+     "main": "#1b1b1d",
+     "trim": "#e3201b",
+     "image": "/assets/img/mx1269-front.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Breathable mesh back keeps hands cool",
+    "Black palm with red stitching and reinforced fingertips",
+    "Red mesh thumb and finger sides",
+    "Hook-and-loop wrist strap with reflective strip"
+   ],
+   "specs": [
+    {
+     "label": "Palm",
+     "value": "Black synthetic leather with red stitching"
+    },
+    {
+     "label": "Back",
+     "value": "Breathable mesh fabric"
+    },
+    {
+     "label": "Thumb & sides",
+     "value": "Red breathable mesh fabric"
+    },
+    {
+     "label": "Cuff",
+     "value": "Hook-and-loop wrist strap with reflective strip"
+    },
+    {
+     "label": "Use",
+     "value": "Assembly, maintenance, warehousing, light handling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1268",
    "title": "Saddle Grip Precision Gloves",
    "published": true,
