@@ -2268,6 +2268,15 @@ html.has-chat body.pp-sticky-on .to-top{bottom:150px}
 .pp-zoomhint{position:absolute;right:12px;bottom:12px;z-index:5;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:rgba(255,255,255,.9);color:#141516;pointer-events:none;transition:opacity .2s;box-shadow:0 2px 10px rgba(0,0,0,.14)}
 .pp-zoomhint svg{width:17px;height:17px}
 @media (hover:none),(pointer:coarse){ .pp-main{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none} }
+
+/* Grid cards: the second photo takes over on hover */
+.pm-link > .garment{grid-area:1/1}
+.pcard.has-alt .pm-link > .garment{transition:opacity .45s ease,transform .5s cubic-bezier(.2,.7,.2,1)}
+.pcard.has-alt .pimg-alt{opacity:0}
+@media (hover:hover){
+  .pcard.has-alt:hover .pm-link > .garment:not(.pimg-alt){opacity:0}
+  .pcard.has-alt:hover .pimg-alt{opacity:1}
+}
 </style>
 <style id="mx-look">
 /* Industrial look (CMS: Website settings > Look > Fonts). Headings: Big Shoulders, a condensed gothic made for city signage.
@@ -4388,7 +4397,10 @@ function MXBOOT(DATA){
   function productCard(p){
     var tag = p.was ? '<span class="ptag">Bundle</span>' : (p.tag ? '<span class="ptag">'+esc(p.tag)+'</span>' : '');
     var price = p.was ? '<span class="sale" data-usd="'+p.price+'" data-suffix="1"></span><s data-usd="'+p.was+'"></s>' : '<span>From <span data-usd="'+p.price+'" data-suffix="1"></span></span>';
-    return '<article class="pcard"><div class="pmedia">'+tag+'<a class="pm-link" href="#product-'+p.id+'" aria-label="'+esc(p.name)+'">'+pimg(p)+'</a>'+
+    // second photo (usually the back): shown in place of the main photo while the cursor is over the card
+    var imgs0 = ppImgs(p, 0), alt = imgs0[1] && imgs0[1] !== imgs0[0] ? imgs0[1] : '';
+    var altImg = alt ? '<img class="garment pimg pimg-alt" src="'+esc(alt)+'" alt="" loading="lazy" decoding="async">' : '';
+    return '<article class="pcard'+(alt ? ' has-alt' : '')+'"><div class="pmedia">'+tag+'<a class="pm-link" href="#product-'+p.id+'" aria-label="'+esc(p.name)+'">'+pimg(p)+altImg+'</a>'+
       waProdBtn(p, 'qwa')+'<button class="qadd" type="button" data-add="'+p.id+'" aria-label="Add '+esc(p.name)+' to inquiry list">+</button></div>'+
       '<a class="pname" href="#product-'+p.id+'">'+esc(p.name)+'</a><span class="pspec">'+esc(p.spec)+'</span></article>';
   }
