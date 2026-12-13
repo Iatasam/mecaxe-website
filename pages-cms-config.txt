@@ -122,6 +122,7 @@ content:
           - Our Commitment
           - Brands
           - Certificates
+          - Sustainability
           - Exhibitions
           - Catalogs
           - Size Chart

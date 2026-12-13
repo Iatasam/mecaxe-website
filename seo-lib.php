@@ -65,8 +65,8 @@ function mx_pages($html) {
 }
 
 function mx_page_seo() {   // CMS: Google title / description of other pages, by page name
-    $map = ['About Us' => 'about-us', 'Our Strength' => 'strength', 'Our Commitment' => 'commitment', 'Brands' => 'brands', 'Certificates' => 'certificates',
-            'Exhibitions' => 'exhibitions', 'Catalogs' => 'catalogs', 'Size Chart' => 'size-chart', 'News' => 'news', 'Contact Us' => 'contact-us'];
+    $map = ['About Us' => 'about-us', 'Our Strength' => 'strength', 'Brands' => 'brands', 'Certificates' => 'certificates',
+            'Exhibitions' => 'exhibitions', 'Catalogs' => 'catalogs', 'Size Chart' => 'size-chart', 'Get the Right Size' => 'size-chart', 'Sustainability' => 'sustainability', 'Certificates & Compliance' => 'certificates', 'News' => 'news', 'Contact Us' => 'contact-us'];
     $out = [];
     foreach ((mx_json('data/site.json')['seo']['pages'] ?? []) as $x) {
         $id = $map[$x['page'] ?? ''] ?? null;
@@ -76,7 +76,7 @@ function mx_page_seo() {   // CMS: Google title / description of other pages, by
 }
 
 function mx_aliases() {
-    return ['past-exhibitions' => 'exhibitions', 'safety-catalog' => 'catalogs', 'motorbike-catalog' => 'catalogs', 'strength-and-commitment' => 'strength'];
+    return ['past-exhibitions' => 'exhibitions', 'safety-catalog' => 'catalogs', 'motorbike-catalog' => 'catalogs', 'strength-and-commitment' => 'strength', 'commitment' => 'about-us', 'compliance' => 'certificates'];
 }
 
 // Collections: "All" pages, main categories and their sub categories (same links as the website menu).
