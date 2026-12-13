@@ -2361,6 +2361,26 @@ html:not(.look-classic) .ghost,html:not(.look-classic) .sc-ghost{font-style:norm
 html:not(.look-classic) .rng-num{display:none}   /* the product ranges are not a sequence, so no 01-08 numbers */
 html:not(.look-classic) .pill{border-radius:6px;font-weight:600;letter-spacing:0;text-transform:none}
 html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,html:not(.look-classic) .cl-all,html:not(.look-classic) .cb-send{border-radius:6px}
+
+/* news: full-width card grid */
+.nw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:26px}
+.nw-item.nw-card{grid-template-columns:1fr;gap:0;align-items:start;padding:0;border:0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 22px 46px -36px rgba(13,26,44,.55);transition:transform .35s,box-shadow .35s}
+.nw-item.nw-card:hover{transform:translateY(-4px);box-shadow:0 30px 56px -34px rgba(13,26,44,.65)}
+.nw-card .nw-img{border-radius:0}
+.nw-card .nw-txt{max-width:none;padding:22px 24px 26px;gap:10px}
+.nw-card .nw-txt h2{font-size:clamp(22px,1.7vw,26px)}
+.nw-card .nw-txt p{font-size:15px}
+@media (max-width:420px){.nw-grid{grid-template-columns:1fr}}
+/* certificates page: emerald theme */
+#page-certificates .page-hero{background:linear-gradient(125deg,#22533b 0%,#123224 48%,#07150e 100%)}
+#page-certificates .page-hero .ghost{color:rgba(203,227,107,.07)}
+#page-certificates section.cert-x{background:linear-gradient(180deg,#eef6ea 0%,#dcebd6 100%)}
+#page-certificates section.cert-x .ce-band{background:linear-gradient(135deg,#1f4a35 0%,#0f2a1d 100%)}
+#page-certificates .cert-intro-k{color:#3f7e44}
+#page-certificates section.cmp-sec{background:#f6faf3}
+#page-certificates .cmpr{background:#fff;box-shadow:0 22px 46px -38px rgba(15,42,29,.55)}
+#page-certificates .cmpr-std li{background:#f6faf3}
+.cmpr-p{margin:0;font-size:16.5px;line-height:1.7;color:#3b4652;max-width:60ch}
 </style>
 </head>
 <body>
@@ -2924,7 +2944,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
           </div></div></li>
         <li class="has-mega" data-routes="about-us strength sustainability brands certificates news exhibitions catalogs size-chart faq"><button class="top" type="button" data-href="#about-us" aria-expanded="false">About Us <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3 L5 7 L9 3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
           <div class="mega"><div class="container mega-inner">
-            <div class="mega-groups"><div><h4>Company</h4><ul class="mega-cols one"><li><a href="#about-us">About MECAXE</a></li><li><a href="#strength">Strength</a></li><li><a href="#sustainability">Sustainability</a></li><li><a href="#certificates">Certificates &amp; Compliance</a></li><li><a href="#news">News</a></li><li><a href="#faq">FAQ</a></li></ul></div><div><h4>Catalogs &amp; Guide</h4><ul class="mega-cols one"><li><a href="#safety-catalog">Safety Workwear Catalog</a></li><li><a href="#motorbike-catalog">Motorbike Wear Catalog</a></li><li><a href="#size-chart">Get the Right Size</a></li><li><button type="button" data-open-quote data-quote-msg="Please send me your catalogs.">Request a Catalog</button></li></ul></div><div><h4>Exhibitions</h4><ul class="mega-cols one"><li><a href="#exhibitions">Exhibition Highlights</a></li><li><button type="button" data-open-quote data-quote-msg="I would like to book a meeting with your team.">Book a Meeting</button></li></ul></div></div> <div class="mega-cards "><a class="mcard" href="#about-us"><span class="mimg" style="background:linear-gradient(160deg,#243c5d,#0b1320)" aria-hidden="true"><img class="mlogo" src="assets/emblem-light.webp" alt="" loading="lazy"></span><span class="mt">About MECAXE</span><span class="md">Who we are and what we make.</span></a><a class="mcard" href="#strength"><span class="mimg" style="background:linear-gradient(160deg,#b9cf1a,#6c7a00)" aria-hidden="true"><svg class="micon"><use href="#i-shield"/></svg></span><span class="mt">Strength</span><span class="md">Our core strengths.</span></a><a class="mcard" href="#certificates"><span class="mimg" style="background:linear-gradient(160deg,#ff8a3d,#d44c0c)" aria-hidden="true"><svg class="micon"><use href="#i-cert"/></svg></span><span class="mt">Certificates &amp; Compliance</span><span class="md">Certifications, standards and test reports.</span></a></div>
+            <div class="mega-groups"><div><h4>Company</h4><ul class="mega-cols one"><li><a href="#about-us">About MECAXE</a></li><li><a href="#strength">Strength</a></li><li><a href="#sustainability">Sustainability</a></li><li><a href="#certificates">Certificates &amp; Compliance</a></li><li><a href="#news">News</a></li><li><a href="#faq">FAQ</a></li></ul></div><div><h4>Catalogs &amp; Guide</h4><ul class="mega-cols one"><li><a href="#safety-catalog">Safety Workwear Catalog</a></li><li><a href="#motorbike-catalog">Motorbike Wear Catalog</a></li><li><a href="#size-chart">Get the Right Size</a></li><li><button type="button" data-open-quote data-quote-msg="Please send me your catalogs.">Request a Catalog</button></li></ul></div><div><h4>Exhibitions</h4><ul class="mega-cols one"><li><a href="#exhibitions">Exhibition Highlights</a></li><li><button type="button" data-open-quote data-quote-msg="I would like to book a meeting with your team.">Book a Meeting</button></li></ul></div></div> <div class="mega-cards "><a class="mcard" href="#about-us"><span class="mimg" style="background:linear-gradient(160deg,#243c5d,#0b1320)" aria-hidden="true"><img class="mlogo" src="assets/emblem-light.webp" alt="" loading="lazy"></span><span class="mt">About MECAXE</span><span class="md">Who we are and what we make.</span></a><a class="mcard" href="#strength"><span class="mimg" style="background:linear-gradient(160deg,#b9cf1a,#6c7a00)" aria-hidden="true"><svg class="micon"><use href="#i-shield"/></svg></span><span class="mt">Strength</span><span class="md">Our core strengths.</span></a><a class="mcard" href="#certificates"><span class="mimg" style="background:linear-gradient(160deg,#ff8a3d,#d44c0c)" aria-hidden="true"><svg class="micon"><use href="#i-cert"/></svg></span><span class="mt">Certificates &amp; Compliance</span><span class="md">Certifications and compliance standards.</span></a></div>
           </div></div></li>
         <li><a class="top" href="#contact-us" data-route="contact-us">Contact Us</a></li><li class="nav-cta-li"><button class="nav-cta" type="button" data-open-quote>Request a Quote</button></li>
       </ul>
@@ -3556,8 +3576,8 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
   <header class="page-hero">
     <span class="ghost" aria-hidden="true" data-cms="pg_certificates.t01">Certified</span>
     <div class="container page-hero-inner">
-      <h1 data-cms="pg_certificates.t02">Compliance</h1>
-      <p data-cms="pg_certificates.t03">Certificates, compliance standards and test reports covering our facility and our products. Copies of any document are available on request.</p>
+      <h1 data-cms="pg_certificates.t02">Certificates &amp; Compliance</h1>
+      <p data-cms="pg_certificates.t03">Certificates and compliance standards covering our facility and our products. Copies of any document are available on request.</p>
     </div>
   </header>
 
@@ -3576,7 +3596,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
   <section class="page-section cmp-sec" id="compliance">
     <div class="wide">
       <div class="head-row"><h2>Compliance standards</h2><p>Current certificates and audit reports are shared on request.</p></div>
-      <div class="cmpr-list"><div class="cmpr cmp-social"><figure class="cmpr-pic"><img src="assets/img/f-sewing.webp" alt="Workers at sewing lines in the MECAXE facility" loading="lazy" decoding="async"><span class="cmpr-tag">Social compliance</span></figure><div class="cmpr-txt"><span class="cmp-k">Social compliance</span><h3>Fair, safe and ethical workplaces</h3><p>Independent social audits check pay, working hours, health and safety and ethical conduct on our production floor.</p><ul class="cmpr-std"><li><span class="cmp-badge">BSCI</span><div><b>amfori BSCI</b><span>Social audit for fair and safe working conditions.</span></div></li><li><span class="cmp-badge">SEDEX</span><div><b>Sedex · SMETA</b><span>Ethical trade data shared with buyers on one platform.</span></div></li><li><span class="cmp-badge">WRAP</span><div><b>WRAP</b><span>Lawful, humane and ethical manufacturing.</span></div></li></ul></div></div><div class="cmpr cmp-security rev"><figure class="cmpr-pic"><img src="assets/img/w-wholesale-2.webp" alt="Packed orders in the warehouse ready for dispatch" loading="lazy" decoding="async"><span class="cmpr-tag">Supply chain security</span></figure><div class="cmpr-txt"><span class="cmp-k">Supply chain security</span><h3>Every shipment protected</h3><p>Security practices keep each order safe from our production floor to the port of delivery.</p><ul class="cmpr-std"><li><span class="cmp-badge">CTPAT</span><div><b>CTPAT</b><span>Customs-Trade Partnership Against Terrorism for secure supply chains.</span></div></li></ul></div></div><div class="cmpr cmp-quality"><figure class="cmpr-pic"><img src="assets/img/f-sample.webp" alt="Quality inspection of a hi-vis jacket" loading="lazy" decoding="async"><span class="cmpr-tag">Quality & testing</span></figure><div class="cmpr-txt"><span class="cmp-k">Quality & testing</span><h3>Consistent quality, reliable results</h3><p>A documented quality system and recognised testing standards keep every order to the approved specification.</p><ul class="cmpr-std"><li><span class="cmp-badge">9001</span><div><b>ISO 9001:2015</b><span>Quality management and continual improvement.</span></div></li><li><span class="cmp-badge">17025</span><div><b>ISO/IEC 17025</b><span>Competence of testing and calibration laboratories.</span></div></li></ul></div></div><div class="cmpr cmp-env rev"><figure class="cmpr-pic"><img src="assets/img/factory-building.webp" alt="MECAXE International facility in Sialkot" loading="lazy" decoding="async"><span class="cmpr-tag">Environment</span></figure><div class="cmpr-txt"><span class="cmp-k">Environment</span><h3>Managing our footprint</h3><p>A structured system to measure, control and steadily reduce the environmental impact of our operations.</p><ul class="cmpr-std"><li><span class="cmp-badge">14001</span><div><b>ISO 14001:2015</b><span>Environmental management system.</span></div></li></ul></div></div><div class="cmpr cmp-material"><figure class="cmpr-pic"><img src="assets/img/f-cutting.webp" alt="Fabric being cut on the cutting tables" loading="lazy" decoding="async"><span class="cmpr-tag">Sustainable materials</span></figure><div class="cmpr-txt"><span class="cmp-k">Sustainable materials</span><h3>Traceable recycled and organic content</h3><p>Material standards verify recycled and organic content and trace it from source to the finished garment.</p><ul class="cmpr-std"><li><span class="cmp-badge">GOTS</span><div><b>GOTS</b><span>Global Organic Textile Standard.</span></div></li><li><span class="cmp-badge">GRS</span><div><b>GRS</b><span>Global Recycled Standard.</span></div></li><li><span class="cmp-badge">RCS</span><div><b>RCS</b><span>Recycled Claim Standard.</span></div></li><li><span class="cmp-badge">OCS</span><div><b>OCS</b><span>Organic Content Standard.</span></div></li></ul></div></div></div>
+      <div class="cmpr-list"><div class="cmpr cmp-social"><figure class="cmpr-pic"><img src="assets/img/f-sewing.webp" alt="Workers at sewing lines in the MECAXE facility" loading="lazy" decoding="async"><span class="cmpr-tag">Social compliance</span></figure><div class="cmpr-txt"><span class="cmp-k">Social compliance</span><p class="cmpr-p">Our production floor is independently audited against internationally recognised social compliance codes, verifying equitable remuneration, regulated working hours, rigorous occupational health and safety, and uncompromising ethical conduct.</p><ul class="cmpr-std"><li><span class="cmp-badge">BSCI</span><div><b>amfori BSCI</b><span>Social audit for fair and safe working conditions.</span></div></li><li><span class="cmp-badge">SEDEX</span><div><b>Sedex · SMETA</b><span>Ethical trade data shared with buyers on one platform.</span></div></li><li><span class="cmp-badge">WRAP</span><div><b>WRAP</b><span>Lawful, humane and ethical manufacturing.</span></div></li></ul></div></div><div class="cmpr cmp-security rev"><figure class="cmpr-pic"><img src="assets/img/w-wholesale-2.webp" alt="Packed orders in the warehouse ready for dispatch" loading="lazy" decoding="async"><span class="cmpr-tag">Supply chain security</span></figure><div class="cmpr-txt"><span class="cmp-k">Supply chain security</span><p class="cmpr-p">Robust security protocols safeguard the integrity of every consignment, from the factory floor through to the port of discharge, minimising the risk of tampering or contamination across the supply chain.</p><ul class="cmpr-std"><li><span class="cmp-badge">CTPAT</span><div><b>CTPAT</b><span>Customs-Trade Partnership Against Terrorism for secure supply chains.</span></div></li></ul></div></div><div class="cmpr cmp-quality"><figure class="cmpr-pic"><img src="assets/img/f-sample.webp" alt="Quality inspection of a hi-vis jacket" loading="lazy" decoding="async"><span class="cmpr-tag">Quality & testing</span></figure><div class="cmpr-txt"><span class="cmp-k">Quality & testing</span><p class="cmpr-p">A documented quality management system, underpinned by recognised testing methodologies, ensures that every production run conforms precisely to the approved specification.</p><ul class="cmpr-std"><li><span class="cmp-badge">9001</span><div><b>ISO 9001:2015</b><span>Quality management and continual improvement.</span></div></li><li><span class="cmp-badge">17025</span><div><b>ISO/IEC 17025</b><span>Competence of testing and calibration laboratories.</span></div></li></ul></div></div><div class="cmpr cmp-env rev"><figure class="cmpr-pic"><img src="assets/img/factory-building.webp" alt="MECAXE International facility in Sialkot" loading="lazy" decoding="async"><span class="cmpr-tag">Environment</span></figure><div class="cmpr-txt"><span class="cmp-k">Environment</span><p class="cmpr-p">A systematic environmental management framework enables us to monitor, mitigate and progressively reduce the ecological footprint of our operations.</p><ul class="cmpr-std"><li><span class="cmp-badge">14001</span><div><b>ISO 14001:2015</b><span>Environmental management system.</span></div></li></ul></div></div><div class="cmpr cmp-material"><figure class="cmpr-pic"><img src="assets/img/f-cutting.webp" alt="Fabric being cut on the cutting tables" loading="lazy" decoding="async"><span class="cmpr-tag">Sustainable materials</span></figure><div class="cmpr-txt"><span class="cmp-k">Sustainable materials</span><p class="cmpr-p">Material certification standards authenticate recycled and organic content and preserve its traceability through every stage, from raw fibre to finished garment.</p><ul class="cmpr-std"><li><span class="cmp-badge">GOTS</span><div><b>GOTS</b><span>Global Organic Textile Standard.</span></div></li><li><span class="cmp-badge">GRS</span><div><b>GRS</b><span>Global Recycled Standard.</span></div></li><li><span class="cmp-badge">RCS</span><div><b>RCS</b><span>Recycled Claim Standard.</span></div></li><li><span class="cmp-badge">OCS</span><div><b>OCS</b><span>Organic Content Standard.</span></div></li></ul></div></div></div>
     </div>
   </section>
 
@@ -3635,8 +3655,8 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
 
   <section class="cta-band">
     <div class="container">
-      <h2 data-cms="pg_exhibitions.t30">Can't make it to a show?</h2>
-      <p data-cms="pg_exhibitions.t31">We can send samples or arrange a video call whenever it suits you.</p>
+      <h2 data-cms="pg_exhibitions.t30">Serving buyers worldwide</h2>
+      <p data-cms="pg_exhibitions.t31">From sampling and quotations to production and shipping, our team supports your orders wherever you are.</p>
       <div class="cta-btns"><button class="pill pill-gold" type="button" data-open-quote data-quote-msg="Please send me samples." data-cms="pg_exhibitions.t32">Request samples</button><a class="pill pill-light" href="#contact-us" data-cms="pg_exhibitions.t33">Contact Our Team</a></div>
     </div>
   </section>
@@ -3865,7 +3885,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
       <div><h3><a class="f-hl" href="#shop" data-cms="footer_more.t01">Shop</a></h3><ul>
         <li><a href="#collection-all-workwear" data-cms="footer_more.t02">Safety Workwear</a></li><li><a href="#collection-all-motorbike-wear" data-cms="footer_more.t03">Motorbike Wear</a></li><li><a href="#collection-all-uniforms-costumes" data-cms="footer_more.t04">Uniforms &amp; Costumes</a></li><li><a href="#collection-hi-vis-workwear" data-cms="footer_more.t05">Hi-Vis Workwear</a></li><li><a href="#collection-flame-retardant-fr" data-cms="footer_more.t06">Flame Retardant (FR)</a></li><li><a href="#collection-work-gloves" data-cms="footer_more.t07">Work Gloves</a></li><li><a href="#catalogs" data-cms="footer_more.t08">Catalogs</a></li><li><a href="#size-chart" data-cms="footer_more.t09">Get the Right Size</a></li></ul></div>
       <div><h3><a class="f-hl" href="#about-us" data-cms="footer_more.t10">Company</a></h3><ul>
-        <li><a href="#about-us" data-cms="footer_more.t11">About Us</a></li><li><a href="#strength" data-cms="footer_more.t12">Strength</a></li><li><a href="#sustainability" data-cms="footer_more.t13">Sustainability</a></li><li><a href="#certificates" data-cms="footer_more.t15">Certificates &amp; Compliance</a></li><li><a href="#exhibitions" data-cms="footer_more.t16">Exhibitions</a></li><li><a href="#news" data-cms="footer_more.t17">News</a></li><li><a href="#contact-us" data-cms="footer_more.t18">Contact Us</a></li></ul></div>
+        <li><a href="#about-us" data-cms="footer_more.t11">About Us</a></li><li><a href="#strength" data-cms="footer_more.t12">Strength</a></li><li><a href="#sustainability" data-cms="footer_more.t13">Sustainability</a></li><li><a href="#certificates" data-cms="footer_more.t15">Compliance</a></li><li><a href="#exhibitions" data-cms="footer_more.t16">Exhibitions</a></li><li><a href="#news" data-cms="footer_more.t17">News</a></li><li><a href="#contact-us" data-cms="footer_more.t18">Contact Us</a></li></ul></div>
       <div><h3><a class="f-hl" href="#ways" data-cms="footer_more.t19">Wholesale &amp; Custom</a></h3><ul>
         <li><a href="#ways" data-cms="footer_more.t20">B2B Program</a></li><li><button type="button" data-open-quote data-cms="footer_more.t21">Private Label / OEM</button></li><li><button type="button" data-open-quote data-cms="footer_more.t22">Standing Orders</button></li><li><button type="button" data-open-quote data-cms="footer_more.t23">Request a Quotation</button></li></ul></div>
       <div class="f-contact"><h3><a class="f-hl" href="#contact-us" data-cms="footer_more.t24">Contact</a></h3>
@@ -6380,20 +6400,16 @@ function MXBOOT(DATA){
     }).join('');
   }
   function renderNewsList(){
-    var cats = ['All'].concat(ARTICLES.map(function(A){ return A.cat; }).filter(function(c, i, a){ return a.indexOf(c) === i; }));
     $('#news-root').innerHTML =
       '<header class="page-hero nw-hero"><span class="ghost" aria-hidden="true">News</span><div class="container page-hero-inner">'+
-        '<h1>News & insights</h1><p>Product guides, safety standards explained and updates from our facility in Sialkot.</p></div></header>'+
-      '<section class="nw-list-sec"><div class="container">'+
-        '<div class="nw-tabs" role="group" aria-label="Categories">'+cats.map(function(c){
-          return '<button type="button" data-ncat="'+esc(c)+'" aria-pressed="'+(c === newsCat)+'">'+esc(c)+'</button>';
-        }).join('')+'</div>'+
-        '<div class="nw-list" id="nw-list"></div>'+
+        '<h1>News</h1><p>Product guides, safety standards explained and updates from our facility in Sialkot.</p></div></header>'+
+      '<section class="nw-list-sec"><div class="wide">'+
+        '<div class="nw-list nw-grid" id="nw-list"></div>'+
       '</div></section>';
     function paint(){
-      var list = ARTICLES.filter(function(A){ return newsCat === 'All' || A.cat === newsCat; });
+      var list = ARTICLES;
       $('#nw-list').innerHTML = list.map(function(A, i){
-        return '<article class="nw-item'+(i % 2 ? ' flip' : '')+'">'+
+        return '<article class="nw-item nw-card">'+
           '<a class="nw-img" href="#news-'+A.slug+'" tabindex="-1" aria-hidden="true">'+nwArt(A)+'</a>'+
           '<div class="nw-txt">'+
             '<div class="nw-kick"><span class="nw-k-cat">'+esc(A.cat)+'</span></div>'+
@@ -6402,9 +6418,7 @@ function MXBOOT(DATA){
             '<a class="nw-link" href="#news-'+A.slug+'"><span>Read article</span>'+NW_GO+'</a>'+
           '</div></article>';
       }).join('');
-      $$('.nw-tabs button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.ncat === newsCat ? 'true' : 'false'); });
     }
-    $('.nw-tabs').addEventListener('click', function(e){ var b = e.target.closest('[data-ncat]'); if (b){ newsCat = b.dataset.ncat; paint(); } });
     paint();
   }
   function renderNewsArticle(slug){
