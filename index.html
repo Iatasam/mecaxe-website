@@ -91,17 +91,6 @@ html.intro-enter #hero .hslide.active .hproduct,html.intro-enter #hero .hslide.a
 #page-certificates .cert2-body p{font-size:12.5px}
 #page-certificates .cert-intro{margin-bottom:36px}
 #page-certificates .ce-band{margin-bottom:40px}
-.cmp-sec{background:#fff}
-.cmp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
-.cmp{--c:#13233a;display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:start;padding:20px 20px 20px 18px;background:#f6f7f9;border:1px solid #e6e9ee;border-radius:14px;transition:transform .3s,box-shadow .3s,border-color .3s}
-.cmp:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--c) 35%,#fff);box-shadow:0 18px 36px -26px rgba(13,26,44,.5)}
-.cmp-badge{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#fff;border:2px solid var(--c);color:var(--c);font-family:var(--font-head);font-weight:700;font-size:14px;letter-spacing:.02em;box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 5px color-mix(in srgb,var(--c) 30%,#fff)}
-.cmp-k{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--c);margin-bottom:4px}
-.cmp h3{font-size:19px;font-weight:600;line-height:1.2}
-.cmp-full{display:block;font-size:13px;font-weight:600;color:#55606e;margin:2px 0 6px}
-.cmp p{margin:0;font-size:14px;line-height:1.55;color:var(--muted)}
-.cmp-social{--c:#2c4a72}.cmp-security{--c:#5b3fa0}.cmp-quality{--c:#0f7a8a}.cmp-env{--c:#3f7e44}.cmp-material{--c:#7d8f00}
-@media (max-width:600px){.cmp-grid{grid-template-columns:1fr}.cmp{grid-template-columns:52px 1fr;gap:12px}.cmp-badge{width:52px;height:52px;font-size:12px}}
 /* About us: commitment band follows mission */
 #page-about-us #ab-commit{scroll-margin-top:80px}
 /* Sustainability page */
@@ -109,8 +98,6 @@ html.intro-enter #hero .hslide.active .hproduct,html.intro-enter #hero .hslide.a
 .sus-ticks li{position:relative;padding-inline-start:30px;font-weight:600;color:#1f2a37}
 .sus-ticks li::before{content:"";position:absolute;inset-inline-start:0;top:3px;width:18px;height:18px;border-radius:50%;background:#3f7e44 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
 .sus-pic{border-radius:18px;overflow:hidden}.sus-pic img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block}
-.sus-pillars .sc-ic,.sus-mats .sc-ic{background:#e8f2e3;color:#3f7e44}
-.sus-pillars .sc-x::before,.sus-mats .sc-x::before{background:linear-gradient(90deg,#3f7e44,#a7bd05)!important}
 .sus-sdg{background:linear-gradient(135deg,#17351f 0%,#0f2416 100%);color:#fff}
 .sus-sdg-in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .sus-sdg h2{color:#fff;font-size:clamp(28px,2.6vw,40px);font-weight:600;margin:6px 0 12px}
@@ -122,6 +109,51 @@ html.intro-enter #hero .hslide.active .hproduct,html.intro-enter #hero .hslide.a
 .sdg-list span{font-size:12.5px;font-weight:700;line-height:1.25;text-transform:uppercase;letter-spacing:.02em}
 @media (max-width:900px){.sus-sdg-in{grid-template-columns:1fr}}
 @media (max-width:560px){.sdg-list{grid-template-columns:repeat(2,minmax(0,1fr))}.sdg-list li{min-height:96px}}
+
+/* wide layout for compliance & sustainability */
+.wide{max-width:1640px;margin:0 auto;padding:0 clamp(16px,2.6vw,36px)}
+#page-certificates .cert-x{background:linear-gradient(180deg,#f2f6ee 0%,#e4eedd 100%)}
+.cmp-sec{background:#fff}
+.cmpr-list{display:grid;gap:22px}
+.cmpr{--c:#13233a;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);background:#f5f7f4;border-radius:20px;overflow:hidden;min-height:320px}
+.cmpr.rev .cmpr-pic{order:2}
+.cmpr-pic{position:relative;margin:0;min-height:260px}
+.cmpr-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmpr-pic::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(13,26,44,.55))}
+.cmpr-tag{position:absolute;left:18px;bottom:16px;z-index:1;padding:7px 12px;border-radius:99px;background:var(--c);color:#fff;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.cmpr-txt{padding:clamp(24px,3vw,44px);display:grid;align-content:center;gap:10px}
+.cmpr-txt h3{font-size:clamp(24px,2.1vw,32px);font-weight:600;line-height:1.15}
+.cmpr-txt>p{margin:0;color:var(--muted);max-width:56ch}
+.cmp-k{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--c)}
+.cmpr-std{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.cmpr-std li{display:flex;gap:12px;align-items:center;padding:10px 12px;background:#fff;border:1px solid #e3e8e0;border-radius:12px}
+.cmpr-std b{display:block;font-size:15px;line-height:1.2}
+.cmpr-std span:not(.cmp-badge){display:block;font-size:12.5px;line-height:1.35;color:var(--muted)}
+.cmp-badge{flex:none;display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:#fff;border:2px solid var(--c);color:var(--c);font-family:var(--font-head);font-weight:700;font-size:11.5px;letter-spacing:.02em}
+.cmp-social{--c:#2c4a72}.cmp-security{--c:#5b3fa0}.cmp-quality{--c:#0f7a8a}.cmp-env{--c:#3f7e44}.cmp-material{--c:#7d8f00}
+@media (max-width:860px){.cmpr{grid-template-columns:1fr}.cmpr.rev .cmpr-pic{order:0}.cmpr-pic{min-height:0;aspect-ratio:16/9}}
+.sfc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sfc{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 22px 46px -36px rgba(13,26,44,.6);transition:transform .35s,box-shadow .35s}
+.sfc:hover{transform:translateY(-4px);box-shadow:0 30px 56px -36px rgba(13,26,44,.7)}
+.sfc figure{position:relative;margin:0;aspect-ratio:16/10;overflow:hidden}
+.sfc img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.sfc:hover img{transform:scale(1.04)}
+.sfc-n{position:absolute;left:14px;top:14px;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#a7bd05;color:#13233a;font-family:var(--font-head);font-weight:700;font-size:16px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.sfc-b{padding:20px 22px 24px;border-top:4px solid #3f7e44}
+.sfc-b h3{font-size:22px;font-weight:600;margin-bottom:6px}
+.sfc-b p{margin:0;font-size:15px;color:var(--muted)}
+.smc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.smc{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:1/1;background:#13233a}
+.smc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.smc:hover img{transform:scale(1.05)}
+.smc::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,26,44,0) 38%,rgba(13,26,44,.92) 100%)}
+.smc-b{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:24px;color:#fff}
+.smc-k{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#cbe36b;margin-bottom:6px}
+.smc-b h3{color:#fff;font-size:26px;font-weight:600;margin-bottom:6px}
+.smc-b p{margin:0;color:rgba(255,255,255,.85);font-size:15px}
+.sus-mats{background:#fff}
+@media (max-width:980px){.sfc-grid,.smc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.sfc-grid,.smc-grid{grid-template-columns:1fr}.smc{aspect-ratio:4/3.4}}
 </style>
 <noscript><style>#mx-intro{display:none}</style></noscript>
 <script>
@@ -2890,11 +2922,11 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
             <div class="ww-cats"><div class="ww-cat"><a class="ww-h" href="#collection-police-uniforms">Police Uniforms</a><ul><li><a href="#collection-police-shirts">Police Shirts</a></li><li><a href="#collection-police-trousers">Police Trousers</a></li><li><a href="#collection-police-jackets">Police Jackets</a></li></ul></div><div class="ww-cat"><a class="ww-h" href="#collection-military-uniforms">Military Uniforms</a><ul><li><a href="#collection-combat-uniforms">Combat Uniforms</a></li><li><a href="#collection-dress-uniforms">Dress Uniforms</a></li><li><a href="#collection-field-jackets">Field Jackets</a></li></ul></div><div class="ww-cat"><a class="ww-h" href="#collection-security-uniforms">Security Uniforms</a><ul><li><a href="#collection-security-shirts">Security Shirts</a></li><li><a href="#collection-security-jackets">Security Jackets</a></li><li><a href="#collection-security-trousers">Security Trousers</a></li></ul></div><div class="ww-cat"><a class="ww-h" href="#collection-pilot-uniforms">Pilot Uniforms</a><ul><li><a href="#collection-pilot-shirts">Pilot Shirts</a></li><li><a href="#collection-pilot-jackets-blazers">Pilot Jackets &amp; Blazers</a></li><li><a href="#collection-flight-suits">Flight Suits</a></li></ul></div><div class="ww-cat"><a class="ww-h" href="#collection-tactical-uniforms">Tactical Uniforms</a><ul><li><a href="#collection-tactical-shirts">Tactical Shirts</a></li><li><a href="#collection-tactical-pants">Tactical Pants</a></li><li><a href="#collection-tactical-vests">Tactical Vests</a></li></ul></div><div class="ww-cat"><a class="ww-h" href="#collection-bavarian-garments">Bavarian Garments</a><ul><li><a href="#collection-lederhosen">Lederhosen</a></li><li><a href="#collection-dirndl-dresses">Dirndl Dresses</a></li><li><a href="#collection-trachten-shirts">Trachten Shirts</a></li></ul></div><div class="ww-cat"><a class="ww-h" href="#collection-cat-suits">Cat Suits</a><ul><li><a href="#collection-leather-cat-suits">Leather Cat Suits</a></li><li><a href="#collection-stretch-cat-suits">Stretch Cat Suits</a></li></ul></div><div class="ww-cat"><a class="ww-h" href="#collection-historical-costumes">Historical Costumes</a><ul><li><a href="#collection-victorian-costumes">Victorian Costumes</a></li><li><a href="#collection-renaissance-costumes">Renaissance Costumes</a></li><li><a href="#collection-ancient-world-costumes">Ancient World Costumes</a></li></ul></div><div class="ww-cat"><a class="ww-h" href="#collection-traditional-costumes">Traditional Costumes</a><ul><li><a href="#collection-folk-costumes">Folk Costumes</a></li><li><a href="#collection-national-dress">National Dress</a></li></ul></div><div class="ww-cat"><a class="ww-h" href="#collection-stage-costumes">Stage Costumes</a><ul><li><a href="#collection-theatre-costumes">Theatre Costumes</a></li><li><a href="#collection-performance-costumes">Performance Costumes</a></li><li><a href="#collection-marching-band-uniforms">Marching Band Uniforms</a></li></ul></div><div class="ww-cat"><a class="ww-h" href="#collection-western-costumes">Western Costumes</a><ul><li><a href="#collection-cowboy-costumes">Cowboy Costumes</a></li><li><a href="#collection-western-leather-jackets">Western Leather Jackets</a></li><li><a href="#collection-western-vests">Western Vests</a></li></ul></div><div class="ww-cat"><a class="ww-h" href="#collection-dance-costumes">Dance Costumes</a><ul><li><a href="#collection-ballroom-latin-costumes">Ballroom &amp; Latin Costumes</a></li><li><a href="#collection-belly-dance-costumes">Belly Dance Costumes</a></li><li><a href="#collection-ballet-contemporary">Ballet &amp; Contemporary</a></li></ul></div><div class="ww-cat"><a class="ww-h" href="#collection-medieval-costumes">Medieval Costumes</a><ul><li><a href="#collection-knight-warrior-costumes">Knight &amp; Warrior Costumes</a></li><li><a href="#collection-medieval-dresses-tunics">Medieval Dresses &amp; Tunics</a></li><li><a href="#collection-cloaks-capes">Cloaks &amp; Capes</a></li></ul></div><div class="ww-cat"><a class="ww-h" href="#collection-uniform-accessories">Uniform Accessories</a><ul><li><a href="#collection-caps-berets">Caps &amp; Berets</a></li><li><a href="#collection-duty-belts">Duty Belts</a></li><li><a href="#collection-patches-epaulettes">Patches &amp; Epaulettes</a></li><li><a href="#collection-ties-lanyards">Ties &amp; Lanyards</a></li></ul></div><div class="ww-cat"><a class="ww-h" href="#collection-costume-accessories">Costume Accessories</a><ul><li><a href="#collection-costume-hats">Costume Hats</a></li><li><a href="#collection-masks">Masks</a></li><li><a href="#collection-costume-gloves">Costume Gloves</a></li></ul></div></div>
             <a class="ww-all" href="#collection-all-uniforms-costumes">View All Uniforms &amp; Costumes</a>
           </div></div></li>
-        <li class="has-mega" data-routes="about-us strength brands certificates news exhibitions catalogs size-chart faq"><button class="top" type="button" data-href="#about-us" aria-expanded="false">About Us <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3 L5 7 L9 3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <li class="has-mega" data-routes="about-us strength sustainability brands certificates news exhibitions catalogs size-chart faq"><button class="top" type="button" data-href="#about-us" aria-expanded="false">About Us <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3 L5 7 L9 3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
           <div class="mega"><div class="container mega-inner">
-            <div class="mega-groups"><div><h4>Company</h4><ul class="mega-cols one"><li><a href="#about-us">About MECAXE</a></li><li><a href="#strength">Strength</a></li><li><a href="#certificates">Certificates &amp; Compliance</a></li><li><a href="#news">News</a></li><li><a href="#faq">FAQ</a></li></ul></div><div><h4>Catalogs &amp; Guide</h4><ul class="mega-cols one"><li><a href="#safety-catalog">Safety Workwear Catalog</a></li><li><a href="#motorbike-catalog">Motorbike Wear Catalog</a></li><li><a href="#size-chart">Get the Right Size</a></li><li><button type="button" data-open-quote data-quote-msg="Please send me your catalogs.">Request a Catalog</button></li></ul></div><div><h4>Exhibitions</h4><ul class="mega-cols one"><li><a href="#exhibitions">Exhibition Highlights</a></li><li><button type="button" data-open-quote data-quote-msg="I would like to book a meeting with your team.">Book a Meeting</button></li></ul></div></div> <div class="mega-cards "><a class="mcard" href="#about-us"><span class="mimg" style="background:linear-gradient(160deg,#243c5d,#0b1320)" aria-hidden="true"><img class="mlogo" src="assets/emblem-light.webp" alt="" loading="lazy"></span><span class="mt">About MECAXE</span><span class="md">Who we are and what we make.</span></a><a class="mcard" href="#strength"><span class="mimg" style="background:linear-gradient(160deg,#b9cf1a,#6c7a00)" aria-hidden="true"><svg class="micon"><use href="#i-shield"/></svg></span><span class="mt">Strength</span><span class="md">Our core strengths.</span></a><a class="mcard" href="#certificates"><span class="mimg" style="background:linear-gradient(160deg,#ff8a3d,#d44c0c)" aria-hidden="true"><svg class="micon"><use href="#i-cert"/></svg></span><span class="mt">Certificates &amp; Compliance</span><span class="md">Certifications, standards and test reports.</span></a></div>
+            <div class="mega-groups"><div><h4>Company</h4><ul class="mega-cols one"><li><a href="#about-us">About MECAXE</a></li><li><a href="#strength">Strength</a></li><li><a href="#sustainability">Sustainability</a></li><li><a href="#certificates">Certificates &amp; Compliance</a></li><li><a href="#news">News</a></li><li><a href="#faq">FAQ</a></li></ul></div><div><h4>Catalogs &amp; Guide</h4><ul class="mega-cols one"><li><a href="#safety-catalog">Safety Workwear Catalog</a></li><li><a href="#motorbike-catalog">Motorbike Wear Catalog</a></li><li><a href="#size-chart">Get the Right Size</a></li><li><button type="button" data-open-quote data-quote-msg="Please send me your catalogs.">Request a Catalog</button></li></ul></div><div><h4>Exhibitions</h4><ul class="mega-cols one"><li><a href="#exhibitions">Exhibition Highlights</a></li><li><button type="button" data-open-quote data-quote-msg="I would like to book a meeting with your team.">Book a Meeting</button></li></ul></div></div> <div class="mega-cards "><a class="mcard" href="#about-us"><span class="mimg" style="background:linear-gradient(160deg,#243c5d,#0b1320)" aria-hidden="true"><img class="mlogo" src="assets/emblem-light.webp" alt="" loading="lazy"></span><span class="mt">About MECAXE</span><span class="md">Who we are and what we make.</span></a><a class="mcard" href="#strength"><span class="mimg" style="background:linear-gradient(160deg,#b9cf1a,#6c7a00)" aria-hidden="true"><svg class="micon"><use href="#i-shield"/></svg></span><span class="mt">Strength</span><span class="md">Our core strengths.</span></a><a class="mcard" href="#certificates"><span class="mimg" style="background:linear-gradient(160deg,#ff8a3d,#d44c0c)" aria-hidden="true"><svg class="micon"><use href="#i-cert"/></svg></span><span class="mt">Certificates &amp; Compliance</span><span class="md">Certifications, standards and test reports.</span></a></div>
           </div></div></li>
-        <li><a class="top" href="#sustainability" data-route="sustainability">Sustainability</a></li><li><a class="top" href="#contact-us" data-route="contact-us">Contact Us</a></li><li class="nav-cta-li"><button class="nav-cta" type="button" data-open-quote>Request a Quote</button></li>
+        <li><a class="top" href="#contact-us" data-route="contact-us">Contact Us</a></li><li class="nav-cta-li"><button class="nav-cta" type="button" data-open-quote>Request a Quote</button></li>
       </ul>
     </nav>
     <div class="header-actions">
@@ -2920,8 +2952,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     <li><a href="#catalogs">Catalogs &amp; Guide</a></li>
     <li class="sub"><a href="#size-chart">Get the Right Size</a></li>
     <li><a href="#about-us">About Us</a></li>
-    <li class="sub"><a href="#strength">Strength</a><a href="#certificates">Certificates &amp; Compliance</a><a href="#news">News</a></li>
-    <li><a href="#sustainability">Sustainability</a></li>
+    <li class="sub"><a href="#strength">Strength</a><a href="#sustainability">Sustainability</a><a href="#certificates">Certificates &amp; Compliance</a><a href="#news">News</a></li>
     <li><a href="#contact-us">Contact Us</a></li>
     <li><button class="link" type="button" data-open-quote>Request a Quotation</button></li>
   </ul>
@@ -3044,7 +3075,6 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
         <div><strong data-cms="facts.f3_value">350+</strong><span data-cms="facts.f3_label">Skilled workers</span></div>
         <div><strong data-cms="facts.f4_value">15,000–100,000</strong><span data-cms="facts.f4_label">Units per month</span></div>
       </div>
-      <div class="fx-btns"><a class="pill pill-dark" href="#about-us" data-cms="intro.button">About Us</a><button class="pill pill-ink" type="button" data-open-quote data-cms="home_more.t07">Request a Quotation</button></div>
     </div>
   </div>
 </section>
@@ -3410,7 +3440,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
   </header>
 
   <section class="page-section sus-intro">
-    <div class="container two-col">
+    <div class="wide two-col">
       <div class="prose">
         <h2>Our approach</h2>
         <p>Because cutting, stitching, finishing and inspection all happen under one roof, we can see where energy, water and materials are used, and improve each step ourselves instead of relying on others.</p>
@@ -3421,24 +3451,24 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     </div>
   </section>
 
-  <section class="page-section alt ab-how sus-pillars">
-    <div class="container">
+  <section class="page-section alt sus-pillars">
+    <div class="wide">
       <div class="head-row"><h2>Where we focus</h2><p>Six areas where we work to reduce our footprint.</p></div>
-      <div class="grid3c"><div class="scard sc-x"><span class="sc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 15-14-1 10-6 15-14 15"/><path d="M5 19l8-8"/></svg></span><span class="num">01</span><h3>Greener production</h3><p>Efficient cutting layouts, careful reuse of offcuts and sorted waste streams keep material losses low on every order.</p></div><div class="scard sc-x"><span class="sc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5Z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/></svg></span><span class="num">02</span><h3>Sustainable packaging</h3><p>Recyclable cartons, kraft paper and less plastic, with recycled or plastic-free packaging available for your brand.</p></div><div class="scard sc-x"><span class="sc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><span class="num">03</span><h3>Responsible sourcing</h3><p>We work with trusted mills and tanneries that share our standards on the environment, fair labour and traceability.</p></div><div class="scard sc-x"><span class="sc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></span><span class="num">04</span><h3>Cleaner energy</h3><p>Energy-efficient machines and lighting today, and a steady move towards renewable power for our facility.</p></div><div class="scard sc-x"><span class="sc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3s6.5 7 6.5 11.5a6.5 6.5 0 0 1-13 0C5.5 10 12 3 12 3Z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg></span><span class="num">05</span><h3>Water care</h3><p>Water used in dyeing and processing is monitored so we can use less and treat it responsibly.</p></div><div class="scard sc-x"><span class="sc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .6-8A6 6 0 0 0 6 11a3.5 3.5 0 0 0 1 7Z"/><path d="M10 14l2 2 3-3"/></svg></span><span class="num">06</span><h3>Lower emissions, less paper</h3><p>We track our energy use and emissions, and run orders, records and approvals digitally to cut paper.</p></div></div>
+      <div class="sfc-grid"><article class="sfc"><figure><img src="assets/img/f-cutting.webp" alt="Greener production" loading="lazy" decoding="async"><span class="sfc-n">01</span></figure><div class="sfc-b"><h3>Greener production</h3><p>Efficient cutting layouts, reuse of offcuts and sorted waste keep material losses low.</p></div></article><article class="sfc"><figure><img src="assets/img/f-packing.webp" alt="Sustainable packaging" loading="lazy" decoding="async"><span class="sfc-n">02</span></figure><div class="sfc-b"><h3>Sustainable packaging</h3><p>Recyclable cartons, kraft paper and less plastic, with plastic-free packing on request.</p></div></article><article class="sfc"><figure><img src="assets/img/f-inquiry.webp" alt="Responsible sourcing" loading="lazy" decoding="async"><span class="sfc-n">03</span></figure><div class="sfc-b"><h3>Responsible sourcing</h3><p>Trusted mills and tanneries that share our standards on environment, labour and traceability.</p></div></article><article class="sfc"><figure><img src="assets/img/s-energy.webp" alt="Cleaner energy" loading="lazy" decoding="async"><span class="sfc-n">04</span></figure><div class="sfc-b"><h3>Cleaner energy</h3><p>Energy-efficient machines and lighting, and a steady move towards renewable power.</p></div></article><article class="sfc"><figure><img src="assets/img/s-water.webp" alt="Water care" loading="lazy" decoding="async"><span class="sfc-n">05</span></figure><div class="sfc-b"><h3>Water care</h3><p>Water used in dyeing and processing is monitored so we use less and treat it responsibly.</p></div></article><article class="sfc"><figure><img src="assets/img/s-digital.webp" alt="Lower emissions, less paper" loading="lazy" decoding="async"><span class="sfc-n">06</span></figure><div class="sfc-b"><h3>Lower emissions, less paper</h3><p>We track energy use and emissions, and run orders and approvals digitally.</p></div></article></div>
     </div>
   </section>
 
   <section class="page-section sus-sdg">
-    <div class="container sus-sdg-in">
+    <div class="wide sus-sdg-in">
       <div><span class="sus-k">Global goals</span><h2>Aligned with the UN Sustainable Development Goals</h2><p>Our sustainability work supports these goals of the United Nations 2030 Agenda, through fair employment, responsible production and climate action.</p></div>
       <ul class="sdg-list"><li style="--c:#4c9f38"><b>3</b><span>Good health and well-being</span></li><li style="--c:#ff3a21"><b>5</b><span>Gender equality</span></li><li style="--c:#26bde2"><b>6</b><span>Clean water and sanitation</span></li><li style="--c:#fcc30b"><b>7</b><span>Affordable and clean energy</span></li><li style="--c:#a21942"><b>8</b><span>Decent work and economic growth</span></li><li style="--c:#fd6925"><b>9</b><span>Industry, innovation and infrastructure</span></li><li style="--c:#bf8b2e"><b>12</b><span>Responsible consumption and production</span></li><li style="--c:#3f7e44"><b>13</b><span>Climate action</span></li></ul>
     </div>
   </section>
 
-  <section class="page-section alt ab-how sus-mats">
-    <div class="container">
+  <section class="page-section sus-mats">
+    <div class="wide">
       <div class="head-row"><h2>Responsible materials</h2><p>Options we can build into your order.</p></div>
-      <div class="grid3c"><div class="scard sc-x"><span class="sc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 19H4.5l2.6-4.5M17 19h2.5l-2.6-4.5M12 4l1.3 2.2M9.5 8.3 12 4l2.5 4.3"/><path d="M7 19l2.5-4.3M17 19l-2.5-4.3M7 19h10"/></svg></span><span class="num">01</span><h3>Recycled fabrics</h3><p>Polyester and blends made from recycled fibres, with recycled content verified through recognised standards.</p></div><div class="scard sc-x"><span class="sc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="3"/><circle cx="8" cy="12" r="3"/><circle cx="16" cy="12" r="3"/><path d="M12 15v6M9 21h6"/></svg></span><span class="num">02</span><h3>Organic cotton</h3><p>Organic cotton options for shirts, uniforms and linings, sourced through certified supply chains.</p></div><div class="scard sc-x"><span class="sc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 15h9"/></svg></span><span class="num">03</span><h3>Safer materials</h3><p>Fabrics and leathers tested for harmful substances can be specified for your order on request.</p></div></div>
+      <div class="smc-grid"><article class="smc"><img src="assets/img/s-recycled.webp" alt="Recycled fabrics" loading="lazy" decoding="async"><div class="smc-b"><span class="smc-k">Material option</span><h3>Recycled fabrics</h3><p>Polyester and blends made from recycled fibres, with verified recycled content.</p></div></article><article class="smc"><img src="assets/img/s-cotton.webp" alt="Organic cotton" loading="lazy" decoding="async"><div class="smc-b"><span class="smc-k">Material option</span><h3>Organic cotton</h3><p>Organic cotton for shirts, uniforms and linings, from certified supply chains.</p></div></article><article class="smc"><img src="assets/img/f-sample.webp" alt="Safer materials" loading="lazy" decoding="async"><div class="smc-b"><span class="smc-k">Material option</span><h3>Safer materials</h3><p>Fabrics and leathers tested for harmful substances, specified on request.</p></div></article></div>
     </div>
   </section>
 
@@ -3526,7 +3556,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
   <header class="page-hero">
     <span class="ghost" aria-hidden="true" data-cms="pg_certificates.t01">Certified</span>
     <div class="container page-hero-inner">
-      <h1 data-cms="pg_certificates.t02">Certificates &amp; compliance</h1>
+      <h1 data-cms="pg_certificates.t02">Compliance</h1>
       <p data-cms="pg_certificates.t03">Certificates, compliance standards and test reports covering our facility and our products. Copies of any document are available on request.</p>
     </div>
   </header>
@@ -3544,9 +3574,9 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
   </section>
 
   <section class="page-section cmp-sec" id="compliance">
-    <div class="container">
-      <div class="head-row"><h2>Compliance standards</h2><p>International social, quality, environmental and material standards our production follows. Current certificates and audit reports are shared on request.</p></div>
-      <div class="cmp-grid"><article class="cmp cmp-social"><span class="cmp-badge" aria-hidden="true">BSCI</span><div><span class="cmp-k">Social compliance</span><h3>amfori BSCI</h3><span class="cmp-full">Business Social Compliance Initiative</span><p>A social compliance code for fair pay, working hours, health and safety and ethical business, checked through regular audits of the factory.</p></div></article><article class="cmp cmp-social"><span class="cmp-badge" aria-hidden="true">SEDEX</span><div><span class="cmp-k">Social compliance</span><h3>Sedex · SMETA</h3><span class="cmp-full">Supplier Ethical Data Exchange</span><p>One shared platform where buyers can see our ethical trade data: labour standards, health and safety, environment and business ethics.</p></div></article><article class="cmp cmp-social"><span class="cmp-badge" aria-hidden="true">WRAP</span><div><span class="cmp-k">Social compliance</span><h3>WRAP</h3><span class="cmp-full">Worldwide Responsible Accredited Production</span><p>Lawful, humane and ethical manufacturing, covering labour practices, workplace safety, the environment and customs compliance.</p></div></article><article class="cmp cmp-security"><span class="cmp-badge" aria-hidden="true">CTPAT</span><div><span class="cmp-k">Supply chain security</span><h3>CTPAT</h3><span class="cmp-full">Customs-Trade Partnership Against Terrorism</span><p>Supply chain security practices that protect each shipment from our production floor to the port of delivery.</p></div></article><article class="cmp cmp-quality"><span class="cmp-badge" aria-hidden="true">9001</span><div><span class="cmp-k">Quality & testing</span><h3>ISO 9001:2015</h3><span class="cmp-full">Quality Management System</span><p>A structured quality system for consistent products, clear processes and continual improvement on every order.</p></div></article><article class="cmp cmp-quality"><span class="cmp-badge" aria-hidden="true">17025</span><div><span class="cmp-k">Quality & testing</span><h3>ISO/IEC 17025</h3><span class="cmp-full">Testing and calibration laboratories</span><p>The international benchmark for reliable testing, so material and product results can be trusted by buyers and test bodies.</p></div></article><article class="cmp cmp-env"><span class="cmp-badge" aria-hidden="true">14001</span><div><span class="cmp-k">Environment</span><h3>ISO 14001:2015</h3><span class="cmp-full">Environmental Management System</span><p>A framework to measure, control and steadily reduce the environmental impact of our operations.</p></div></article><article class="cmp cmp-material"><span class="cmp-badge" aria-hidden="true">GOTS</span><div><span class="cmp-k">Sustainable materials</span><h3>GOTS</h3><span class="cmp-full">Global Organic Textile Standard</span><p>Organic fibre content backed by environmental and social criteria across the whole textile supply chain.</p></div></article><article class="cmp cmp-material"><span class="cmp-badge" aria-hidden="true">GRS</span><div><span class="cmp-k">Sustainable materials</span><h3>GRS</h3><span class="cmp-full">Global Recycled Standard</span><p>Verifies recycled content and its chain of custody, with social, environmental and chemical requirements.</p></div></article><article class="cmp cmp-material"><span class="cmp-badge" aria-hidden="true">RCS</span><div><span class="cmp-k">Sustainable materials</span><h3>RCS</h3><span class="cmp-full">Recycled Claim Standard</span><p>Tracks recycled raw material from its source through every stage to the finished product.</p></div></article><article class="cmp cmp-material"><span class="cmp-badge" aria-hidden="true">OCS</span><div><span class="cmp-k">Sustainable materials</span><h3>OCS</h3><span class="cmp-full">Organic Content Standard</span><p>Confirms the presence and amount of organic material in a finished product, traced through the chain.</p></div></article></div>
+    <div class="wide">
+      <div class="head-row"><h2>Compliance standards</h2><p>Current certificates and audit reports are shared on request.</p></div>
+      <div class="cmpr-list"><div class="cmpr cmp-social"><figure class="cmpr-pic"><img src="assets/img/f-sewing.webp" alt="Workers at sewing lines in the MECAXE facility" loading="lazy" decoding="async"><span class="cmpr-tag">Social compliance</span></figure><div class="cmpr-txt"><span class="cmp-k">Social compliance</span><h3>Fair, safe and ethical workplaces</h3><p>Independent social audits check pay, working hours, health and safety and ethical conduct on our production floor.</p><ul class="cmpr-std"><li><span class="cmp-badge">BSCI</span><div><b>amfori BSCI</b><span>Social audit for fair and safe working conditions.</span></div></li><li><span class="cmp-badge">SEDEX</span><div><b>Sedex · SMETA</b><span>Ethical trade data shared with buyers on one platform.</span></div></li><li><span class="cmp-badge">WRAP</span><div><b>WRAP</b><span>Lawful, humane and ethical manufacturing.</span></div></li></ul></div></div><div class="cmpr cmp-security rev"><figure class="cmpr-pic"><img src="assets/img/w-wholesale-2.webp" alt="Packed orders in the warehouse ready for dispatch" loading="lazy" decoding="async"><span class="cmpr-tag">Supply chain security</span></figure><div class="cmpr-txt"><span class="cmp-k">Supply chain security</span><h3>Every shipment protected</h3><p>Security practices keep each order safe from our production floor to the port of delivery.</p><ul class="cmpr-std"><li><span class="cmp-badge">CTPAT</span><div><b>CTPAT</b><span>Customs-Trade Partnership Against Terrorism for secure supply chains.</span></div></li></ul></div></div><div class="cmpr cmp-quality"><figure class="cmpr-pic"><img src="assets/img/f-sample.webp" alt="Quality inspection of a hi-vis jacket" loading="lazy" decoding="async"><span class="cmpr-tag">Quality & testing</span></figure><div class="cmpr-txt"><span class="cmp-k">Quality & testing</span><h3>Consistent quality, reliable results</h3><p>A documented quality system and recognised testing standards keep every order to the approved specification.</p><ul class="cmpr-std"><li><span class="cmp-badge">9001</span><div><b>ISO 9001:2015</b><span>Quality management and continual improvement.</span></div></li><li><span class="cmp-badge">17025</span><div><b>ISO/IEC 17025</b><span>Competence of testing and calibration laboratories.</span></div></li></ul></div></div><div class="cmpr cmp-env rev"><figure class="cmpr-pic"><img src="assets/img/factory-building.webp" alt="MECAXE International facility in Sialkot" loading="lazy" decoding="async"><span class="cmpr-tag">Environment</span></figure><div class="cmpr-txt"><span class="cmp-k">Environment</span><h3>Managing our footprint</h3><p>A structured system to measure, control and steadily reduce the environmental impact of our operations.</p><ul class="cmpr-std"><li><span class="cmp-badge">14001</span><div><b>ISO 14001:2015</b><span>Environmental management system.</span></div></li></ul></div></div><div class="cmpr cmp-material"><figure class="cmpr-pic"><img src="assets/img/f-cutting.webp" alt="Fabric being cut on the cutting tables" loading="lazy" decoding="async"><span class="cmpr-tag">Sustainable materials</span></figure><div class="cmpr-txt"><span class="cmp-k">Sustainable materials</span><h3>Traceable recycled and organic content</h3><p>Material standards verify recycled and organic content and trace it from source to the finished garment.</p><ul class="cmpr-std"><li><span class="cmp-badge">GOTS</span><div><b>GOTS</b><span>Global Organic Textile Standard.</span></div></li><li><span class="cmp-badge">GRS</span><div><b>GRS</b><span>Global Recycled Standard.</span></div></li><li><span class="cmp-badge">RCS</span><div><b>RCS</b><span>Recycled Claim Standard.</span></div></li><li><span class="cmp-badge">OCS</span><div><b>OCS</b><span>Organic Content Standard.</span></div></li></ul></div></div></div>
     </div>
   </section>
 
@@ -3593,7 +3623,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
 
   <section class="page-section" id="ex-past">
     <div class="container">
-      <div class="head-row"><h2 data-cms="pg_exhibitions.t20">Exhibition highlights</h2><p data-cms="pg_exhibitions.t21">International trade fairs where we have presented our collections.</p></div>
+      <div class="head-row"><h2 data-cms="pg_exhibitions.t20">Exhibition highlights</h2></div>
       <div class="past">
         <div class="pastcard"><span class="booth" aria-hidden="true"></span><h3 class="todo" data-cms="pg_exhibitions.t22">[Exhibition name]</h3><p class="todo" data-cms="pg_exhibitions.t23">[City] · [Year]</p></div>
         <div class="pastcard"><span class="booth" aria-hidden="true"></span><h3 class="todo" data-cms="pg_exhibitions.t24">[Exhibition name]</h3><p class="todo" data-cms="pg_exhibitions.t25">[City] · [Year]</p></div>
@@ -3605,8 +3635,8 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
 
   <section class="cta-band">
     <div class="container">
-      <h2 data-cms="pg_exhibitions.t30">Let us bring the show to you</h2>
-      <p data-cms="pg_exhibitions.t31">Request samples, or book a live video walkthrough of our collections with our team.</p>
+      <h2 data-cms="pg_exhibitions.t30">Can't make it to a show?</h2>
+      <p data-cms="pg_exhibitions.t31">We can send samples or arrange a video call whenever it suits you.</p>
       <div class="cta-btns"><button class="pill pill-gold" type="button" data-open-quote data-quote-msg="Please send me samples." data-cms="pg_exhibitions.t32">Request samples</button><a class="pill pill-light" href="#contact-us" data-cms="pg_exhibitions.t33">Contact Our Team</a></div>
     </div>
   </section>
