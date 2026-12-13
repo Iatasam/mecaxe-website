@@ -3196,9 +3196,9 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
 </section>
 
 <!-- Full-bleed slideshow -->
-<section class="bleed" id="bleed" aria-roledescription="carousel" aria-label="Factory and private label">
+<section class="bleed" id="bleed" aria-label="The factory">
   <video class="bleed-video" id="bleed-video" muted loop playsinline preload="none" data-poster="assets/brand-video-poster.webp" aria-hidden="true" tabindex="-1"><source data-src="assets/brand-video.mp4" type="video/mp4"></video>
-  <div class="bslide active" aria-roledescription="slide" aria-label="1 of 2">
+  <div class="bslide active">
     <svg class="art" viewBox="0 0 1600 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs><pattern id="matgrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 H0 V40" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1"/></pattern></defs>
       <rect width="1600" height="800" fill="#1d4a39"/><rect width="1600" height="800" fill="url(#matgrid)"/>
@@ -3213,32 +3213,10 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
       <path d="M520 380 L700 300" stroke="#c9ced3" stroke-width="9"/><circle cx="510" cy="386" r="16" fill="none" stroke="#c9ced3" stroke-width="7"/><circle cx="538" cy="410" r="16" fill="none" stroke="#c9ced3" stroke-width="7"/>
     </svg>
     <div class="bcopy">
-      <small data-cms="video_banner.s1_eyebrow">The factory</small>
-      <h2 data-cms="video_banner.s1_title">Manufactured under one roof</h2>
+      <h2 data-cms="video_banner.s1_title">The factory</h2>
       <p data-cms="video_banner.s1_text">Every garment moves from our cutting room through stitching, taping and finishing to a final quality inspection, all within our own facility.</p>
       <a class="pill pill-light" href="#strength" data-cms="video_banner.s1_button">Our Manufacturing Process</a>
     </div>
-  </div>
-  <div class="bslide" aria-roledescription="slide" aria-label="2 of 2">
-    <svg class="art" viewBox="0 0 1600 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <rect width="1600" height="800" fill="#2a2d31"/>
-      <g transform="rotate(-8 330 620)"><rect x="110" y="540" width="440" height="170" fill="#f2efe8"/><rect x="110" y="540" width="26" height="170" fill="#f2b51d"/><rect x="524" y="540" width="26" height="170" fill="#f2b51d"/>
-        <text x="330" y="642" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-style="italic" font-weight="800" font-size="74" fill="#151617">YOUR BRAND</text></g>
-      <g transform="rotate(12 1330 560)"><rect x="1230" y="430" width="200" height="250" fill="#c9ced3"/><circle cx="1330" cy="470" r="14" fill="#2a2d31"/>
-        <text x="1330" y="590" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700" font-size="90" fill="#151617">XL</text></g>
-      <use href="#g-parka" x="980" y="60" width="260" height="286" style="--g1:#1f2a44;--g2:#c9ced3;--g3:#f2b51d" transform="rotate(-10 1110 200)"/>
-    </svg>
-    <div class="bcopy">
-      <small data-cms="video_banner.s2_eyebrow">Private label</small>
-      <h2 data-cms="video_banner.s2_title">Your brand. Our manufacturing expertise</h2>
-      <p data-cms="video_banner.s2_text">Custom colours, sizes, woven labels, trims and packaging, produced to your exact specifications.</p>
-      <button class="pill pill-light" type="button" data-open-quote data-quote-msg="I am interested in private label / OEM manufacturing." data-cms="video_banner.s2_button">Start a Private Label Project</button>
-    </div>
-  </div>
-  <div class="hnav">
-    <button class="arrow" type="button" data-prev aria-label="Previous slide"><svg aria-hidden="true" style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button>
-    <div class="dots" role="group" aria-label="Choose slide"></div>
-    <button class="arrow" type="button" data-next aria-label="Next slide"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
   </div>
 </section>
 
@@ -5737,7 +5715,7 @@ function MXBOOT(DATA){
     });
     hero.addEventListener('mouseleave', function(){ setLayers(0, 0); });
   })();
-  slider($('#bleed'), '.bslide', 3000, true);
+  if ($$('#bleed .bslide').length > 1) slider($('#bleed'), '.bslide', 3000, true);
   (function(){ var v = $('#bleed-video'); if (!v) return;
     var armed = false;
     function arm(){
