@@ -1774,6 +1774,75 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1271",
+   "title": "Verdant AirMesh Assembly Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Assembly & Precision Gloves",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Amara palm · Breathable green mesh back",
+   "description": "Lightweight assembly gloves with a black Amara synthetic suede palm that gives a soft, close feel and steady grip on small parts and tools. The bright green mesh back lets air through to keep hands cool on long shifts, with grey reflective stripes across the back of the hand. Black Amara covers the fingertips, thumb and finger sides for extra wear, and a black hook-and-loop wrist strap with a pull tab gives a quick, secure fit.",
+   "images": [
+    "/assets/img/mx1271-front.webp",
+    "/assets/img/mx1271-palm.webp",
+    "/assets/img/mx1271-side.webp"
+   ],
+   "colors": [
+    {
+     "name": "Green / black",
+     "main": "#5fe05a",
+     "trim": "#141414",
+     "image": "/assets/img/mx1271-front.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Black Amara synthetic suede palm",
+    "Breathable green mesh back",
+    "Grey reflective stripes on the back",
+    "Hook-and-loop wrist strap with pull tab"
+   ],
+   "specs": [
+    {
+     "label": "Palm",
+     "value": "Black Amara synthetic suede"
+    },
+    {
+     "label": "Back",
+     "value": "Green breathable mesh fabric"
+    },
+    {
+     "label": "Fingertips & thumb",
+     "value": "Black Amara"
+    },
+    {
+     "label": "Reflective",
+     "value": "Grey reflective stripes on the back"
+    },
+    {
+     "label": "Cuff",
+     "value": "Hook-and-loop wrist strap with pull tab"
+    },
+    {
+     "label": "Use",
+     "value": "Assembly, maintenance, warehousing, light handling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 2,
+    "rating_3": 1
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1270",
    "title": "Voltline Hi-Vis Assembly Gloves",
    "published": true,
