@@ -2388,6 +2388,58 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
 #page-contact-us .c-hero .ghost{z-index:1}
 
 .commit-list .n svg{width:26px;height:26px;fill:var(--gold);margin-top:2px;filter:drop-shadow(0 0 8px rgba(167,189,5,.35))}
+
+/* Order process v2 */
+.op2{position:relative;overflow:hidden;background:radial-gradient(1200px 600px at 85% -10%,rgba(167,189,5,.12),transparent 60%),linear-gradient(160deg,#172b46 0%,#0f1d31 55%,#0a1422 100%);padding:clamp(60px,7vw,104px) 0}
+.op2::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(180deg,#000,transparent 75%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 75%);pointer-events:none}
+.op2 .wide{position:relative}
+.op2-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:end;margin-bottom:clamp(32px,4vw,52px)}
+.op2-k{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#cbe36b}
+.op2-k::before{content:"";width:28px;height:2px;background:#a7bd05}
+.op2-head h2{color:#fff;font-size:clamp(36px,3.6vw,56px);font-weight:600;margin:10px 0 12px;line-height:1.05}
+.op2-head p{color:rgba(255,255,255,.75);font-size:17px;max-width:54ch;margin:0}
+.op2-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.op2-facts div{padding:18px 18px 16px;border-inline-start:1px solid rgba(255,255,255,.1)}
+.op2-facts div:first-child{border-inline-start:0}
+.op2-facts strong{display:block;font-family:var(--font-head);font-size:clamp(24px,2vw,32px);font-weight:600;color:#d9e021;line-height:1}
+.op2-facts span{display:block;margin-top:8px;font-size:12.5px;line-height:1.35;color:rgba(255,255,255,.68)}
+.op2-track{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:22px}
+.op2-line{position:absolute;left:calc(100%/12);right:calc(100%/12);top:34px;height:2px;background:rgba(255,255,255,.14);pointer-events:none}
+.op2-line i{display:block;height:100%;width:0;background:linear-gradient(90deg,#a7bd05,#d9e021);box-shadow:0 0 12px rgba(217,224,33,.6);transition:width .7s cubic-bezier(.2,.7,.2,1)}
+.op2-tab{position:relative;display:grid;justify-items:center;gap:10px;padding:0;border:0;background:none;color:#fff;cursor:pointer;text-align:center}
+.op2-th{position:relative;z-index:1;width:68px;height:68px;border-radius:50%;overflow:hidden;border:2px solid rgba(255,255,255,.22);background:#0f1d31;transition:transform .35s,border-color .35s,box-shadow .35s}
+.op2-th img{width:100%;height:100%;object-fit:cover;filter:grayscale(.6) brightness(.7);transition:filter .35s}
+.op2-tab.done .op2-th{border-color:rgba(167,189,5,.6)}
+.op2-tab.on .op2-th{transform:scale(1.12);border-color:#d9e021;box-shadow:0 0 0 6px rgba(217,224,33,.14),0 14px 30px -10px rgba(0,0,0,.6)}
+.op2-tab.on img,.op2-tab:hover img{filter:none}
+.op2-tt small{display:block;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+.op2-tt b{display:block;font-size:15px;font-weight:700;color:rgba(255,255,255,.8);margin-top:2px}
+.op2-tab.on .op2-tt b{color:#fff}.op2-tab.on .op2-tt small{color:#cbe36b}
+.op2-tab:focus-visible .op2-th{outline:2px solid #fff;outline-offset:4px}
+.op2-stage{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;overflow:hidden;min-height:400px}
+.op2-pic{position:relative;margin:0;min-height:320px;background:#0a1422}
+.op2-im{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .8s ease,transform 6s ease}
+.op2-im.on{opacity:1;transform:scale(1)}
+.op2-pic::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,rgba(15,29,49,.55)),linear-gradient(0deg,rgba(10,20,34,.55),transparent 40%)}
+.op2-cnt{position:absolute;left:20px;bottom:18px;z-index:1;padding:8px 14px;border-radius:99px;background:rgba(10,20,34,.7);border:1px solid rgba(255,255,255,.2);color:#fff;font-size:13px;font-weight:700;letter-spacing:.06em;backdrop-filter:blur(6px)}
+.op2-body{padding:clamp(26px,3.2vw,48px);display:grid;align-content:center;gap:12px;color:#fff}
+.op2-body.in>*{animation:op2In .6s cubic-bezier(.2,.7,.2,1) both}
+.op2-body.in>*:nth-child(2){animation-delay:.05s}.op2-body.in>*:nth-child(3){animation-delay:.1s}.op2-body.in>*:nth-child(4){animation-delay:.15s}.op2-body.in>*:nth-child(5){animation-delay:.2s}
+@keyframes op2In{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.op2-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#a7bd05,#d9e021);color:#13233a}
+.op2-ic svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.op2-ph{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#cbe36b}
+.op2-body h3{color:#fff;font-size:clamp(26px,2.4vw,36px);font-weight:600;line-height:1.1;margin:0}
+.op2-body p{margin:0;color:rgba(255,255,255,.8);font-size:16.5px;line-height:1.7;max-width:56ch}
+.op2-body ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:9px}
+.op2-body li{position:relative;padding-inline-start:30px;font-weight:600;font-size:15px;color:#fff}
+.op2-body li::before{content:"";position:absolute;inset-inline-start:0;top:2px;width:19px;height:19px;border-radius:50%;background:rgba(167,189,5,.18) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d9e021' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
+.op2-bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.08)}
+.op2-bar i{display:block;height:100%;width:0;background:#d9e021}
+.op2 .op-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+@media (max-width:1000px){.op2-top{grid-template-columns:1fr}.op2-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.op2-facts div:nth-child(3){border-inline-start:0}.op2-facts div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.1)}.op2-stage{grid-template-columns:1fr}.op2-pic{min-height:0;aspect-ratio:16/10}}
+@media (max-width:760px){.op2-track{display:flex;overflow-x:auto;gap:18px;padding:4px 2px 8px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent)}.op2-track::-webkit-scrollbar{display:none}.op2-tab{flex:0 0 84px}.op2-line{display:none}.op2-th{width:58px;height:58px}.op2-tt b{font-size:13px}}
+@media (prefers-reduced-motion:reduce){.op2-im,.op2-line i{transition:none}.op2-body.in>*{animation:none}}
 </style>
 </head>
 <body>
@@ -3211,27 +3263,24 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
   </div>
 </section>
 
-<!-- Order process: six steps round a wheel -->
-<section class="oproc pf" aria-labelledby="op-title">
-  <div class="container pf-grid">
-    <div class="pf-side" data-reveal>
-      <div class="op-head">
+<!-- Order process: interactive stage stepper -->
+<section class="oproc op2" aria-labelledby="op-title">
+  <div class="wide">
+    <div class="op2-top" data-reveal>
+      <div class="op2-head">
+        <span class="op2-k">Our order process</span>
         <h2 id="op-title" data-cms="process.title">From inquiry to delivery</h2>
-        <p data-cms="process.text">Get wholesale, private label and repeat orders</p>
+        <p data-cms="process.text">One transparent, fully managed path for wholesale, private label and repeat orders, controlled in-house at every stage.</p>
       </div>
-      <p class="pf-para" data-cms="process.paragraph">Every order follows one clear path. You send us the products, quantities, sizes and any standard they must meet, and we make a sample so you can check fit, materials and branding. Once you approve it, patterns are cut from your chosen fabric, leather or hi-vis material, and skilled tailors stitch every piece, with checks at each stage in our Sialkot facility. Your logo is added by embroidery, printing or woven labels, every piece is inspected, and the cartons are packed and labelled to your instructions and shipped worldwide.</p>
+      <div class="op2-facts"><div><strong>7 days</strong><span>Sample ready, working days</span></div><div><strong>50 pcs</strong><span>MOQ per item · 20 per style</span></div><div><strong>100,000</strong><span>Units per month capacity</span></div><div><strong>40+</strong><span>Export countries served</span></div></div>
     </div>
-    <div class="pf-wheel" data-reveal>
-      <div class="pf-hub" aria-hidden="true"><img class="pf-hi" alt=""><img class="pf-hi" alt=""></div>
-      <ol class="pf-steps">
-        <li class="pf-step" style="left:50.00%;top:11.00%"><button type="button" class="pf-node" aria-label="R&amp;D"><img src="assets/img/f-inquiry.webp" width="760" height="573" alt="" loading="lazy" decoding="async"></button><div class="pf-copy"><span class="pf-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5C4 5.1 5.1 4 6.5 4h11C18.9 4 20 5.1 20 6.5v8c0 1.4-1.1 2.5-2.5 2.5H10l-4.5 3.5V17h0C4.7 16.8 4 15.9 4 14.9Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 9h8M8 12.5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><h3 data-cms="process.s1_title">R&amp;D</h3><p data-cms="process.s1_text">Our development team researches materials, patterns and standards to engineer each product for the job it has to do.</p></div></li>
-        <li class="pf-step" style="left:83.77%;top:30.50%"><button type="button" class="pf-node" aria-label="Sample"><img src="assets/img/f-sample.webp" width="760" height="573" alt="" loading="lazy" decoding="async"></button><div class="pf-copy"><span class="pf-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5L5 6 3 10.5l3 1.5 1-2v10h10v-10l1 2 3-1.5L19 6l-4-2.5c-.5 1.5-1.6 2.3-3 2.3S9.5 5 9 3.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 14l1.6 1.6L15 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-cms="process.s2_title">Sample</h3><p data-cms="process.s2_text">We make a sample so you can check fit, materials and branding before production.</p></div></li>
-        <li class="pf-step" style="left:83.77%;top:69.50%"><button type="button" class="pf-node" aria-label="Cutting"><img src="assets/img/f-cutting.webp" width="760" height="573" alt="" loading="lazy" decoding="async"></button><div class="pf-copy"><span class="pf-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="7" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="17" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 8.6 20 17.5M8.2 15.4 20 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><h3 data-cms="process.s3_title">Cutting</h3><p data-cms="process.s3_text">Once you approve the sample, patterns are cut from your chosen fabric, leather or hi-vis material.</p></div></li>
-        <li class="pf-step" style="left:50.00%;top:89.00%"><button type="button" class="pf-node" aria-label="Stitching"><img src="assets/img/f-sewing.webp" width="760" height="573" alt="" loading="lazy" decoding="async"></button><div class="pf-copy"><span class="pf-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V10l5 3V10l5 3V10l5 3V4h3v16Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M7 17h2M12 17h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><h3 data-cms="process.s4_title">Stitching</h3><p data-cms="process.s4_text">Skilled tailors stitch every piece, with checks at each stage in our Sialkot facility.</p></div></li>
-        <li class="pf-step" style="left:16.23%;top:69.50%"><button type="button" class="pf-node" aria-label="Branding"><img src="assets/img/w-branding.webp" width="1022" height="771" alt="" loading="lazy" decoding="async"></button><div class="pf-copy"><span class="pf-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2.2 2.2L15.5 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 data-cms="process.s5_title">Branding</h3><p data-cms="process.s5_text">Your logo is added by embroidery, printing or woven labels, and every piece is inspected.</p></div></li>
-        <li class="pf-step" style="left:16.23%;top:30.50%"><button type="button" class="pf-node" aria-label="Quality Assurance"><img src="assets/img/f-packing.webp" width="760" height="573" alt="" loading="lazy" decoding="async"></button><div class="pf-copy"><span class="pf-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 6.5h11v9h-11ZM13.5 9.5h4l3 3v3h-7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="6.5" cy="17.5" r="1.8" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="17.5" r="1.8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><h3 data-cms="process.s6_title">Quality Assurance</h3><p data-cms="process.s6_text">Every piece is inspected against your specification and the relevant standard before it is packed and shipped worldwide.</p></div></li>
-      </ol>
+    <div class="op2-track" role="tablist" aria-label="Order stages" data-reveal><span class="op2-line" aria-hidden="true"><i></i></span><button type="button" class="op2-tab" role="tab" aria-selected="false" aria-controls="op2-pane"><span class="op2-th"><img src="assets/img/f-inquiry.webp" width="760" height="573" alt="" loading="lazy" decoding="async"></span><span class="op2-tt"><small>Pre-production</small><b data-cms="process.s1_title">R&amp;D</b></span></button><button type="button" class="op2-tab" role="tab" aria-selected="false" aria-controls="op2-pane"><span class="op2-th"><img src="assets/img/f-sample.webp" width="760" height="573" alt="" loading="lazy" decoding="async"></span><span class="op2-tt"><small>Pre-production</small><b data-cms="process.s2_title">Sample</b></span></button><button type="button" class="op2-tab" role="tab" aria-selected="false" aria-controls="op2-pane"><span class="op2-th"><img src="assets/img/f-cutting.webp" width="760" height="573" alt="" loading="lazy" decoding="async"></span><span class="op2-tt"><small>Production</small><b data-cms="process.s3_title">Cutting</b></span></button><button type="button" class="op2-tab" role="tab" aria-selected="false" aria-controls="op2-pane"><span class="op2-th"><img src="assets/img/f-sewing.webp" width="760" height="573" alt="" loading="lazy" decoding="async"></span><span class="op2-tt"><small>Production</small><b data-cms="process.s4_title">Stitching</b></span></button><button type="button" class="op2-tab" role="tab" aria-selected="false" aria-controls="op2-pane"><span class="op2-th"><img src="assets/img/w-branding.webp" width="1022" height="771" alt="" loading="lazy" decoding="async"></span><span class="op2-tt"><small>Finishing</small><b data-cms="process.s5_title">Branding</b></span></button><button type="button" class="op2-tab" role="tab" aria-selected="false" aria-controls="op2-pane"><span class="op2-th"><img src="assets/img/f-packing.webp" width="760" height="573" alt="" loading="lazy" decoding="async"></span><span class="op2-tt"><small>Dispatch</small><b data-cms="process.s6_title">Quality Assurance</b></span></button></div>
+    <div class="op2-stage" id="op2-pane" role="tabpanel" data-reveal>
+      <figure class="op2-pic"><img class="op2-im on" alt=""><img class="op2-im" alt=""><span class="op2-cnt" aria-hidden="true"></span></figure>
+      <div class="op2-body"></div>
+      <span class="op2-bar" aria-hidden="true"><i></i></span>
     </div>
+    <div class="op2-src" hidden><div class="op2-data" hidden><span class="op2-ic"><svg viewBox="0 0 24 24"><path d="M4 6.5C4 5.1 5.1 4 6.5 4h11C18.9 4 20 5.1 20 6.5v8c0 1.4-1.1 2.5-2.5 2.5H10l-4.5 3.5V17C4.7 16.8 4 15.9 4 14.9Z"/><path d="M8 9h8M8 12.5h5"/></svg></span><span class="op2-ph">Pre-production</span><h3>Development &amp; engineering</h3><p data-cms="process.s1_text">Share your specification and our developers evaluate fabrics, trims, construction and the applicable EN or ISO standards, then engineer the product precisely for its working environment.</p><ul><li>Material and trim recommendations</li><li>Standards and compliance review</li><li>Detailed, transparent quotation</li></ul></div><div class="op2-data" hidden><span class="op2-ic"><svg viewBox="0 0 24 24"><path d="M9 3.5L5 6 3 10.5l3 1.5 1-2v10h10v-10l1 2 3-1.5L19 6l-4-2.5c-.5 1.5-1.6 2.3-3 2.3S9.5 5 9 3.5Z"/></svg></span><span class="op2-ph">Pre-production</span><h3>Pre-production sample</h3><p data-cms="process.s2_text">A sample is built to your exact specification and ready in 7 working days, so you can verify fit, materials, colours and branding before a single bulk piece is cut.</p><ul><li>Physical sample in 7 working days</li><li>Fit, size and comfort feedback</li><li>Written approval before bulk</li></ul></div><div class="op2-data" hidden><span class="op2-ic"><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="2.6"/><circle cx="6" cy="17" r="2.6"/><path d="M8.2 8.6 20 18M8.2 15.4 20 6"/></svg></span><span class="op2-ph">Production</span><h3>Precision cutting</h3><p data-cms="process.s3_text">Patterns are graded across the full size range and cut from approved, shade-matched fabric, leather or hi-vis material on optimised marker layouts that minimise waste.</p><ul><li>Graded patterns for every size</li><li>Shade-matched material lots</li><li>Optimised, low-waste markers</li></ul></div><div class="op2-data" hidden><span class="op2-ic"><svg viewBox="0 0 24 24"><path d="M3 20V10l5 3V10l5 3V10l5 3V4h3v16Z"/><path d="M7 17h2M12 17h2"/></svg></span><span class="op2-ph">Production</span><h3>Skilled assembly</h3><p data-cms="process.s4_text">Experienced operators assemble each garment on dedicated lines, reinforcing every stress point, with in-line inspection at each critical operation.</p><ul><li>Reinforced seams and stress points</li><li>In-line quality checks</li><li>Consistent finish across the run</li></ul></div><div class="op2-data" hidden><span class="op2-ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6Z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span><span class="op2-ph">Finishing</span><h3>Branding &amp; personalisation</h3><p data-cms="process.s5_text">Your identity is applied through embroidery, screen or heat-transfer printing and woven labels, matched to your artwork, colours and placement guidelines.</p><ul><li>Logo placement to your tech pack</li><li>Custom labels and hang tags</li><li>Colour-matched threads and inks</li></ul></div><div class="op2-data" hidden><span class="op2-ic"><svg viewBox="0 0 24 24"><path d="M2.5 6.5h11v9h-11ZM13.5 9.5h4l3 3v3h-7Z"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/></svg></span><span class="op2-ph">Dispatch</span><h3>Final inspection &amp; dispatch</h3><p data-cms="process.s6_text">Every piece is inspected against your specification and the relevant standard, then packed, carton-marked and shipped worldwide with complete export documentation.</p><ul><li>Final inspection before packing</li><li>Custom packing and carton marks</li><li>Export documents for 40+ countries</li></ul></div></div>
     <div class="op-cta" data-reveal><button class="pill pill-gold" type="button" data-open-quote data-cms="home_more.t09">Request a Quotation</button><a class="pill pill-light" href="https://wa.me/923037007998" target="_blank" rel="noopener" data-cms="home_more.t10">Ask on WhatsApp</a></div>
   </div>
 </section>
@@ -4443,7 +4492,7 @@ function MXBOOT(DATA){
     if (Array.isArray(S.reel)) buildReel(S.reel);
     var I = S.images || {};
     function setImgs(sel, arr){ if (!arr || !arr.length) return; $$(sel).forEach(function(el, k){ if (!arr[k]) return; var e = ent(arr[k]); if (e.image) el.src = mxPath(e.image); if (e.video) addVideo(el.parentNode, e.video); }); }
-    setImgs('.pf-node img', I.process); setImgs('.rmedia img', I.partner);
+    setImgs('.op2-tab img', I.process); setImgs('.rmedia img', I.partner);
     var IN = ent(I.intro), fp = $('#fx-photo');
     if (fp){
       var fi = $(':scope > img', fp);
@@ -5446,7 +5495,7 @@ function MXBOOT(DATA){
   (function(){
     if (!('IntersectionObserver' in window)) return;
     function watch(el, cls, margin){ if (!el) return; new IntersectionObserver(function(en){ el.classList.toggle(cls, !en[en.length - 1].isIntersecting); }, {rootMargin: margin || '120px 0px'}).observe(el); }
-    watch($('#hero'), 'hero-off', '0px'); watch($('.cert-reel'), 'is-off'); watch($('.oproc.pf'), 'is-off');
+    watch($('#hero'), 'hero-off', '0px'); watch($('.cert-reel'), 'is-off'); 
   })();
 
   // ---------- 360 turntable: alpha-packed video (colour left half, matte right half) drawn with WebGL ----------
@@ -5678,21 +5727,34 @@ function MXBOOT(DATA){
   $$('#hero .kshow').forEach(function(kx){ if (!kx._list) buildShow(kx, kitDefault(), kx.closest('.hslide').classList.contains('active'), 'group'); initShow(kx); });
 
 
-  // ---------- Process Flow: the centre shows one step at a time; it moves on by itself while on screen ----------
+  // ---------- Order process: stage stepper, moves on by itself while on screen ----------
   (function(){
-    var root = $('.oproc.pf'); if (!root) return;
-    var steps = $$('.pf-step', root), n = steps.length; if (!n) return;
-    var hub = $$('.pf-hi', root), cur = -1, hl = 0, timer = 0, inView = false, hover = false, HOLD = 4200;
+    var root = $('.oproc.op2'); if (!root) return;
+    var tabs = $$('.op2-tab', root), data = $$('.op2-data', root), n = tabs.length; if (!n) return;
+    var ims = $$('.op2-im', root), body = $('.op2-body', root), cnt = $('.op2-cnt', root), bar = $('.op2-bar i', root), line = $('.op2-line i', root);
+    var cur = -1, hl = 0, timer = 0, inView = false, hover = false, HOLD = 6000;
     function set(k){
       k = ((k % n) + n) % n; if (k === cur) return; cur = k;
-      steps.forEach(function(s, j){ s.classList.toggle('on', j === k); s.classList.toggle('done', j < k); });
-      var s = steps[k], im = $('.pf-node img', s), nx = hub[hl ^ 1];
-      if (im && nx){ nx.src = im.getAttribute('src'); hub[hl].classList.remove('on'); nx.classList.add('on'); hl ^= 1; }
+      tabs.forEach(function(t, j){ t.classList.toggle('on', j === k); t.classList.toggle('done', j < k); t.setAttribute('aria-selected', j === k ? 'true' : 'false'); });
+      line.style.width = (n > 1 ? (k / (n - 1)) * 100 : 0) + '%';
+      var src = $('img', tabs[k]).getAttribute('src'), nx = ims[hl ^ 1];
+      nx.src = src; ims[hl].classList.remove('on'); nx.classList.add('on'); hl ^= 1;
+      body.classList.remove('in'); body.innerHTML = data[k].innerHTML; void body.offsetWidth; body.classList.add('in');
+      cnt.textContent = $('b', tabs[k]).textContent;
+      var tr = tabs[k].parentNode; if (tr.scrollWidth > tr.clientWidth + 4) tr.scrollTo({left: Math.max(0, tabs[k].offsetLeft - 16), behavior: 'smooth'});
+      bar.style.transition = 'none'; bar.style.width = '0%';
     }
-    function loop(){ clearTimeout(timer); if (!reduce && inView && !hover && !document.hidden) timer = setTimeout(function(){ set(cur + 1); loop(); }, HOLD); }
-    steps.forEach(function(s, j){ $('.pf-node', s).addEventListener('click', function(){ set(j); loop(); }); });
-    root.addEventListener('mouseenter', function(){ hover = true; clearTimeout(timer); });
-    root.addEventListener('mouseleave', function(){ hover = false; loop(); });
+    function loop(){
+      clearTimeout(timer);
+      if (!reduce && inView && !hover && !document.hidden){
+        void bar.offsetWidth; bar.style.transition = 'width ' + HOLD + 'ms linear'; bar.style.width = '100%';
+        timer = setTimeout(function(){ set(cur + 1); loop(); }, HOLD);
+      } else { bar.style.transition = 'none'; }
+    }
+    tabs.forEach(function(t, j){ t.addEventListener('click', function(){ set(j); loop(); }); });
+    var stage = $('.op2-stage', root);
+    stage.addEventListener('mouseenter', function(){ hover = true; loop(); });
+    stage.addEventListener('mouseleave', function(){ hover = false; bar.style.transition = 'none'; bar.style.width = '0%'; loop(); });
     if ('IntersectionObserver' in window) new IntersectionObserver(function(en){ inView = en[en.length - 1].isIntersecting; loop(); }, {threshold:.25}).observe(root);
     document.addEventListener('visibilitychange', loop);
     set(0);
