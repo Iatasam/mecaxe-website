@@ -2381,6 +2381,13 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
 #page-certificates .cmpr{background:#fff;box-shadow:0 22px 46px -38px rgba(15,42,29,.55)}
 #page-certificates .cmpr-std li{background:#f6faf3}
 .cmpr-p{margin:0;font-size:16.5px;line-height:1.7;color:#3b4652;max-width:60ch}
+
+#page-about-us .ab-hero{padding-bottom:56px}
+#page-contact-us .c-hero{background:#0f1114 url(assets/img/contact-map-sm.webp) center/cover no-repeat}
+@media (min-width:1001px){#page-contact-us .c-hero{background-image:url(assets/img/contact-map.webp)}}
+#page-contact-us .c-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,12,15,.88) 0%,rgba(10,12,15,.55) 50%,rgba(10,12,15,.15) 100%)}
+#page-contact-us .c-hero .page-hero-inner{position:relative;z-index:1}
+#page-contact-us .c-hero .ghost{z-index:1}
 </style>
 </head>
 <body>
@@ -3289,12 +3296,11 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
 
 <!-- ===== Page: About Us ===== -->
 <article class="page" id="page-about-us" data-title="About Us" hidden>
-  <header class="page-hero">
+  <header class="page-hero ab-hero">
     <span class="ghost" aria-hidden="true" data-cms="pg_about_us.t01">About</span>
     <div class="container page-hero-inner">
       <small data-cms="pg_about_us.t02">About us</small>
       <h1 data-cms="about.title">Manufacturing excellence, delivered worldwide</h1>
-      <p data-cms="about.intro">Established in 2010, MECAXE International is a vertically integrated manufacturer and exporter of safety workwear, motorbike apparel, uniforms and costumes, supplying distributors, contractors and global brands in more than 40 countries from Sialkot, Pakistan.</p>
     </div>
   </header>
   <section class="facts" aria-label="MECAXE International at a glance">
@@ -3465,7 +3471,8 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
         <h2>Our approach</h2>
         <p>Because cutting, stitching, finishing and inspection all happen under one roof, we can see where energy, water and materials are used, and improve each step ourselves instead of relying on others.</p>
         <p>Our aim is simple: make durable products that last longer, waste less while making them, and treat our people and our community fairly along the way.</p>
-        <ul class="sus-ticks"><li>Durable products that need replacing less often</li><li>Less waste, energy and water in production</li><li>A safe, fair workplace for every worker</li></ul>
+        <p>Every change is judged by its effect on quality, cost and the people who make our garments, so the improvements we make are practical and lasting. We also work closely with buyers on their own sustainability targets, from recycled fabrics and organic cotton to low-plastic packaging and consolidated shipments.</p>
+        <ul class="sus-ticks"><li>Durable products that need replacing less often</li><li>Less waste, energy and water in production</li><li>Recycled and organic material options</li><li>Eco-friendly, low-plastic packaging</li><li>A safe, fair workplace for every worker</li></ul>
       </div>
       <div class="art-box sus-pic"><img src="assets/img/factory-building.webp" alt="MECAXE International manufacturing facility in Sialkot" loading="lazy" decoding="async"></div>
     </div>
@@ -3474,7 +3481,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
   <section class="page-section alt sus-pillars">
     <div class="wide">
       <div class="head-row"><h2>Where we focus</h2><p>Six areas where we work to reduce our footprint.</p></div>
-      <div class="sfc-grid"><article class="sfc"><figure><img src="assets/img/f-cutting.webp" alt="Greener production" loading="lazy" decoding="async"><span class="sfc-n">01</span></figure><div class="sfc-b"><h3>Greener production</h3><p>Efficient cutting layouts, reuse of offcuts and sorted waste keep material losses low.</p></div></article><article class="sfc"><figure><img src="assets/img/f-packing.webp" alt="Sustainable packaging" loading="lazy" decoding="async"><span class="sfc-n">02</span></figure><div class="sfc-b"><h3>Sustainable packaging</h3><p>Recyclable cartons, kraft paper and less plastic, with plastic-free packing on request.</p></div></article><article class="sfc"><figure><img src="assets/img/f-inquiry.webp" alt="Responsible sourcing" loading="lazy" decoding="async"><span class="sfc-n">03</span></figure><div class="sfc-b"><h3>Responsible sourcing</h3><p>Trusted mills and tanneries that share our standards on environment, labour and traceability.</p></div></article><article class="sfc"><figure><img src="assets/img/s-energy.webp" alt="Cleaner energy" loading="lazy" decoding="async"><span class="sfc-n">04</span></figure><div class="sfc-b"><h3>Cleaner energy</h3><p>Energy-efficient machines and lighting, and a steady move towards renewable power.</p></div></article><article class="sfc"><figure><img src="assets/img/s-water.webp" alt="Water care" loading="lazy" decoding="async"><span class="sfc-n">05</span></figure><div class="sfc-b"><h3>Water care</h3><p>Water used in dyeing and processing is monitored so we use less and treat it responsibly.</p></div></article><article class="sfc"><figure><img src="assets/img/s-digital.webp" alt="Lower emissions, less paper" loading="lazy" decoding="async"><span class="sfc-n">06</span></figure><div class="sfc-b"><h3>Lower emissions, less paper</h3><p>We track energy use and emissions, and run orders and approvals digitally.</p></div></article></div>
+      <div class="sfc-grid"><article class="sfc"><figure><img src="assets/img/f-cutting.webp" alt="Greener production" loading="lazy" decoding="async"></figure><div class="sfc-b"><h3>Greener production</h3><p>Efficient cutting layouts, reuse of offcuts and sorted waste keep material losses low.</p></div></article><article class="sfc"><figure><img src="assets/img/f-packing.webp" alt="Sustainable packaging" loading="lazy" decoding="async"></figure><div class="sfc-b"><h3>Sustainable packaging</h3><p>Recyclable cartons, kraft paper and less plastic, with plastic-free packing on request.</p></div></article><article class="sfc"><figure><img src="assets/img/f-inquiry.webp" alt="Responsible sourcing" loading="lazy" decoding="async"></figure><div class="sfc-b"><h3>Responsible sourcing</h3><p>Trusted mills and tanneries that share our standards on environment, labour and traceability.</p></div></article><article class="sfc"><figure><img src="assets/img/s-energy.webp" alt="Cleaner energy" loading="lazy" decoding="async"></figure><div class="sfc-b"><h3>Cleaner energy</h3><p>Energy-efficient machines and lighting, and a steady move towards renewable power.</p></div></article><article class="sfc"><figure><img src="assets/img/s-water.webp" alt="Water care" loading="lazy" decoding="async"></figure><div class="sfc-b"><h3>Water care</h3><p>Water used in dyeing and processing is monitored so we use less and treat it responsibly.</p></div></article><article class="sfc"><figure><img src="assets/img/s-digital.webp" alt="Lower emissions, less paper" loading="lazy" decoding="async"></figure><div class="sfc-b"><h3>Lower emissions, less paper</h3><p>We track energy use and emissions, and run orders and approvals digitally.</p></div></article></div>
     </div>
   </section>
 
@@ -3636,8 +3643,8 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     <span class="ghost" aria-hidden="true" data-cms="pg_exhibitions.t01">Expo</span>
     <div class="container page-hero-inner">
       <small data-cms="pg_exhibitions.t02">Exhibitions</small>
-      <h1 data-cms="pg_exhibitions.t03">Meet us at trade shows</h1>
-      <p data-cms="pg_exhibitions.t04">We present our safety workwear and motorbike wear collections at international trade fairs. Visit our stand to examine samples, assess our quality and discuss wholesale and private label opportunities with our team.</p>
+      <h1 data-cms="pg_exhibitions.t03">Our presence at international trade fairs</h1>
+      <p data-cms="pg_exhibitions.t04">Over the years we have presented our safety workwear and motorbike wear collections at international trade fairs, meeting distributors, importers and brands from around the world.</p>
     </div>
   </header>
 
@@ -3645,10 +3652,10 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     <div class="container">
       <div class="head-row"><h2 data-cms="pg_exhibitions.t20">Exhibition highlights</h2></div>
       <div class="past">
-        <div class="pastcard"><span class="booth" aria-hidden="true"></span><h3 class="todo" data-cms="pg_exhibitions.t22">[Exhibition name]</h3><p class="todo" data-cms="pg_exhibitions.t23">[City] · [Year]</p></div>
-        <div class="pastcard"><span class="booth" aria-hidden="true"></span><h3 class="todo" data-cms="pg_exhibitions.t24">[Exhibition name]</h3><p class="todo" data-cms="pg_exhibitions.t25">[City] · [Year]</p></div>
-        <div class="pastcard"><span class="booth" aria-hidden="true"></span><h3 class="todo" data-cms="pg_exhibitions.t26">[Exhibition name]</h3><p class="todo" data-cms="pg_exhibitions.t27">[City] · [Year]</p></div>
-        <div class="pastcard"><span class="booth" aria-hidden="true"></span><h3 class="todo" data-cms="pg_exhibitions.t28">[Exhibition name]</h3><p class="todo" data-cms="pg_exhibitions.t29">[City] · [Year]</p></div>
+        <div class="pastcard"><span class="booth" aria-hidden="true"></span><h3 class="todo" data-cms="pg_exhibitions.t22">[Exhibition name]</h3><p class="todo" data-cms="pg_exhibitions.t23">[Country] · [Year]</p></div>
+        <div class="pastcard"><span class="booth" aria-hidden="true"></span><h3 class="todo" data-cms="pg_exhibitions.t24">[Exhibition name]</h3><p class="todo" data-cms="pg_exhibitions.t25">[Country] · [Year]</p></div>
+        <div class="pastcard"><span class="booth" aria-hidden="true"></span><h3 class="todo" data-cms="pg_exhibitions.t26">[Exhibition name]</h3><p class="todo" data-cms="pg_exhibitions.t27">[Country] · [Year]</p></div>
+        <div class="pastcard"><span class="booth" aria-hidden="true"></span><h3 class="todo" data-cms="pg_exhibitions.t28">[Exhibition name]</h3><p class="todo" data-cms="pg_exhibitions.t29">[Country] · [Year]</p></div>
       </div>
     </div>
   </section>
@@ -3712,7 +3719,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
 
 <!-- ===== Page: Contact Us ===== -->
 <article class="page" id="page-contact-us" data-title="Contact Us" hidden>
-  <header class="page-hero">
+  <header class="page-hero c-hero">
     <span class="ghost" aria-hidden="true" data-cms="pg_contact_us.t01">Contact</span>
     <div class="container page-hero-inner">
       <h1 data-cms="pg_contact_us.t03">Get in touch</h1>
