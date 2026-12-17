@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Line animation demo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@500..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Fira Sans',sans-serif;background:#eee;color:#13233a}
+h2,h3{font-family:'Big Shoulders',sans-serif;margin:0;line-height:1.05}
+.lab{position:sticky;top:0;z-index:9;background:#d9e021;color:#13233a;font-weight:700;font-size:17px;padding:12px 24px;text-align:center}
+.sec{padding:64px clamp(16px,3vw,40px)}
+.in{max-width:1400px;margin:0 auto}
+.k{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.card{border-radius:20px;padding:22px 22px 26px}
+.card h3{font-size:28px;margin:6px 0 6px}
+.card p{margin:0;font-size:15px;line-height:1.55}
+.fig{margin-top:14px}
+/* dark: site navy with lime lines */
+.dark{background:#0f1d31;color:#fff}
+.dark .card{background:#13233a;border:1px solid rgba(255,255,255,.1)}
+.dark .k{color:#cbe36b}.dark p{color:rgba(255,255,255,.75)}
+.dark .fig{--hairline-plate:#13233a;--hairline-hi:#d9e021;--hairline-edge:#a7bd05;--hairline-mid:#5d7a3a;--hairline-lo:#24384f;--hairline-stroke:1}
+/* light: cream with navy lines */
+.light{background:#f4f3ee}
+.light .card{background:#fff;box-shadow:0 22px 46px -36px rgba(13,26,44,.5)}
+.light .k{color:#7d8f00}.light p{color:#55606e}
+.light .fig{--hairline-plate:#ffffff;--hairline-hi:#13233a;--hairline-edge:#2c4a72;--hairline-mid:#8a98a8;--hairline-lo:#d9dee5;--hairline-stroke:1}
+/* in context */
+.ctx{background:#0b0d10;color:#fff}
+.ctx-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center}
+.ctx-row+.ctx-row{margin-top:56px}
+.ctx-row.rev .ctx-txt{order:2}
+.ctx h2{font-size:clamp(36px,3.6vw,54px);margin:8px 0 12px}
+.ctx p{color:rgba(255,255,255,.75);font-size:17px;line-height:1.7;max-width:50ch;margin:0}
+.ctx .k{color:#cbe36b}
+.ctx .fig{--hairline-plate:#0b0d10;--hairline-hi:#d9e021;--hairline-edge:#a7bd05;--hairline-mid:#4f6330;--hairline-lo:#1d2530;--hairline-stroke:1;max-width:560px;justify-self:center;width:100%}
+.note{text-align:center;font-size:14px;color:#55606e;padding:18px}
+@media(max-width:800px){.pair,.ctx-row{grid-template-columns:1fr}.ctx-row.rev .ctx-txt{order:0}}
+</style>
+</head>
+<body>
+
+<div class="lab">STYLE 1 · Dark (site ka neela background, hari lakeerein)</div>
+<section class="sec dark"><div class="in pair">
+  <div class="card"><span class="k">Garment rail</span><h3>Rail</h3><p>Mouse hangers ko chhuey to wo jhoolte hain. Khud bhi chalta rehta hai.</p><div class="fig" data-fig="rail"></div></div>
+  <div class="card"><span class="k">Conveyor belt</span><h3>Slow</h3><p>Dabbe belt par gate se guzarte hain. Mouse rakhne par raftaar dheemi hoti hai.</p><div class="fig" data-fig="slow"></div></div>
+</div></section>
+
+<div class="lab">STYLE 2 · Light (halka background, neeli lakeerein)</div>
+<section class="sec light"><div class="in pair">
+  <div class="card"><span class="k">Garment rail</span><h3>Rail</h3><p>Mouse hangers ko chhuey to wo jhoolte hain. Khud bhi chalta rehta hai.</p><div class="fig" data-fig="rail"></div></div>
+  <div class="card"><span class="k">Conveyor belt</span><h3>Slow</h3><p>Dabbe belt par gate se guzarte hain. Mouse rakhne par raftaar dheemi hoti hai.</p><div class="fig" data-fig="slow"></div></div>
+</div></section>
+
+<div class="lab">STYLE 3 · Site ke andar kaisa lagega (misaal)</div>
+<section class="sec ctx"><div class="in">
+  <div class="ctx-row">
+    <div class="ctx-txt"><span class="k">Uniforms &amp; costumes</span><h2>Made to measure, made to last</h2><p>From corporate uniforms to stage costumes, every garment is cut, stitched and finished in our own facility to your exact specification.</p></div>
+    <div class="fig" data-fig="rail"></div>
+  </div>
+  <div class="ctx-row rev">
+    <div class="ctx-txt"><span class="k">Worldwide shipping</span><h2>From our floor to your door</h2><p>Every order is inspected, packed, carton-marked and dispatched with complete export documentation to buyers in more than 40 countries.</p></div>
+    <div class="fig" data-fig="slow"></div>
+  </div>
+</div></section>
+
+<p class="note">Demo page · sirf dikhane ke liye · site ke menu mein nahi hai</p>
+
+<script type="module">
+import { rail, slow } from "./assets/js/hairline.min.js";
+const F = { rail, slow };
+document.querySelectorAll('[data-fig]').forEach(el => {
+  F[el.dataset.fig](el, { play: true, intensity: 0.7, theme: el.closest('.light') ? 'light' : 'dark' });
+});
+</script>
+</body>
+</html>
