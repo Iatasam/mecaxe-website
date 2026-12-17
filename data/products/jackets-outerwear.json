@@ -1981,7 +1981,10 @@
    "spec": "Waterproof · Fleece-lined",
    "description": "A waterproof, fleece-lined hi-vis parka for long cold shifts. Two-tone body, detachable hood and 50 mm reflective tape sewn on at every edge.",
    "images": [
-    "/assets/img/p-parka.webp"
+    "/assets/img/p-parka.webp",
+    "/assets/img/p-parka-back.webp",
+    "/assets/img/p-parka-side.webp",
+    "/assets/img/p-parka-side-2.webp"
    ],
    "colors": [
     {
