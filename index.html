@@ -7061,7 +7061,7 @@ window.MXDATA.then(MXBOOT);
   if (!/[?&]demo=mobile\b/.test(location.search)) return;
   document.documentElement.classList.add('mdemo');
   var Q = '@media (max-width:760px){';
-  var css = Q + [
+  var css = '.mrng-more{display:none}' + Q + [
     /* app-style bottom bar; the floating WhatsApp and back-to-top buttons step aside */
     'html.mdemo .wa,html.mdemo .to-top{display:none!important}',
     'html.mdemo body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}',
