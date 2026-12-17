@@ -6895,5 +6895,142 @@ window.MXDATA.then(MXBOOT);
   window.addEventListener('load', scan);
 })();
 </script>
+
+<!-- UI/UX demo: only runs when the address has ?demo=ux -->
+<script>
+(function(){
+  if (!/[?&]demo=ux\b/.test(location.search)) return;
+  var H = document.documentElement; H.classList.add('uxd');
+  var css = [
+    /* 4 · keyboard focus + skip link + big slide dots */
+    'html.uxd :focus-visible{outline:3px solid #d9e021!important;outline-offset:3px!important;border-radius:6px}',
+    '.ux-skip{position:fixed;left:16px;top:-60px;z-index:9999;background:#d9e021;color:#13233a;font-weight:700;padding:12px 18px;border-radius:8px;text-decoration:none;transition:top .2s}.ux-skip:focus{top:16px}',
+    'html.uxd .dots{gap:4px}',
+    'html.uxd .dots button{position:relative;width:34px;height:44px;border-radius:0;background:none}',
+    'html.uxd .dots button::before{content:"";position:absolute;left:3px;right:3px;top:50%;height:4px;margin-top:-2px;border-radius:4px;background:rgba(255,255,255,.4);transition:background .3s,height .3s}',
+    'html.uxd .dots button[aria-current="true"]{width:52px}html.uxd .dots button[aria-current="true"]::before{background:#d9e021;height:6px;margin-top:-3px}',
+    /* 1 · product: trust strip + mobile action bar */
+    '.ux-trust{list-style:none;margin:14px 0 0;padding:14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border:1px solid #e3e6dc;border-radius:12px;background:#f7f9f2}',
+    '.ux-trust li{display:grid;justify-items:center;text-align:center;gap:6px;font-size:13px;line-height:1.3;color:#13233a}',
+    '.ux-trust b{display:block;font-size:15px}.ux-trust small{color:#55606e;font-size:12.5px}',
+    '.ux-trust svg{width:26px;height:26px;fill:none;stroke:#7d8f00;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}',
+    '.ux-sbtns{display:flex;gap:8px;align-items:center;flex:none}',
+    '.ux-sq{background:#d9e021!important;border-color:#d9e021!important;color:#13233a!important;font-weight:700}',
+    '.ux-swa{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#25D366;color:#fff;flex:none}.ux-swa svg{width:22px;height:22px}',
+    '@media (max-width:760px){html.uxd .pp-sticky-in{gap:10px}html.uxd .pp-sticky-name{display:none!important}html.uxd .ux-sbtns{flex:1}html.uxd .ux-sbtns .pill{flex:1;min-height:48px}html.uxd #pp-sticky-add{display:none}}',
+    /* 2 · contact form: inline validation */
+    'html.uxd #c-form input,html.uxd #c-form select{min-height:48px}',
+    '.ux-req{margin:-4px 0 4px;font-size:13px;color:#55606e}',
+    '.ux-hint{display:block;margin-top:6px;font-size:13px;font-weight:400;color:#55606e}',
+    '.ux-err{display:none;margin-top:6px;font-size:13.5px;font-weight:600;color:#c0262d}',
+    '.ux-err::before{content:"⚠ ";font-weight:700}',
+    'html.uxd #c-form label.bad input,html.uxd #c-form label.bad textarea{border-color:#c0262d!important;box-shadow:0 0 0 3px rgba(192,38,45,.12)}',
+    'html.uxd #c-form label.bad .ux-err{display:block}',
+    'html.uxd #c-form label.ok input,html.uxd #c-form label.ok textarea{border-color:#3f8f3f!important;background:#fbfef8 url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%233f8f3f%27 stroke-width=%273%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27M5 12.5l4.5 4.5L19 7.5%27/%3E%3C/svg%3E") right 14px center/18px no-repeat}',
+    '.ux-sum{display:none;margin:0 0 14px;padding:14px 16px;border:2px solid #c0262d;border-radius:10px;background:#fff5f5;color:#7a1218}.ux-sum.on{display:block}.ux-sum b{display:block;margin-bottom:6px}.ux-sum a{color:#c0262d;font-weight:600;display:block;padding:4px 0}',
+    /* 3 · mobile footer accordion */
+    '@media (max-width:760px){html.uxd .f-grid>div:not(.f-about){border-top:1px solid rgba(255,255,255,.12)}' +
+      'html.uxd .f-grid>div:not(.f-about)>h3{position:relative;margin:0;padding:0}' +
+      'html.uxd .ux-acc{display:flex;width:100%;align-items:center;justify-content:space-between;min-height:56px;padding:0;background:none;border:0;color:inherit;font:inherit;text-align:left;cursor:pointer}' +
+      'html.uxd .ux-acc::after{content:"";width:10px;height:10px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-right:6px;transition:transform .25s}' +
+      'html.uxd .ux-acc[aria-expanded="true"]::after{transform:rotate(-135deg)}' +
+      'html.uxd .f-grid>div.ux-closed>ul,html.uxd .f-grid>div.ux-closed>.f-contact,html.uxd .f-grid>div.ux-closed>*:not(h3){display:none}' +
+      'html.uxd .f-grid ul{gap:0;padding-bottom:10px}html.uxd .f-grid ul a{display:flex;align-items:center;min-height:44px}}'
+  ].join('');
+  var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+
+  /* 4 · skip link */
+  var sk = document.createElement('a'); sk.className = 'ux-skip'; sk.href = '#main'; sk.textContent = 'Skip to content';
+  sk.addEventListener('click', function(e){ e.preventDefault(); var m = document.querySelector('article.page:not([hidden]) h1, main h1, h1'); if (m){ m.setAttribute('tabindex', '-1'); m.focus(); } });
+  document.body.insertBefore(sk, document.body.firstChild);
+
+  var I = {
+    box: '<svg viewBox="0 0 24 24"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5Z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/></svg>',
+    clock: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>',
+    globe: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.5 5.4 3.5 8.5s-1 5.9-3.5 8.5c-2.5-2.6-3.5-5.4-3.5-8.5s1-5.9 3.5-8.5Z"/></svg>',
+    wa: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.5 21.5l4.9-1.3A9.4 9.4 0 1 0 12 2.5Zm5.5 13.3c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>'
+  };
+
+  /* 1 · product page */
+  function product(){
+    var buy = document.getElementById('pp-buy');
+    if (buy && !document.querySelector('.ux-trust')){
+      var wa = document.querySelector('#page-product .pp-wa');
+      var ul = document.createElement('ul'); ul.className = 'ux-trust';
+      ul.innerHTML = '<li>' + I.clock + '<span><b>7 days</b><small>Sample ready</small></span></li>' +
+                     '<li>' + I.box + '<span><b>50 pcs</b><small>MOQ per item · 20 per style</small></span></li>' +
+                     '<li>' + I.globe + '<span><b>40+ countries</b><small>Shipped worldwide</small></span></li>';
+      (wa || buy).insertAdjacentElement('afterend', ul);
+    }
+    var sIn = document.querySelector('#pp-sticky .pp-sticky-in');
+    if (sIn && !sIn.querySelector('.ux-sbtns')){
+      var waA = document.querySelector('#page-product .pp-wa');
+      var box = document.createElement('div'); box.className = 'ux-sbtns';
+      box.innerHTML = '<button class="pill ux-sq" type="button">Request a Quotation</button>' + (waA ? '<a class="ux-swa" aria-label="Ask on WhatsApp" target="_blank" rel="noopener" href="' + waA.getAttribute('href') + '">' + I.wa + '</a>' : '');
+      box.querySelector('.ux-sq').addEventListener('click', function(){ var b = document.getElementById('pp-buy'); if (b) b.click(); });
+      sIn.appendChild(box);
+    }
+  }
+
+  /* 2 · contact form */
+  function form(){
+    var f = document.getElementById('c-form'); if (!f || f.dataset.ux) return; f.dataset.ux = '1';
+    var rules = {
+      'c-name': function(v){ return v.trim().length < 2 ? 'Enter your name' : ''; },
+      'c-email': function(v){ return !v.trim() ? 'Enter your email address' : (/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) ? '' : 'Enter an email address like name@company.com'); },
+      'c-phone': function(v){ return v.trim() && v.replace(/\D/g, '').length < 7 ? 'Enter a phone number with country code, e.g. +44 20 1234 5678' : ''; },
+      'c-msg': function(v){ return v.trim().length < 10 ? 'Tell us a little more: at least 10 characters' : ''; }
+    };
+    var h2 = f.querySelector('h2'); var req = document.createElement('p'); req.className = 'ux-req'; req.textContent = 'Fields marked * are required.'; h2.insertAdjacentElement('afterend', req);
+    var sum = document.createElement('div'); sum.className = 'ux-sum'; sum.setAttribute('role', 'alert'); sum.tabIndex = -1; req.insertAdjacentElement('afterend', sum);
+    var ph = document.getElementById('c-phone'); if (ph){ ph.setAttribute('inputmode', 'tel'); ph.placeholder = '+44 20 1234 5678'; }
+    var em = document.getElementById('c-email'); if (em) em.placeholder = 'name@company.com';
+    var msg = document.getElementById('c-msg');
+    if (msg){ var hint = document.createElement('span'); hint.className = 'ux-hint'; hint.id = 'c-msg-hint'; hint.textContent = 'For a faster quote, include the product, quantity and destination country.'; msg.insertAdjacentElement('afterend', hint); }
+    Object.keys(rules).forEach(function(id){
+      var el = document.getElementById(id); if (!el) return;
+      var er = document.createElement('span'); er.className = 'ux-err'; er.id = id + '-err'; el.parentNode.appendChild(er);
+      el.setAttribute('aria-describedby', (el.getAttribute('aria-describedby') ? el.getAttribute('aria-describedby') + ' ' : '') + er.id + (id === 'c-msg' ? ' c-msg-hint' : ''));
+      el.addEventListener('blur', function(e){ if (e.relatedTarget && e.relatedTarget.type === 'submit') return; check(id, true); });
+      el.addEventListener('input', function(){ if (el.parentNode.classList.contains('bad')) check(id, true); });
+    });
+    function check(id, show){
+      var el = document.getElementById(id), lab = el.closest('label'), m = rules[id](el.value);
+      if (show){ lab.classList.toggle('bad', !!m); lab.classList.toggle('ok', !m && !!el.value.trim()); el.setAttribute('aria-invalid', m ? 'true' : 'false'); lab.querySelector('.ux-err').textContent = m; }
+      return m;
+    }
+    f.noValidate = true;
+    document.addEventListener('submit', function(e){ if (e.target !== f) return;
+      var bad = Object.keys(rules).map(function(id){ return [id, check(id, true)]; }).filter(function(x){ return x[1]; });
+      if (bad.length){
+        e.preventDefault(); e.stopImmediatePropagation();
+        sum.innerHTML = '<b>Please fix ' + (bad.length === 1 ? 'this' : 'these ' + bad.length) + ' before sending:</b>' + bad.map(function(x){ return '<a href="#' + x[0] + '">' + x[1] + '</a>'; }).join('');
+        sum.classList.add('on'); sum.focus();
+        sum.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(ev){ ev.preventDefault(); var t = document.getElementById(a.getAttribute('href').slice(1)); t.focus(); }); });
+      } else { sum.classList.remove('on'); }
+    }, true);
+  }
+
+  /* 3 · footer accordion on phones */
+  function footer(){
+    if (document.querySelector('.ux-acc')) return;
+    document.querySelectorAll('.site-footer .f-grid > div:not(.f-about)').forEach(function(col, i){
+      var h = col.querySelector(':scope > h3'); if (!h) return;
+      var label = h.textContent.trim(); var link = h.querySelector('a');
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'ux-acc'; b.textContent = label; b.setAttribute('aria-expanded', 'false');
+      if (window.matchMedia('(max-width:760px)').matches){
+        h.innerHTML = ''; h.appendChild(b); col.classList.add('ux-closed');
+        if (link){ var li = document.createElement('li'); li.innerHTML = '<a href="' + link.getAttribute('href') + '">View all</a>'; var ul = col.querySelector('ul'); if (ul) ul.insertBefore(li, ul.firstChild); }
+        b.addEventListener('click', function(){ var open = col.classList.toggle('ux-closed') === false; b.setAttribute('aria-expanded', open ? 'true' : 'false'); });
+      }
+    });
+  }
+
+  function run(){ product(); form(); footer(); }
+  var mo = new MutationObserver(function(){ if (run.t) return; run.t = setTimeout(function(){ run.t = 0; run(); }, 150); });
+  mo.observe(document.body, {childList: true, subtree: true});
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})();
+</script>
 </body>
 </html>
