@@ -2445,6 +2445,15 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
 #ways .rcard p{color:rgba(255,255,255,.72)}
 #ways .rcard .pill-dark{background:#fff;border-color:#fff;color:#0b0d10}
 #ways .rcard .pill-dark:hover{background:#d9e021;border-color:#d9e021;color:#0b0d10}
+.tel{display:flex;gap:8px;min-width:0}
+.tel>input{flex:1 1 auto;min-width:0;width:100%}
+.tel-cc{position:relative;flex:none;display:flex;align-items:center;padding:0 28px 0 12px;border:1px solid #cfccc4;border-radius:4px;background:#faf9f6;font-size:15px;color:var(--ink);white-space:nowrap}
+.tel-cc::after{content:"";position:absolute;right:12px;top:50%;width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.tel-cc b{font-weight:600}.tel-cc b small{font-size:11.5px;font-weight:700;opacity:.55;margin-right:5px;letter-spacing:.03em}
+.tel-cc select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:var(--cur-p,pointer);font-size:16px;border:0;padding:0;appearance:auto}
+.tel-cc:focus-within{border-color:var(--ink)}
+.cb-form .tel-cc{border:0;border-radius:50px;background:#0c0c0c;color:#fff;padding:0 30px 0 18px;height:52px}
+.cb-form .tel-cc:focus-within{box-shadow:0 0 0 2px var(--gold)}
 </style>
 </head>
 <body>
@@ -3745,7 +3754,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
       <form class="cform" id="c-form">
         <h2 data-cms="pg_contact_us.t05">Send us a message</h2>
         <div class="row2"><label for="c-name">Name *<input id="c-name" required autocomplete="name"></label><label for="c-company">Company<input id="c-company" autocomplete="organization"></label></div>
-        <div class="row2"><label for="c-email">Email *<input id="c-email" type="email" required autocomplete="email"></label><label for="c-phone">Phone<input id="c-phone" type="tel" autocomplete="tel"></label></div>
+        <div class="row2"><label for="c-email">Email *<input id="c-email" type="email" required autocomplete="email"></label><label for="c-phone">Phone<span class="tel"><span class="tel-cc"><b class="tel-show">+1</b><select data-tel="c-phone" aria-label="Country code"></select></span><input id="c-phone" type="tel" autocomplete="tel-national" inputmode="tel"></span></label></div>
         <label for="c-type">What is it about?<select id="c-type"><option>Retail order</option><option>Wholesale / bulk order</option><option>Private label / OEM</option><option>Catalog request</option><option>Other enquiry</option></select></label>
         <label for="c-msg">Message *<textarea id="c-msg" required placeholder="Type your message, or tap a question below"></textarea></label>
         <div class="c-sugg" id="c-sugg"><div></div></div>
@@ -3810,7 +3819,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
           <label><input type="radio" name="acc-role" value="Supplier"><strong>Supplier</strong><span>I supply materials or services</span></label>
         </fieldset>
         <div class="row2"><label for="acc-name">Full name *<input id="acc-name" required autocomplete="name"></label><label for="acc-company">Company<input id="acc-company" autocomplete="organization"></label></div>
-        <div class="row2"><label for="acc-email">Email *<input id="acc-email" type="email" required autocomplete="email"></label><label for="acc-phone">Phone / WhatsApp<input id="acc-phone" type="tel" autocomplete="tel"></label></div>
+        <div class="row2"><label for="acc-email">Email *<input id="acc-email" type="email" required autocomplete="email"></label><label for="acc-phone">Phone / WhatsApp<span class="tel"><span class="tel-cc"><b class="tel-show">+1</b><select data-tel="acc-phone" aria-label="Country code"></select></span><input id="acc-phone" type="tel" autocomplete="tel-national" inputmode="tel"></span></label></div>
         <div class="row2"><label for="acc-country">Country *<input id="acc-country" required autocomplete="country-name"></label><label for="acc-web">Website<input id="acc-web" type="url" placeholder="https://"></label></div>
         <label for="acc-about"><span id="acc-about-l">What products are you interested in?</span><textarea id="acc-about" placeholder="e.g. hi-vis jackets, work gloves, motorbike suits"></textarea></label>
         <label class="acc-check"><input type="checkbox" id="acc-news" checked>Send me new products and catalog updates</label>
@@ -3881,7 +3890,7 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
     <form class="cb-form" id="cb-form" novalidate>
       <label class="visually-hidden" for="cb-name" data-cms="pg_contact_us.t20">Your name</label><input id="cb-name" placeholder="Your name" autocomplete="name" required>
       <label class="visually-hidden" for="cb-email" data-cms="pg_contact_us.t21">Email</label><input id="cb-email" type="email" placeholder="Email" autocomplete="email" required>
-      <label class="visually-hidden" for="cb-phone" data-cms="pg_contact_us.t22">Phone (optional)</label><input id="cb-phone" type="tel" placeholder="Phone (optional)" autocomplete="tel">
+      <label class="visually-hidden" for="cb-phone" data-cms="pg_contact_us.t22">Phone (optional)</label><span class="tel"><span class="tel-cc"><b class="tel-show">+1</b><select data-tel="cb-phone" aria-label="Country code"></select></span><input id="cb-phone" type="tel" placeholder="Phone (optional)" autocomplete="tel-national" inputmode="tel"></span>
       <label class="visually-hidden" for="cb-text" data-cms="pg_contact_us.t23">Your message</label><input id="cb-text" class="cb-text" placeholder="Your message" required>
       <div class="cb-btns"><button class="cb-send" type="submit" data-cms="pg_contact_us.t24">Send Message</button><button class="cb-wa" type="button" id="cb-wa" aria-label="Send on WhatsApp" title="Send on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6A9.4 9.4 0 0 0 3.9 16.7L2.6 21.4L7.5 20.1A9.4 9.4 0 1 0 12 2.6Z" fill="#fff"/><path d="M12 4.2A7.8 7.8 0 0 0 5.4 16.2L4.8 18.9L7.6 18.2A7.8 7.8 0 1 0 12 4.2Z" fill="#25D366"/><path d="M9 7.9C9.3 7.3 9.8 7.3 10.1 7.6L10.9 9.4C11 9.7 10.9 10 10.7 10.2L10.2 10.7C10.7 11.9 11.7 12.9 12.9 13.5L13.4 13C13.6 12.8 13.9 12.7 14.2 12.8L15.9 13.6C16.2 13.8 16.2 14.3 15.7 14.7C15.1 15.3 14.2 15.6 13.3 15.3C11 14.5 9.2 12.7 8.4 10.4C8.1 9.5 8.4 8.5 9 7.9Z" fill="#fff"/></svg></button></div>
     </form>
@@ -6313,7 +6322,7 @@ function MXBOOT(DATA){
     var f = $('#cb-form'), msg = $('#cb-msg'); if (!f) return;
     function T(k){ return (typeof tval === 'function' && lang !== 'en' && tval(k)) || k; }
     function text(){
-      var ph = $('#cb-phone').value.trim();
+      var ph = telVal('cb-phone');
       return 'Name: ' + $('#cb-name').value.trim() + '\nEmail: ' + $('#cb-email').value.trim() + (ph ? '\nPhone: ' + ph : '') + '\n\n' + $('#cb-text').value.trim();
     }
     function ok(fields){
@@ -6786,7 +6795,7 @@ function MXBOOT(DATA){
       if (bad.length){ $('#' + bad[0]).focus(); $('#acc-status').textContent = 'Please fill in your name, email and country.'; return; }
       var v = function(id){ return $('#' + id).value.trim(); };
       var body = 'New registration: ' + role() + '\nName: ' + v('acc-name') + (v('acc-company') ? '\nCompany: ' + v('acc-company') : '') + '\nEmail: ' + v('acc-email') +
-        (v('acc-phone') ? '\nPhone / WhatsApp: ' + v('acc-phone') : '') + '\nCountry: ' + v('acc-country') + (v('acc-web') ? '\nWebsite: ' + v('acc-web') : '') +
+        (v('acc-phone') ? '\nPhone / WhatsApp: ' + telVal('acc-phone') : '') + '\nCountry: ' + v('acc-country') + (v('acc-web') ? '\nWebsite: ' + v('acc-web') : '') +
         (v('acc-about') ? '\n\n' + L[role()] + '\n' + v('acc-about') : '') + '\n\nUpdates by email: ' + ($('#acc-news').checked ? 'yes' : 'no');
       $('#acc-status').innerHTML = 'Thanks, ' + esc(v('acc-name')) + '. Send your registration to us and our team will set up your account:' + sendLinks(role() + ' registration: ' + v('acc-name'), body);
     });
@@ -6797,7 +6806,7 @@ function MXBOOT(DATA){
     e.preventDefault();
     if (!e.target.checkValidity()){ e.target.reportValidity(); return; }
     var cv = function(id){ return $('#' + id).value.trim(); };
-    var cb = 'Name: ' + cv('c-name') + (cv('c-company') ? '\nCompany: ' + cv('c-company') : '') + '\nEmail: ' + cv('c-email') + (cv('c-phone') ? '\nPhone: ' + cv('c-phone') : '') + '\nAbout: ' + cv('c-type') + '\n\n' + cv('c-msg');
+    var cb = 'Name: ' + cv('c-name') + (cv('c-company') ? '\nCompany: ' + cv('c-company') : '') + '\nEmail: ' + cv('c-email') + (cv('c-phone') ? '\nPhone: ' + telVal('c-phone') : '') + '\nAbout: ' + cv('c-type') + '\n\n' + cv('c-msg');
     $('#c-status').innerHTML = 'Thanks, ' + esc(cv('c-name')) + '. Your message is ready. Choose how to send it to us:' + sendLinks(cv('c-type') + ' from ' + cv('c-name'), cb);
   });
 
@@ -7000,12 +7009,12 @@ window.MXDATA.then(MXBOOT);
     var rules = {
       'c-name': function(v){ return v.trim().length < 2 ? 'Enter your name' : ''; },
       'c-email': function(v){ return !v.trim() ? 'Enter your email address' : (/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) ? '' : 'Enter an email address like name@company.com'); },
-      'c-phone': function(v){ return v.trim() && v.replace(/\D/g, '').length < 7 ? 'Enter a phone number with country code, e.g. +44 20 1234 5678' : ''; },
+      'c-phone': function(v){ return v.trim() && v.replace(/\D/g, '').length < 6 ? 'Enter a valid phone number' : ''; },
       'c-msg': function(v){ return v.trim().length < 10 ? 'Tell us a little more: at least 10 characters' : ''; }
     };
     var h2 = f.querySelector('h2'); var req = document.createElement('p'); req.className = 'ux-req'; req.textContent = 'Fields marked * are required.'; h2.insertAdjacentElement('afterend', req);
     var sum = document.createElement('div'); sum.className = 'ux-sum'; sum.setAttribute('role', 'alert'); sum.tabIndex = -1; req.insertAdjacentElement('afterend', sum);
-    var ph = document.getElementById('c-phone'); if (ph){ ph.setAttribute('inputmode', 'tel'); ph.placeholder = '+44 20 1234 5678'; }
+    var ph = document.getElementById('c-phone'); if (ph){ ph.setAttribute('inputmode', 'tel'); ph.placeholder = 'Phone number'; }
     var em = document.getElementById('c-email'); if (em) em.placeholder = 'name@company.com';
     var msg = document.getElementById('c-msg');
     if (msg){ var hint = document.createElement('span'); hint.className = 'ux-hint'; hint.id = 'c-msg-hint'; hint.textContent = 'For a faster quote, include the product, quantity and destination country.'; msg.insertAdjacentElement('afterend', hint); }
@@ -7014,7 +7023,7 @@ window.MXDATA.then(MXBOOT);
       var er = document.createElement('span'); er.className = 'ux-err'; er.id = id + '-err'; el.parentNode.appendChild(er);
       el.setAttribute('aria-describedby', (el.getAttribute('aria-describedby') ? el.getAttribute('aria-describedby') + ' ' : '') + er.id + (id === 'c-msg' ? ' c-msg-hint' : ''));
       el.addEventListener('blur', function(e){ if (e.relatedTarget && e.relatedTarget.type === 'submit') return; check(id, true); });
-      el.addEventListener('input', function(){ if (el.parentNode.classList.contains('bad')) check(id, true); });
+      el.addEventListener('input', function(){ if (el.closest('label').classList.contains('bad')) check(id, true); });
     });
     function check(id, show){
       var el = document.getElementById(id), lab = el.closest('label'), m = rules[id](el.value);
@@ -7168,6 +7177,59 @@ window.MXDATA.then(MXBOOT);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', rangesMore); else rangesMore();
   window.addEventListener('load', rangesMore);
+})();
+</script>
+
+<!-- Phone fields: country code picker beside the number -->
+<script>
+(function(){
+  var RAW = 'AC247,AD376,AE971,AF93,AG1,AI1,AL355,AM374,AO244,AR54,AS1,AT43,AU61,AW297,AX358,AZ994,BA387,BB1,BD880,BE32,BF226,BG359,BH973,BI257,BJ229,BL590,BM1,BN673,BO591,BQ599,BR55,BS1,BT975,BW267,BY375,BZ501,CA1,CC61,CD243,CF236,CG242,CH41,CI225,CK682,CL56,CM237,CN86,CO57,CR506,CU53,CV238,CW599,CX61,CY357,CZ420,DE49,DJ253,DK45,DM1,DO1,DZ213,EC593,EE372,EG20,EH212,ER291,ES34,ET251,FI358,FJ679,FK500,FM691,FO298,FR33,GA241,GB44,GD1,GE995,GF594,GG44,GH233,GI350,GL299,GM220,GN224,GP590,GQ240,GR30,GT502,GU1,GW245,GY592,HK852,HN504,HR385,HT509,HU36,ID62,IE353,IL972,IM44,IN91,IO246,IQ964,IR98,IS354,IT39,JE44,JM1,JO962,JP81,KE254,KG996,KH855,KI686,KM269,KN1,KP850,KR82,KW965,KY1,KZ7,LA856,LB961,LC1,LI423,LK94,LR231,LS266,LT370,LU352,LV371,LY218,MA212,MC377,MD373,ME382,MF590,MG261,MH692,MK389,ML223,MM95,MN976,MO853,MP1,MQ596,MR222,MS1,MT356,MU230,MV960,MW265,MX52,MY60,MZ258,NA264,NC687,NE227,NF672,NG234,NI505,NL31,NO47,NP977,NR674,NU683,NZ64,OM968,PA507,PE51,PF689,PG675,PH63,PK92,PL48,PM508,PR1,PS970,PT351,PW680,PY595,QA974,RE262,RO40,RS381,RU7,RW250,SA966,SB677,SC248,SD249,SE46,SG65,SH290,SI386,SJ47,SK421,SL232,SM378,SN221,SO252,SR597,SS211,ST239,SV503,SX1,SY963,SZ268,TA290,TC1,TD235,TG228,TH66,TJ992,TK690,TL670,TM993,TN216,TO676,TR90,TT1,TV688,TW886,TZ255,UA380,UG256,US1,UY598,UZ998,VA39,VC1,VE58,VG1,VI1,VN84,VU678,WF681,WS685,XK383,YE967,YT262,ZA27,ZM260,ZW263';
+  var D = {}; RAW.split(',').forEach(function(x){ D[x.slice(0,2)] = x.slice(2); });
+  var MAIN = {}; '1US,7RU,39IT,44GB,47NO,61AU,212MA,262RE,290SH,358FI,590GP,599CW'.split(',').forEach(function(x){ var m = /^(\d+)([A-Z]{2})$/.exec(x); if (m) MAIN[m[1]] = m[2]; });
+  var dn = null; try { dn = new Intl.DisplayNames(['en'], {type:'region'}); } catch(e){}
+  function nm(r){ try { return (dn && dn.of(r)) || r; } catch(e){ return r; } }
+  var TOP = ['PK','US','GB','DE','AE','SA','CA','AU','FR','IT','NL','ES','SE','NO','DK','BE','IE','PL','TR','QA'];
+  var ALLR = Object.keys(D).sort(function(a, b){ return nm(a).localeCompare(nm(b)); });
+  var TZ = {'Asia/Karachi':'PK','Europe/London':'GB','Europe/Berlin':'DE','Asia/Dubai':'AE','Asia/Riyadh':'SA','America/Toronto':'CA','America/Vancouver':'CA','Europe/Paris':'FR','Europe/Rome':'IT','Europe/Amsterdam':'NL','Europe/Madrid':'ES','Asia/Kolkata':'IN','Asia/Calcutta':'IN','Europe/Istanbul':'TR','Asia/Qatar':'QA','Asia/Kuwait':'KW','Asia/Bahrain':'BH','Asia/Muscat':'OM','Europe/Stockholm':'SE','Europe/Oslo':'NO','Europe/Copenhagen':'DK','Europe/Brussels':'BE','Europe/Vienna':'AT','Europe/Zurich':'CH','Europe/Warsaw':'PL','Europe/Dublin':'IE','Europe/Lisbon':'PT','Europe/Prague':'CZ','Europe/Athens':'GR','Europe/Helsinki':'FI','Pacific/Auckland':'NZ','Africa/Johannesburg':'ZA','Asia/Singapore':'SG','Asia/Tokyo':'JP','Asia/Shanghai':'CN','Asia/Hong_Kong':'HK','Africa/Cairo':'EG','Africa/Lagos':'NG','Asia/Dhaka':'BD'};
+  function guess(){
+    var r = '';
+    try { var z = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; r = TZ[z] || (/^Australia\//.test(z) ? 'AU' : /^America\//.test(z) ? 'US' : ''); } catch(e){}
+    if (!r) (navigator.languages || [navigator.language || '']).some(function(l){ var m = /[-_]([A-Z]{2})$/i.exec(l || ''); if (m && D[m[1].toUpperCase()]) { r = m[1].toUpperCase(); return true; } });
+    return D[r] ? r : 'US';
+  }
+  var START = guess();
+  function opt(r){ return '<option value="' + r + '">' + nm(r) + ' (+' + D[r] + ')</option>'; }
+  var HTML = '<optgroup label="Popular">' + TOP.filter(function(r){ return D[r]; }).map(opt).join('') + '</optgroup><optgroup label="All countries">' + ALLR.map(opt).join('') + '</optgroup>';
+  function show(sel){ var r = sel.value; sel.parentNode.querySelector('.tel-show').innerHTML = '<small>' + r + '</small>+' + D[r]; }
+  function fromPlus(sel, inp){
+    var v = inp.value.trim(); if (!/^(\+|00)/.test(v)) return;
+    var d = v.replace(/^00/, '+').replace(/[^\d+]/g, '').slice(1), best = '';
+    for (var n = 4; n >= 1 && !best; n--){
+      var c = d.slice(0, n);
+      if (D[sel.value] === c) best = sel.value;
+      else if (MAIN[c]) best = MAIN[c];
+      else ALLR.some(function(r){ if (D[r] === c){ best = r; return true; } });
+    }
+    if (!best) return;
+    sel.value = best; show(sel);
+    var cut = D[best].length, k = 0, out = v.replace(/^00/, '+').slice(1);
+    for (var i = 0; i < out.length && k < cut; i++) if (/\d/.test(out[i])) k++;
+    inp.value = out.slice(i).replace(/^[\s\-.)]+/, '');
+  }
+  window.telVal = function(id){
+    var inp = document.getElementById(id); if (!inp) return '';
+    var v = inp.value.trim(); if (!v) return '';
+    var sel = document.querySelector('select[data-tel="' + id + '"]');
+    if (!sel || /^\+/.test(v)) return v;
+    return '+' + D[sel.value] + ' ' + v.replace(/^0+/, '');
+  };
+  document.querySelectorAll('select[data-tel]').forEach(function(sel){
+    sel.innerHTML = HTML; sel.value = START; show(sel);
+    var inp = document.getElementById(sel.dataset.tel);
+    sel.addEventListener('change', function(){ show(sel); try { localStorage.setItem('mx-cc', sel.value); } catch(e){} document.querySelectorAll('select[data-tel]').forEach(function(o){ if (o !== sel){ o.value = sel.value; show(o); } }); });
+    try { var s = localStorage.getItem('mx-cc'); if (s && D[s]){ sel.value = s; show(sel); } } catch(e){}
+    if (inp){ inp.addEventListener('blur', function(){ fromPlus(sel, inp); }); inp.addEventListener('paste', function(){ setTimeout(function(){ fromPlus(sel, inp); }, 0); }); }
+  });
 })();
 </script>
 </body>
