@@ -4595,22 +4595,78 @@ function MXBOOT(DATA){
     refreshPrices();
     bindProduct(p);
   }
-  // Care & sizing text that suits the product: gloves by type, riding gear, garments
+  // Care & sizing text that suits each kind of product (gloves, leather, textile riding gear, workwear, uniforms, costumes, accessories)
   function careFor(p){
-    var c = String(p.cat || ''), glove = mainOf(p) === 'Work Gloves' || /Gloves$/.test(c);
-    var size = '<p>Measure your body and compare it with our <a href="#size-chart">size guide</a>. Between two sizes? Choose the larger one.</p>';
-    if (glove){
-      var care;
-      if (/Electrical/.test(c)) care = 'Before every use, inspect the gloves for cuts, punctures or cracking and roll the cuff to trap air and check for leaks. Wash with mild soap and water, dry thoroughly at room temperature, and store them flat and uncompressed, away from sunlight, heat and sharp tools.';
-      else if (/Rigger|Driver|Welding|Tig|Heat/.test(c) || /genuine[^.]{0,20}leather|grain leather|goatskin|goat leather|pigskin|deerskin|cowhide|split leather/i.test(JSON.stringify(p).replace(/synthetic leather/gi, ''))) care = 'Brush off dust and metal particles after each shift. Wipe the leather with a damp cloth; never machine wash or soak it. Let the gloves dry naturally at room temperature, away from heaters or direct sun, then work in a little leather conditioner to keep them soft and crack-free.';
+    var c = String(p.cat || ''), m = String(mainOf(p) || ''), all = c + ' | ' + m;
+    var txt = JSON.stringify(p).replace(/synthetic leather|synthetic suede|faux leather|faux suede|leatherette|microsuede|amara/gi, '');
+    var leather = /genuine[^.]{0,20}leather|grain leather|full-grain|top-grain|goatskin|goat leather|pigskin|deerskin|cowhide|kangaroo|split leather|suede/i.test(txt);
+    var G = '<a href="#size-chart">size guide</a>';
+    var SZ = {
+      top: 'Measure around the fullest part of your chest and compare it with the tops table in our ' + G + '. Between two sizes, or wearing layers underneath? Choose the larger one.',
+      bottom: 'Measure your natural waist and your inside leg, from the crotch to the floor, and compare them with the trousers table in our ' + G + '. Between two sizes? Choose the larger one.',
+      suit: 'Measure your chest, waist and height and compare them with our ' + G + '. A riding or work suit should allow you to move freely in your working or riding position. Between two sizes? Choose the larger one.',
+      glove: 'Measure around your palm at the knuckles, without the thumb, and match it to the glove table in our ' + G + '. A good fit is snug, with your fingertips reaching the ends of the fingers. Between two sizes, or wearing a liner underneath? Choose the larger one.',
+      boot: 'Measure your foot from the heel to the longest toe, standing, at the end of the day, and match it to your usual EU size. Wearing thick riding or work socks? Choose half a size larger.',
+      head: 'Made with stretch for a close, comfortable fit. For caps and berets, measure around your head just above the eyebrows and ears.',
+      armour: 'Choose the protector size that matches the armour pocket of your jacket or trousers. Not sure which fits? Ask our team with your garment model.',
+      bag: 'Capacity, dimensions and mounting details are listed in the specifications above. Ask our team if you need it to fit a particular motorcycle.',
+      belt: 'Measure around your waist over your trousers and add about 5 cm to find your belt size.',
+      sock: 'Sized by shoe size. Choose the range that includes your usual shoe size.',
+      patch: 'Made to your artwork, size and shape. Send your logo and preferred size and our team will prepare a sample.',
+      custom: 'Made to your own measurements. After you order, our team sends a simple measuring guide and confirms every measurement before cutting.',
+      airbag: 'Worn over your riding jacket, so measure your chest over the jacket and compare it with our ' + G + '. The vest should sit snug without restricting your movement.',
+      costume: 'Measure your chest, waist and hips and compare them with our ' + G + '. Costumes can also be made to your own measurements for groups and productions.'
+    };
+    var care, size = SZ.top;
+    var LEATHER = 'Wipe the leather clean with a damp cloth and let it dry naturally at room temperature, away from heaters and direct sun. Never machine wash, soak or tumble dry it. Treat it with a leather conditioner a few times a year to keep it supple, and store it on a wide hanger.';
+    if (/Gloves?$/.test(c) || m === 'Work Gloves' || m === 'Motorbike Gloves'){
+      size = SZ.glove;
+      if (/Heated/.test(c)) care = 'Disconnect and remove the battery and cables before cleaning. Wipe the gloves with a damp cloth and mild soap; never soak, machine wash, wring or tumble dry them. Let them dry fully before you connect the power again.';
+      else if (/Electrical/.test(c)) care = 'Before every use, inspect the gloves for cuts, punctures or cracking and roll the cuff to trap air and check for leaks. Wash with mild soap and water, dry thoroughly at room temperature, and store them flat and uncompressed, away from sunlight, heat and sharp tools.';
+      else if (/Rigger|Driver|Welding|Tig|Heat|Racing Gauntlets|Touring/.test(c) || leather) care = 'Brush off dust and dirt after use. Wipe the leather with a damp cloth; never machine wash or soak it. Let the gloves dry naturally at room temperature, away from heaters or direct sun, then work in a little leather conditioner to keep them soft and crack-free.';
       else if (/Winter/.test(c)) care = 'Wipe the outer shell clean with a damp cloth and mild soap. Do not machine wash, wring or tumble dry, as this can flatten the insulation. Turn the cuff open and let the gloves air-dry slowly, away from direct heat, before storing them in a dry place.';
-      else care = 'Hand wash in lukewarm water, up to 30°C, with mild soap. Rinse well and press the water out without wringing. Air-dry with the cuff open, away from direct heat. Do not bleach, iron or tumble dry: TPR guards, padding and touchscreen tips last longer when dried naturally.' + (/Cut/.test(c) ? ' Check the gloves for holes or worn areas before each use, as cut protection drops once the fabric is damaged.' : '');
-      care += ' Replace the gloves as soon as the palm, seams or protective padding show clear wear.';
-      size = '<p>Measure around your palm at the knuckles, without the thumb, and match it to the glove table in our <a href="#size-chart">size guide</a>. A good fit is snug, with your fingertips reaching the ends of the fingers. Between two sizes, or wearing a liner underneath? Choose the larger one.</p>';
-      return '<p>' + care + '</p>' + size;
+      else care = 'Hand wash in lukewarm water, up to 30°C, with mild soap. Rinse well and press the water out without wringing. Air-dry with the cuff open, away from direct heat. Do not bleach, iron or tumble dry: guards, padding and touchscreen tips last longer when dried naturally.' + (/Cut/.test(c) ? ' Check the gloves for holes or worn areas before each use, as cut protection drops once the fabric is damaged.' : '');
+      care += ' Replace them as soon as the palm, seams or protective padding show clear wear.';
     }
-    if (p.nk === 'm') return '<p>Wipe leather clean with a damp cloth and treat it with leather conditioner. Remove armour and liner before cleaning textile parts.</p>' + size;
-    return '<p>Wash at 40°C, inside out, without fabric softener, to keep the reflective tape bright. Do not bleach or tumble dry hot.</p>' + size;
+    else if (/Hi-Vis/.test(all)){ care = 'Wash inside out at 40°C with a mild detergent and similar colours. Do not use bleach or fabric softener, and do not iron over the reflective tape. Line dry or tumble dry on low. Fluorescent colour and reflective tape lose visibility with age and dirt, so replace the garment once it looks faded, soiled or damaged.'; size = /Trousers/.test(c) ? SZ.bottom : SZ.top; }
+    else if (/FR |Arc Flash|Flame Retardant/.test(all)){ care = 'Wash inside out at 40 to 60°C in soft water with a standard detergent. Never use bleach, fabric softener or starch: they can leave flammable residues and reduce protection. Tumble dry on low, and remove oil or grease stains promptly. Repair only with flame-retardant thread and fabric, and retire the garment if it is torn, contaminated or worn thin.'; size = /Trousers/.test(c) ? SZ.bottom : (/Coveralls/.test(c) ? SZ.suit : SZ.top); }
+    else if (/Coveralls|Boiler Suits/.test(all)){ care = 'Empty the pockets, close all zips and studs, and wash at 40 to 60°C with similar colours. Tumble dry on low or line dry, and iron on a medium setting if needed. Pre-treat oil and grease stains before washing.'; size = SZ.suit; }
+    else if (/Trousers|Bib & Brace|Pants$/.test(c) && /Workwear|Trousers & Pants/.test(m + p.line)){ care = 'Empty the pockets' + (/Knee Pad/.test(c) ? ', remove the knee pads' : '') + ' and close zips before washing. Wash inside out at 40 to 60°C with similar colours, then tumble dry on low or line dry. Iron on a medium setting if needed.'; size = SZ.bottom; }
+    else if (/Polo|T-Shirts|Sweatshirts|Hoodies|Flannel Work Shirts/.test(c) && !/Armored/.test(c)){ care = 'Wash inside out at 40°C with similar colours and close any zips. Avoid bleach, and use little or no fabric softener to keep printed or embroidered logos sharp. Line dry or tumble dry on low, and iron inside out, never directly over logos.'; }
+    else if (/Suede/.test(c)){ care = 'Brush the suede gently with a suede brush to lift dirt and restore the nap. Spot-clean small marks with a suede eraser and let wet patches dry naturally. Never machine wash: use a professional leather cleaner, and protect it with a suede spray.'; }
+    else if (/Softshell|Bomber|Fleece|Bodywarmer|Gilet|Parkas|Waterproof Rainwear|Waterproof Over-Suits/.test(c)){ care = 'Close all zips and hook-and-loop tabs, then wash at 30°C on a gentle cycle with a technical or mild detergent. Do not use fabric softener or bleach. Hang to dry, or tumble dry on low where the label allows, which also refreshes the water-repellent finish. Re-proof with a spray-on treatment when water stops beading on the surface.'; size = /Over-Suits/.test(c) ? SZ.suit : SZ.top; }
+    else if (/Thermal/.test(c)){ care = 'Wash at 30°C on a gentle cycle without fabric softener, which blocks moisture wicking. Dry flat or on a line, away from direct heat.'; size = SZ.suit; }
+    else if (/Work Socks/.test(c)){ care = 'Wash inside out at 40°C without fabric softener to keep the cushioning and moisture control working. Line dry or tumble dry on low.'; size = SZ.sock; }
+    else if (/Braces|Suspenders/.test(c)){ care = 'Hand wash in cool water with mild soap and let them dry flat. Do not tumble dry or iron, which can damage the elastic.'; size = 'Adjustable to fit most heights. Ask our team for a longer length if you are very tall.'; }
+    else if (/Tool Belts|Heavy Duty Belts|Duty Belts|Tool Bags/.test(c)){ care = leather ? LEATHER.replace(', and store it on a wide hanger', '') : 'Empty all pockets, brush off dust and wipe clean with a damp cloth and mild soap. Let it dry naturally, away from direct heat, before refilling it.'; size = /Bags/.test(c) ? SZ.bag : SZ.belt; }
+    else if (/Heated/.test(c)){ care = 'Disconnect and remove the battery, controller and cables before cleaning. Hand wash gently in cool water or wipe clean; never wring, iron, dry-clean or tumble dry the garment. Let it dry completely before you connect the power again.'; size = /Pants/.test(c) ? SZ.bottom : SZ.top; }
+    else if (/Airbag/.test(all)){ care = 'Never machine wash the airbag vest or remove the system yourself. Wipe the outer shell with a damp cloth and let it dry naturally. Inspect it regularly and after any fall or deployment, and keep to the service and recharge schedule of the airbag system.'; size = SZ.airbag; }
+    else if (/Boots|Sneakers|Shoes/.test(all)){ care = 'Brush off mud and dirt after riding and wipe with a damp cloth. Let them dry at room temperature with paper inside, never next to a heater. Treat leather parts with a conditioner and check buckles, zips and sliders regularly.'; size = SZ.boot; }
+    else if (/Protectors|Sliders|Armor/.test(all) && !/Hoodies/.test(c)){ care = 'Wipe with a damp cloth and mild soap and let it dry naturally. Do not machine wash it or dry it on a heater. Replace it after a hard impact or crash, even if no damage is visible.'; size = /Sliders/.test(c) ? 'Fits standard hook-and-loop knee slider pads on racing suits and leather trousers.' : SZ.armour; }
+    else if (/Saddlebags|Tank Bags|Tail Bags|Backpacks/.test(c)){ care = (leather ? LEATHER.replace(', and store it on a wide hanger', '') : 'Empty the bag, brush off dust and wipe it with a damp cloth and mild soap. Let it dry naturally, open, away from direct heat.') + ' Check straps, mounts and buckles before every ride.'; size = SZ.bag; }
+    else if (/Balaclavas|Neck Tubes|Skull Caps/.test(c)){ care = 'Wash at 30°C on a gentle cycle, or by hand, without fabric softener. Dry flat or on a line, away from direct heat.'; size = SZ.head; }
+    else if (/Club Patches/.test(c)){ care = 'Wash the garment inside out on a cool, gentle cycle and never iron directly over the patch. Sew-on patches stay secure longer than iron-on ones.'; size = SZ.patch; }
+    else if (/Kevlar|Aramid|Armored Hoodies/.test(c)){ care = 'Remove the armour, then wash inside out at 30°C without bleach or fabric softener. Line dry in the shade: aramid lining loses strength in strong sunlight. Do not tumble dry.'; size = /Jeans/.test(c) ? SZ.bottom : SZ.top; }
+    else if (/MX Jerseys|MX Pants|Youth MX/.test(c)){ care = 'Rinse off mud as soon as possible, then wash inside out at 30°C without fabric softener. Remove any knee braces or armour first. Hang to dry, away from direct heat.'; size = /Pants/.test(c) ? SZ.bottom : SZ.top; }
+    else if (/Cruiser Leather Vests/.test(c)){ care = LEATHER; }
+    else if (/Denim Cuts/.test(c)){ care = 'Wash inside out in cold water on a gentle cycle, or hand wash, to protect the patches and keep the denim colour. Do not bleach or tumble dry; hang to dry. Iron from the inside, never directly over patches.'; }
+    else if (/Team Jackets/.test(c)){ care = (leather ? LEATHER : 'Close all zips, turn the jacket inside out and wash at 30°C on a gentle cycle. Do not use bleach or fabric softener, and never iron directly over embroidery or printed logos. Hang to dry.'); size = SZ.custom; }
+    else if (p.nk === 'm' || /Motorbike|Riding|Racing|Chaps|Overpants|Ladies|Mini-Moto|Cruiser|Denim Cuts|Custom Racing|Team Jackets/.test(all)){
+      if (leather || /Leather|Racing Suits|Mini-Moto|Cruiser/.test(c)) care = 'Remove the armour and any removable liner first. ' + LEATHER;
+      else care = 'Remove the armour and any removable liner, close all zips and hook-and-loop tabs, then wash at 30°C on a gentle cycle with a technical detergent. Do not use fabric softener or bleach. Hang to dry away from direct heat, and re-proof waterproof layers with a spray-on treatment when water stops beading.';
+      size = /Suits|Mini-Moto/.test(c) ? SZ.suit : (/Pants|Jeans|Trousers|Chaps|Overpants/.test(c) ? SZ.bottom : SZ.top);
+      if (/Custom Racing|Team Jackets/.test(c)) size = SZ.custom;
+    }
+    else if (/Lederhosen|Leather Cat Suits|Western Leather Jackets/.test(c)){ care = 'Never wash it in a machine. Brush off dirt, spot-clean marks with a damp cloth and let it dry naturally. Air it out after wearing and treat it with leather conditioner now and then; good leather darkens beautifully with age.'; size = /Lederhosen/.test(c) ? SZ.bottom : SZ.suit; }
+    else if (/Dress Uniforms|Pilot Jackets|Blazers/.test(c)){ care = 'Dry clean only. Hang it on a shaped hanger, brush it after wearing and refresh creases with steam rather than a hot iron. Remove insignia and metal badges before cleaning.'; }
+    else if (/Tactical Vests/.test(c)){ care = 'Remove any plates, inserts and pouches first. Hand wash with mild soap in cool water, rinse well and air-dry away from direct heat.'; }
+    else if (/Caps & Berets/.test(c)){ care = 'Spot-clean with a damp cloth. Hand wash wool berets in cool water, reshape them while damp and let them dry on a rounded surface.'; size = SZ.head; }
+    else if (/Patches & Epaulettes/.test(c)){ care = 'Remove them from the uniform before washing where possible, or wash the uniform inside out on a cool cycle. Do not iron directly over embroidery.'; size = SZ.patch; }
+    else if (/Police|Military|Security|Pilot|Tactical|Combat|Field Jackets/.test(all)){ care = 'Wash inside out at 40°C with similar colours, closing zips and hook-and-loop tabs first. Tumble dry on low or line dry, and iron on a medium setting, never over badges, patches or reflective print.'; size = /Trousers|Pants/.test(c) ? SZ.bottom : (/Flight Suits/.test(c) ? SZ.suit : SZ.top); }
+    else if (/Dirndl|Stretch Cat Suits|Dance|Ballroom|Belly|Ballet/.test(all)){ care = 'Hand wash in cool water with a mild detergent, or use a delicate cycle at 30°C inside a laundry bag. Do not wring, bleach or tumble dry. Dry flat and iron on a low setting from the inside, never over sequins or embellishments.'; size = SZ.costume; }
+    else if (/Costume|Hats|Masks/.test(all)){ care = /Hats|Masks|Costume Gloves/.test(c) ? 'Spot-clean gently with a damp cloth and let it dry naturally. Store it in a box or bag to keep its shape.' : 'Spot-clean marks, and hand wash in cool water or dry clean, depending on the fabric. Keep embellishments away from heat, hang to dry and store in a breathable garment bag.'; size = /Hats|Masks/.test(c) ? 'One size fits most adults. Ask our team for custom sizes for groups and productions.' : SZ.costume; }
+    else { care = p.nk === 'm' ? 'Remove the armour and any removable liner first. ' + LEATHER : 'Wash at 40°C, inside out, with similar colours. Do not bleach or tumble dry hot, and iron on a medium setting if needed.'; }
+    return '<p>' + care + '</p><p>' + size + '</p>';
   }
   function ppPaint(){
     var p = ALL[ppState.id];
