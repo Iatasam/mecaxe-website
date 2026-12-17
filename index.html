@@ -4578,8 +4578,7 @@ function MXBOOT(DATA){
           '<p>A manufacturer and exporter of safety workwear and motorbike wear. Every garment is cut, stitched and inspected in our own facility in Sialkot, Pakistan. Order a single piece, or speak to our team about wholesale supply and private label manufacturing.</p>'+
           '<div class="pp-cols">'+
             '<div><h3 class="pp-kicker">Specifications</h3><table class="pp-specs">'+(p.specs || []).map(function(s){ return '<tr><th scope="row">'+esc(s[0])+'</th><td>'+esc(s[1])+'</td></tr>'; }).join('')+'</table></div>'+
-            '<div><h3 class="pp-kicker">Care & sizing</h3><p>'+(p.nk === 'm' ? 'Wipe leather clean with a damp cloth and treat it with leather conditioner. Remove armour and liner before cleaning textile parts.' : 'Wash at 40°C, inside out, without fabric softener, to keep the reflective tape bright. Do not bleach or tumble dry hot.')+'</p>'+
-            '<p>Measure your body and compare it with our <a href="#size-chart">size guide</a>. Between two sizes? Choose the larger one.</p></div>'+
+            '<div><h3 class="pp-kicker">Care & sizing</h3>'+careFor(p)+'</div>'+
           '</div>'+
         '</section>'+
       '</div>'+
@@ -4595,6 +4594,23 @@ function MXBOOT(DATA){
     ppPaint();
     refreshPrices();
     bindProduct(p);
+  }
+  // Care & sizing text that suits the product: gloves by type, riding gear, garments
+  function careFor(p){
+    var c = String(p.cat || ''), glove = mainOf(p) === 'Work Gloves' || /Gloves$/.test(c);
+    var size = '<p>Measure your body and compare it with our <a href="#size-chart">size guide</a>. Between two sizes? Choose the larger one.</p>';
+    if (glove){
+      var care;
+      if (/Electrical/.test(c)) care = 'Before every use, inspect the gloves for cuts, punctures or cracking and roll the cuff to trap air and check for leaks. Wash with mild soap and water, dry thoroughly at room temperature, and store them flat and uncompressed, away from sunlight, heat and sharp tools.';
+      else if (/Rigger|Driver|Welding|Tig|Heat/.test(c) || /genuine[^.]{0,20}leather|grain leather|goatskin|goat leather|pigskin|deerskin|cowhide|split leather/i.test(JSON.stringify(p).replace(/synthetic leather/gi, ''))) care = 'Brush off dust and metal particles after each shift. Wipe the leather with a damp cloth; never machine wash or soak it. Let the gloves dry naturally at room temperature, away from heaters or direct sun, then work in a little leather conditioner to keep them soft and crack-free.';
+      else if (/Winter/.test(c)) care = 'Wipe the outer shell clean with a damp cloth and mild soap. Do not machine wash, wring or tumble dry, as this can flatten the insulation. Turn the cuff open and let the gloves air-dry slowly, away from direct heat, before storing them in a dry place.';
+      else care = 'Hand wash in lukewarm water, up to 30°C, with mild soap. Rinse well and press the water out without wringing. Air-dry with the cuff open, away from direct heat. Do not bleach, iron or tumble dry: TPR guards, padding and touchscreen tips last longer when dried naturally.' + (/Cut/.test(c) ? ' Check the gloves for holes or worn areas before each use, as cut protection drops once the fabric is damaged.' : '');
+      care += ' Replace the gloves as soon as the palm, seams or protective padding show clear wear.';
+      size = '<p>Measure around your palm at the knuckles, without the thumb, and match it to the glove table in our <a href="#size-chart">size guide</a>. A good fit is snug, with your fingertips reaching the ends of the fingers. Between two sizes, or wearing a liner underneath? Choose the larger one.</p>';
+      return '<p>' + care + '</p>' + size;
+    }
+    if (p.nk === 'm') return '<p>Wipe leather clean with a damp cloth and treat it with leather conditioner. Remove armour and liner before cleaning textile parts.</p>' + size;
+    return '<p>Wash at 40°C, inside out, without fabric softener, to keep the reflective tape bright. Do not bleach or tumble dry hot.</p>' + size;
   }
   function ppPaint(){
     var p = ALL[ppState.id];
@@ -6896,28 +6912,11 @@ window.MXDATA.then(MXBOOT);
 })();
 </script>
 
-<!-- UI/UX demo: only runs when the address has ?demo=ux -->
+<!-- Contact form: inline validation. Phones: footer columns open and close -->
 <script>
 (function(){
-  if (!/[?&]demo=ux\b/.test(location.search)) return;
   var H = document.documentElement; H.classList.add('uxd');
   var css = [
-    /* 4 · keyboard focus + skip link + big slide dots */
-    'html.uxd :focus-visible{outline:3px solid #d9e021!important;outline-offset:3px!important;border-radius:6px}',
-    '.ux-skip{position:fixed;left:16px;top:-60px;z-index:9999;background:#d9e021;color:#13233a;font-weight:700;padding:12px 18px;border-radius:8px;text-decoration:none;transition:top .2s}.ux-skip:focus{top:16px}',
-    'html.uxd .dots{gap:4px}',
-    'html.uxd .dots button{position:relative;width:34px;height:44px;border-radius:0;background:none}',
-    'html.uxd .dots button::before{content:"";position:absolute;left:3px;right:3px;top:50%;height:4px;margin-top:-2px;border-radius:4px;background:rgba(255,255,255,.4);transition:background .3s,height .3s}',
-    'html.uxd .dots button[aria-current="true"]{width:52px}html.uxd .dots button[aria-current="true"]::before{background:#d9e021;height:6px;margin-top:-3px}',
-    /* 1 · product: trust strip + mobile action bar */
-    '.ux-trust{list-style:none;margin:14px 0 0;padding:14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border:1px solid #e3e6dc;border-radius:12px;background:#f7f9f2}',
-    '.ux-trust li{display:grid;justify-items:center;text-align:center;gap:6px;font-size:13px;line-height:1.3;color:#13233a}',
-    '.ux-trust b{display:block;font-size:15px}.ux-trust small{color:#55606e;font-size:12.5px}',
-    '.ux-trust svg{width:26px;height:26px;fill:none;stroke:#7d8f00;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}',
-    '.ux-sbtns{display:flex;gap:8px;align-items:center;flex:none}',
-    '.ux-sq{background:#d9e021!important;border-color:#d9e021!important;color:#13233a!important;font-weight:700}',
-    '.ux-swa{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#25D366;color:#fff;flex:none}.ux-swa svg{width:22px;height:22px}',
-    '@media (max-width:760px){html.uxd .pp-sticky-in{gap:10px}html.uxd .pp-sticky-name{display:none!important}html.uxd .ux-sbtns{flex:1}html.uxd .ux-sbtns .pill{flex:1;min-height:48px}html.uxd #pp-sticky-add{display:none}}',
     /* 2 · contact form: inline validation */
     'html.uxd #c-form input,html.uxd #c-form select{min-height:48px}',
     '.ux-req{margin:-4px 0 4px;font-size:13px;color:#55606e}',
@@ -6927,7 +6926,7 @@ window.MXDATA.then(MXBOOT);
     'html.uxd #c-form label.bad input,html.uxd #c-form label.bad textarea{border-color:#c0262d!important;box-shadow:0 0 0 3px rgba(192,38,45,.12)}',
     'html.uxd #c-form label.bad .ux-err{display:block}',
     'html.uxd #c-form label.ok input,html.uxd #c-form label.ok textarea{border-color:#3f8f3f!important;background:#fbfef8 url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%233f8f3f%27 stroke-width=%273%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27M5 12.5l4.5 4.5L19 7.5%27/%3E%3C/svg%3E") right 14px center/18px no-repeat}',
-    '.ux-sum{display:none;margin:0 0 14px;padding:14px 16px;border:2px solid #c0262d;border-radius:10px;background:#fff5f5;color:#7a1218}.ux-sum.on{display:block}.ux-sum b{display:block;margin-bottom:6px}.ux-sum a{color:#c0262d;font-weight:600;display:block;padding:4px 0}',
+    '.ux-sum:focus{outline:none}.ux-sum{display:none;margin:0 0 14px;padding:14px 16px;border:2px solid #c0262d;border-radius:10px;background:#fff5f5;color:#7a1218}.ux-sum.on{display:block}.ux-sum b{display:block;margin-bottom:6px}.ux-sum a{color:#c0262d;font-weight:600;display:block;padding:4px 0}',
     /* 3 · mobile footer accordion */
     '@media (max-width:760px){html.uxd .f-grid>div:not(.f-about){border-top:1px solid rgba(255,255,255,.12)}' +
       'html.uxd .f-grid>div:not(.f-about)>h3{position:relative;margin:0;padding:0}' +
@@ -6938,39 +6937,6 @@ window.MXDATA.then(MXBOOT);
       'html.uxd .f-grid ul{gap:0;padding-bottom:10px}html.uxd .f-grid ul a{display:flex;align-items:center;min-height:44px}}'
   ].join('');
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
-
-  /* 4 · skip link */
-  var sk = document.createElement('a'); sk.className = 'ux-skip'; sk.href = '#main'; sk.textContent = 'Skip to content';
-  sk.addEventListener('click', function(e){ e.preventDefault(); var m = document.querySelector('article.page:not([hidden]) h1, main h1, h1'); if (m){ m.setAttribute('tabindex', '-1'); m.focus(); } });
-  document.body.insertBefore(sk, document.body.firstChild);
-
-  var I = {
-    box: '<svg viewBox="0 0 24 24"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5Z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/></svg>',
-    clock: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>',
-    globe: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.5 5.4 3.5 8.5s-1 5.9-3.5 8.5c-2.5-2.6-3.5-5.4-3.5-8.5s1-5.9 3.5-8.5Z"/></svg>',
-    wa: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.5 21.5l4.9-1.3A9.4 9.4 0 1 0 12 2.5Zm5.5 13.3c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>'
-  };
-
-  /* 1 · product page */
-  function product(){
-    var buy = document.getElementById('pp-buy');
-    if (buy && !document.querySelector('.ux-trust')){
-      var wa = document.querySelector('#page-product .pp-wa');
-      var ul = document.createElement('ul'); ul.className = 'ux-trust';
-      ul.innerHTML = '<li>' + I.clock + '<span><b>7 days</b><small>Sample ready</small></span></li>' +
-                     '<li>' + I.box + '<span><b>50 pcs</b><small>MOQ per item · 20 per style</small></span></li>' +
-                     '<li>' + I.globe + '<span><b>40+ countries</b><small>Shipped worldwide</small></span></li>';
-      (wa || buy).insertAdjacentElement('afterend', ul);
-    }
-    var sIn = document.querySelector('#pp-sticky .pp-sticky-in');
-    if (sIn && !sIn.querySelector('.ux-sbtns')){
-      var waA = document.querySelector('#page-product .pp-wa');
-      var box = document.createElement('div'); box.className = 'ux-sbtns';
-      box.innerHTML = '<button class="pill ux-sq" type="button">Request a Quotation</button>' + (waA ? '<a class="ux-swa" aria-label="Ask on WhatsApp" target="_blank" rel="noopener" href="' + waA.getAttribute('href') + '">' + I.wa + '</a>' : '');
-      box.querySelector('.ux-sq').addEventListener('click', function(){ var b = document.getElementById('pp-buy'); if (b) b.click(); });
-      sIn.appendChild(box);
-    }
-  }
 
   /* 2 · contact form */
   function form(){
@@ -7026,7 +6992,7 @@ window.MXDATA.then(MXBOOT);
     });
   }
 
-  function run(){ product(); form(); footer(); }
+  function run(){ form(); footer(); }
   var mo = new MutationObserver(function(){ if (run.t) return; run.t = setTimeout(function(){ run.t = 0; run(); }, 150); });
   mo.observe(document.body, {childList: true, subtree: true});
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
