@@ -2454,6 +2454,13 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
 .tel-cc:focus-within{border-color:var(--ink)}
 .cb-form .tel-cc{border:0;border-radius:50px;background:#0c0c0c;color:#fff;padding:0 30px 0 18px;height:52px}
 .cb-form .tel-cc:focus-within{box-shadow:0 0 0 2px var(--gold)}
+html.ann-wait .announce{height:0!important;border-bottom-width:0!important}
+html.ann-wait .site-header:not(.is-fixed){top:0!important}
+html.ann-drop .announce{transition:height 1s cubic-bezier(.22,.8,.2,1)}
+html.ann-drop .site-header:not(.is-fixed){transition:top 1s cubic-bezier(.22,.8,.2,1),background .3s,color .3s}
+html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;z-index:3;background:linear-gradient(90deg,transparent,var(--gold),transparent);transform:translateX(-100%);animation:annSweep 1.4s ease .9s both}
+@keyframes annSweep{to{transform:translateX(100%)}}
+@media (prefers-reduced-motion:reduce){html.ann-drop .announce,html.ann-drop .site-header{transition:none}html.ann-drop .announce::after{display:none}}
 </style>
 </head>
 <body>
@@ -2982,6 +2989,28 @@ html:not(.look-classic) .nl-form button,html:not(.look-classic) .support-btn,htm
   </defs>
 </svg>
 
+<script>
+/* top black bar: stays folded while the page opens, then slides down 1.2 s later so visitors notice it */
+(function(){
+  var root = document.documentElement; root.classList.add('ann-wait');
+  var started = false;
+  function drop(){
+    if (started) return; started = true;
+    setTimeout(function(){
+      var bar = document.querySelector('.announce');
+      if (window.scrollY > 10){ root.classList.remove('ann-wait'); if (bar) window.scrollBy(0, bar.offsetHeight); return; }
+      root.classList.add('ann-drop');
+      requestAnimationFrame(function(){ requestAnimationFrame(function(){ root.classList.remove('ann-wait'); }); });
+      setTimeout(function(){ root.classList.remove('ann-drop'); }, 2600);
+    }, 1200);
+  }
+  window.addEventListener('mxintro', drop);
+  function noIntro(){ if (!root.classList.contains('intro-on')) drop(); }
+  if (document.readyState === 'complete') setTimeout(noIntro, 0); else window.addEventListener('load', noIntro);
+  setTimeout(function(){ if (!started && !root.classList.contains('intro-on')) drop(); }, 4000);
+  setTimeout(drop, 12000);   // never leave it folded
+})();
+</script>
 <div class="announce" role="region" aria-label="Announcements">
   <a class="ann-info ann-mail" href="mailto:info@mecaxeinternational.com" aria-label="Email info@mecaxeinternational.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6.5 L12 13 L20.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>info@mecaxeinternational.com</span></a>
   <a class="ann-info ann-tel" href="tel:+923037007998" aria-label="Call +92-303-7007998"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5 L9.4 3.5 L10.8 8 L8.9 9.6 Q10.4 12.9 14.4 15.1 L16 13.2 L20.5 14.6 L20.5 17.4 Q20.5 20.5 17.4 20.5 Q4 19.6 3.5 6.6 Q3.5 3.5 6.6 3.5 Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span dir="ltr">+92-303-7007998</span></a>
