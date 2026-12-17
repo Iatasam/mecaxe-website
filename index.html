@@ -7054,5 +7054,100 @@ window.MXDATA.then(MXBOOT);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
 </script>
+
+<!-- Mobile layout demo: only runs when the address has ?demo=mobile -->
+<script>
+(function(){
+  if (!/[?&]demo=mobile\b/.test(location.search)) return;
+  document.documentElement.classList.add('mdemo');
+  var Q = '@media (max-width:760px){';
+  var css = Q + [
+    /* app-style bottom bar; the floating WhatsApp and back-to-top buttons step aside */
+    'html.mdemo .wa,html.mdemo .to-top{display:none!important}',
+    'html.mdemo body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}',
+    '.mbn{position:fixed;left:0;right:0;bottom:0;z-index:70;display:grid;grid-template-columns:repeat(5,1fr);align-items:end;height:calc(64px + env(safe-area-inset-bottom));padding:0 4px env(safe-area-inset-bottom);background:rgba(13,17,24,.97);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.08);box-shadow:0 -10px 30px rgba(0,0,0,.25)}',
+    '.mbn a,.mbn button{display:grid;justify-items:center;align-content:center;gap:3px;height:64px;padding:0;border:0;background:none;color:rgba(255,255,255,.72);font:600 11px/1 var(--font-body,inherit);text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}',
+    '.mbn svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}',
+    '.mbn .on{color:#d9e021}',
+    '.mbn .mbn-q{position:relative;color:#13233a}',
+    '.mbn .mbn-q i{display:grid;place-items:center;width:54px;height:54px;margin-top:-26px;border-radius:50%;background:#d9e021;box-shadow:0 8px 20px rgba(217,224,33,.35),0 0 0 5px rgba(13,17,24,.97)}',
+    '.mbn .mbn-q span{color:#d9e021}',
+    '.mbn .mbn-wa svg{fill:#25D366;stroke:none}',
+    'html.mdemo body.pp-sticky-on .pp-sticky{bottom:calc(64px + env(safe-area-inset-bottom))}',
+    /* top bar on one line */
+    'html.mdemo .announce{height:32px;font-size:11px;letter-spacing:.04em}',
+    'html.mdemo .announce .ann-track span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',
+    /* calmer heading sizes */
+    'html.mdemo .page-hero{padding-bottom:44px}',
+    'html.mdemo .page-hero h1{font-size:clamp(32px,9vw,40px);line-height:1.08}',
+    'html.mdemo .page-hero p{font-size:15.5px}',
+    'html.mdemo .section h2,html.mdemo .page-section h2{font-size:clamp(26px,7.4vw,32px)}',
+    /* home: partner cards become a swipe row */
+    'html.mdemo #ways .cards4{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1 * var(--pad,20px));padding:4px var(--pad,20px) 10px;scrollbar-width:none}',
+    'html.mdemo #ways .cards4::-webkit-scrollbar{display:none}',
+    'html.mdemo #ways .rcard{flex:0 0 78%;scroll-snap-align:center;background:#16191f;border-radius:16px;overflow:hidden;padding:0 0 18px;gap:8px}',
+    'html.mdemo #ways .rmedia{aspect-ratio:4/3}',
+    'html.mdemo #ways .rcard h3,html.mdemo #ways .rcard p{padding:0 14px}',
+    'html.mdemo #ways .rcard h3{font-size:20px}',
+    '.mdots{display:flex;justify-content:center;gap:6px;margin-top:10px}.mdots i{width:7px;height:7px;border-radius:7px;background:rgba(255,255,255,.3);transition:width .3s,background .3s}.mdots i.on{width:22px;background:#d9e021}',
+    /* product page: no company blurb in the middle, tidy sticky bar */
+    'html.mdemo .pp-more>.pp-kicker:first-child,html.mdemo .pp-more>.pp-kicker:first-child+p{display:none}',
+    'html.mdemo .pp-sticky-in{gap:10px;padding-top:8px;padding-bottom:8px}',
+    'html.mdemo .pp-sticky-name b{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}',
+    'html.mdemo .pp-sticky-name span{display:none}',
+    'html.mdemo #pp-sticky-add{white-space:nowrap;padding:12px 16px;min-height:44px}',
+    'html.mdemo .pp-sticky-thumb{width:40px;height:40px}',
+    'html.mdemo #q-close{width:44px!important;height:44px!important;min-width:44px;display:grid!important;place-items:center;border-radius:50%;background:#f1f1ee!important}html.mdemo #q-close svg{width:20px;height:20px}'
+  ].join('') + '}';
+  var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+
+  var mq = window.matchMedia('(max-width:760px)');
+  var I = {
+    home: '<svg viewBox="0 0 24 24"><path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></svg>',
+    shop: '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>',
+    quote: '<svg viewBox="0 0 24 24" style="stroke-width:2"><path d="M7 3.5h7l4 4V20a.5.5 0 0 1-.5.5h-10A.5.5 0 0 1 7 20Z"/><path d="M14 3.5V8h4M10 12h5M10 15.5h5"/></svg>',
+    wa: '<svg viewBox="0 0 24 24"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.5 21.5l4.9-1.3A9.4 9.4 0 1 0 12 2.5Zm5.5 13.3c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>',
+    chat: '<svg viewBox="0 0 24 24"><path d="M4.5 6.5c0-1.4 1.1-2.5 2.5-2.5h10c1.4 0 2.5 1.1 2.5 2.5v7c0 1.4-1.1 2.5-2.5 2.5h-6.5L6 19.5V16c-.8-.2-1.5-1-1.5-2Z"/><path d="M8.5 9h7M8.5 12h4.5"/></svg>'
+  };
+  var nav = document.createElement('nav'); nav.className = 'mbn'; nav.setAttribute('aria-label', 'Quick actions');
+  nav.innerHTML =
+    '<a href="#top" class="mbn-home">' + I.home + '<span>Home</span></a>' +
+    '<button type="button" class="mbn-shop">' + I.shop + '<span>Shop</span></button>' +
+    '<button type="button" class="mbn-q"><i>' + I.quote + '</i><span>Quote</span></button>' +
+    '<a class="mbn-wa" href="https://wa.me/923037007998?text=' + encodeURIComponent('Hello MECAXE International, I would like some information.') + '" target="_blank" rel="noopener">' + I.wa + '<span>WhatsApp</span></a>' +
+    '<button type="button" class="mbn-chat">' + I.chat + '<span>Live chat</span></button>';
+  function mount(){ if (mq.matches && !nav.isConnected) document.body.appendChild(nav); else if (!mq.matches && nav.isConnected) nav.remove(); }
+  mount(); mq.addEventListener ? mq.addEventListener('change', mount) : mq.addListener(mount);
+  nav.querySelector('.mbn-q').addEventListener('click', function(){ var b = document.querySelector('header [data-open-quote], [data-open-quote]:not(.mbn-q)'); if (b) b.click(); var m = document.getElementById('q-msg'); if (m) m.value = ''; });
+  nav.querySelector('.mbn-shop').addEventListener('click', function(){ var b = document.getElementById('menu-open'); if (b) b.click(); });
+  nav.querySelector('.mbn-chat').addEventListener('click', function(){
+    var T = window.Tawk_API;
+    if (T && typeof T.maximize === 'function'){ try { T.showWidget && T.showWidget(); T.maximize(); return; } catch(e){} }
+    var w = document.querySelector('.mbn-wa'); if (w) w.click();
+  });
+  function markHome(){ var h = location.hash; nav.querySelector('.mbn-home').classList.toggle('on', !h || h === '#top'); }
+  window.addEventListener('hashchange', markHome); markHome();
+
+  /* live chat: on phones the floating bubble hides; the bar's "Live chat" opens it */
+  var T = window.Tawk_API = window.Tawk_API || {};
+  var prevLoad = T.onLoad, prevMin = T.onChatMinimized;
+  function hideBubble(){ if (mq.matches && T.hideWidget) try { T.hideWidget(); } catch(e){} }
+  T.onLoad = function(){ if (prevLoad) try { prevLoad(); } catch(e){} hideBubble(); };
+  T.onChatMinimized = function(){ if (prevMin) try { prevMin(); } catch(e){} hideBubble(); };
+  if (T.hideWidget) hideBubble();
+
+  /* home: dots under the partner swipe row */
+  function partnerDots(){
+    var row = document.querySelector('#ways .cards4'); if (!row || row.dataset.md || !mq.matches) return; row.dataset.md = 1;
+    var cards = row.children, d = document.createElement('div'); d.className = 'mdots';
+    for (var i = 0; i < cards.length; i++) d.appendChild(document.createElement('i'));
+    row.insertAdjacentElement('afterend', d);
+    function sync(){ var w = row.scrollLeft / Math.max(1, row.scrollWidth - row.clientWidth), k = Math.round(w * (cards.length - 1)); [].forEach.call(d.children, function(x, j){ x.classList.toggle('on', j === k); }); }
+    row.addEventListener('scroll', sync, {passive: true}); sync();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', partnerDots); else partnerDots();
+  window.addEventListener('load', partnerDots);
+})();
+</script>
 </body>
 </html>
