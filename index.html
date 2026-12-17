@@ -7082,14 +7082,29 @@ window.MXDATA.then(MXBOOT);
     'html.mdemo .page-hero h1{font-size:clamp(32px,9vw,40px);line-height:1.08}',
     'html.mdemo .page-hero p{font-size:15.5px}',
     'html.mdemo .section h2,html.mdemo .page-section h2{font-size:clamp(26px,7.4vw,32px)}',
-    /* home: partner cards become a swipe row */
-    'html.mdemo #ways .cards4{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1 * var(--pad,20px));padding:4px var(--pad,20px) 10px;scrollbar-width:none}',
-    'html.mdemo #ways .cards4::-webkit-scrollbar{display:none}',
-    'html.mdemo #ways .rcard{flex:0 0 78%;scroll-snap-align:center;background:#16191f;border-radius:16px;overflow:hidden;padding:0 0 18px;gap:8px}',
-    'html.mdemo #ways .rmedia{aspect-ratio:4/3}',
-    'html.mdemo #ways .rcard h3,html.mdemo #ways .rcard p{padding:0 14px}',
-    'html.mdemo #ways .rcard h3{font-size:20px}',
-    '.mdots{display:flex;justify-content:center;gap:6px;margin-top:10px}.mdots i{width:7px;height:7px;border-radius:7px;background:rgba(255,255,255,.3);transition:width .3s,background .3s}.mdots i.on{width:22px;background:#d9e021}',
+    /* home: partner cards sit in a 2 x 2 frame, nothing to swipe */
+    'html.mdemo #ways .cards4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}',
+    'html.mdemo #ways .rcard{background:#16191f;border-radius:14px;overflow:hidden;padding:0 0 12px;gap:8px;display:flex;flex-direction:column}',
+    'html.mdemo #ways .rmedia{aspect-ratio:1/1;border-radius:0}',
+    'html.mdemo #ways .rcard h3{padding:0 10px;font-size:15px;line-height:1.2;color:#fff}',
+    'html.mdemo #ways .rcard p{display:none}',
+    'html.mdemo #ways .rcard .pill{margin:auto 10px 0;width:auto;min-height:40px;padding:9px 8px;font-size:12px;line-height:1.2;white-space:normal;text-align:center;justify-content:center}',
+    /* home: product categories in a 2-column frame (first 6, then "Show all") */
+    'html.mdemo .ranges .rng-grid,html.mdemo .ranges .rng-grid.rng-moto,html.mdemo .ranges .rng-grid.rng-uniform{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row;grid-template-rows:none;grid-auto-columns:auto;overflow:visible;gap:10px;padding:0 var(--pad,16px)}',
+    'html.mdemo .ranges .rng,html.mdemo .ranges .rng-moto .rng,html.mdemo .ranges .rng-uniform .rng,html.mdemo .ranges .rng-moto .rng:nth-last-child(-n+2){aspect-ratio:1/1.05;grid-column:auto;border-radius:14px}',
+    'html.mdemo .ranges .rng-grid:not(.mopen) .rng:nth-child(n+7){display:none}',
+    'html.mdemo .ranges .rng-num,html.mdemo .ranges .rng-go{display:none}',
+    'html.mdemo .ranges .rng-info{inset-inline:12px;bottom:10px}',
+    'html.mdemo .ranges .rng-info b{font-size:15.5px;line-height:1.15}',
+    'html.mdemo .ranges .rng-info small{font-size:10.5px;margin-top:4px}',
+    'html.mdemo .ranges .rng .garment{width:50%;top:40%}',
+    '.mrng-more{display:block;margin:12px var(--pad,16px) 4px;width:calc(100% - 2 * var(--pad,16px));min-height:46px;border:1px solid rgba(255,255,255,.25);border-radius:30px;background:none;color:#fff;font:700 14px/1 var(--font-body,inherit);cursor:pointer}',
+    '.mrng-more[hidden]{display:none}',
+    /* live chat: a small round button above the bar */
+    '.mchat{position:fixed;right:14px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:69;width:46px;height:46px;border-radius:50%;border:0;display:grid;place-items:center;background:#13233a;color:#d9e021;box-shadow:0 6px 18px rgba(0,0,0,.3),0 0 0 2px rgba(217,224,33,.55);cursor:pointer;-webkit-tap-highlight-color:transparent}',
+    '.mchat svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}',
+    'html.mdemo body.pp-sticky-on .mchat{bottom:calc(142px + env(safe-area-inset-bottom))}',
+    'html.mdemo body.menu-open .mchat,html.mdemo body.modal-open .mchat{display:none}',
     /* product page: no company blurb in the middle, tidy sticky bar */
     'html.mdemo .pp-more>.pp-kicker:first-child,html.mdemo .pp-more>.pp-kicker:first-child+p{display:none}',
     'html.mdemo .pp-sticky-in{gap:10px;padding-top:8px;padding-bottom:8px}',
@@ -7107,6 +7122,7 @@ window.MXDATA.then(MXBOOT);
     shop: '<svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>',
     quote: '<svg viewBox="0 0 24 24" style="stroke-width:2"><path d="M7 3.5h7l4 4V20a.5.5 0 0 1-.5.5h-10A.5.5 0 0 1 7 20Z"/><path d="M14 3.5V8h4M10 12h5M10 15.5h5"/></svg>',
     wa: '<svg viewBox="0 0 24 24"><path d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.5 21.5l4.9-1.3A9.4 9.4 0 1 0 12 2.5Zm5.5 13.3c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>',
+    mail: '<svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg>',
     chat: '<svg viewBox="0 0 24 24"><path d="M4.5 6.5c0-1.4 1.1-2.5 2.5-2.5h10c1.4 0 2.5 1.1 2.5 2.5v7c0 1.4-1.1 2.5-2.5 2.5h-6.5L6 19.5V16c-.8-.2-1.5-1-1.5-2Z"/><path d="M8.5 9h7M8.5 12h4.5"/></svg>'
   };
   var nav = document.createElement('nav'); nav.className = 'mbn'; nav.setAttribute('aria-label', 'Quick actions');
@@ -7115,12 +7131,16 @@ window.MXDATA.then(MXBOOT);
     '<button type="button" class="mbn-shop">' + I.shop + '<span>Shop</span></button>' +
     '<button type="button" class="mbn-q"><i>' + I.quote + '</i><span>Quote</span></button>' +
     '<a class="mbn-wa" href="https://wa.me/923037007998?text=' + encodeURIComponent('Hello MECAXE International, I would like some information.') + '" target="_blank" rel="noopener">' + I.wa + '<span>WhatsApp</span></a>' +
-    '<button type="button" class="mbn-chat">' + I.chat + '<span>Live chat</span></button>';
-  function mount(){ if (mq.matches && !nav.isConnected) document.body.appendChild(nav); else if (!mq.matches && nav.isConnected) nav.remove(); }
+    '<a href="#contact-us" class="mbn-contact">' + I.mail + '<span>Contact</span></a>';
+  var chatBtn = document.createElement('button'); chatBtn.type = 'button'; chatBtn.className = 'mchat'; chatBtn.setAttribute('aria-label', 'Live chat'); chatBtn.innerHTML = I.chat;
+  function mount(){
+    if (mq.matches && !nav.isConnected){ document.body.appendChild(nav); document.body.appendChild(chatBtn); }
+    else if (!mq.matches && nav.isConnected){ nav.remove(); chatBtn.remove(); }
+  }
   mount(); mq.addEventListener ? mq.addEventListener('change', mount) : mq.addListener(mount);
   nav.querySelector('.mbn-q').addEventListener('click', function(){ var b = document.querySelector('header [data-open-quote], [data-open-quote]:not(.mbn-q)'); if (b) b.click(); var m = document.getElementById('q-msg'); if (m) m.value = ''; });
   nav.querySelector('.mbn-shop').addEventListener('click', function(){ var b = document.getElementById('menu-open'); if (b) b.click(); });
-  nav.querySelector('.mbn-chat').addEventListener('click', function(){
+  chatBtn.addEventListener('click', function(){
     var T = window.Tawk_API;
     if (T && typeof T.maximize === 'function'){ try { T.showWidget && T.showWidget(); T.maximize(); return; } catch(e){} }
     var w = document.querySelector('.mbn-wa'); if (w) w.click();
@@ -7136,17 +7156,18 @@ window.MXDATA.then(MXBOOT);
   T.onChatMinimized = function(){ if (prevMin) try { prevMin(); } catch(e){} hideBubble(); };
   if (T.hideWidget) hideBubble();
 
-  /* home: dots under the partner swipe row */
-  function partnerDots(){
-    var row = document.querySelector('#ways .cards4'); if (!row || row.dataset.md || !mq.matches) return; row.dataset.md = 1;
-    var cards = row.children, d = document.createElement('div'); d.className = 'mdots';
-    for (var i = 0; i < cards.length; i++) d.appendChild(document.createElement('i'));
-    row.insertAdjacentElement('afterend', d);
-    function sync(){ var w = row.scrollLeft / Math.max(1, row.scrollWidth - row.clientWidth), k = Math.round(w * (cards.length - 1)); [].forEach.call(d.children, function(x, j){ x.classList.toggle('on', j === k); }); }
-    row.addEventListener('scroll', sync, {passive: true}); sync();
+  /* home: categories show 6 at first; "Show all" opens the rest, tabs start closed again */
+  function rangesMore(){
+    var grid = document.getElementById('tiles'); if (!grid || grid.dataset.md) return; grid.dataset.md = 1;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'mrng-more';
+    grid.insertAdjacentElement('afterend', b);
+    function sync(){ var n = grid.children.length, open = grid.classList.contains('mopen'); b.hidden = n <= 6; b.textContent = open ? 'Show less' : 'Show all ' + n + ' categories'; }
+    b.addEventListener('click', function(){ var open = grid.classList.toggle('mopen'); sync(); if (!open) grid.closest('section').scrollIntoView({block:'start'}); });
+    new MutationObserver(sync).observe(grid, {childList: true, attributes: true, attributeFilter: ['class']});
+    sync();
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', partnerDots); else partnerDots();
-  window.addEventListener('load', partnerDots);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', rangesMore); else rangesMore();
+  window.addEventListener('load', rangesMore);
 })();
 </script>
 </body>
