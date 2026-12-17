@@ -6867,30 +6867,32 @@ window.MXDATA.then(function(D){   // CMS: Website settings > Look > Fonts
 window.MXDATA.then(MXBOOT);
 </script>
 
-<!-- Line-figure demo: only runs when the address has ?demo=lines -->
+<!-- FAQ hero: 3D question mark that turns toward the pointer (loads only when the FAQ page is shown) -->
 <script>
 (function(){
-  if (!/[?&]demo=lines\b/.test(location.search)) return;
   var st = document.createElement('style');
-  st.textContent = '.hl-fig{position:absolute;right:clamp(16px,5vw,80px);top:120px;bottom:24px;width:clamp(260px,32vw,480px);display:flex;align-items:center;pointer-events:auto;z-index:2;--hairline-plate:#a7bd05;--hairline-hi:#13233a;--hairline-edge:#0b1626;--hairline-mid:#4f5e0a;--hairline-lo:#7d8f00;--hairline-stroke:1.2;filter:drop-shadow(0 22px 22px rgba(0,0,0,.45))}.hl-navy{--hairline-plate:#2c4a72;--hairline-hi:#d9e021;--hairline-edge:#d9e021;--hairline-mid:#a7bd05;--hairline-lo:#3d5a80}.hl-white{--hairline-plate:#e9edf2;--hairline-hi:#13233a;--hairline-edge:#13233a;--hairline-mid:#6b7a8c;--hairline-lo:#c3cbd6}.hl-gold{--hairline-plate:url(#hlGold);--hairline-hi:#fff7c2;--hairline-edge:#4a3500;--hairline-mid:#6e5000;--hairline-lo:#9c7a12;--hairline-stroke:1.6;filter:drop-shadow(0 0 18px rgba(255,214,40,.28)) drop-shadow(0 24px 20px rgba(0,0,0,.5))}.hl-fig>div{width:100%}.hl-3d{justify-content:center;filter:drop-shadow(0 22px 20px rgba(0,0,0,.5)) drop-shadow(0 0 26px rgba(169,196,10,.22))}.hl-fig>.hl-3d-c{width:clamp(140px,14vw,200px);aspect-ratio:300/391}.page-hero.has-hl .page-hero-inner{max-width:min(820px,calc(100% - clamp(280px,34vw,520px)))}@media (max-width:900px){.hl-fig{position:relative;right:auto;top:auto;bottom:auto;width:min(340px,80%);margin:18px auto 0}.page-hero.has-hl .page-hero-inner{max-width:none}}';
+  st.textContent = '.hl-fig{position:absolute;right:clamp(16px,5vw,80px);top:120px;bottom:24px;width:clamp(260px,32vw,480px);display:flex;align-items:center;z-index:2;--hairline-plate:#a7bd05;--hairline-hi:#13233a;--hairline-edge:#0b1626;--hairline-mid:#4f5e0a;--hairline-lo:#7d8f00;--hairline-stroke:1.2;filter:drop-shadow(0 22px 22px rgba(0,0,0,.45))}.hl-fig>div{width:100%}.hl-3d{justify-content:center;filter:drop-shadow(0 22px 20px rgba(0,0,0,.5)) drop-shadow(0 0 26px rgba(169,196,10,.22))}.hl-fig>.hl-3d-c{width:clamp(140px,14vw,200px);aspect-ratio:300/391}.page-hero.has-hl .page-hero-inner{max-width:min(820px,calc(100% - clamp(280px,34vw,520px)))}.hl-3d~.page-hero-inner,.page-hero.has-hl:has(.hl-3d) .page-hero-inner{max-width:min(820px,calc(100% - clamp(180px,20vw,300px)))}@media (max-width:900px){.hl-fig{position:relative;right:auto;top:auto;bottom:auto;width:min(340px,80%);margin:18px auto 0}.page-hero.has-hl .page-hero-inner,.page-hero.has-hl:has(.hl-3d) .page-hero-inner{max-width:none}}';
   document.head.appendChild(st);
-  var defs = document.createElement('div'); defs.setAttribute('aria-hidden','true'); defs.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden';
-  defs.innerHTML = '<svg width="0" height="0"><defs><linearGradient id="hlGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffbe0"/><stop offset=".18" stop-color="#ffe24a"/><stop offset=".42" stop-color="#e0aa12"/><stop offset=".58" stop-color="#ffd83a"/><stop offset=".78" stop-color="#b98208"/><stop offset="1" stop-color="#7a5200"/></linearGradient></defs></svg>';
-  document.body.appendChild(defs);
-  var mod = null;
-  function load(){ return mod || (mod = import('./assets/js/hairline.min.js')); }
-  function put(hero, name, cls){
-    if (!hero || hero.querySelector('.hl-fig')) return;
-    var fm = (location.search.match(/[?&]fill=(navy|white)/) || [])[1]; var box = document.createElement('div'); box.className = 'hl-fig' + (cls ? ' ' + cls : (fm ? ' hl-' + fm : '')); var inner = document.createElement('div'); box.appendChild(inner);
-    hero.classList.add('has-hl'); hero.appendChild(box);
-    load().then(function(m){ m[name](inner, {play:true, intensity:.7, theme:'dark'}); });
+  var demo = /[?&]demo=lines\b/.test(location.search), hl = null;
+  function faq(){
+    var fq = document.querySelector('#page-faq:not([hidden]) .page-hero');
+    if (!fq || fq.querySelector('.hl-fig')) return;
+    var bx = document.createElement('div'); bx.className = 'hl-fig hl-3d'; bx.setAttribute('aria-hidden', 'true');
+    var cv = document.createElement('div'); cv.className = 'hl-3d-c'; bx.appendChild(cv);
+    fq.classList.add('has-hl'); fq.appendChild(bx);
+    import('./assets/js/faq3d.min.js').then(function(m){ m.mount(cv, {area: fq}); }).catch(function(){ bx.remove(); fq.classList.remove('has-hl'); });
   }
-  function scan(){
-    var ex = document.querySelector('#page-exhibitions:not([hidden]) .page-hero'); if (ex) put(ex, 'rail');
-    var fq = document.querySelector('#page-faq:not([hidden]) .page-hero'); if (fq && !fq.querySelector('.hl-fig')){ var bx = document.createElement('div'); bx.className = 'hl-fig hl-3d'; var cv = document.createElement('div'); cv.className = 'hl-3d-c'; bx.appendChild(cv); fq.classList.add('has-hl'); fq.appendChild(bx); import('./assets/js/faq3d.min.js').then(function(m){ m.mount(cv, {area: fq}); }); }
+  function exDemo(){   // Exhibitions rail: still a demo, only with ?demo=lines
+    var ex = demo && document.querySelector('#page-exhibitions:not([hidden]) .page-hero');
+    if (!ex || ex.querySelector('.hl-fig')) return;
+    var box = document.createElement('div'); box.className = 'hl-fig'; var inner = document.createElement('div'); box.appendChild(inner);
+    ex.classList.add('has-hl'); ex.appendChild(box);
+    (hl || (hl = import('./assets/js/hairline.min.js'))).then(function(m){ m.rail(inner, {play:true, intensity:.7, theme:'dark'}); });
   }
-  window.addEventListener('hashchange', function(){ setTimeout(scan, 300); setTimeout(scan, 1200); });
-  window.addEventListener('load', function(){ setTimeout(scan, 400); setTimeout(scan, 1500); });
+  function scan(){ faq(); exDemo(); }
+  ['page-faq', 'page-exhibitions'].forEach(function(id){ var a = document.getElementById(id); if (a && 'MutationObserver' in window) new MutationObserver(function(){ setTimeout(scan, 60); }).observe(a, {attributes: true, attributeFilter: ['hidden']}); });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', scan); else scan();
+  window.addEventListener('load', scan);
 })();
 </script>
 </body>
