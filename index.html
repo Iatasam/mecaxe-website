@@ -2466,6 +2466,7 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 .std-box{display:flex;align-items:center;gap:18px;padding:18px;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:16px}
 .std-ce{flex:none;display:grid;place-items:center;padding-right:18px;border-right:1px solid rgba(0,0,0,.08);align-self:stretch}
 .std-ce svg{width:84px;height:58px;color:#111;display:block}
+.std-ce{grid-auto-rows:min-content;align-content:center;gap:2px;text-align:center}.std-ce b{margin-top:8px;font-size:12px;font-weight:800;letter-spacing:.08em;color:#111}.std-ce small{font-size:9.5px;line-height:1.25;color:#6a6c70;max-width:92px}
 .std-grid{flex:1;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:16px 10px}
 .std-c{display:flex;flex-direction:column;align-items:center;text-align:center;gap:3px;cursor:default;min-width:0}
 .std-ic{width:42px;height:42px;display:grid;place-items:center;border-radius:10px;background:#f0f0ec;color:#111;position:relative;margin-bottom:3px}
@@ -4794,7 +4795,7 @@ function MXBOOT(DATA){
         '<b>' + esc(code) + '</b><small>' + esc(STD_SHORT[k] || s[1]) + '</small></li>';
     }).join('');
     return '<div class="pp-std"><h3 class="pp-kicker">Standards</h3><div class="std-box">' +
-      (ppe ? '<div class="std-ce" title="CE marking, PPE Regulation (EU) 2016/425">' + CE_SVG + '</div>' : '') +
+      (ppe ? '<div class="std-ce" title="CE marking, PPE Regulation (EU) 2016/425">' + CE_SVG + '<b>EU PPE</b><small>Regulation (EU) 2016/425</small></div>' : '') +
       '<ul class="std-grid" style="--cols:' + cols + '">' + cells + '</ul></div></div>';
   }
   function careFor(p){
