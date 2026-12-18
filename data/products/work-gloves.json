@@ -1199,6 +1199,75 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1273",
+   "title": "Arc Forge TIG Welding Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Tig & Welding Gloves",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Cow split leather · Grain leather patches · Thinsulate fleece lining",
+   "description": "Long-cuff welding gloves made from premium cow split leather, with grain leather patches on the index finger and thumb where control and wear matter most. A Thinsulate fleece inner lining adds comfort and warmth, and the long black gauntlet cuff covers the wrist and forearm. Finished with red contrast stitching and the MECAXE logo on the back of the hand.",
+   "images": [
+    "/assets/img/mx1273-front.webp",
+    "/assets/img/mx1273-palm.webp",
+    "/assets/img/mx1273-side.webp"
+   ],
+   "colors": [
+    {
+     "name": "Grey / black",
+     "main": "#d9dbd3",
+     "trim": "#1c1d1b",
+     "image": "/assets/img/mx1273-front.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Premium cow split leather",
+    "Grain leather patches on index finger and thumb",
+    "Thinsulate fleece inner lining",
+    "Long gauntlet cuff for wrist and forearm cover"
+   ],
+   "specs": [
+    {
+     "label": "Leather",
+     "value": "Premium cow split leather"
+    },
+    {
+     "label": "Reinforcement",
+     "value": "Grain leather patches on index finger and thumb"
+    },
+    {
+     "label": "Lining",
+     "value": "Thinsulate fleece"
+    },
+    {
+     "label": "Cuff",
+     "value": "Long gauntlet cuff"
+    },
+    {
+     "label": "Stitching",
+     "value": "Red contrast stitching"
+    },
+    {
+     "label": "Use",
+     "value": "TIG and MIG welding, fabrication, metalwork, workshop use"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1262",
    "title": "Viper Grip Anti-Vibration Impact Gloves",
    "published": true,
