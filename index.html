@@ -4607,7 +4607,7 @@ function MXBOOT(DATA){
       : '<span class="pp-now" data-usd="'+p.price+'" data-suffix="1"></span>';
     var notes = (p.nk === 'm' ? NOTE_M : p.nk === 'u' ? NOTE_U : NOTE_W).map(function(n, i){
       var v = (p.notes || [3,3,3])[i];
-      return '<div class="pp-note"><span>'+n[1]+'</span><span class="pp-track"><span style="left:'+((v-1)*20)+'%"></span></span><span>'+n[2]+'</span><b>'+n[0]+'</b></div>';
+      return '<div class="pp-note"><span>'+n[1]+'</span><span class="pp-track"><span style="left:'+(40 + (Math.min(5, Math.max(1, v)) - 1) * 10)+'%"></span></span><span>'+n[2]+'</span><b>'+n[0]+'</b></div>';
     }).join('');
     var pool = Object.keys(ALL).map(function(k){ return ALL[k]; }).filter(function(q){ return q.id !== id; });
     var pc = mainOf(p);
