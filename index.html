@@ -4655,7 +4655,7 @@ function MXBOOT(DATA){
   }
   // Care & sizing text that suits each kind of product (gloves, leather, textile riding gear, workwear, uniforms, costumes, accessories)
   /* ---------- Standards section (product page, demo: ?demo=std) ---------- */
-  var STD_ON = /[?&]demo=std\b/.test(location.search);
+  var STD_ON = true;   // Standards section on every product page
   var STD_ICON = (function(){
     var s = function(d){ return '<g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + d + '</g>'; };
     return {
