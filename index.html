@@ -2463,7 +2463,8 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 @media (prefers-reduced-motion:reduce){html.ann-drop .announce,html.ann-drop .site-header{transition:none}html.ann-drop .announce::after{display:none}}
 .pp-std{margin-top:22px}
 .pp-std .pp-kicker{margin-bottom:10px}
-.std-grid{list-style:none;margin:0;padding:18px 14px 14px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 18px;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:16px}
+.std-grid{list-style:none;margin:0;padding:20px 16px;display:flex;flex-wrap:nowrap;justify-content:space-evenly;align-items:center;gap:10px;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:16px;min-height:132px}
+.std-up{transform:translateY(-14px)}.std-dn{transform:translateY(14px)}.std-cec{margin-right:4px}
 .std-c{display:flex;flex-direction:column;align-items:center;gap:6px;cursor:default}
 .std-c b{font-size:calc(var(--s) * .19 + 2px);font-weight:700;letter-spacing:.02em;color:#2a2c30;white-space:nowrap}
 .std-ic{width:var(--s);height:var(--s);display:grid;place-items:center;border-radius:calc(var(--s) * .24);background:#f0f0ec;color:#111;position:relative}
@@ -2473,7 +2474,7 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 .std-ic.std-shield svg{position:relative;color:#d9e021;width:52%;height:52%;margin-top:-6%}
 .std-cec svg{width:calc(var(--s) * 1.3);height:var(--s);color:#111;display:block}
 .std-note{margin:8px 0 0;font-size:11.5px;color:#85878b;text-align:center}
-@media (max-width:520px){.std-grid{gap:12px 10px;padding:14px 8px}.std-c{zoom:.78}}
+@media (max-width:520px){.std-grid{gap:6px;padding:16px 10px;min-height:112px}.std-c{zoom:.74}}
 </style>
 </head>
 <body>
@@ -4782,18 +4783,15 @@ function MXBOOT(DATA){
       return {t: s[1], code: s[0].replace(/:\d{4}.*$/, '').replace(/ series$/, '').replace(/^REACH.*/, 'REACH').replace(/ \/ ISO \d+$/, ''), html: '<svg viewBox="0 0 24 24" aria-hidden="true">' + STD_ICON[s[3]] + '</svg>', sh: s[4]};
     });
     if (ppe) items.unshift({t: 'CE marking, PPE Regulation (EU) 2016/425', code: '', ce: 1});
-    /* biggest in the middle, then alternate right / left so the row mirrors itself */
-    var row = [items[0]], right = true;
-    for (var i = 1; i < items.length; i++){ if (right) row.push(items[i]); else row.unshift(items[i]); right = !right; }
-    var mid = row.indexOf(items[0]), SZ = [62, 48, 40, 34, 30];
+    /* CE first and biggest, then the rest alternate big-up / small-down */
+    var row = items;
     var cells = row.map(function(it, j){
-      var d = Math.min(Math.abs(j - mid), SZ.length - 1), s = SZ[d];
-      return '<li class="std-c' + (it.ce ? ' std-cec' : '') + '" style="--s:' + s + 'px" title="' + esc(it.t) + '">' +
+      var s = it.ce ? 74 : (j % 2 ? 54 : 42), cls = it.ce ? ' std-cec' : (j % 2 ? ' std-up' : ' std-dn');
+      return '<li class="std-c' + cls + '" style="--s:' + s + 'px" title="' + esc(it.t) + '">' +
         (it.ce ? CE_SVG : '<span class="std-ic' + (it.sh ? ' std-shield' : '') + '">' + it.html + '</span>') +
         (it.code ? '<b>' + esc(it.code) + '</b>' : '') + '</li>';
     }).join('');
-    return '<div class="pp-std"><h3 class="pp-kicker">Standards</h3><ul class="std-grid">' + cells + '</ul>' +
-      '<p class="std-note">Certificates and test levels are confirmed for each order.</p></div>';
+    return '<div class="pp-std"><h3 class="pp-kicker">Standards</h3><ul class="std-grid">' + cells + '</ul></div>';
   }
   function careFor(p){
     var c = String(p.cat || ''), m = String(mainOf(p) || ''), all = c + ' | ' + m;
