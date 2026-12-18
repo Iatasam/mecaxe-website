@@ -1272,6 +1272,77 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1274",
+   "title": "Frostline Heavy-Duty Winter Driver Gloves",
+   "published": true,
+   "featured": false,
+   "sub_category": "Driver Gloves",
+   "also_in": [
+    "Winter Gloves"
+   ],
+   "tag": "New",
+   "spec": "Cow grain & split leather · Thinsulate lining · Knit rib cuff",
+   "description": "Heavy-duty driver gloves for cold weather, made from white cow grain leather with cow split leather reinforcements. A reinforced split leather palm and a split leather support strap across the back of the hand take the wear, while a Thinsulate lining keeps hands warm. The knit rib cuff seals out cold air and the elasticated wrist holds a snug fit.",
+   "images": [
+    "/assets/img/mx1274-front-w.webp",
+    "/assets/img/mx1274-palm-w.webp",
+    "/assets/img/mx1274-side-w.webp"
+   ],
+   "colors": [
+    {
+     "name": "Natural beige",
+     "main": "#d9c79b",
+     "trim": "#ece7a6",
+     "image": "/assets/img/mx1274-front-w.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "White cow grain leather with split leather reinforcements",
+    "Reinforced palm and back-of-hand support strap",
+    "Thinsulate lining for cold weather",
+    "Knit rib cuff and elasticated wrist"
+   ],
+   "specs": [
+    {
+     "label": "Leather",
+     "value": "White cow grain leather, cow split leather reinforcements"
+    },
+    {
+     "label": "Palm",
+     "value": "Reinforced split leather palm patch"
+    },
+    {
+     "label": "Back",
+     "value": "Split leather support strap across the knuckles"
+    },
+    {
+     "label": "Lining",
+     "value": "Thinsulate"
+    },
+    {
+     "label": "Cuff",
+     "value": "Knit rib cuff, elasticated wrist"
+    },
+    {
+     "label": "Use",
+     "value": "Driving, loading, warehousing, construction and outdoor work in cold weather"
+    }
+   ],
+   "ratings": {
+    "rating_1": 1,
+    "rating_2": 4,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1262",
    "title": "Viper Grip Anti-Vibration Impact Gloves",
    "published": true,
