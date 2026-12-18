@@ -11,7 +11,9 @@
    "spec": "1.2–1.4 mm cowhide",
    "description": "Full-grain cowhide riding jacket with pre-curved sleeves and pockets for CE armour at the shoulders, elbows and back.",
    "images": [
-    "/assets/img/p-jacket-rl.webp"
+    "/assets/img/p-jacket-rl.webp",
+    "/assets/img/p-jacket-rl-back.webp",
+    "/assets/img/p-jacket-rl-side.webp"
    ],
    "colors": [
     {
