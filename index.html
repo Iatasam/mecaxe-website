@@ -2461,26 +2461,20 @@ html.ann-drop .site-header:not(.is-fixed){transition:top 1s cubic-bezier(.22,.8,
 html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;z-index:3;background:linear-gradient(90deg,transparent,var(--gold),transparent);transform:translateX(-100%);animation:annSweep 1.4s ease .9s both}
 @keyframes annSweep{to{transform:translateX(100%)}}
 @media (prefers-reduced-motion:reduce){html.ann-drop .announce,html.ann-drop .site-header{transition:none}html.ann-drop .announce::after{display:none}}
-.pp-std{margin-top:44px;padding-top:34px;border-top:1px solid rgba(0,0,0,.1)}
-.pp-std .std-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:22px}
-.pp-std .std-head p{margin:6px 0 0;color:#5d5f63;font-size:15px}
-.std-ce{display:flex;align-items:center;gap:12px;padding:10px 16px 10px 14px;border:1px solid rgba(0,0,0,.14);border-radius:12px;background:#fff;color:#111}
-.std-ce svg{width:52px;height:36px}
-.std-ce span{font-size:11.5px;line-height:1.3;font-weight:600;letter-spacing:.02em;color:#3d3f43}
-.std-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
-.std-c{display:flex;gap:14px;align-items:flex-start;padding:16px;border:1px solid rgba(0,0,0,.09);border-radius:14px;background:#fff;transition:border-color .2s,box-shadow .2s}
-.std-c:hover{border-color:rgba(0,0,0,.2);box-shadow:0 8px 22px rgba(0,0,0,.06)}
-.std-ic{flex:none;width:54px;height:54px;display:grid;place-items:center;border-radius:12px;background:#f2f2ee;color:#111}
-.std-ic svg{width:30px;height:30px}
-.std-ic.std-shield{background:none;position:relative}
+.pp-std{margin-top:22px}
+.pp-std .pp-kicker{margin-bottom:10px}
+.std-grid{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.std-c{display:flex;align-items:center;gap:8px;padding:6px 10px 6px 6px;border:1px solid rgba(0,0,0,.1);border-radius:10px;background:#fff;cursor:default}
+.std-ic{flex:none;width:30px;height:30px;display:grid;place-items:center;border-radius:7px;background:#f0f0ec;color:#111;position:relative}
+.std-ic svg{width:19px;height:19px}
+.std-ic.std-shield{background:none}
 .std-ic.std-shield::before{content:"";position:absolute;inset:0;background:#111;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 54 54'%3E%3Cpath d='M27 2 49 9v16c0 13-9 22-22 27C14 47 5 38 5 25V9z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 54 54'%3E%3Cpath d='M27 2 49 9v16c0 13-9 22-22 27C14 47 5 38 5 25V9z'/%3E%3C/svg%3E") center/contain no-repeat}
-.std-ic.std-shield svg{position:relative;color:#d9e021;width:27px;height:27px;margin-top:-3px}
-.std-tx{display:flex;flex-direction:column;gap:3px;min-width:0}
-.std-tx b{font-size:14.5px;letter-spacing:.01em;color:#111}
-.std-tx em{font-style:normal;font-weight:600;font-size:13.5px;color:#2b2d31}
-.std-tx small{font-size:12.5px;line-height:1.45;color:#6a6c70}
-.std-note{margin:16px 0 0;font-size:12.5px;color:#7a7c80}
-@media (max-width:760px){.pp-std{margin-top:32px;padding-top:26px}.std-grid{grid-template-columns:1fr;gap:10px}.std-c{padding:13px}.std-ic{width:48px;height:48px}.std-ce{padding:8px 12px}.std-ce svg{width:44px;height:30px}}
+.std-ic.std-shield svg{position:relative;color:#d9e021;width:16px;height:16px;margin-top:-2px}
+.std-tx{display:flex;flex-direction:column;line-height:1.15}
+.std-tx b{font-size:12.5px;color:#111;white-space:nowrap}
+.std-tx small{font-size:10.5px;color:#6a6c70;white-space:nowrap}
+.std-cec{padding:6px 10px;color:#111}.std-cec svg{width:38px;height:26px;display:block}
+.std-note{margin:8px 0 0;font-size:11.5px;color:#85878b}
 </style>
 </head>
 <body>
@@ -4636,9 +4630,8 @@ function MXBOOT(DATA){
           '<p>A manufacturer and exporter of safety workwear and motorbike wear. Every garment is cut, stitched and inspected in our own facility in Sialkot, Pakistan. Order a single piece, or speak to our team about wholesale supply and private label manufacturing.</p>'+
           '<div class="pp-cols">'+
             '<div><h3 class="pp-kicker">Specifications</h3><table class="pp-specs">'+(p.specs || []).map(function(s){ return '<tr><th scope="row">'+esc(s[0])+'</th><td>'+esc(s[1])+'</td></tr>'; }).join('')+'</table></div>'+
-            '<div><h3 class="pp-kicker">Care & sizing</h3>'+careFor(p)+'</div>'+
+            '<div><h3 class="pp-kicker">Care & sizing</h3>'+careFor(p)+(STD_ON ? stdHTML(p) : '')+'</div>'+
           '</div>'+
-          (STD_ON ? stdHTML(p) : '')+
         '</section>'+
       '</div>'+
       railHTML({eyebrow:'Picked for you', title:'You may also like', items:related});
@@ -4787,17 +4780,13 @@ function MXBOOT(DATA){
   var CE_SVG = '<svg viewBox="0 0 64 44" aria-hidden="true"><path d="M27 6A16 16 0 1 0 27 38" fill="none" stroke="currentColor" stroke-width="4.4"/><path d="M57 6A16 16 0 1 0 57 38M43 22h12" fill="none" stroke="currentColor" stroke-width="4.4"/></svg>';
   function stdHTML(p){
     var L = stdFor(p), ppe = L.some(function(k){ return STD[k][4]; });
-    var cards = L.map(function(k){
+    var chips = L.map(function(k){
       var s = STD[k];
-      return '<li class="std-c"><span class="std-ic' + (s[4] ? ' std-shield' : '') + '"><svg viewBox="0 0 24 24" aria-hidden="true">' + STD_ICON[s[3]] + '</svg></span>' +
-        '<span class="std-tx"><b>' + esc(s[0]) + '</b><em>' + esc(s[1]) + '</em><small>' + esc(s[2]) + '</small></span></li>';
+      return '<li class="std-c" title="' + esc(s[1] + ': ' + s[2]) + '"><span class="std-ic' + (s[4] ? ' std-shield' : '') + '"><svg viewBox="0 0 24 24" aria-hidden="true">' + STD_ICON[s[3]] + '</svg></span><span class="std-tx"><b>' + esc(s[0].replace(/:\d{4}.*$/, '')) + '</b><small>' + esc(s[1]) + '</small></span></li>';
     }).join('');
-    return '<section class="pp-std" aria-labelledby="pp-std-h">' +
-      '<div class="std-head"><div><h3 class="pp-kicker" id="pp-std-h">Standards</h3><p>The standards this type of product is made and tested to.</p></div>' +
-      (ppe ? '<div class="std-ce" title="CE marking for personal protective equipment">' + CE_SVG + '<span>PPE Regulation<br>(EU) 2016/425</span></div>' : '') + '</div>' +
-      '<ul class="std-grid">' + cards + '</ul>' +
-      '<p class="std-note">Test reports and performance levels are shared for each order. Ask our team for the certificates that apply to your market.</p>' +
-    '</section>';
+    return '<div class="pp-std"><h3 class="pp-kicker">Standards</h3><ul class="std-grid">' +
+      (ppe ? '<li class="std-c std-cec" title="CE marking for personal protective equipment, Regulation (EU) 2016/425">' + CE_SVG + '</li>' : '') + chips + '</ul>' +
+      '<p class="std-note">Certificates and test levels are confirmed for each order.</p></div>';
   }
   function careFor(p){
     var c = String(p.cat || ''), m = String(mainOf(p) || ''), all = c + ' | ' + m;
