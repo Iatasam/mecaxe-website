@@ -2463,18 +2463,20 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 @media (prefers-reduced-motion:reduce){html.ann-drop .announce,html.ann-drop .site-header{transition:none}html.ann-drop .announce::after{display:none}}
 .pp-std{margin-top:22px}
 .pp-std .pp-kicker{margin-bottom:10px}
-.std-grid{list-style:none;margin:0;padding:20px 16px;display:flex;flex-wrap:nowrap;justify-content:space-evenly;align-items:center;gap:10px;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:16px;min-height:132px}
-.std-up{transform:translateY(-14px)}.std-dn{transform:translateY(14px)}.std-cec{margin-right:4px}
-.std-c{display:flex;flex-direction:column;align-items:center;gap:6px;cursor:default}
-.std-c b{font-size:calc(var(--s) * .19 + 2px);font-weight:700;letter-spacing:.02em;color:#2a2c30;white-space:nowrap}
-.std-ic{width:var(--s);height:var(--s);display:grid;place-items:center;border-radius:calc(var(--s) * .24);background:#f0f0ec;color:#111;position:relative}
-.std-ic svg{width:60%;height:60%}
+.std-box{display:flex;align-items:center;gap:18px;padding:18px;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:16px}
+.std-ce{flex:none;display:grid;place-items:center;padding-right:18px;border-right:1px solid rgba(0,0,0,.08);align-self:stretch}
+.std-ce svg{width:84px;height:58px;color:#111;display:block}
+.std-grid{flex:1;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:16px 10px}
+.std-c{display:flex;flex-direction:column;align-items:center;text-align:center;gap:3px;cursor:default;min-width:0}
+.std-ic{width:42px;height:42px;display:grid;place-items:center;border-radius:10px;background:#f0f0ec;color:#111;position:relative;margin-bottom:3px}
+.std-ic svg{width:24px;height:24px}
 .std-ic.std-shield{background:none}
 .std-ic.std-shield::before{content:"";position:absolute;inset:0;background:#111;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 54 54'%3E%3Cpath d='M27 2 49 9v16c0 13-9 22-22 27C14 47 5 38 5 25V9z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 54 54'%3E%3Cpath d='M27 2 49 9v16c0 13-9 22-22 27C14 47 5 38 5 25V9z'/%3E%3C/svg%3E") center/contain no-repeat}
-.std-ic.std-shield svg{position:relative;color:#d9e021;width:52%;height:52%;margin-top:-6%}
-.std-cec svg{width:calc(var(--s) * 1.3);height:var(--s);color:#111;display:block}
-.std-note{margin:8px 0 0;font-size:11.5px;color:#85878b;text-align:center}
-@media (max-width:520px){.std-grid{gap:6px;padding:16px 10px;min-height:112px}.std-c{zoom:.74}}
+.std-ic.std-shield svg{position:relative;color:#d9e021;width:22px;height:22px;margin-top:-3px}
+.std-c b{font-size:11.5px;font-weight:700;color:#1d1f23;white-space:nowrap}
+.std-c small{font-size:10.5px;line-height:1.25;color:#6a6c70}
+@media (max-width:520px){.std-box{gap:12px;padding:14px 12px}.std-ce{padding-right:12px}.std-ce svg{width:58px;height:40px}.std-grid{gap:12px 6px}.std-c b{font-size:10.5px}.std-c small{font-size:9.5px}.std-ic{width:36px;height:36px}}
+
 </style>
 </head>
 <body>
@@ -4776,22 +4778,18 @@ function MXBOOT(DATA){
     return L;
   }
   var CE_SVG = '<svg viewBox="0 0 64 44" aria-hidden="true"><path d="M27 6A16 16 0 1 0 27 38" fill="none" stroke="currentColor" stroke-width="4.4"/><path d="M57 6A16 16 0 1 0 57 38M43 22h12" fill="none" stroke="currentColor" stroke-width="4.4"/></svg>';
+  var STD_SHORT = {g21420:'General requirements', g388:'Mechanical risks', a105:'Cut resistance', a138:'Impact protection', g407:'Thermal risks', g12477:'Welding gloves', g511:'Cold protection', g10819:'Anti-vibration', g60903:'Electrical insulation', m13594:'Riding gloves', m17092:'Riding garments', m1621a:'Limb armour', m1621b:'Back protector', m1621d:'Airbag protector', m13634:'Riding footwear', c13688:'General requirements', c20471:'High visibility', a107:'High visibility (US)', c11612:'Heat & flame', c11611:'Welding protection', c61482:'Electric arc', c1149:'Antistatic', c343:'Rain protection', c342:'Cold protection', c14404:'Knee protection', t105:'Colour fastness', t13934:'Tensile strength', t6330:'Shrinkage', l17075:'Chromium VI test', b62133:'Battery safety', k71:'Flammability', reach:'Safe substances'};
   function stdHTML(p){
     var L = stdFor(p), ppe = L.some(function(k){ return STD[k][4]; });
-    var items = L.map(function(k){
-      var s = STD[k];
-      return {t: s[1], code: s[0].replace(/:\d{4}.*$/, '').replace(/ series$/, '').replace(/^REACH.*/, 'REACH').replace(/ \/ ISO \d+$/, ''), html: '<svg viewBox="0 0 24 24" aria-hidden="true">' + STD_ICON[s[3]] + '</svg>', sh: s[4]};
-    });
-    if (ppe) items.unshift({t: 'CE marking, PPE Regulation (EU) 2016/425', code: '', ce: 1});
-    /* CE first and biggest, then the rest alternate big-up / small-down */
-    var row = items;
-    var cells = row.map(function(it, j){
-      var s = it.ce ? 74 : (j % 2 ? 54 : 42), cls = it.ce ? ' std-cec' : (j % 2 ? ' std-up' : ' std-dn');
-      return '<li class="std-c' + cls + '" style="--s:' + s + 'px" title="' + esc(it.t) + '">' +
-        (it.ce ? CE_SVG : '<span class="std-ic' + (it.sh ? ' std-shield' : '') + '">' + it.html + '</span>') +
-        (it.code ? '<b>' + esc(it.code) + '</b>' : '') + '</li>';
+    var cols = Math.max(2, Math.ceil(L.length / 2));
+    var cells = L.map(function(k){
+      var s = STD[k], code = s[0].replace(/:\d{4}.*$/, '').replace(/ series$/, '').replace(/^REACH.*/, 'REACH').replace(/ \/ ISO \d+$/, '');
+      return '<li class="std-c" title="' + esc(s[0] + ', ' + s[1]) + '"><span class="std-ic' + (s[4] ? ' std-shield' : '') + '"><svg viewBox="0 0 24 24" aria-hidden="true">' + STD_ICON[s[3]] + '</svg></span>' +
+        '<b>' + esc(code) + '</b><small>' + esc(STD_SHORT[k] || s[1]) + '</small></li>';
     }).join('');
-    return '<div class="pp-std"><h3 class="pp-kicker">Standards</h3><ul class="std-grid">' + cells + '</ul></div>';
+    return '<div class="pp-std"><h3 class="pp-kicker">Standards</h3><div class="std-box">' +
+      (ppe ? '<div class="std-ce" title="CE marking, PPE Regulation (EU) 2016/425">' + CE_SVG + '</div>' : '') +
+      '<ul class="std-grid" style="--cols:' + cols + '">' + cells + '</ul></div></div>';
   }
   function careFor(p){
     var c = String(p.cat || ''), m = String(mainOf(p) || ''), all = c + ' | ' + m;
