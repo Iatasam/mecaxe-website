@@ -2461,6 +2461,26 @@ html.ann-drop .site-header:not(.is-fixed){transition:top 1s cubic-bezier(.22,.8,
 html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;z-index:3;background:linear-gradient(90deg,transparent,var(--gold),transparent);transform:translateX(-100%);animation:annSweep 1.4s ease .9s both}
 @keyframes annSweep{to{transform:translateX(100%)}}
 @media (prefers-reduced-motion:reduce){html.ann-drop .announce,html.ann-drop .site-header{transition:none}html.ann-drop .announce::after{display:none}}
+.pp-std{margin-top:44px;padding-top:34px;border-top:1px solid rgba(0,0,0,.1)}
+.pp-std .std-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.pp-std .std-head p{margin:6px 0 0;color:#5d5f63;font-size:15px}
+.std-ce{display:flex;align-items:center;gap:12px;padding:10px 16px 10px 14px;border:1px solid rgba(0,0,0,.14);border-radius:12px;background:#fff;color:#111}
+.std-ce svg{width:52px;height:36px}
+.std-ce span{font-size:11.5px;line-height:1.3;font-weight:600;letter-spacing:.02em;color:#3d3f43}
+.std-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.std-c{display:flex;gap:14px;align-items:flex-start;padding:16px;border:1px solid rgba(0,0,0,.09);border-radius:14px;background:#fff;transition:border-color .2s,box-shadow .2s}
+.std-c:hover{border-color:rgba(0,0,0,.2);box-shadow:0 8px 22px rgba(0,0,0,.06)}
+.std-ic{flex:none;width:54px;height:54px;display:grid;place-items:center;border-radius:12px;background:#f2f2ee;color:#111}
+.std-ic svg{width:30px;height:30px}
+.std-ic.std-shield{background:none;position:relative}
+.std-ic.std-shield::before{content:"";position:absolute;inset:0;background:#111;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 54 54'%3E%3Cpath d='M27 2 49 9v16c0 13-9 22-22 27C14 47 5 38 5 25V9z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 54 54'%3E%3Cpath d='M27 2 49 9v16c0 13-9 22-22 27C14 47 5 38 5 25V9z'/%3E%3C/svg%3E") center/contain no-repeat}
+.std-ic.std-shield svg{position:relative;color:#d9e021;width:27px;height:27px;margin-top:-3px}
+.std-tx{display:flex;flex-direction:column;gap:3px;min-width:0}
+.std-tx b{font-size:14.5px;letter-spacing:.01em;color:#111}
+.std-tx em{font-style:normal;font-weight:600;font-size:13.5px;color:#2b2d31}
+.std-tx small{font-size:12.5px;line-height:1.45;color:#6a6c70}
+.std-note{margin:16px 0 0;font-size:12.5px;color:#7a7c80}
+@media (max-width:760px){.pp-std{margin-top:32px;padding-top:26px}.std-grid{grid-template-columns:1fr;gap:10px}.std-c{padding:13px}.std-ic{width:48px;height:48px}.std-ce{padding:8px 12px}.std-ce svg{width:44px;height:30px}}
 </style>
 </head>
 <body>
@@ -4618,6 +4638,7 @@ function MXBOOT(DATA){
             '<div><h3 class="pp-kicker">Specifications</h3><table class="pp-specs">'+(p.specs || []).map(function(s){ return '<tr><th scope="row">'+esc(s[0])+'</th><td>'+esc(s[1])+'</td></tr>'; }).join('')+'</table></div>'+
             '<div><h3 class="pp-kicker">Care & sizing</h3>'+careFor(p)+'</div>'+
           '</div>'+
+          (STD_ON ? stdHTML(p) : '')+
         '</section>'+
       '</div>'+
       railHTML({eyebrow:'Picked for you', title:'You may also like', items:related});
@@ -4634,6 +4655,150 @@ function MXBOOT(DATA){
     bindProduct(p);
   }
   // Care & sizing text that suits each kind of product (gloves, leather, textile riding gear, workwear, uniforms, costumes, accessories)
+  /* ---------- Standards section (product page, demo: ?demo=std) ---------- */
+  var STD_ON = /[?&]demo=std\b/.test(location.search);
+  var STD_ICON = (function(){
+    var s = function(d){ return '<g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + d + '</g>'; };
+    return {
+      info: s('<rect x="7" y="6" width="10" height="12" rx="1.5"/><path d="M12 9.6v.1M12 11.5v4"/>'),
+      hammer: s('<path d="M13.5 6.5l4 4-1.6 1.6-4-4zM12.3 9.3l-6 6a1.4 1.4 0 0 0 2 2l6-6"/><path d="M14.6 5.4l1.2-1.2"/>'),
+      cut: s('<path d="M6 17.5L16.5 7a2.2 2.2 0 0 1 3.1 3.1L9 20.6z"/><path d="M6 17.5l-1.2 2.7 2.8-1.1"/>'),
+      flame: s('<path d="M12 4.5c.8 3-2.8 4.6-2.8 8.2a2.8 2.8 0 0 0 5.6 0c0-1.2-.6-2-1.2-2.8 2.6.8 3.9 3 3.9 5.1a5.5 5.5 0 0 1-11 0C6.5 10.5 11.5 8.6 12 4.5z"/>'),
+      weld: s('<path d="M5 19l7.5-7.5M11 10l3-3 3 3-3 3z"/><path d="M17.5 13.5l1.8.6M16 16l.6 1.8M19 16.8l1.2 1.2"/>'),
+      snow: s('<path d="M12 4v16M5.1 8l13.8 8M5.1 16l13.8-8"/><path d="M10 5.6l2 1.6 2-1.6M10 18.4l2-1.6 2 1.6"/>'),
+      vib: s('<path d="M4 9c1.3-1.4 2.7-1.4 4 0s2.7 1.4 4 0 2.7-1.4 4 0 2.7 1.4 4 0M4 15c1.3-1.4 2.7-1.4 4 0s2.7 1.4 4 0 2.7-1.4 4 0 2.7 1.4 4 0"/>'),
+      bolt: s('<path d="M13 3.8L6.8 13h4.6L10.6 20.2 17.2 10.8h-4.6z"/>'),
+      impact: s('<path d="M12 4.5l1.6 4.2 4.4-1.2-2.6 3.8 3.4 2.9-4.5.3.3 4.5-3-3.3-3 3.3.3-4.5-4.5-.3 3.4-2.9L5.4 7.5l4.4 1.2z"/>'),
+      moto: s('<circle cx="6.5" cy="15.5" r="2.8"/><circle cx="17.5" cy="15.5" r="2.8"/><path d="M9.3 15.5h4.3l2.2-4.6h-4.4l-1.6 2.3H6.5M13.5 8h2.6l1.4 7.5"/>'),
+      armour: s('<path d="M8.5 5.5h7l1.5 4-1.5 9h-7L7 9.5z"/><path d="M8 10h8M8.6 14h6.8"/>'),
+      back: s('<rect x="8.5" y="4.5" width="7" height="15" rx="3"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h7"/>'),
+      airbag: s('<path d="M7 7.5a5 5 0 0 1 10 0v4.5a5 5 0 0 1-10 0z"/><path d="M12 3.5v-0M9.5 18.5L8 20.5M14.5 18.5l1.5 2"/>'),
+      boot: s('<path d="M8 4.5h5v8.5l5.5 2.6V19H6.5V13z"/><path d="M6.5 16.5h12"/>'),
+      shirt: s('<path d="M9 5l-4 2.6 1.8 3.2L8.6 10V19h6.8v-9l1.8.8L19 7.6 15 5c-.7 1.3-1.8 2-3 2s-2.3-.7-3-2z"/>'),
+      hivis: s('<path d="M9 5l-4 2.6 1.8 3.2L8.6 10V19h6.8v-9l1.8.8L19 7.6 15 5c-.7 1.3-1.8 2-3 2s-2.3-.7-3-2z"/><path d="M8.6 13h6.8M8.6 16h6.8"/>'),
+      arc: s('<path d="M12.5 3.8L8.2 11h3.4l-1.2 5.6 5.3-7.2h-3.4z"/><path d="M6 19.5c1.6-1.2 3.2-1.2 4.8 0s3.2 1.2 4.8 0 2.2-1 2.4-1"/>'),
+      static: s('<circle cx="12" cy="12" r="7.2"/><path d="M12.8 7.5l-3 5h3l-.8 4 3-5h-3z"/>'),
+      rain: s('<path d="M4.5 12a7.5 7.5 0 0 1 15 0z"/><path d="M12 12v6a1.6 1.6 0 0 1-3.2 0"/>'),
+      thermo: s('<path d="M10 14.2V6a2 2 0 0 1 4 0v8.2a3.5 3.5 0 1 1-4 0z"/><path d="M12 10v6"/>'),
+      knee: s('<path d="M9 4.5v6.5l-2.5 8.5M15 4.5v6.5l1.5 8.5"/><rect x="7.5" y="9.5" width="9" height="5.5" rx="2.5"/>'),
+      fabric: s('<path d="M5 6.5h14v11H5z"/><path d="M5 10.5h14M5 14h14M9 6.5v11M13 6.5v11"/>'),
+      wash: s('<path d="M4.5 8l1.6 10h11.8l1.6-10"/><path d="M6 11c1-.8 2-.8 3 0s2 .8 3 0 2-.8 3 0 2 .8 3 0"/>'),
+      leaf: s('<path d="M6 18c0-7 4.5-11.5 13-12-.5 8.5-5 13-12 12z"/><path d="M6 18l7-7"/>'),
+      battery: s('<rect x="5" y="8" width="13" height="8" rx="1.5"/><path d="M18 10.5h1.5v3H18M9 12h5M11.5 9.5v5"/>'),
+      leather: s('<path d="M7 5c2 1 3 1 5 0s3-1 5 0c-.5 2 0 3.5 1 5-1 1.5-1.5 3-1 5-2-1-3-1-5 0s-3 1-5 0c.5-2 0-3.5-1-5 1-1.5 1.5-3 1-5z"/>'),
+      child: s('<circle cx="12" cy="7" r="2.3"/><path d="M8 20l1.2-6.5L7 11.5l5-1.6 5 1.6-2.2 2 1.2 6.5"/>')
+    };
+  })();
+  var STD = {
+    g21420:['EN ISO 21420:2020','Protective gloves, general requirements','Fit, sizing, dexterity, comfort and safe materials.','info',1],
+    g388:['EN 388:2016+A1:2018','Mechanical risks','Abrasion, cut, tear and puncture resistance.','hammer',1],
+    a105:['ANSI/ISEA 105-2024','Cut resistance, A1 to A9','North American scale for blade-cut protection.','cut',0],
+    a138:['ANSI/ISEA 138-2019','Back-of-hand impact','Impact levels 1 to 3 for knuckles and fingers.','impact',0],
+    g407:['EN 407:2020','Thermal risks','Contact heat, flame, radiant heat and molten metal.','flame',1],
+    g12477:['EN 12477:2001+A1:2005','Gloves for welders','Type A for heavy welding, Type B for dexterity and TIG.','weld',1],
+    g511:['EN 511:2006','Protection from cold','Convective cold, contact cold and water penetration.','snow',1],
+    g10819:['EN ISO 10819:2013+A2:2022','Anti-vibration','Vibration passed to the palm from powered tools.','vib',1],
+    g60903:['IEC 60903','Electrical insulating gloves','Live working, classes 00 to 4 by working voltage.','bolt',1],
+    m13594:['EN 13594:2015','Motorcyclists\u2019 gloves','Level 1 or 2: abrasion, seams, restraint and knuckle impact.','moto',1],
+    m17092:['EN 17092:2020','Motorcyclists\u2019 garments','Protection classes AAA, AA, A, B and C.','moto',1],
+    m1621a:['EN 1621-1:2012','Limb and joint protectors','Shoulder, elbow, hip and knee impact armour.','armour',1],
+    m1621b:['EN 1621-2:2014','Back protectors','Impact protection for the spine, level 1 or 2.','back',1],
+    m1621d:['EN 1621-4:2013','Inflatable protectors','Airbag protection for neck, chest and back.','airbag',1],
+    m13634:['EN 13634:2017','Motorcyclists\u2019 footwear','Abrasion, impact cut, rigidity and height.','boot',1],
+    c13688:['EN ISO 13688:2013+A1:2021','Protective clothing, general','Sizing, ergonomics, innocuousness and marking.','shirt',1],
+    c20471:['EN ISO 20471:2013+A1:2016','High-visibility clothing','Fluorescent and reflective area, classes 1 to 3.','hivis',1],
+    a107:['ANSI/ISEA 107-2020','High-visibility apparel (US)','Types O, R and P with performance classes.','hivis',0],
+    c11612:['EN ISO 11612:2015','Heat and flame','Limited flame spread, convective, radiant and contact heat.','flame',1],
+    c11611:['EN ISO 11611:2015','Welding and allied processes','Spatter and short contact with flame, class 1 or 2.','weld',1],
+    c61482:['IEC 61482-2:2018','Electric arc','Protection from the thermal hazards of an arc flash.','arc',1],
+    c1149:['EN 1149-5:2018','Electrostatic properties','Antistatic clothing for explosive atmospheres.','static',1],
+    c343:['EN 343:2019','Protection against rain','Water penetration and breathability classes.','rain',1],
+    c342:['EN 342:2017','Protection against cold','Ensembles for temperatures below \u22125\u00b0C.','snow',1],
+    c14404:['EN 14404-3:2024','Knee protection, type 2','Knee pads held in trouser pockets.','knee',1],
+    t105:['ISO 105 series','Colour fastness','Washing, rubbing, light and perspiration.','fabric',0],
+    t13934:['ISO 13934-1','Tensile strength','Fabric strength in warp and weft.','fabric',0],
+    t6330:['ISO 6330 / ISO 5077','Washing and shrinkage','Dimensional stability after laundering.','wash',0],
+    l17075:['EN ISO 17075-1','Chromium VI in leather','Test method for hexavalent chromium content.','leather',0],
+    b62133:['IEC 62133-2:2017','Lithium battery safety','Safety of portable rechargeable cells and packs.','battery',0],
+    k71:['EN 71-2','Flammability, children\u2019s costumes','For costumes supplied for children.','child',0],
+    reach:['REACH (EC) 1907/2006','Restricted substances','Azo dyes, chromium VI, nickel and other listed substances.','leaf',0]
+  };
+  function stdFor(p){
+    var c = String(p.cat || ''), m = String(mainOf(p) || ''), subs = [c].concat(p.also || []).join(' | ');
+    var txt = (String(p.name || '') + ' ' + String(p.desc || '') + ' ' + JSON.stringify(p.specs || []) + ' ' + JSON.stringify(p.bullets || [])).toLowerCase();
+    var leather = /leather|cowhide|goatskin|suede|nubuck/.test(txt) && !/synthetic leather|faux leather|leatherette|amara|microsuede/.test(txt);
+    var L = [], add = function(){ for (var i = 0; i < arguments.length; i++) if (L.indexOf(arguments[i]) < 0) L.push(arguments[i]); };
+    var TEX = ['t105','t13934','t6330'];
+    var gloves = /Gloves?$|Gauntlets/.test(c) || m === 'Work Gloves' || m === 'Motorbike Gloves';
+    if (gloves && !/Racing Gauntlets|Touring Gloves|Summer Mesh|Winter Riding|MX Gloves|Ladies Gloves|Youth Gloves|Heated Gloves/.test(subs)){
+      add('g21420');
+      if (/Electrical/.test(subs)) add('g60903');
+      else {
+        add('g388');
+        if (/Cut-Resistant/.test(subs) || /cut[- ]resist|cut level|hppe|aramid/.test(txt)) add('a105');
+        if (/Impact/.test(subs) || /\btpr\b|impact/.test(txt)) add('a138');
+        if (/Tig & Welding/.test(subs)) add('g12477','g407');
+        if (/Heat Resistant/.test(subs)) add('g407');
+        if (/Winter Gloves/.test(subs) || /thinsulate|fleece|thermal|insulat/.test(txt) && !/Tig & Welding/.test(subs)) add('g511');
+        if (/Anti-Vibration/.test(subs)) add('g10819');
+      }
+    } else if (gloves){
+      add('m13594'); if (/Heated/.test(subs)) add('b62133');
+    } else if (/Hi-Vis/.test(m)){
+      add('c20471','c13688','a107'); if (/Jacket/.test(c) || /waterproof/.test(txt)) add('c343');
+    } else if (/Flame Retardant/.test(m)){
+      add('c11612','c13688','c1149'); if (/Arc Flash/.test(c) || /arc/.test(txt)) add('c61482'); if (/Coverall/.test(c) || /weld/.test(txt)) add('c11611');
+    } else if (/Coveralls/.test(m)){
+      add('c13688'); TEX.forEach(function(k){ add(k); });
+    } else if (/Trousers & Pants/.test(m)){
+      if (/Knee Pad/.test(c) || /knee pad/.test(txt)) add('c14404','c13688'); TEX.forEach(function(k){ add(k); });
+    } else if (/Jackets & Outerwear/.test(m)){
+      if (/Waterproof|Parka/.test(c) || /waterproof/.test(txt)) add('c343'); if (/Parka/.test(c)) add('c342');
+      if (leather) add('l17075'); TEX.forEach(function(k){ add(k); });
+    } else if (/Motorcycle Leather Suits|Motorbike Jackets|Motorbike Pants|Riding Hoodies|Women's Motorbike/.test(m) || /Custom Racing Suits|Mini-Moto Suits/.test(c)){
+      add('m17092','m1621a'); if (/back protector|back armour|back pocket|spine/.test(txt)) add('m1621b'); if (/waterproof/.test(txt)) add('c343'); if (leather) add('l17075');
+    } else if (/Textile Overpants/.test(c)){
+      add('m17092','m1621a'); if (/waterproof/.test(txt)) add('c343');
+    } else if (/Boots|Off-Road Boots/.test(m + ' ' + c)){
+      add('m13634'); if (leather) add('l17075');
+    } else if (/Airbag/.test(m)){
+      add('m1621d','m1621b'); if (/Electronic/.test(c)) add('b62133');
+    } else if (/Heated/.test(m)){
+      add('m17092','b62133');
+    } else if (/Protective Armor/.test(m)){
+      if (/Back/.test(c)) add('m1621b'); else if (/Knee Protectors|Elbow/.test(c)) add('m1621a');
+    } else if (/Waterproof Over-Suits/.test(c)){
+      add('c343');
+    } else if (/MX Pants|Youth MX Pants/.test(c)){
+      add('m1621a'); TEX.forEach(function(k){ add(k); });
+    } else if (/Leather Vests|Chaps|Bavarian|Cat Suits|Western/.test(m) && leather){
+      add('l17075'); TEX.slice(0,1).forEach(function(k){ add(k); });
+    } else if (groupOf(p) === 'uniform' && !/Costume|Dance|Stage|Medieval|Historical|Traditional|Western/.test(m)){
+      TEX.forEach(function(k){ add(k); }); if (leather) add('l17075');
+    } else if (/Costume|Dance|Stage|Medieval|Historical|Traditional|Western/.test(m)){
+      add('t105','t6330','k71'); if (leather) add('l17075');
+    } else {
+      TEX.forEach(function(k){ add(k); }); if (leather) add('l17075');
+    }
+    if (/hi-vis|high-vis|hi vis|high visibility/.test(txt) && !/Gloves?$/.test(c) && L.indexOf('c20471') < 0) L.unshift('c20471');
+    add('reach');
+    return L;
+  }
+  var CE_SVG = '<svg viewBox="0 0 64 44" aria-hidden="true"><path d="M27 6A16 16 0 1 0 27 38" fill="none" stroke="currentColor" stroke-width="4.4"/><path d="M57 6A16 16 0 1 0 57 38M43 22h12" fill="none" stroke="currentColor" stroke-width="4.4"/></svg>';
+  function stdHTML(p){
+    var L = stdFor(p), ppe = L.some(function(k){ return STD[k][4]; });
+    var cards = L.map(function(k){
+      var s = STD[k];
+      return '<li class="std-c"><span class="std-ic' + (s[4] ? ' std-shield' : '') + '"><svg viewBox="0 0 24 24" aria-hidden="true">' + STD_ICON[s[3]] + '</svg></span>' +
+        '<span class="std-tx"><b>' + esc(s[0]) + '</b><em>' + esc(s[1]) + '</em><small>' + esc(s[2]) + '</small></span></li>';
+    }).join('');
+    return '<section class="pp-std" aria-labelledby="pp-std-h">' +
+      '<div class="std-head"><div><h3 class="pp-kicker" id="pp-std-h">Standards</h3><p>The standards this type of product is made and tested to.</p></div>' +
+      (ppe ? '<div class="std-ce" title="CE marking for personal protective equipment">' + CE_SVG + '<span>PPE Regulation<br>(EU) 2016/425</span></div>' : '') + '</div>' +
+      '<ul class="std-grid">' + cards + '</ul>' +
+      '<p class="std-note">Test reports and performance levels are shared for each order. Ask our team for the certificates that apply to your market.</p>' +
+    '</section>';
+  }
   function careFor(p){
     var c = String(p.cat || ''), m = String(mainOf(p) || ''), all = c + ' | ' + m;
     var txt = JSON.stringify(p).replace(/synthetic leather|synthetic suede|faux leather|faux suede|leatherette|microsuede|amara/gi, '');

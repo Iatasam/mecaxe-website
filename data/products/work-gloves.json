@@ -1142,18 +1142,18 @@
    "spec": "TPR guards · Textured grip palm · Orange mesh back",
    "description": "High-visibility impact gloves with flexible yellow TPR guards over the back of the hand, knuckles, fingers and thumb that take the force of knocks and help soften vibration. The orange palm has a textured grip surface for a firm hold on tools and parts in dry, wet and oily work. The breathable orange mesh back keeps hands cool on long shifts, and an orange hook-and-loop wrist strap with a pull tab gives a secure fit.",
    "images": [
-    "/assets/img/mx1272-front.webp",
-    "/assets/img/mx1272-palm.webp",
-    "/assets/img/mx1272-side.webp",
-    "/assets/img/mx1272-inner.webp",
-    "/assets/img/mx1272-angle.webp"
+    "/assets/img/mx1272-front-w.webp",
+    "/assets/img/mx1272-palm-w.webp",
+    "/assets/img/mx1272-side-w.webp",
+    "/assets/img/mx1272-inner-w.webp",
+    "/assets/img/mx1272-angle-w.webp"
    ],
    "colors": [
     {
      "name": "Orange / fluorescent yellow",
      "main": "#ff6a13",
      "trim": "#e8f52c",
-     "image": "/assets/img/mx1272-front.webp"
+     "image": "/assets/img/mx1272-front-w.webp"
     }
    ],
    "sizes": [
@@ -1206,19 +1206,19 @@
    "sub_category": "Tig & Welding Gloves",
    "also_in": [],
    "tag": "New",
-   "spec": "Cow split leather · Grain leather patches · Thinsulate fleece lining",
-   "description": "Long-cuff welding gloves made from premium cow split leather, with grain leather patches on the index finger and thumb where control and wear matter most. A Thinsulate fleece inner lining adds comfort and warmth, and the long black gauntlet cuff covers the wrist and forearm. Finished with red contrast stitching and the MECAXE logo on the back of the hand.",
+   "spec": "14-inch long cuff · Cow split leather · Thinsulate fleece lining",
+   "description": "14-inch long-cuff welding gloves made from premium cow split leather, with grain leather patches on the index finger and thumb where control and wear matter most. A Thinsulate fleece inner lining adds comfort and warmth, and the long black gauntlet cuff covers the wrist and forearm. Also made in 10, 12, 16 and 18-inch lengths. Finished with red contrast stitching and the MECAXE logo on the back of the hand.",
    "images": [
-    "/assets/img/mx1273-front.webp",
-    "/assets/img/mx1273-palm.webp",
-    "/assets/img/mx1273-side.webp"
+    "/assets/img/mx1273-front-w.webp",
+    "/assets/img/mx1273-palm-w.webp",
+    "/assets/img/mx1273-side-w.webp"
    ],
    "colors": [
     {
      "name": "Grey / black",
      "main": "#d9dbd3",
      "trim": "#1c1d1b",
-     "image": "/assets/img/mx1273-front.webp"
+     "image": "/assets/img/mx1273-front-w.webp"
     }
    ],
    "sizes": [
@@ -1229,12 +1229,16 @@
     "11"
    ],
    "bullets": [
+    "14-inch length, also made in 10, 12, 16 and 18 inches",
     "Premium cow split leather",
     "Grain leather patches on index finger and thumb",
-    "Thinsulate fleece inner lining",
-    "Long gauntlet cuff for wrist and forearm cover"
+    "Thinsulate fleece inner lining"
    ],
    "specs": [
+    {
+     "label": "Length",
+     "value": "14 in (approx. 35 cm). Also 10, 12, 16 and 18 in"
+    },
     {
      "label": "Leather",
      "value": "Premium cow split leather"
@@ -1280,17 +1284,17 @@
    "spec": "Foam padding · TPR impact guards",
    "description": "Hi-vis impact gloves with inner foam padding that reduces vibration from power tools and machinery. TPR guards cover the fingers, knuckles, back of the hand and thumb, a textured grip palm holds firmly in wet and oily conditions, and a slip-on neoprene cuff with a pull loop makes them quick to put on and take off.",
    "images": [
-    "/assets/img/mx1262-front.webp",
-    "/assets/img/mx1262-palm.webp",
-    "/assets/img/mx1262-side.webp",
-    "/assets/img/mx1262-use.webp"
+    "/assets/img/mx1262-front-w.webp",
+    "/assets/img/mx1262-palm-w.webp",
+    "/assets/img/mx1262-side-w.webp",
+    "/assets/img/mx1262-use-w.webp"
    ],
    "colors": [
     {
      "name": "Hi-vis yellow / red",
      "main": "#d9f21c",
      "trim": "#d42a1f",
-     "image": "/assets/img/mx1262-front.webp"
+     "image": "/assets/img/mx1262-front-w.webp"
     }
    ],
    "sizes": [
@@ -1345,16 +1349,16 @@
    "spec": "TPR impact guards · Reinforced palm",
    "description": "Heavy-duty mechanic gloves with flexible TPR impact guards over the knuckles, fingers and thumb, a reinforced double-stitched palm for grip and wear, a breathable stretch back, and a hook-and-loop wrist strap for a secure, adjustable fit.",
    "images": [
-    "/assets/img/mx1260-front.webp",
-    "/assets/img/mx1260-palm.webp",
-    "/assets/img/mx1260-side.webp"
+    "/assets/img/mx1260-front-w.webp",
+    "/assets/img/mx1260-palm-w.webp",
+    "/assets/img/mx1260-side-w.webp"
    ],
    "colors": [
     {
      "name": "Black / yellow",
      "main": "#1b1b1d",
      "trim": "#f2c81e",
-     "image": "/assets/img/mx1260-front.webp"
+     "image": "/assets/img/mx1260-front-w.webp"
     }
    ],
    "sizes": [
@@ -1539,16 +1543,16 @@
    "spec": "Cut-resistant · TPR impact guards · Grip palm",
    "description": "Hi-vis cut-resistant impact gloves with TPR guards on every finger, the knuckles, the back of the hand and the thumb. A textured grip palm with reinforced stitching holds firmly on tools and wet or oily surfaces, and a slip-on neoprene cuff with a pull tab makes them quick to put on and take off.",
    "images": [
-    "/assets/img/mx1264-front.webp",
-    "/assets/img/mx1264-palm.webp",
-    "/assets/img/mx1264-side.webp"
+    "/assets/img/mx1264-front-w.webp",
+    "/assets/img/mx1264-palm-w.webp",
+    "/assets/img/mx1264-side-w.webp"
    ],
    "colors": [
     {
      "name": "Hi-vis yellow / black",
      "main": "#d9f21c",
      "trim": "#1b1b1d",
-     "image": "/assets/img/mx1264-front.webp"
+     "image": "/assets/img/mx1264-front-w.webp"
     }
    ],
    "sizes": [
@@ -1605,16 +1609,16 @@
    "spec": "Full grip palm · TPR impact guards",
    "description": "Hi-vis orange cut-resistant impact gloves with a palm made entirely of textured, grippy material for a sure hold on tools and wet or oily parts. TPR guards protect the fingers and knuckles, and an elasticated wrist with a pull-on cuff and tab keeps the fit secure.",
    "images": [
-    "/assets/img/mx1261-front.webp",
-    "/assets/img/mx1261-palm.webp",
-    "/assets/img/mx1261-side.webp"
+    "/assets/img/mx1261-front-w.webp",
+    "/assets/img/mx1261-palm-w.webp",
+    "/assets/img/mx1261-side-w.webp"
    ],
    "colors": [
     {
      "name": "Hi-vis orange / black",
      "main": "#ff4a12",
      "trim": "#1b1b1d",
-     "image": "/assets/img/mx1261-front.webp"
+     "image": "/assets/img/mx1261-front-w.webp"
     }
    ],
    "sizes": [
@@ -1671,16 +1675,16 @@
    "spec": "Cut level F · TPR impact guards",
    "description": "Hi-vis cut-resistant mechanic gloves with a cut level F liner, TPR impact guards on the knuckles and fingers, and a textured synthetic leather grip palm.",
    "images": [
-    "/assets/img/mx1190-front.webp",
-    "/assets/img/mx1190-palm.webp",
-    "/assets/img/mx1190-side.webp"
+    "/assets/img/mx1190-front-w.webp",
+    "/assets/img/mx1190-palm-w.webp",
+    "/assets/img/mx1190-side-w.webp"
    ],
    "colors": [
     {
      "name": "Hi-vis yellow / black",
      "main": "#d9e021",
      "trim": "#1b1b1d",
-     "image": "/assets/img/mx1190-front.webp"
+     "image": "/assets/img/mx1190-front-w.webp"
     },
     {
      "name": "Brown",
@@ -1923,16 +1927,16 @@
    "spec": "Amara palm · Breathable green mesh back",
    "description": "Lightweight assembly gloves with a black Amara synthetic suede palm that gives a soft, close feel and steady grip on small parts and tools. The bright green mesh back lets air through to keep hands cool on long shifts, with grey reflective stripes across the back of the hand. Black Amara covers the fingertips, thumb and finger sides for extra wear, and a black hook-and-loop wrist strap with a pull tab gives a quick, secure fit.",
    "images": [
-    "/assets/img/mx1271-front.webp",
-    "/assets/img/mx1271-palm.webp",
-    "/assets/img/mx1271-side.webp"
+    "/assets/img/mx1271-front-w.webp",
+    "/assets/img/mx1271-palm-w.webp",
+    "/assets/img/mx1271-side-w.webp"
    ],
    "colors": [
     {
      "name": "Green / black",
      "main": "#5fe05a",
      "trim": "#141414",
-     "image": "/assets/img/mx1271-front.webp"
+     "image": "/assets/img/mx1271-front-w.webp"
     }
    ],
    "sizes": [
@@ -1992,16 +1996,16 @@
    "spec": "Grey synthetic leather palm · Hi-vis yellow",
    "description": "High-visibility assembly gloves with a grey synthetic leather palm for a soft, close feel and steady grip on parts and tools. The royal blue knit back is breathable and flexible, with bright fluorescent yellow fingertips, thumb and raised bars across the back that keep hands easy to see on site. A black hook-and-loop wrist strap with a pull tab gives a quick, secure fit.",
    "images": [
-    "/assets/img/mx1270-front.webp",
-    "/assets/img/mx1270-palm.webp",
-    "/assets/img/mx1270-side.webp"
+    "/assets/img/mx1270-front-w.webp",
+    "/assets/img/mx1270-palm-w.webp",
+    "/assets/img/mx1270-side-w.webp"
    ],
    "colors": [
     {
      "name": "Blue / fluorescent yellow / grey",
      "main": "#1f4fd1",
      "trim": "#e3f72a",
-     "image": "/assets/img/mx1270-front.webp"
+     "image": "/assets/img/mx1270-front-w.webp"
     }
    ],
    "sizes": [
@@ -2057,16 +2061,16 @@
    "spec": "Breathable mesh back · Reflective strap",
    "description": "Assembly gloves with a breathable mesh back that lets air through and keeps hands cool on long shifts. The black synthetic leather palm has red stitching and reinforced fingertips for steady grip and feel on small parts and tools, and red mesh fabric on the thumb and finger sides adds airflow and flex. A wide hook-and-loop wrist strap with a reflective strip gives a secure fit and stays visible in low light.",
    "images": [
-    "/assets/img/mx1269-front.webp",
-    "/assets/img/mx1269-palm.webp",
-    "/assets/img/mx1269-side.webp"
+    "/assets/img/mx1269-front-w.webp",
+    "/assets/img/mx1269-palm-w.webp",
+    "/assets/img/mx1269-side-w.webp"
    ],
    "colors": [
     {
      "name": "Black / red",
      "main": "#1b1b1d",
      "trim": "#e3201b",
-     "image": "/assets/img/mx1269-front.webp"
+     "image": "/assets/img/mx1269-front-w.webp"
     }
    ],
    "sizes": [
@@ -2122,16 +2126,16 @@
    "spec": "Tan Amara palm · Neoprene cuff",
    "description": "Precision gloves with a tan Amara synthetic suede palm for a soft, close feel on small parts and tools, with Amara also on the thumb and fingertips. The black four-way stretch back moves with the hand and carries an orange stitched grid design and an embroidered logo, and a neoprene cuff with a hook-and-loop strap keeps the fit snug.",
    "images": [
-    "/assets/img/mx1268-front.webp",
-    "/assets/img/mx1268-palm.webp",
-    "/assets/img/mx1268-angle.webp"
+    "/assets/img/mx1268-front-w.webp",
+    "/assets/img/mx1268-palm-w.webp",
+    "/assets/img/mx1268-angle-w.webp"
    ],
    "colors": [
     {
      "name": "Black / tan",
      "main": "#1b1b1d",
      "trim": "#f0b866",
-     "image": "/assets/img/mx1268-front.webp"
+     "image": "/assets/img/mx1268-front-w.webp"
     }
    ],
    "sizes": [
@@ -2186,16 +2190,16 @@
    "spec": "Amara palm · Reflective · Neoprene cuff",
    "description": "High-visibility dexterity gloves for assembly and precise handling. A soft pink Amara palm gives close feel and grip, the fluorescent mesh back keeps hands cool and easy to see, and grey reflective panels on the fingertips and back shine under light at night. Black Amara reinforces the thumb and fingers, and a black neoprene cuff with a hook-and-loop strap gives a snug fit.",
    "images": [
-    "/assets/img/mx1267-front.webp",
-    "/assets/img/mx1267-palm.webp",
-    "/assets/img/mx1267-angle.webp"
+    "/assets/img/mx1267-front-w.webp",
+    "/assets/img/mx1267-palm-w.webp",
+    "/assets/img/mx1267-angle-w.webp"
    ],
    "colors": [
     {
      "name": "Fluorescent yellow / pink / black",
      "main": "#e6ff1f",
      "trim": "#ff5a6e",
-     "image": "/assets/img/mx1267-front.webp"
+     "image": "/assets/img/mx1267-front-w.webp"
     }
    ],
    "sizes": [
@@ -2254,16 +2258,16 @@
    "spec": "Touchscreen tips · Silicone grip",
    "description": "Lightweight precision gloves for assembly and fine handling. Silicone printing on the fingertips and palm gives a secure, non-slip grip on small parts and tools, and the touchscreen-capable fingertips let you use phones and tablets without taking the gloves off. A reinforced thumb crotch and a hook-and-loop wrist strap complete the fit.",
    "images": [
-    "/assets/img/mx1266-front.webp",
-    "/assets/img/mx1266-palm.webp",
-    "/assets/img/mx1266-side.webp"
+    "/assets/img/mx1266-front-w.webp",
+    "/assets/img/mx1266-palm-w.webp",
+    "/assets/img/mx1266-side-w.webp"
    ],
    "colors": [
     {
      "name": "Black / orange",
      "main": "#1b1b1d",
      "trim": "#ff5a1f",
-     "image": "/assets/img/mx1266-front.webp"
+     "image": "/assets/img/mx1266-front-w.webp"
     }
    ],
    "sizes": [
@@ -3448,16 +3452,16 @@
    "spec": "Goatskin · Padded palm · Rubber knuckles",
    "description": "Anti-vibration impact gloves built from goatskin leather, Amara synthetic suede and breathable four-way stretch fabric. A padded palm softens vibration and shock from tools, rubber guards protect the knuckles and fingers, and a hook-and-loop wrist strap gives a secure, adjustable fit.",
    "images": [
-    "/assets/img/mx1265-front5.webp",
-    "/assets/img/mx1265-palm5.webp",
-    "/assets/img/mx1265-side3.webp"
+    "/assets/img/mx1265-front5-w.webp",
+    "/assets/img/mx1265-palm5-w.webp",
+    "/assets/img/mx1265-side3-w.webp"
    ],
    "colors": [
     {
      "name": "Red / black / white",
      "main": "#d42a1f",
      "trim": "#1b1b1d",
-     "image": "/assets/img/mx1265-front5.webp"
+     "image": "/assets/img/mx1265-front5-w.webp"
     }
    ],
    "sizes": [
@@ -3518,16 +3522,16 @@
    "spec": "Cow grain leather · Gel-padded palm",
    "description": "Genuine cow grain leather impact gloves with gel padding in the palm that absorbs vibration and shock from power tools and heavy equipment. TPR guards protect the fingers, knuckles and thumb, padded fingers add comfort on long shifts, and an elasticated wrist with a bound leather cuff keeps the fit snug.",
    "images": [
-    "/assets/img/mx1263-front.webp",
-    "/assets/img/mx1263-palm.webp",
-    "/assets/img/mx1263-side.webp"
+    "/assets/img/mx1263-front-w.webp",
+    "/assets/img/mx1263-palm-w.webp",
+    "/assets/img/mx1263-side-w.webp"
    ],
    "colors": [
     {
      "name": "White / black",
      "main": "#f2f1ee",
      "trim": "#1b1b1d",
-     "image": "/assets/img/mx1263-front.webp"
+     "image": "/assets/img/mx1263-front-w.webp"
     }
    ],
    "sizes": [
