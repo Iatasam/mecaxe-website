@@ -2477,6 +2477,12 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 .std-c small{font-size:10.5px;line-height:1.25;color:#6a6c70}
 @media (max-width:520px){.std-box{gap:12px;padding:14px 12px}.std-ce{padding-right:12px}.std-ce svg{width:58px;height:40px}.std-grid{gap:12px 6px}.std-c b{font-size:10.5px}.std-c small{font-size:9.5px}.std-ic{width:36px;height:36px}}
 
+
+.pp-act{display:flex;align-items:stretch;gap:10px;margin-top:10px}
+.pp-act .pp-buy{flex:1;margin:0}
+.pp-wa2{flex:none;width:56px;border-radius:50%;aspect-ratio:1;display:grid;place-items:center;background:#25D366;color:#fff;box-shadow:0 6px 16px rgba(37,211,102,.28);transition:transform .2s,box-shadow .2s;align-self:center}
+.pp-wa2 svg{width:30px!important;height:30px!important;color:#fff}.pp-wa2 svg path:last-child{fill:#25D366}
+.pp-wa2:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(37,211,102,.38)}
 </style>
 </head>
 <body>
@@ -4622,8 +4628,8 @@ function MXBOOT(DATA){
             '<div class="pp-opt"><div class="pp-row"><span class="pp-label">Size</span><a class="pp-sizelink" href="#size-chart">Get the Right Size</a></div><div class="pp-sizes" id="pp-sizes"></div></div>'+
             '<div class="pp-opt"><span class="pp-label">Quantity</span><div class="pp-qty"><button type="button" id="pp-minus" aria-label="Decrease quantity">−</button><input id="pp-qty" type="number" min="1" value="1" aria-label="Quantity"><button type="button" id="pp-plus" aria-label="Increase quantity">+</button></div></div>'+
             '<button class="pill pill-dark pp-add" type="button" id="pp-add">Add to inquiry</button>'+
-            '<button class="pill pp-buy" type="button" id="pp-buy">Request a Quotation</button>'+
-            waProdBtn(p, 'pill pp-wa', 'Ask about this product on WhatsApp')+
+            '<div class="pp-act"><button class="pill pp-buy" type="button" id="pp-buy">Request a Quotation</button>'+
+            waProdBtn(p, 'pp-wa2', '')+'</div>'+
             '<div class="pp-notes"><h3>Product notes</h3>'+notes+'</div>'+
           '</div>'+
         '</div>'+
