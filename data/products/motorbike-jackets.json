@@ -11,7 +11,7 @@
    "spec": "1.2–1.4 mm cowhide",
    "description": "Full-grain cowhide riding jacket with pre-curved sleeves and pockets for CE armour at the shoulders, elbows and back.",
    "images": [
-    "/assets/img/p-jacket.webp"
+    "/assets/img/p-jacket-rl.webp"
    ],
    "colors": [
     {
@@ -67,6 +67,78 @@
    "ratings": {
     "rating_1": 4,
     "rating_2": 3,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
+   "sku": "MX-2337",
+   "title": "Apex Quilted Leather Jacket",
+   "published": true,
+   "featured": true,
+   "sub_category": "Leather Jackets",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Cowhide leather · Two-tone",
+   "description": "A two-tone white and black cowhide leather jacket with quilted shoulder and sleeve panels, a snap-tab band collar and a clean, close riding fit. MECAXE branding sits on the chest, with a large logo across the back.",
+   "images": [
+    "/assets/img/p-apex-front.webp",
+    "/assets/img/p-apex-back.webp",
+    "/assets/img/p-apex-side.webp",
+    "/assets/img/p-apex-detail.webp"
+   ],
+   "colors": [
+    {
+     "name": "White / black",
+     "main": "#f2f2f0",
+     "trim": "#1b1b1d",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "46",
+    "48",
+    "50",
+    "52",
+    "54",
+    "56",
+    "58",
+    "60"
+   ],
+   "bullets": [
+    "Genuine cowhide leather in white and black",
+    "Quilted shoulder and sleeve panels",
+    "Two zipped hand pockets, snap cuffs and waist tabs"
+   ],
+   "specs": [
+    {
+     "label": "Leather",
+     "value": "Cowhide"
+    },
+    {
+     "label": "Colour",
+     "value": "White / black"
+    },
+    {
+     "label": "Collar",
+     "value": "Band collar with snap tab"
+    },
+    {
+     "label": "Closure",
+     "value": "Full-length front zip"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 zipped hand pockets"
+    },
+    {
+     "label": "Details",
+     "value": "Quilted shoulders and sleeves, snap cuffs, adjustable waist tabs, back belt"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 4,
     "rating_3": 4
    },
    "theme": "auto"
