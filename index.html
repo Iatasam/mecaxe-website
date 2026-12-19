@@ -7580,5 +7580,51 @@ window.MXDATA.then(MXBOOT);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
 </script>
+<!-- Product range tabs: more looks (demo only: ?demo=tabs4 / tabs5 / tabs6) -->
+<script>
+(function(){
+  var m = /[?&]demo=tabs([456])\b/.exec(location.search); if (!m) return;
+  var v = m[1]; document.documentElement.classList.add('tabs' + v);
+  var css = [
+    /* 4: editorial index with big outlined numbers */
+    'html.tabs4 .rng-tabs{padding:0;gap:0;border:0;background:none;border-radius:0;counter-reset:rt}',
+    'html.tabs4 .rng-tabs button{counter-increment:rt;display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto;column-gap:14px;row-gap:2px;align-items:end;text-align:left;padding:4px 30px;border-radius:0;background:none!important;border-left:1px solid rgba(255,255,255,.14);color:rgba(255,255,255,.45)}',
+    'html.tabs4 .rng-tabs button:first-child{border-left:0;padding-left:0}',
+    'html.tabs4 .rng-tabs button::before{content:counter(rt,decimal-leading-zero);grid-row:1/3;font:800 58px/.8 var(--font-head);color:transparent;-webkit-text-stroke:1.4px rgba(255,255,255,.35);transition:color .3s,-webkit-text-stroke-color .3s}',
+    'html.tabs4 .rng-tabs button span{font:700 16px/1.1 var(--font-body);color:inherit;align-self:end}',
+    'html.tabs4 .rng-tabs button small{background:none!important;padding:0;font:600 12px/1 var(--font-body);letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.35);align-self:start}',
+    'html.tabs4 .rng-tabs button small::after{content:" categories"}',
+    'html.tabs4 .rng-tabs button[aria-selected="true"]{color:#fff}',
+    'html.tabs4 .rng-tabs button[aria-selected="true"]::before{color:#d9e021;-webkit-text-stroke-color:#d9e021}',
+    'html.tabs4 .rng-tabs button[aria-selected="true"] small{color:#d9e021}',
+    'html.tabs4 .rng-tabs button:hover::before{-webkit-text-stroke-color:rgba(255,255,255,.7)}',
+    '@media (max-width:760px){html.tabs4 .rng-tabs button{flex:1 1 0;grid-template-columns:1fr;justify-items:center;text-align:center;padding:4px 6px;row-gap:6px}html.tabs4 .rng-tabs button:first-child{padding-left:6px}html.tabs4 .rng-tabs button::before{grid-row:auto;font-size:44px}html.tabs4 .rng-tabs button span{font-size:13px}html.tabs4 .rng-tabs button small{font-size:10px}}',
+    /* 5: industrial segmented bar, hazard stripes on the chosen one */
+    'html.tabs5 .rng-tabs{padding:0;gap:0;border:1px solid rgba(255,255,255,.16);border-radius:4px;background:#111316;overflow:hidden}',
+    'html.tabs5 .rng-tabs button{position:relative;justify-content:space-between;gap:22px;min-width:240px;padding:20px 22px;border-radius:0;background:none!important;border-left:1px solid rgba(255,255,255,.12);font:800 19px/1 var(--font-head);text-transform:uppercase;letter-spacing:.03em;color:rgba(255,255,255,.7)}',
+    'html.tabs5 .rng-tabs button:first-child{border-left:0}',
+    'html.tabs5 .rng-tabs button small{background:none!important;padding:0;font:700 13px/1 var(--font-body);color:rgba(255,255,255,.45);letter-spacing:0}',
+    'html.tabs5 .rng-tabs button::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:repeating-linear-gradient(-45deg,#d9e021 0 8px,#111 8px 16px);opacity:0;transition:opacity .25s}',
+    'html.tabs5 .rng-tabs button[aria-selected="true"]{background:#d9e021!important;color:#111}',
+    'html.tabs5 .rng-tabs button[aria-selected="true"] small{color:#111}',
+    'html.tabs5 .rng-tabs button[aria-selected="true"]::after{opacity:1;background:repeating-linear-gradient(-45deg,#111 0 8px,#d9e021 8px 16px)}',
+    'html.tabs5 .rng-tabs button:not([aria-selected="true"]):hover{color:#fff;background:rgba(255,255,255,.04)!important}',
+    'html.tabs5 .rng-tabs button:not([aria-selected="true"]):hover::after{opacity:.6}',
+    '@media (max-width:760px){html.tabs5 .rng-tabs button{min-width:0;flex:1 1 0;flex-direction:column;justify-content:center;gap:6px;padding:14px 4px 16px;font-size:14px;text-align:center}}',
+    /* 6: separate outline chips, glowing ring and dot on the chosen one */
+    'html.tabs6 .rng-tabs{padding:0;gap:12px;border:0;background:none;border-radius:0}',
+    'html.tabs6 .rng-tabs button{position:relative;padding:15px 24px 15px 22px;border-radius:60px;background:rgba(255,255,255,.03)!important;border:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.75);font:600 16px/1 var(--font-body);gap:10px;transition:border-color .25s,color .25s,box-shadow .3s}',
+    'html.tabs6 .rng-tabs button::before{content:"";width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.25);transition:background .25s,box-shadow .25s}',
+    'html.tabs6 .rng-tabs button small{background:none!important;padding:0;font:600 13px/1 var(--font-body);color:rgba(255,255,255,.4)}',
+    'html.tabs6 .rng-tabs button small::before{content:"\\00b7  "}',
+    'html.tabs6 .rng-tabs button[aria-selected="true"]{color:#fff;border-color:transparent;background:linear-gradient(#15181c,#15181c) padding-box,linear-gradient(120deg,#d9e021,rgba(217,224,33,.15) 60%,#d9e021) border-box!important;box-shadow:0 0 0 4px rgba(217,224,33,.08),0 10px 30px -10px rgba(217,224,33,.45)}',
+    'html.tabs6 .rng-tabs button[aria-selected="true"]::before{background:#d9e021;box-shadow:0 0 10px 2px rgba(217,224,33,.8)}',
+    'html.tabs6 .rng-tabs button[aria-selected="true"] small{color:#d9e021}',
+    'html.tabs6 .rng-tabs button:not([aria-selected="true"]):hover{border-color:rgba(255,255,255,.4);color:#fff}',
+    '@media (max-width:760px){html.tabs6 .rng-tabs{gap:6px}html.tabs6 .rng-tabs button{flex:1 1 0;flex-direction:column;padding:12px 4px;border-radius:16px;font-size:12.5px;gap:6px;text-align:center}html.tabs6 .rng-tabs button small::before{content:""}}'
+  ].join('\n');
+  var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+})();
+</script>
 </body>
 </html>
