@@ -7525,5 +7525,60 @@ window.MXDATA.then(MXBOOT);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
 </script>
+<!-- Product range tabs: three new looks (demo only: ?demo=tabs1 / tabs2 / tabs3) -->
+<script>
+(function(){
+  var m = /[?&]demo=tabs([123])\b/.exec(location.search); if (!m) return;
+  var v = m[1], root = document.documentElement; root.classList.add('tabs' + v);
+  var css = [
+    /* 1: big condensed words with a lime underline */
+    'html.tabs1 .rng-tabs{padding:0;gap:34px;border:0;background:none;border-radius:0}',
+    'html.tabs1 .rng-tabs button{position:relative;padding:10px 0 14px;border-radius:0;font:800 clamp(22px,2vw,30px)/1 var(--font-head);text-transform:uppercase;letter-spacing:.01em;color:rgba(255,255,255,.38);background:none!important;align-items:flex-start;gap:6px}',
+    'html.tabs1 .rng-tabs button small{white-space:nowrap;font:700 12px/1 var(--font-body);padding:0;background:none!important;color:#d9e021;margin-top:-2px}',
+    'html.tabs1 .rng-tabs button::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:#d9e021;border-radius:3px;transform:scaleX(0);transform-origin:left;transition:transform .35s}',
+    'html.tabs1 .rng-tabs button[aria-selected="true"]{color:#fff}',
+    'html.tabs1 .rng-tabs button[aria-selected="true"]::after{transform:scaleX(1)}',
+    'html.tabs1 .rng-tabs button:hover{color:rgba(255,255,255,.8)}',
+    '@media (max-width:760px){html.tabs1 .rng-tabs{gap:16px;justify-content:space-between}html.tabs1 .rng-tabs button{flex:0 1 auto;flex-direction:row;font-size:17px;padding:8px 0 12px;text-align:left}}',
+    /* 2: three cards with an icon */
+    'html.tabs2 .rng-tabs{padding:0;gap:12px;border:0;background:none;border-radius:0}',
+    'html.tabs2 .rng-tabs button{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:14px;row-gap:4px;align-items:center;text-align:left;padding:14px 22px 14px 14px;border-radius:18px;background:#16191e!important;border:1px solid rgba(255,255,255,.1);color:#fff;min-width:230px;transition:border-color .25s,transform .25s,background .25s}',
+    'html.tabs2 .rng-tabs button span:not(.tab-ic){grid-column:2;grid-row:1}html.tabs2 .rng-tabs button small{grid-column:2;grid-row:2}html.tabs2 .rng-tabs button .tab-ic{grid-column:1;grid-row:1/3;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:rgba(255,255,255,.07);color:#fff;transition:background .25s,color .25s}',
+    'html.tabs2 .rng-tabs button .tab-ic svg{width:26px;height:26px}',
+    'html.tabs2 .rng-tabs button span:not(.tab-ic){font:700 17px/1.1 var(--font-body)}',
+    'html.tabs2 .rng-tabs button small{background:none!important;padding:0;font:500 12.5px/1 var(--font-body);color:rgba(255,255,255,.55)}',
+    'html.tabs2 .rng-tabs button small::after{content:" categories"}',
+    'html.tabs2 .rng-tabs button:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.25)}',
+    'html.tabs2 .rng-tabs button[aria-selected="true"]{border-color:#d9e021;background:linear-gradient(160deg,#20240f,#16191e 70%)!important;color:#fff}',
+    'html.tabs2 .rng-tabs button[aria-selected="true"] .tab-ic{background:#d9e021;color:#111}',
+    'html.tabs2 .rng-tabs button[aria-selected="true"] small{color:#d9e021}',
+    '@media (max-width:760px){html.tabs2 .rng-tabs{gap:8px}html.tabs2 .rng-tabs button{min-width:0;flex:1 1 0;grid-template-columns:1fr;justify-items:center;text-align:center;padding:12px 6px;row-gap:6px;border-radius:14px}html.tabs2 .rng-tabs button .tab-ic{grid-column:1;grid-row:1;width:40px;height:40px}html.tabs2 .rng-tabs button span:not(.tab-ic){grid-column:1;grid-row:2}html.tabs2 .rng-tabs button small{grid-column:1;grid-row:3}html.tabs2 .rng-tabs button span:not(.tab-ic){font-size:13px}html.tabs2 .rng-tabs button small{font-size:10.5px}}',
+    /* 3: segmented control with a sliding lime block */
+    'html.tabs3 .rng-tabs{position:relative;padding:6px;gap:0;border:1px solid rgba(255,255,255,.12);border-radius:14px;background:#121418}',
+    'html.tabs3 .rng-tabs .tab-pill{position:absolute;top:6px;bottom:6px;left:0;width:0;border-radius:10px;background:#d9e021;box-shadow:0 8px 24px -6px rgba(217,224,33,.55);transition:left .4s cubic-bezier(.3,.8,.2,1),width .4s cubic-bezier(.3,.8,.2,1);z-index:0}',
+    'html.tabs3 .rng-tabs button{position:relative;z-index:1;background:none!important;border-radius:10px;padding:16px 26px;font:700 14px/1 var(--font-body);text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,.6);transition:color .3s}',
+    'html.tabs3 .rng-tabs button small{background:none!important;border:1px solid currentColor;padding:3px 8px;font-size:11.5px;letter-spacing:0;opacity:.8}',
+    'html.tabs3 .rng-tabs button[aria-selected="true"]{color:#111}',
+    'html.tabs3 .rng-tabs button:hover{color:#fff}html.tabs3 .rng-tabs button[aria-selected="true"]:hover{color:#111}',
+    '@media (max-width:760px){html.tabs3 .rng-tabs{border-radius:14px}html.tabs3 .rng-tabs button{font-size:11px;letter-spacing:.06em;padding:10px 4px}}'
+  ].join('\n');
+  var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+  var IC = {
+    workwear: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15a8 8 0 0 1 16 0"/><path d="M3 15h18v2.5H3zM12 7V4.5M9.5 7.5 9 5M14.5 7.5 15 5"/></svg>',
+    moto: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="16" r="3"/><circle cx="18" cy="16" r="3"/><path d="M9 16h4.5l2.5-5h-4.5l-1.8 2.5H6M13.5 8h3l1.5 8"/></svg>',
+    uniform: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11c0-3 3.8-5.5 8.5-5.5s8.5 2.5 8.5 5.5z"/><path d="M3.5 11h17l-1.5 3H5zM12 5.5v-1"/><path d="M10.5 8.5h3"/></svg>'
+  };
+  function run(){
+    var t = document.querySelector('.rng-tabs'); if (!t) return;
+    if (v === '2') t.querySelectorAll('button').forEach(function(b){ if (!b.querySelector('.tab-ic')) b.insertAdjacentHTML('beforeend', '<span class="tab-ic" aria-hidden="true">' + (IC[b.dataset.rng] || '') + '</span>'); });
+    if (v === '3'){
+      var p = t.querySelector('.tab-pill'); if (!p){ p = document.createElement('span'); p.className = 'tab-pill'; t.insertBefore(p, t.firstChild); }
+      var move = function(){ var b = t.querySelector('button[aria-selected="true"]'); if (!b) return; p.style.left = b.offsetLeft + 'px'; p.style.width = b.offsetWidth + 'px'; };
+      move(); new MutationObserver(move).observe(t, {subtree: true, attributes: true, attributeFilter: ['aria-selected']}); window.addEventListener('resize', move); setTimeout(move, 600);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})();
+</script>
 </body>
 </html>
