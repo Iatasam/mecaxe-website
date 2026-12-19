@@ -7509,9 +7509,9 @@ window.MXDATA.then(MXBOOT);
 (function(){
   var st = document.createElement('style');
   st.textContent = '#page-product{position:relative}' +
-    '.pp-ghost{position:sticky;top:0;display:block;height:100vh;margin-bottom:-100vh;z-index:0;pointer-events:none;background-repeat:no-repeat;background-position:50% 100%;background-size:auto calc(100vh - 70px);filter:grayscale(1) contrast(1.05);opacity:.1}' +
+    '.pp-ghost{position:sticky;top:0;display:block;height:100vh;margin-bottom:-100vh;z-index:0;pointer-events:none;background-repeat:no-repeat;background-position:50% 100%;background-size:auto calc(100vh - 70px);filter:grayscale(1) contrast(.9);opacity:.06}' +
     '#page-product>*:not(.pp-ghost){position:relative;z-index:1}' +
-    '@media (max-width:760px){.pp-ghost{background-size:auto 88vh;opacity:.09}}';
+    '@media (max-width:760px){.pp-ghost{background-size:auto 88vh;opacity:.055}}';
   document.head.appendChild(st);
   function paint(){
     var pg = document.getElementById('page-product'); if (!pg || pg.hidden) return;
