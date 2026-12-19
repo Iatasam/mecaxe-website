@@ -7509,10 +7509,10 @@ window.MXDATA.then(MXBOOT);
 (function(){
   if (!/[?&]demo=ghost\b/.test(location.search)) return;
   var st = document.createElement('style');
-  st.textContent = '#page-product{position:relative;overflow:hidden}' +
-    '.pp-ghost{position:absolute;left:0;right:0;top:0;height:min(1500px,100%);z-index:0;pointer-events:none;background-repeat:no-repeat;background-position:50% 90px;background-size:auto min(1300px,120vh);filter:grayscale(1) contrast(.85) brightness(1.05);opacity:.07;-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent)}' +
+  st.textContent = '#page-product{position:relative}' +
+    '.pp-ghost{position:sticky;top:0;display:block;height:100vh;margin-bottom:-100vh;z-index:0;pointer-events:none;background-repeat:no-repeat;background-position:50% 100%;background-size:auto calc(100vh - 70px);filter:grayscale(1) contrast(1.05);opacity:.14}' +
     '#page-product>*:not(.pp-ghost){position:relative;z-index:1}' +
-    '@media (max-width:760px){.pp-ghost{background-size:auto 900px;background-position:50% 60px;opacity:.06}}';
+    '@media (max-width:760px){.pp-ghost{background-size:auto 88vh;opacity:.12}}';
   document.head.appendChild(st);
   function paint(){
     var pg = document.getElementById('page-product'); if (!pg || pg.hidden) return;
