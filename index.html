@@ -7583,8 +7583,8 @@ window.MXDATA.then(MXBOOT);
 <!-- Product range tabs: more looks (demo only: ?demo=tabs4 / tabs5 / tabs6) -->
 <script>
 (function(){
-  var m = /[?&]demo=tabs([456])\b/.exec(location.search); if (!m) return;
-  var v = m[1]; document.documentElement.classList.add('tabs' + v);
+  var m = /[?&]demo=tabs([456789])\b/.exec(location.search); if (!m) return;
+  var v = m[1]; if (v > 6) v = '4'; document.documentElement.classList.add('tabs' + v);
   var css = [
     /* 4: editorial index with big outlined numbers */
     'html.tabs4 .rng-tabs{padding:0;gap:0;border:0;background:none;border-radius:0;counter-reset:rt}',
@@ -7622,6 +7622,40 @@ window.MXDATA.then(MXBOOT);
     'html.tabs6 .rng-tabs button[aria-selected="true"] small{color:#d9e021}',
     'html.tabs6 .rng-tabs button:not([aria-selected="true"]):hover{border-color:rgba(255,255,255,.4);color:#fff}',
     '@media (max-width:760px){html.tabs6 .rng-tabs{gap:6px}html.tabs6 .rng-tabs button{flex:1 1 0;flex-direction:column;padding:12px 4px;border-radius:16px;font-size:12.5px;gap:6px;text-align:center}html.tabs6 .rng-tabs button small::before{content:""}}'
+  ].join('\n');
+  var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+})();
+</script>
+<!-- Product range tabs: variations of look 4 (demo only: ?demo=tabs7 / tabs8 / tabs9) -->
+<script>
+(function(){
+  var m = /[?&]demo=tabs([789])\b/.exec(location.search); if (!m) return;
+  var v = m[1]; document.documentElement.classList.add('tabs4', 'tabs' + v);
+  var css = [
+    /* 7: solid dim numbers, condensed uppercase names, lime bar under the chosen one */
+    'html.tabs7 .rng-tabs button{position:relative;padding:6px 34px 16px}',
+    'html.tabs7 .rng-tabs button::before{color:rgba(255,255,255,.14);-webkit-text-stroke:0;font-size:64px}',
+    'html.tabs7 .rng-tabs button span{font:800 20px/1 var(--font-head);text-transform:uppercase;letter-spacing:.02em}',
+    'html.tabs7 .rng-tabs button::after{content:"";position:absolute;left:34px;right:34px;bottom:0;height:3px;border-radius:3px;background:#d9e021;transform:scaleX(0);transform-origin:left;transition:transform .4s}',
+    'html.tabs7 .rng-tabs button:first-child::after{left:0}',
+    'html.tabs7 .rng-tabs button[aria-selected="true"]::before{color:#d9e021;-webkit-text-stroke:0}',
+    'html.tabs7 .rng-tabs button[aria-selected="true"]::after{transform:scaleX(1)}',
+    '@media (max-width:760px){html.tabs7 .rng-tabs button{padding:4px 6px 12px}html.tabs7 .rng-tabs button::after{left:14px;right:14px}html.tabs7 .rng-tabs button:first-child::after{left:14px}html.tabs7 .rng-tabs button::before{font-size:46px}html.tabs7 .rng-tabs button span{font-size:15px}}',
+    /* 8: chosen one sits on a dark panel with a lime top line */
+    'html.tabs8 .rng-tabs{gap:8px}',
+    'html.tabs8 .rng-tabs button,html.tabs8 .rng-tabs button:first-child{padding:16px 26px;border-left:0;border-radius:16px;border:1px solid transparent;transition:background .3s,border-color .3s}',
+    'html.tabs8 .rng-tabs button::before{font-size:54px}',
+    'html.tabs8 .rng-tabs button[aria-selected="true"]{background:linear-gradient(180deg,#1d2117,#14161a)!important;border-color:rgba(217,224,33,.35);box-shadow:inset 0 3px 0 #d9e021,0 18px 36px -18px rgba(217,224,33,.35)}',
+    'html.tabs8 .rng-tabs button:not([aria-selected="true"]):hover{background:rgba(255,255,255,.04)!important}',
+    '@media (max-width:760px){html.tabs8 .rng-tabs{gap:4px}html.tabs8 .rng-tabs button,html.tabs8 .rng-tabs button:first-child{padding:12px 4px;border-radius:12px}html.tabs8 .rng-tabs button::before{font-size:40px}}',
+    /* 9: huge outlined number behind the name */
+    'html.tabs9 .rng-tabs button,html.tabs9 .rng-tabs button:first-child{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:5px;min-width:200px;height:96px;padding:0 30px 10px;overflow:hidden}',
+    'html.tabs9 .rng-tabs button::before{position:absolute;right:16px;top:-6px;font-size:104px;-webkit-text-stroke:1.2px rgba(255,255,255,.16)}',
+    'html.tabs9 .rng-tabs button span{position:relative;font:800 22px/1 var(--font-head);text-transform:uppercase;letter-spacing:.02em}',
+    'html.tabs9 .rng-tabs button small{position:relative}',
+    'html.tabs9 .rng-tabs button[aria-selected="true"]::before{color:rgba(217,224,33,.16);-webkit-text-stroke-color:#d9e021}',
+    'html.tabs9 .rng-tabs button[aria-selected="true"] span{color:#fff}',
+    '@media (max-width:760px){html.tabs9 .rng-tabs button,html.tabs9 .rng-tabs button:first-child{min-width:0;height:84px;padding:0 8px 8px;align-items:center;text-align:center}html.tabs9 .rng-tabs button::before{left:0;right:0;text-align:center;transform:none;font-size:62px;top:2px}html.tabs9 .rng-tabs button span{font-size:14px}}'
   ].join('\n');
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 })();
