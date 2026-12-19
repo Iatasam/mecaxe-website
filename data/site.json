@@ -55,29 +55,30 @@
           "size": 0.8
         },
         {
-          "product": "MX-2003 · Circuit Sport One-Piece Suit",
-          "image": "/assets/img/suit3d-front.webp",
-          "name": "Circuit Sport One-Piece Suit",
-          "category": "Motorcycle Leather Suits",
-          "link": "#product-mx-2003",
-          "color": "#e53935",
-          "size": 1.08
-        },
-        {
-          "image": "/assets/img/glove3d-front.webp",
-          "name": "Impact Grip Cut-Resistant Gloves",
-          "category": "Cut-Resistant Gloves",
-          "link": "#product-mx-1190",
-          "color": "#f2d21b",
-          "size": 0.55
-        },
-        {
           "product": "MX-1109 · MX-3 Hi-Vis Coverall",
           "image": "/assets/img/cov-front.webp",
           "name": "MX-3 Hi-Vis Coverall",
           "category": "Coveralls & Overalls",
           "link": "#product-mx-1109",
           "color": "#ff6a13",
+          "size": 1.08
+        },
+        {
+          "product": "MX-1273 · Arc Forge TIG Welding Gloves",
+          "image": "/assets/img/arcforge-kit2.webp",
+          "name": "Arc Forge TIG Welding Gloves",
+          "category": "Tig & Welding Gloves",
+          "link": "#product-mx-1273",
+          "color": "#d9dbd3",
+          "size": 0.62
+        },
+        {
+          "product": "MX-2003 · Circuit Sport One-Piece Suit",
+          "image": "/assets/img/suit3d-front.webp",
+          "name": "Circuit Sport One-Piece Suit",
+          "category": "Motorcycle Leather Suits",
+          "link": "#product-mx-2003",
+          "color": "#e53935",
           "size": 1.08
         },
         {

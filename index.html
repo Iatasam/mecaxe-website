@@ -4505,12 +4505,6 @@ function MXBOOT(DATA){
       if (bt){ if (h.button) bt.textContent = h.button; if (h.link) bt.setAttribute('href', h.link); }
       var kx = $('.kshow', sl), shw = (Array.isArray(h.showcase) ? h.showcase : []).map(showItem).filter(function(x){ return x && x.image; });
       if (!shw.length && kx && !h.image && !h.video_360) shw = kitDefault();   // "The Full Kit" without its own list keeps the standard products
-      if (/[?&]demo=kit\b/.test(location.search)) shw = shw.map(function(x){   // demo: Arc Forge TIG glove in place of the yellow impact glove
-        return /glove3d-front|mx-1190/i.test(x.image + ' ' + x.link) ? {image:'/assets/img/arcforge-kit2.webp', name:'Arc Forge TIG Welding Gloves', category:'Tig & Welding Gloves', link:'#product-mx-1273', color:'#d9dbd3', size:.62} : x; });
-      if (/[?&]demo=kit\b/.test(location.search)){   // demo: race suit and coverall swap places
-        var iS = -1, iC = -1; shw.forEach(function(x, k){ if (/mx-2003/.test(x.link)) iS = k; if (/mx-1109/.test(x.link)) iC = k; });
-        if (iS >= 0 && iC >= 0){ var t = shw[iS]; shw[iS] = shw[iC]; shw[iC] = t; }
-      }
       if (shw.length){
         if (!kx){ kx = document.createElement('div'); kx.className = 'kshow'; if (im) im.replaceWith(kx); else sl.insertBefore(kx, $('.hcopy', sl)); }
         buildShow(kx, shw, sl.classList.contains('active'), h.showcase_style); im = null;
@@ -5826,9 +5820,9 @@ function MXBOOT(DATA){
   // ---------- Animated product showcase: one product at a time, with its name; filled from the CMS list of any banner ----------
   function kitDefault(){ return [
     {image:'/assets/img/jacket3d-front.webp', name:'Storm Shift Hi-Vis Parka', category:'Jackets & Outerwear', link:'#product-mx-1061', color:'#d9e021', size:.8},
-    {image:'/assets/img/suit3d-front.webp', name:'Circuit Sport One-Piece Suit', category:'Motorcycle Leather Suits', link:'#product-mx-2003', color:'#e53935', size:1.08},
-    {image:'/assets/img/glove3d-front.webp', name:'Impact Grip Mechanic Glove', category:'Mechanic & Impact Gloves', link:'#collection-mechanic-impact-gloves', color:'#f2d21b', size:.55},
     {image:'/assets/img/cov-front.webp', name:'MX-3 Hi-Vis Coverall', category:'Coveralls & Overalls', link:'#product-mx-1109', color:'#ff6a13', size:1.08},
+    {image:'/assets/img/arcforge-kit2.webp', name:'Arc Forge TIG Welding Gloves', category:'Tig & Welding Gloves', link:'#product-mx-1273', color:'#d9dbd3', size:.62},
+    {image:'/assets/img/suit3d-front.webp', name:'Circuit Sport One-Piece Suit', category:'Motorcycle Leather Suits', link:'#product-mx-2003', color:'#e53935', size:1.08},
     {image:'/assets/img/p-apex-front.webp', name:'Apex Quilted Leather Jacket', category:'Leather Jackets', link:'#product-mx-2337', color:'#e9e9e4', size:.74}
   ]; }
   // ---------- Animated product showcase: filled from the CMS list of any banner; four styles, all play by themselves ----------
@@ -7506,6 +7500,29 @@ window.MXDATA.then(MXBOOT);
     act.insertAdjacentElement('afterend', t);
   }
   function start(){ var r = document.getElementById('product-root'); if (!r) return; add(); new MutationObserver(add).observe(r, {childList: true}); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+
+<!-- Product page: main photo as a large faint black-and-white backdrop (demo only: ?demo=ghost) -->
+<script>
+(function(){
+  if (!/[?&]demo=ghost\b/.test(location.search)) return;
+  var st = document.createElement('style');
+  st.textContent = '#page-product{position:relative;overflow:hidden}' +
+    '.pp-ghost{position:absolute;left:0;right:0;top:0;height:min(1500px,100%);z-index:0;pointer-events:none;background-repeat:no-repeat;background-position:50% 90px;background-size:auto min(1300px,120vh);filter:grayscale(1) contrast(.85) brightness(1.05);opacity:.07;-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent)}' +
+    '#page-product>*:not(.pp-ghost){position:relative;z-index:1}' +
+    '@media (max-width:760px){.pp-ghost{background-size:auto 900px;background-position:50% 60px;opacity:.06}}';
+  document.head.appendChild(st);
+  function paint(){
+    var pg = document.getElementById('page-product'); if (!pg || pg.hidden) return;
+    var im = pg.querySelector('.pp-thumb img, .pp-main img'); if (!im) return;
+    var src = im.currentSrc || im.src || im.getAttribute('data-src'); if (!src) return;
+    var g = pg.querySelector(':scope > .pp-ghost');
+    if (!g){ g = document.createElement('div'); g.className = 'pp-ghost'; g.setAttribute('aria-hidden', 'true'); pg.insertBefore(g, pg.firstChild); }
+    if (g.dataset.src !== src){ g.dataset.src = src; g.style.backgroundImage = 'url("' + src.replace(/"/g, '%22') + '")'; }
+  }
+  function start(){ var r = document.getElementById('product-root'); if (!r) return; paint(); new MutationObserver(function(){ setTimeout(paint, 30); }).observe(r, {childList: true}); window.addEventListener('hashchange', function(){ setTimeout(paint, 80); }); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
 </script>
