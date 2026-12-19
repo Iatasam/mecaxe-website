@@ -4505,6 +4505,8 @@ function MXBOOT(DATA){
       if (bt){ if (h.button) bt.textContent = h.button; if (h.link) bt.setAttribute('href', h.link); }
       var kx = $('.kshow', sl), shw = (Array.isArray(h.showcase) ? h.showcase : []).map(showItem).filter(function(x){ return x && x.image; });
       if (!shw.length && kx && !h.image && !h.video_360) shw = kitDefault();   // "The Full Kit" without its own list keeps the standard products
+      if (/[?&]demo=kit\b/.test(location.search)) shw = shw.map(function(x){   // demo: Arc Forge TIG glove in place of the yellow impact glove
+        return /glove3d-front|mx-1190/i.test(x.image + ' ' + x.link) ? {image:'/assets/img/arcforge-kit.webp', name:'Arc Forge TIG Welding Gloves', category:'Tig & Welding Gloves', link:'#product-mx-1273', color:'#d9dbd3', size:.62} : x; });
       if (shw.length){
         if (!kx){ kx = document.createElement('div'); kx.className = 'kshow'; if (im) im.replaceWith(kx); else sl.insertBefore(kx, $('.hcopy', sl)); }
         buildShow(kx, shw, sl.classList.contains('active'), h.showcase_style); im = null;
