@@ -226,6 +226,12 @@ content:
         - f-inquiry.webp
         - f-packing.webp
         - f-quality.webp
+        - s-emissions.webp
+        - s-nesting.webp
+        - s-packaging.webp
+        - s-solar.webp
+        - s-sourcing.webp
+        - s-water-drop.webp
         - f-sample.webp
         - f-sewing.webp
         - factory-building-sm.webp
