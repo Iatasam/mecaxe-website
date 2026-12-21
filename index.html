@@ -7849,5 +7849,21 @@ window.MXDATA.then(MXBOOT);
   setTimeout(function(){ window.dispatchEvent(new Event('resize')); }, 300);
 })();
 </script>
+<script>
+/* Demo (?demo=nudge): the selected category in the side list shows a lime arrow that buzzes, inviting a hover to open its sub-ranges */
+(function () {
+  if (!/[?&]demo=nudge\b/.test(location.search)) return;
+  var st = document.createElement('style');
+  st.textContent = [
+    '@keyframes mxBuzz{0%,58%,100%{transform:translateX(0) rotate(45deg)}62%{transform:translateX(5px) rotate(45deg)}66%{transform:translateX(1px) rotate(45deg)}70%{transform:translateX(5px) rotate(45deg)}74%{transform:translateX(1px) rotate(45deg)}78%{transform:translateX(4px) rotate(45deg)}84%{transform:translateX(0) rotate(45deg)}}',
+    '@media (min-width:961px){',
+    '.col-layout.has-list .ct.open:not(.shown)>.ct-row a::after,.col-layout.has-list .ct:not(.shown)>.ct-row a.on::after{content:"";position:absolute;top:50%;margin-top:-4px;inset-inline-end:58px;width:8px;height:8px;border-top:2.5px solid var(--gold);border-right:2.5px solid var(--gold);transform:rotate(45deg);animation:mxBuzz 1.8s ease-in-out infinite}',
+    '.col-layout.has-list .ct.open:not(.shown)>.ct-row a,.col-layout.has-list .ct:not(.shown)>.ct-row a.on{position:relative}',
+        '}',
+    '@media (prefers-reduced-motion:reduce){.col-layout.has-list .ct>.ct-row a::after{animation:none!important}}'
+  ].join('');
+  document.head.appendChild(st);
+})();
+</script>
 </body>
 </html>
