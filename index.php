@@ -86,7 +86,7 @@ $headEnd = stripos($html, '</head>');
 $head = substr($html, 0, $headEnd);
 $body = substr($html, $headEnd);
 
-$head = str_replace('https://mecaxeinternational.com/', $origin . $base, $head);   // the site's own address, wherever it is hosted
+$head = str_replace('https://www.mecaxe.com/', $origin . $base, $head);   // the site's own address, wherever it is hosted
 $head = preg_replace_callback('#(<script type="application/ld\+json">)(\{"@context": "https://schema.org", "@type": "Organization".*?)(</script>)#s', function ($m) use ($site) {
     $o = json_decode($m[2], true);
     if (!is_array($o)) return $m[0];
