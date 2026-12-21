@@ -7784,7 +7784,7 @@ window.MXDATA.then(MXBOOT);
 <script>
 /* Demo (?demo=bc): ranges panels joined into one strip that fades out (B) + blurred photo of the selected range behind the banner (C) */
 (function () {
-  if (!/[?&]demo=bc\b/.test(location.search)) return;
+  if (!/[?&]demo=(bc|white)\b/.test(location.search)) return;
   document.documentElement.classList.add('bc');
   var st = document.createElement('style');
   st.textContent = [
@@ -7808,6 +7808,21 @@ window.MXDATA.then(MXBOOT);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(init, 200); });
   else setTimeout(init, 200);
+})();
+</script>
+<script>
+/* Demo (?demo=white): joined photo strip on a light cream banner, empty right side */
+(function () {
+  if (!/[?&]demo=white\b/.test(location.search)) return;
+  var st = document.createElement('style');
+  st.textContent = [
+    '#mxbg{display:none!important}html.slant .rng-tabs::after{display:none!important}',
+    'html.bc .ranges{background:#fff!important;color:#111}',
+    'html.bc .ranges .rng-head h2{color:#111!important}html.bc .ranges .rng-head p{color:#555!important}',
+    'html.bc.slant .sl-tp{background:#16181c}',
+    'html.bc .rng-all{background:#0e0f11}'
+  ].join('');
+  document.head.appendChild(st);
 })();
 </script>
 </body>
