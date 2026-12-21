@@ -7583,8 +7583,8 @@ window.MXDATA.then(MXBOOT);
 <!-- Product range tabs: more looks (demo only: ?demo=tabs4 / tabs5 / tabs6) -->
 <script>
 (function(){
-  var m = /[?&]demo=tabs([4-9])\b/.exec(location.search); if (!m) return;
-  var v = m[1]; if (v > 6) v = '4'; document.documentElement.classList.add('tabs' + v);
+  var m = /[?&]demo=tabs([1-9])\b/.exec(location.search); if (m && m[1] < 4) return;   // look 4A is the standard look
+  var v = m ? m[1] : '7'; if (v > 6) v = '4'; document.documentElement.classList.add('tabs' + v);
   var css = [
     /* 4: editorial index with big outlined numbers */
     'html.tabs4 .rng-tabs{padding:0;gap:0;border:0;background:none;border-radius:0;counter-reset:rt}',
@@ -7629,8 +7629,8 @@ window.MXDATA.then(MXBOOT);
 <!-- Product range tabs: variations of look 4 (demo only: ?demo=tabs7 / tabs8 / tabs9) -->
 <script>
 (function(){
-  var m = /[?&]demo=tabs([789])\b/.exec(location.search); if (!m) return;
-  var v = m[1]; document.documentElement.classList.add('tabs4', 'tabs' + v);
+  var m = /[?&]demo=tabs([1-9])\b/.exec(location.search); if (m && m[1] < 7) return;
+  var v = m ? m[1] : '7'; document.documentElement.classList.add('tabs4', 'tabs' + v);
   var css = [
     /* 7: solid dim numbers, condensed uppercase names, lime bar under the chosen one */
     'html.tabs7 .rng-tabs button{position:relative;padding:6px 34px 16px}',
@@ -7640,15 +7640,15 @@ window.MXDATA.then(MXBOOT);
     'html.tabs7 .rng-tabs button:first-child::after{left:0}',
     'html.tabs7 .rng-tabs button[aria-selected="true"]::before{color:#d9e021;-webkit-text-stroke:0}',
     'html.tabs7 .rng-tabs button[aria-selected="true"]::after{transform:scaleX(1)}',
-    'html.tabs7 .rng-head{flex-wrap:wrap;align-items:flex-end}',
-    'html.tabs7 .rng-tabs{flex:1 1 100%;display:flex;margin-top:clamp(10px,1.4vw,16px)}',
+    'html.tabs7 .rng-tabs{display:flex;flex:none}',
     'html.tabs7 .rng-tabs button::before{font-size:46px!important}',
     'html.tabs7 .rng-tabs button span{font-size:17px!important}',
     'html.tabs7 .rng-tabs button small{font-size:11px!important}',
     'html.tabs7 .rng-head{margin-bottom:12px}',
     'html.tabs7 .rng-head p{margin-top:6px}',
-    'html.tabs7 .rng-tabs button,html.tabs7 .rng-tabs button:first-child{flex:1 1 0;justify-content:center;padding:2px 20px 11px;column-gap:12px}',
-    'html.tabs7 .rng-tabs button::after,html.tabs7 .rng-tabs button:first-child::after{left:20%;right:20%}',
+    'html.tabs7 .rng-tabs button{padding:2px 24px 11px;column-gap:12px}html.tabs7 .rng-tabs button:first-child{padding-left:0}html.tabs7 .rng-tabs button:last-child{padding-right:0}',
+    'html.tabs7 .rng-tabs button::after{left:24px;right:24px}html.tabs7 .rng-tabs button:first-child::after{left:0}html.tabs7 .rng-tabs button:last-child::after{right:0}',
+    '@media (max-width:760px){html.tabs7 .rng-tabs{align-self:stretch}html.tabs7 .rng-tabs button,html.tabs7 .rng-tabs button:first-child,html.tabs7 .rng-tabs button:last-child{flex:1 1 0;justify-content:center}}',
     '@media (max-width:760px){html.tabs7 .rng-tabs button{padding:4px 6px 12px}html.tabs7 .rng-tabs button::after{left:14px;right:14px}html.tabs7 .rng-tabs button:first-child::after{left:14px}html.tabs7 .rng-tabs button::before{font-size:46px}html.tabs7 .rng-tabs button span{font-size:15px}}',
     /* 8: chosen one sits on a dark panel with a lime top line */
     'html.tabs8 .rng-tabs{gap:8px}',
