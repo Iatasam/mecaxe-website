@@ -7716,9 +7716,10 @@ window.MXDATA.then(MXBOOT);
     
     'html.slant .rng-tabs{flex:1 1 auto;display:flex;justify-content:center;gap:12px;padding:0 10px;border:0;background:none;border-radius:0;height:172px}',
     'html.slant .rng-tabs button{position:relative;width:172px;height:100%;padding:0;margin:0;border:0;border-radius:0;background:none!important;color:#fff;overflow:visible;transition:width .4s cubic-bezier(.3,.8,.2,1)}',
-    'html.slant .sl-fr{position:absolute;inset:0;transform:skewX(-16deg);background:#0e0f11;border:0;overflow:hidden}',
-    'html.slant .sl-im{position:absolute;top:0;bottom:0;left:20px;right:-70px;background-size:cover;background-position:center;transform:skewX(16deg);transform-origin:center;filter:brightness(.78) saturate(.85);transition:filter .4s}',
-    'html.slant .sl-tp{position:absolute;top:0;bottom:0;left:0;width:62px;background:#0e0f11;z-index:1}',
+    'html.slant .sl-fr{position:absolute;inset:0;transform:skewX(-16deg);background:transparent;border:0;overflow:hidden}',
+    'html.slant .sl-cl{position:absolute;top:0;bottom:0;left:62px;right:0;overflow:hidden}',
+    'html.slant .sl-im{position:absolute;top:0;bottom:0;left:-42px;right:-70px;background-size:cover;background-position:center;transform:skewX(16deg);transform-origin:center;filter:brightness(.78) saturate(.85);transition:filter .4s}',
+    'html.slant .sl-tp{position:absolute;top:0;bottom:0;left:0;width:62px;background:transparent;z-index:1}',
     
     'html.slant .sl-num{white-space:nowrap;position:absolute;top:12px;left:calc(50% + 34px);transform:translateX(-50%);font:800 40px/1 var(--font-head);color:#fff;-webkit-text-stroke:0;text-shadow:0 1px 2px rgba(0,0,0,.9),0 2px 12px rgba(0,0,0,.75);transition:color .3s;pointer-events:none}',
     'html.slant .rng-tabs button>span,html.slant .rng-tabs button>small{position:absolute;bottom:12px;transform:rotate(-74deg);transform-origin:left bottom;white-space:nowrap;text-align:left}',
@@ -7734,13 +7735,13 @@ window.MXDATA.then(MXBOOT);
     'html.slant .rng-tabs button[aria-selected="true"]>small{color:rgba(14,15,17,.75)!important}',
     'html.slant .rng-tabs button:not([aria-selected="true"]):hover .sl-im{filter:brightness(.95)}',
     '@media (max-width:1100px){html.slant .rng-head{flex-direction:column;align-items:flex-start}html.slant .rng-tabs{align-self:stretch}}',
-    '@media (max-width:760px){html.slant .rng-head{min-height:0}html.slant .rng-tabs{height:150px!important;padding:0 12px;gap:8px}html.slant .rng-tabs button{flex:1 1 0;width:auto!important}html.slant .rng-tabs button[aria-selected="true"]{flex:1.25 1 0}html.slant .sl-fr{transform:skewX(-11deg)}html.slant .sl-im{left:10px;transform:skewX(11deg)}html.slant .sl-tp{width:40px}html.slant .sl-num{font-size:24px;left:calc(50% + 20px);top:8px}html.slant .rng-tabs button>span,html.slant .rng-tabs button>small{bottom:8px;transform:rotate(-79deg)}html.slant .rng-tabs button>span{left:11px;font-size:13px!important}html.slant .rng-tabs button>small{left:24px;font-size:8px!important;letter-spacing:.08em}}'
+    '@media (max-width:760px){html.slant .rng-head{min-height:0}html.slant .rng-tabs{height:150px!important;padding:0 12px;gap:8px}html.slant .rng-tabs button{flex:1 1 0;width:auto!important}html.slant .rng-tabs button[aria-selected="true"]{flex:1.25 1 0}html.slant .sl-fr{transform:skewX(-11deg)}html.slant .sl-cl{left:40px}html.slant .sl-im{left:-30px;transform:skewX(11deg)}html.slant .sl-tp{width:40px}html.slant .sl-num{font-size:24px;left:calc(50% + 20px);top:8px}html.slant .rng-tabs button>span,html.slant .rng-tabs button>small{bottom:8px;transform:rotate(-79deg)}html.slant .rng-tabs button>span{left:11px;font-size:13px!important}html.slant .rng-tabs button>small{left:24px;font-size:8px!important;letter-spacing:.08em}}'
   ].join('\n');
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
   function run(){
     var t = document.querySelector('.rng-tabs'); if (!t || t.dataset.sl) return; t.dataset.sl = 1;
     t.querySelectorAll('button').forEach(function(b, i){
-      b.insertAdjacentHTML('afterbegin', '<i class="sl-fr"><i class="sl-im" style="background-image:url(' + IMG[b.dataset.rng] + ')"></i><i class="sl-tp"></i></i><b class="sl-num">0' + (i + 1) + '</b>');
+      b.insertAdjacentHTML('afterbegin', '<i class="sl-fr"><i class="sl-cl"><i class="sl-im" style="background-image:url(' + IMG[b.dataset.rng] + ')"></i></i><i class="sl-tp"></i></i><b class="sl-num">0' + (i + 1) + '</b>');
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
@@ -7759,6 +7760,25 @@ window.MXDATA.then(MXBOOT);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
   window.addEventListener('load', run); window.addEventListener('hashchange', later);
   new MutationObserver(later).observe(document.body, {childList: true, subtree: true, attributes: true, attributeFilter: ['hidden', 'class']});
+})();
+</script>
+<script>
+/* Demo (?demo=blend): range panels melt into the hero above and the category grid below */
+(function () {
+  if (!/[?&]demo=blend\b/.test(location.search)) return;
+  document.documentElement.classList.add('blend');
+  var st = document.createElement('style');
+  st.textContent = [
+    'html.blend .ranges{background:radial-gradient(900px 380px at 90% 100%,rgba(167,189,5,.10),transparent 60%),#0e0f11!important}',
+    'html.blend .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:220px;background:linear-gradient(180deg,rgba(14,15,17,0),#0e0f11);pointer-events:none;z-index:2}',
+    'html.blend .hero .hnav{z-index:5}',
+    'html.blend .rng-grid,html.blend .ranges .tiles{box-shadow:0 -40px 40px -20px #0e0f11 inset}',
+    'html.blend .sl-cl{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 24%,#000 66%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 24%,#000 66%,transparent 100%)}',
+    'html.blend .rng-tabs button[aria-selected="true"] .sl-tp{background:linear-gradient(180deg,rgba(217,224,33,0) 0,#d9e021 30%,#d9e021 100%)}',
+    'html.blend .rng-tabs button[aria-selected="true"] .sl-cl{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 24%,#000 100%);mask-image:linear-gradient(180deg,transparent 0,#000 24%,#000 100%)}',
+    'html.blend .rng-tabs button[aria-selected="true"]::after{content:"";position:absolute;left:50%;bottom:-1px;transform:translateX(-30%);border:11px solid transparent;border-bottom-color:#0e0f11;border-top:0;z-index:3}'
+  ].join('');
+  document.head.appendChild(st);
 })();
 </script>
 </body>
