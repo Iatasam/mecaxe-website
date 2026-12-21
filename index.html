@@ -7840,5 +7840,15 @@ window.MXDATA.then(MXBOOT);
   setTimeout(fit, 400); setTimeout(fit, 1500);
 })();
 </script>
+<script>
+/* Demo (?demo=gap): no 01/02/03 numbers, space between range buttons */
+(function () {
+  if (!/[?&]demo=gap\b/.test(location.search)) return;
+  var st = document.createElement('style');
+  st.textContent = 'html.slant .sl-num{display:none!important}html.bc.slant .rng-tabs{gap:16px!important}html.bc.slant .rng-tabs button{margin-right:0!important}@media (max-width:760px){html.bc.slant .rng-tabs{gap:8px!important}}';
+  document.head.appendChild(st);
+  setTimeout(function(){ window.dispatchEvent(new Event('resize')); }, 300);
+})();
+</script>
 </body>
 </html>
