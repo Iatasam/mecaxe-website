@@ -7583,8 +7583,8 @@ window.MXDATA.then(MXBOOT);
 <!-- Product range tabs: more looks (demo only: ?demo=tabs4 / tabs5 / tabs6) -->
 <script>
 (function(){
-  var m = /[?&]demo=tabs([1-9])\b/.exec(location.search); if (m && m[1] < 4) return;   // look 4A is the standard look; demos 1-3 keep their own
-  var v = m ? m[1] : '7'; if (v > 6) v = '4'; document.documentElement.classList.add('tabs' + v);
+  var m = /[?&]demo=tabs([4-9])\b/.exec(location.search); if (!m) return;
+  var v = m[1]; if (v > 6) v = '4'; document.documentElement.classList.add('tabs' + v);
   var css = [
     /* 4: editorial index with big outlined numbers */
     'html.tabs4 .rng-tabs{padding:0;gap:0;border:0;background:none;border-radius:0;counter-reset:rt}',
@@ -7629,8 +7629,8 @@ window.MXDATA.then(MXBOOT);
 <!-- Product range tabs: variations of look 4 (demo only: ?demo=tabs7 / tabs8 / tabs9) -->
 <script>
 (function(){
-  var m = /[?&]demo=tabs([1-9])\b/.exec(location.search); if (m && m[1] < 7) return;
-  var v = m ? m[1] : '7'; document.documentElement.classList.add('tabs4', 'tabs' + v);
+  var m = /[?&]demo=tabs([789])\b/.exec(location.search); if (!m) return;
+  var v = m[1]; document.documentElement.classList.add('tabs4', 'tabs' + v);
   var css = [
     /* 7: solid dim numbers, condensed uppercase names, lime bar under the chosen one */
     'html.tabs7 .rng-tabs button{position:relative;padding:6px 34px 16px}',
