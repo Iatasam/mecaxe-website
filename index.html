@@ -3183,7 +3183,6 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 <section class="ranges" id="collections" aria-labelledby="col-title">
   <div class="container rng-head" data-reveal>
     <div>
-      <span class="rail-eyebrow" data-cms="ranges.eyebrow">Product ranges</span>
       <h2 id="col-title" data-cms="ranges.title">Explore our product ranges</h2>
       <p data-cms="ranges.text">Safety workwear, work gloves, motorbike wear, uniforms and costumes for every requirement.</p>
     </div>
@@ -7642,8 +7641,13 @@ window.MXDATA.then(MXBOOT);
     'html.tabs7 .rng-tabs button[aria-selected="true"]::before{color:#d9e021;-webkit-text-stroke:0}',
     'html.tabs7 .rng-tabs button[aria-selected="true"]::after{transform:scaleX(1)}',
     'html.tabs7 .rng-head{flex-wrap:wrap;align-items:flex-end}',
-    'html.tabs7 .rng-tabs{flex:1 1 100%;display:flex;margin-top:clamp(18px,2.4vw,30px)}',
-    'html.tabs7 .rng-tabs button,html.tabs7 .rng-tabs button:first-child{flex:1 1 0;justify-content:center;padding:6px 20px 16px}',
+    'html.tabs7 .rng-tabs{flex:1 1 100%;display:flex;margin-top:clamp(10px,1.4vw,16px)}',
+    'html.tabs7 .rng-tabs button::before{font-size:46px!important}',
+    'html.tabs7 .rng-tabs button span{font-size:17px!important}',
+    'html.tabs7 .rng-tabs button small{font-size:11px!important}',
+    'html.tabs7 .rng-head{margin-bottom:12px}',
+    'html.tabs7 .rng-head p{margin-top:6px}',
+    'html.tabs7 .rng-tabs button,html.tabs7 .rng-tabs button:first-child{flex:1 1 0;justify-content:center;padding:2px 20px 11px;column-gap:12px}',
     'html.tabs7 .rng-tabs button::after,html.tabs7 .rng-tabs button:first-child::after{left:20%;right:20%}',
     '@media (max-width:760px){html.tabs7 .rng-tabs button{padding:4px 6px 12px}html.tabs7 .rng-tabs button::after{left:14px;right:14px}html.tabs7 .rng-tabs button:first-child::after{left:14px}html.tabs7 .rng-tabs button::before{font-size:46px}html.tabs7 .rng-tabs button span{font-size:15px}}',
     /* 8: chosen one sits on a dark panel with a lime top line */
