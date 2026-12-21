@@ -225,6 +225,7 @@ content:
         - f-cutting.webp
         - f-inquiry.webp
         - f-packing.webp
+        - f-quality.webp
         - f-sample.webp
         - f-sewing.webp
         - factory-building-sm.webp
@@ -1805,11 +1806,17 @@ content:
     - name: s5_text
       label: Step 5 text
       type: text
+    - name: s7_title
+      label: Step 6 heading (Quality Assurance)
+      type: string
+    - name: s7_text
+      label: Step 6 text (Quality Assurance)
+      type: text
     - name: s6_title
-      label: Step 6 heading
+      label: Step 7 heading
       type: string
     - name: s6_text
-      label: Step 6 text
+      label: Step 7 text
       type: text
   - name: partner
     label: 'Home: "Partner with MECAXE"'
