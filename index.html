@@ -2495,6 +2495,11 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 .qt{border-left:0!important;border-right:0!important;border-inline-start:0!important}
 .vtabs{border-right:0!important}
 .rail-track.rail-glide{scroll-snap-type:none;scroll-behavior:auto}
+/* Product rails: shorter banner */
+.rail{padding:clamp(26px,3vw,42px) 0 clamp(24px,2.6vw,36px)!important;border-top:0!important}
+.rail-head{margin-bottom:16px!important}
+.rail .rc-media{aspect-ratio:6/5}
+.rail-track{grid-auto-columns:clamp(210px,18vw,262px)}
 </style>
 </head>
 <body>
@@ -5549,6 +5554,7 @@ function MXBOOT(DATA){
   }
   function initRails(root){
     $$('[data-rail]', root).forEach(function(r){
+      if (r.dataset.railInit) return; r.dataset.railInit = '1';
       var track = $('.rail-track', r), bar = $('.rail-progress span', r), cnt = $('.rail-count b', r);
       var cards = $$('.rc', track); if (!cards.length) return;
       var paused = false, drag = null, moved = false;
@@ -5572,8 +5578,10 @@ function MXBOOT(DATA){
       }
       $$('.rail-btn', r).forEach(function(b){ b.addEventListener('click', function(){ go(+b.dataset.dir); }); });
       track.addEventListener('scroll', function(){ requestAnimationFrame(update); }, {passive:true});
-      r.addEventListener('mouseenter', function(){ paused = true; });
-      r.addEventListener('mouseleave', function(){ paused = false; });
+      cards.forEach(function(c){
+        c.addEventListener('mouseenter', function(){ paused = true; });
+        c.addEventListener('mouseleave', function(){ paused = false; });
+      });
       r.addEventListener('focusin', function(){ paused = true; });
       r.addEventListener('focusout', function(){ paused = false; });
       r.addEventListener('touchstart', function(){ paused = true; }, {passive:true});
@@ -5603,8 +5611,7 @@ function MXBOOT(DATA){
       function glide(t){
         if (!document.body.contains(r)) return;
         var dt = glast ? Math.min(0.05, (t - glast) / 1000) : 0; glast = t;
-        var b = r.getBoundingClientRect();
-        var live = !(paused || drag || document.hidden || reduce || Date.now() < ghold) && r.offsetParent && b.bottom > 0 && b.top < innerHeight;
+        var live = !(paused || drag || document.hidden || reduce || Date.now() < ghold) && r.offsetParent;
         if (!live){ gpos = null; requestAnimationFrame(glide); return; }
         var max = track.scrollWidth - track.clientWidth; if (max <= 0){ requestAnimationFrame(glide); return; }
         if (gpos === null) gpos = Math.abs(track.scrollLeft);
