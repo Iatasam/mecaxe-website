@@ -35,6 +35,9 @@ content:
     - name: email_2
       label: Export e-mail
       type: string
+    - name: email_3
+      label: Gmail
+      type: string
     - name: address_line_1
       label: Address line 1
       type: string
