@@ -7933,13 +7933,12 @@ window.MXDATA.then(MXBOOT);
 })();
 </script>
 <script>
-/* Business card popup: 2 s after the site opens; closes with the cross, Maybe later, Esc, or after Save / Share (then not again for 7 days) */
+/* Business card popup: 2 s after the intro; closes with the cross, Maybe later, Esc, or after Save / Share (shown again on every visit) */
 (function(){
-  var KEY = 'mx-card-pop', cv = document.getElementById('vcard');
+  var cv = document.getElementById('vcard');
   if (!cv || !cv.getContext) return;
-  try { var t = +localStorage.getItem(KEY) || 0; if (Date.now() - t < 7 * 864e5) return; } catch(e){}
   function jpg(){ var c = document.createElement('canvas'); c.width = cv.width; c.height = cv.height; var x = c.getContext('2d'); x.fillStyle = '#ffffff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(cv, 0, 0); return c; }
-  function close(){ try { localStorage.setItem(KEY, String(Date.now())); } catch(e){} var d = document.getElementById('mxpop'); if (!d) return; d.classList.remove('in'); setTimeout(function(){ d.remove(); }, 380); document.removeEventListener('keydown', esc); }
+  function close(){ var d = document.getElementById('mxpop'); if (!d) return; d.classList.remove('in'); setTimeout(function(){ d.remove(); }, 380); document.removeEventListener('keydown', esc); }
   function esc(e){ if (e.key === 'Escape') close(); }
   function open(){
     if (document.getElementById('mxpop') || document.querySelector('dialog[open]')) return;
