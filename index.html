@@ -7958,8 +7958,8 @@ window.MXDATA.then(MXBOOT);
     document.addEventListener('keydown', esc);
     [700, 1600, 3000].forEach(function(ms){ setTimeout(function(){ var im = d.querySelector('.ph img'); if (im) im.src = cv.toDataURL('image/png'); }, ms); });
   }
-  // 2 seconds after the page opens; the rest of the website keeps loading behind it
-  function start(){ setTimeout(open, 2000); }
+  // 2 seconds after the intro has finished (or after the page opens when there is no intro); the website keeps loading behind it
+  function start(){ var de = document.documentElement; if (de.classList.contains('intro-on')) return setTimeout(start, 200); setTimeout(open, 2000); }
   if (document.readyState !== 'loading') start(); else document.addEventListener('DOMContentLoaded', start);
 })();
 </script>
