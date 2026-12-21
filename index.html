@@ -7700,41 +7700,41 @@ window.MXDATA.then(MXBOOT);
   var root = document.documentElement; root.classList.remove('tabs4', 'tabs7'); root.classList.add('slant');
   var IMG = {workwear: '/assets/img/w-crew.webp', moto: '/assets/img/w-rider.webp', uniform: '/assets/img/rng-uniform.webp'};
   var css = [
-    'html.slant .rng-head{align-items:center;gap:40px}',
-    'html.slant .rng-tabs{display:flex;gap:0;padding:0 60px 0 40px;border:0;background:none;border-radius:0;height:330px;flex:none}',
-    'html.slant .rng-tabs button{position:relative;width:190px;height:100%;margin-left:10px;padding:0;border-radius:0;background:#16181c!important;border:1.5px solid rgba(255,255,255,.14);transform:skewX(-18deg);overflow:hidden;color:#fff;transition:border-color .35s,box-shadow .35s,width .45s cubic-bezier(.3,.8,.2,1)}',
-    'html.slant .rng-tabs button:first-child{margin-left:0}',
-    'html.slant .sl-bg{position:absolute;inset:0 -60px;background-size:cover;background-position:center;transform:skewX(18deg);filter:grayscale(.55) brightness(.5);transition:filter .45s,transform .6s}',
-    'html.slant .sl-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,13,.35),rgba(10,11,13,.1) 40%,rgba(10,11,13,.85))}',
-    'html.slant .sl-num{position:absolute;top:18px;left:34px;transform:skewX(18deg);font:800 64px/1 var(--font-head);color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.45);transition:-webkit-text-stroke-color .35s,text-shadow .35s}',
-    'html.slant .rng-tabs button>span,html.slant .rng-tabs button>small{position:absolute;bottom:22px;transform:skewX(18deg) rotate(-72deg);transform-origin:left bottom;white-space:nowrap;text-align:left}',
-    'html.slant .rng-tabs button>span{left:62px}html.slant .rng-tabs button>small{left:88px}',
-    'html.slant .rng-tabs button>span{font:800 24px/1 var(--font-head)!important;text-transform:uppercase;letter-spacing:.02em;color:#fff}',
-    'html.slant .rng-tabs button>small{background:none!important;padding:0!important;font:600 12.5px/1 var(--font-body)!important;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6)}',
+    'html.slant .rng-head{align-items:center;gap:32px}',
+    'html.slant .rng-tabs{display:flex;gap:6px;padding:0 24px 0 30px;border:0;background:none;border-radius:0;height:172px;flex:none}',
+    'html.slant .rng-tabs button{position:relative;width:176px;height:100%;padding:0;margin:0;border:0;border-radius:0;background:none!important;color:#fff;overflow:visible;transition:width .4s cubic-bezier(.3,.8,.2,1)}',
+    'html.slant .sl-tp{position:absolute;left:0;top:0;bottom:0;width:70px;transform:skewX(-18deg);background:#17191d;border:1.5px solid rgba(255,255,255,.16);transition:border-color .3s,box-shadow .3s}',
+    'html.slant .sl-bg{position:absolute;left:76px;right:0;top:0;bottom:0;transform:skewX(-18deg);overflow:hidden;border:1.5px solid rgba(255,255,255,.08);transition:border-color .3s}',
+    'html.slant .sl-im{position:absolute;inset:0 -40px;background-size:cover;background-position:center;transform:skewX(18deg);filter:grayscale(.6) brightness(.55);transition:filter .4s,transform .6s}',
+    'html.slant .sl-num{position:absolute;top:6px;left:16px;font:800 30px/1 var(--font-head);color:transparent;-webkit-text-stroke:1.2px rgba(255,255,255,.45);transition:-webkit-text-stroke-color .3s,text-shadow .3s}',
+    'html.slant .rng-tabs button>span,html.slant .rng-tabs button>small{position:absolute;bottom:12px;transform:rotate(-72deg);transform-origin:left bottom;white-space:nowrap;text-align:left}',
+    'html.slant .rng-tabs button>span{left:22px;font:800 14px/1 var(--font-head)!important;text-transform:uppercase;letter-spacing:.02em;color:#fff}',
+    'html.slant .rng-tabs button>small{left:40px;background:none!important;padding:0!important;font:600 9.5px/1 var(--font-body)!important;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55)}',
     'html.slant .rng-tabs button>small::after{content:" categories"}',
-    'html.slant .rng-tabs button[aria-selected="true"]{width:250px;border-color:#d9e021;box-shadow:0 0 0 1px rgba(217,224,33,.5),0 0 30px rgba(217,224,33,.35),inset 0 0 24px rgba(217,224,33,.12);z-index:2}',
-    'html.slant .rng-tabs button[aria-selected="true"] .sl-bg{filter:none;transform:skewX(18deg) scale(1.06)}',
-    'html.slant .rng-tabs button[aria-selected="true"] .sl-num{-webkit-text-stroke-color:#d9e021;text-shadow:0 0 18px rgba(217,224,33,.55)}',
+    'html.slant .rng-tabs button[aria-selected="true"]{width:206px}',
+    'html.slant .rng-tabs button[aria-selected="true"] .sl-tp{border-color:#d9e021;box-shadow:0 0 0 1px rgba(217,224,33,.45),0 0 22px rgba(217,224,33,.35),inset 0 0 16px rgba(217,224,33,.12)}',
+    'html.slant .rng-tabs button[aria-selected="true"] .sl-bg{border-color:rgba(217,224,33,.35)}',
+    'html.slant .rng-tabs button[aria-selected="true"] .sl-im{filter:none;transform:skewX(18deg) scale(1.05)}',
+    'html.slant .rng-tabs button[aria-selected="true"] .sl-num{-webkit-text-stroke-color:#d9e021;text-shadow:0 0 14px rgba(217,224,33,.55)}',
     'html.slant .rng-tabs button[aria-selected="true"]>small{color:#d9e021}',
-    'html.slant .rng-tabs button:not([aria-selected="true"]):hover .sl-bg{filter:grayscale(.2) brightness(.7)}',
-    'html.slant .rng-tabs button:not([aria-selected="true"]):hover{border-color:rgba(255,255,255,.35)}',
-    '@media (max-width:1100px){html.slant .rng-head{flex-direction:column;align-items:flex-start}html.slant .rng-tabs{align-self:center;padding:0 20px}}',
-    '@media (max-width:760px){html.slant .rng-tabs{height:230px;align-self:stretch;padding:0 14px 0 22px}html.slant .rng-tabs button{flex:1 1 0;width:auto!important;margin-left:6px;transform:skewX(-12deg)}html.slant .rng-tabs button:first-child{margin-left:0}html.slant .rng-tabs button[aria-selected="true"]{flex:1.35 1 0}html.slant .sl-bg,html.slant .sl-num{transform:skewX(12deg)}html.slant .rng-tabs button[aria-selected="true"] .sl-bg{transform:skewX(12deg) scale(1.06)}html.slant .sl-num{font-size:40px;left:18px;top:12px}html.slant .rng-tabs button>span,html.slant .rng-tabs button>small{bottom:14px;transform:skewX(12deg) rotate(-76deg)}html.slant .rng-tabs button>span{left:34px;font-size:17px!important}html.slant .rng-tabs button>small{left:52px;font-size:10px!important}}'
+    'html.slant .rng-tabs button:not([aria-selected="true"]):hover .sl-im{filter:grayscale(.2) brightness(.75)}',
+    'html.slant .rng-tabs button:not([aria-selected="true"]):hover .sl-tp{border-color:rgba(255,255,255,.35)}',
+    '@media (max-width:1100px){html.slant .rng-head{flex-direction:column;align-items:flex-start}html.slant .rng-tabs{align-self:center}}',
+    '@media (max-width:760px){html.slant .rng-tabs{height:132px;align-self:stretch;padding:0 10px 0 18px;gap:4px}html.slant .rng-tabs button{flex:1 1 0;width:auto!important}html.slant .rng-tabs button[aria-selected="true"]{flex:1.25 1 0}html.slant .sl-tp{width:46px;transform:skewX(-12deg)}html.slant .sl-bg{left:50px;transform:skewX(-12deg)}html.slant .sl-im{transform:skewX(12deg)}html.slant .rng-tabs button[aria-selected="true"] .sl-im{transform:skewX(12deg) scale(1.05)}html.slant .sl-num{font-size:24px;left:8px;top:6px}html.slant .rng-tabs button>span,html.slant .rng-tabs button>small{bottom:8px;transform:rotate(-78deg)}html.slant .rng-tabs button>span{left:14px;font-size:12px!important}html.slant .rng-tabs button>small{left:28px;font-size:7.5px!important;letter-spacing:.08em}}'
   ].join('\n');
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
   function run(){
     var t = document.querySelector('.rng-tabs'); if (!t || t.dataset.sl) return; t.dataset.sl = 1;
     t.querySelectorAll('button').forEach(function(b, i){
-      b.insertAdjacentHTML('afterbegin', '<i class="sl-bg" style="background-image:url(' + IMG[b.dataset.rng] + ')"></i><b class="sl-num">0' + (i + 1) + '</b>');
+      b.insertAdjacentHTML('afterbegin', '<i class="sl-tp"></i><i class="sl-bg"><i class="sl-im" style="background-image:url(' + IMG[b.dataset.rng] + ')"></i></i><b class="sl-num">0' + (i + 1) + '</b>');
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
 </script>
-<!-- Headings in Barlow Condensed Bold (demo only: ?demo=fontb) -->
+<!-- Main white headings in Barlow Condensed Bold -->
 <script>
 (function(){
-  if (!/[?&]demo=fontb\b/.test(location.search)) return;
   var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap'; document.head.appendChild(l);
   var st = document.createElement('style');
   st.textContent = '.hd-b{font-family:"Barlow Condensed",var(--font-head)!important;font-weight:700!important;letter-spacing:0!important;line-height:1!important}';
