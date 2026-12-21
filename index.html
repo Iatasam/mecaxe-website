@@ -7670,5 +7670,28 @@ window.MXDATA.then(MXBOOT);
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 })();
 </script>
+<!-- Main white headings in condensed bold capitals (demo only: ?demo=heads) -->
+<script>
+(function(){
+  if (!/[?&]demo=heads\b/.test(location.search)) return;
+  var st = document.createElement('style');
+  st.textContent = '.hd-cb{font-family:var(--font-head)!important;font-weight:800!important;text-transform:uppercase!important;letter-spacing:.005em!important;line-height:.95!important}';
+  document.head.appendChild(st);
+  function white(el){
+    var c = getComputedStyle(el).color.match(/\d+(\.\d+)?/g); if (!c) return false;
+    return +c[0] > 225 && +c[1] > 225 && +c[2] > 225 && (c[3] === undefined || +c[3] > .7);
+  }
+  function run(){
+    document.querySelectorAll('h1, h2').forEach(function(h){
+      if (h.classList.contains('hd-cb') || !h.offsetParent) return;
+      if (white(h)) h.classList.add('hd-cb');
+    });
+  }
+  var t = 0; function later(){ clearTimeout(t); t = setTimeout(run, 120); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+  window.addEventListener('load', run); window.addEventListener('hashchange', later);
+  new MutationObserver(later).observe(document.body, {childList: true, subtree: true, attributes: true, attributeFilter: ['hidden', 'class']});
+})();
+</script>
 </body>
 </html>
