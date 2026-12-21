@@ -23,13 +23,13 @@ body.ready #bar{display:flex}body.ready.has-viewer #view{display:block}body.read
 body.ready:not(.has-viewer) #sheet{margin-top:70px}
 /* the sheet (A4 at 96 dpi) */
 #sheet{width:794px;margin:0 auto}
-.page{width:794px;height:1122px;position:relative;overflow:hidden;background:#fff;padding:52px 52px 0;font-size:13.6px;line-height:1.38;font-weight:500}
+.page{width:794px;height:1122px;position:relative;overflow:hidden;background:#fff;padding:40px 52px 0;font-size:13.6px;line-height:1.38;font-weight:500}
 h1,h2,.doc b,.std b{font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.01em}
-.top{display:flex;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:3px solid #16181c}
-.top img{height:48px}
+.top{display:flex;justify-content:space-between;align-items:center;padding-bottom:16px;border-bottom:3px solid #16181c}
+.top img{height:60px}
 .doc{text-align:right;font-size:11.5px;line-height:1.5;color:#555}
 .doc b{display:block;font-size:20px;color:#16181c;letter-spacing:.04em;text-transform:uppercase}
-.hero{display:grid;grid-template-columns:1fr 270px;gap:30px;margin-top:22px}
+.hero{display:grid;grid-template-columns:1fr 270px;gap:30px;margin-top:18px}
 .tag{display:inline-block;background:#d9e021;color:#16181c;font-weight:700;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;padding:3px 10px;border-radius:2px}
 h1{font-size:37px;line-height:1;margin:10px 0 8px}
 .sku{font-size:13px;color:#555;margin-bottom:14px}.sku b{color:#16181c}
@@ -60,7 +60,10 @@ th{width:34%;font-weight:600;color:#444;background:#f7f6f2}
 .care p{font-size:12.6px;color:#333;margin-bottom:8px}
 .about{font-size:12.6px;color:#333}
 .foot{position:absolute;left:0;right:0;bottom:0;background:#16181c;color:#fff;padding:13px 52px 16px;display:flex;justify-content:space-between;align-items:center;font-size:11.2px;line-height:1.55}
-.foot img{height:44px}.foot b{color:#d9e021}
+.foot img{height:54px}
+.lg{position:relative;display:inline-block;line-height:0}.lg img{display:block}
+.lg-t{position:absolute;left:32.2%;top:78.5%;font-family:'Barlow Condensed',sans-serif;font-weight:700;line-height:1.08;white-space:nowrap;color:#16181c}
+.foot .lg-t{color:#fff}.foot b{color:#d9e021}
 .pg{position:absolute;left:50%;transform:translateX(-50%);bottom:5px;font-size:10px;color:#888}
 .tight .page{font-size:12.6px}.tight table{font-size:12px}.tight th,.tight td{padding:4px 10px}.tight h2{margin:16px 0 7px}
 </style></head>
@@ -80,10 +83,10 @@ th{width:34%;font-weight:600;color:#444;background:#f7f6f2}
   document.title = d.name + ' (' + d.sku + ') Technical Data Sheet | MECAXE International';
 
   var C = d.contact || {};
-  var foot = '<div class="foot"><img src="assets/logo-light.webp" alt=""><div style="text-align:right"><b>MECAXE International</b> · Established 2010<br>' + esc(C.addr || '1-KM Daska Road, Pakki Kotli, Sialkot - 51310, Punjab, Pakistan') + '<br>' +
+  var foot = '<div class="foot"><span class="lg"><img src="assets/logo-light.webp" alt=""><span class="lg-t">Manufacturer and Exporter of Safety Garments<br>and Motorbike Apparels, Since 2010</span></span><div style="text-align:right"><b>MECAXE International</b> · Established 2010<br>' + esc(C.addr || '1-KM Daska Road, Pakki Kotli, Sialkot - 51310, Punjab, Pakistan') + '<br>' +
     esc([C.e1 || 'info@mecaxe.com', C.e2 || 'export@mecaxe.com', C.e3].filter(Boolean).join(' · ')) + '<br>www.mecaxe.com · ' + esc(C.ph || '+92-303-7007998') + '</div></div>';
-  var top1 = '<div class="top"><img src="assets/logo-dark.webp" alt="MECAXE International"><div class="doc"><b>Technical Data Sheet</b>Document TDS-' + esc(d.sku) + ' · Rev. 01</div></div>';
-  var top2 = '<div class="top"><img src="assets/logo-dark.webp" alt=""><div class="doc"><b>' + esc(d.name) + '</b>' + esc(d.sku) + ' · TDS Rev. 01</div></div>';
+  var top1 = '<div class="top"><span class="lg"><img src="assets/logo-dark.webp" alt="MECAXE International"><span class="lg-t">Manufacturer and Exporter of Safety Garments<br>and Motorbike Apparels, Since 2010</span></span><div class="doc"><b>Technical Data Sheet</b>Document TDS-' + esc(d.sku) + ' · Rev. 01</div></div>';
+  var top2 = '<div class="top"><span class="lg"><img src="assets/logo-dark.webp" alt=""><span class="lg-t">Manufacturer and Exporter of Safety Garments<br>and Motorbike Apparels, Since 2010</span></span><div class="doc"><b>' + esc(d.name) + '</b>' + esc(d.sku) + ' · TDS Rev. 01</div></div>';
   var imgs = (d.images || []).filter(Boolean);
   var views = imgs.length > 1 ? '<div class="views">' + imgs.slice(0, 3).map(function(s){ return '<figure><img src="' + esc(s) + '" alt=""></figure>'; }).join('') + '</div>' : '';
   var specRows = (d.specs || []).map(function(s){ return '<tr><th>' + esc(s[0]) + '</th><td>' + esc(s[1]) + '</td></tr>'; });
@@ -117,6 +120,7 @@ th{width:34%;font-weight:600;color:#444;background:#f7f6f2}
   function newPage(n){ var s = document.createElement('section'); s.className = 'page'; s.innerHTML = (n ? top2 : top1) + foot + '<span class="pg"></span>'; sheet.appendChild(s); return s; }
   function room(pg){ return pg.querySelector('.foot').getBoundingClientRect().top - 8; }
   function put(pg, el){ pg.insertBefore(el, pg.querySelector('.foot')); return el.getBoundingClientRect().bottom <= room(pg); }
+  function fitTags(){ [].forEach.call(document.querySelectorAll('.lg'), function(l){ var t = l.querySelector('.lg-t'), w = l.querySelector('img').getBoundingClientRect().width * 0.672, f = 14; t.style.fontSize = f + 'px'; while (t.getBoundingClientRect().width > w && f > 5){ f -= .1; t.style.fontSize = f + 'px'; } }); }
   function layout(){
     sheet.innerHTML = '';
     var pages = [newPage(0)], cur = pages[0];
@@ -145,6 +149,7 @@ th{width:34%;font-weight:600;color:#444;background:#f7f6f2}
   var file = 'MECAXE ' + d.sku + ' Technical Data Sheet.pdf';
   var imgsReady = Promise.all([].map.call(document.querySelectorAll('#sheet img'), function(im){ return im.complete ? 1 : new Promise(function(r){ im.onload = im.onerror = r; }); }));
   Promise.all([imgsReady, document.fonts ? document.fonts.ready : 1]).then(function(){
+    fitTags();
     return html2pdf().set({margin:0, filename:file, image:{type:'jpeg', quality:.9}, html2canvas:{scale:2, useCORS:true, backgroundColor:'#ffffff', scrollY:0, windowWidth:794},
       jsPDF:{unit:'px', format:[794, 1122], hotfixes:['px_scaling'], orientation:'portrait', compress:true}, pagebreak:{mode:[]}})
       .from(document.getElementById('sheet')).outputPdf('blob');
