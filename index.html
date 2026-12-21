@@ -2513,7 +2513,7 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 .pp-tds svg{width:20px;height:20px;flex:none}
 .pp-tds:hover{color:#000}.pp-tds:hover::before,.pp-tds:hover::after{max-width:140px}
 /* Business card popup */
-#mxpop{position:fixed;inset:0;z-index:9990;display:grid;place-items:center;padding:16px;background:rgba(8,12,20,.55);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);opacity:0;transition:opacity .35s}
+#mxpop{position:fixed;inset:0;z-index:2147483600;display:grid;place-items:center;padding:16px;background:rgba(8,12,20,.55);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);opacity:0;transition:opacity .35s}
 #mxpop.in{opacity:1}
 #mxpop .pw{position:relative;width:min(420px,100%);background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 30px 80px -20px rgba(0,0,0,.6);transform:translateY(16px) scale(.97);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
 #mxpop.in .pw{transform:none}
@@ -7933,14 +7933,13 @@ window.MXDATA.then(MXBOOT);
 })();
 </script>
 <script>
-/* Business card popup: shown once (then not again for 7 days), a few seconds after the site opens */
+/* Business card popup: 2 s after the site opens; closes only with the cross or Maybe later (then not again for 7 days) */
 (function(){
   var KEY = 'mx-card-pop', cv = document.getElementById('vcard');
   if (!cv || !cv.getContext) return;
   try { var t = +localStorage.getItem(KEY) || 0; if (Date.now() - t < 7 * 864e5) return; } catch(e){}
   function jpg(){ var c = document.createElement('canvas'); c.width = cv.width; c.height = cv.height; var x = c.getContext('2d'); x.fillStyle = '#ffffff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(cv, 0, 0); return c; }
-  function close(){ try { localStorage.setItem(KEY, String(Date.now())); } catch(e){} var d = document.getElementById('mxpop'); if (!d) return; d.classList.remove('in'); setTimeout(function(){ d.remove(); }, 380); document.removeEventListener('keydown', esc); }
-  function esc(e){ if (e.key === 'Escape') close(); }
+  function close(){ try { localStorage.setItem(KEY, String(Date.now())); } catch(e){} var d = document.getElementById('mxpop'); if (!d) return; d.classList.remove('in'); setTimeout(function(){ d.remove(); }, 380); }
   function open(){
     if (document.getElementById('mxpop') || document.querySelector('dialog[open]')) return;
     var src = cv.toDataURL('image/png'), d = document.createElement('div');
@@ -7949,17 +7948,17 @@ window.MXDATA.then(MXBOOT);
       '<div class="pb"><h3>Save our business card</h3><p>Keep MECAXE International\u2019s contact details handy for your next order or sample request.</p>' +
       '<div class="btns"><button class="b1" type="button">\u2B07 Save card</button><button class="b2" type="button">Share</button></div><button class="later" type="button">Maybe later</button></div></div>';
     document.body.appendChild(d); requestAnimationFrame(function(){ d.classList.add('in'); });
-    d.addEventListener('click', function(e){ if (e.target === d) close(); });
     d.querySelector('.x').onclick = close; d.querySelector('.later').onclick = close;
     d.querySelector('.b1').onclick = function(){
       var a = document.createElement('a'); a.download = 'MECAXE-International-Business-Card.jpg'; a.href = jpg().toDataURL('image/jpeg', .92);
-      document.body.appendChild(a); a.click(); a.remove(); setTimeout(close, 600);
+      document.body.appendChild(a); a.click(); a.remove();
     };
     d.querySelector('.b2').onclick = function(){ var s = document.getElementById('vcard-share'); if (s) s.click(); };
-    document.addEventListener('keydown', esc);
+    [700, 1600, 3000].forEach(function(ms){ setTimeout(function(){ var im = d.querySelector('.ph img'); if (im) im.src = cv.toDataURL('image/png'); }, ms); });
   }
-  function wait(){ if (document.documentElement.classList.contains('intro-on')) return setTimeout(wait, 500); setTimeout(open, 4000); }
-  if (document.readyState === 'complete') wait(); else addEventListener('load', wait);
+  // 2 seconds after the page opens; the rest of the website keeps loading behind it
+  function start(){ setTimeout(open, 2000); }
+  if (document.readyState !== 'loading') start(); else document.addEventListener('DOMContentLoaded', start);
 })();
 </script>
 </body>
