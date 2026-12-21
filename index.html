@@ -7936,6 +7936,7 @@ window.MXDATA.then(MXBOOT);
 /* Business card popup: 2 s after the intro; closes with the cross, Maybe later, Esc, or after Save / Share (shown again on every visit) */
 (function(){
   var cv = document.getElementById('vcard');
+  try { localStorage.removeItem('mx-card-pop'); } catch(e){}   // old 7-day pause is no longer used
   if (!cv || !cv.getContext) return;
   function jpg(){ var c = document.createElement('canvas'); c.width = cv.width; c.height = cv.height; var x = c.getContext('2d'); x.fillStyle = '#ffffff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(cv, 0, 0); return c; }
   function close(){ var d = document.getElementById('mxpop'); if (!d) return; d.classList.remove('in'); setTimeout(function(){ d.remove(); }, 380); document.removeEventListener('keydown', esc); }
