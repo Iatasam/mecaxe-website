@@ -6951,13 +6951,9 @@ function MXBOOT(DATA){
       var g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#2f5687'); g.addColorStop(.55, '#1b3557'); g.addColorStop(1, '#0d1a2c'); x.fillStyle = g; x.fillRect(0, 0, W, H);
       var r = x.createRadialGradient(W * .85, H * .1, 10, W * .85, H * .1, W * .6); r.addColorStop(0, 'rgba(255,255,255,.16)'); r.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = r; x.fillRect(0, 0, W, H);
       x.strokeStyle = 'rgba(255,255,255,.06)'; x.lineWidth = 2; for (var i = -H; i < W; i += 46){ x.beginPath(); x.moveTo(i, H); x.lineTo(i + H * .9, 0); x.stroke(); }
-      if (logo.complete && logo.naturalWidth){ var lw = 580, lh = lw * logo.naturalHeight / logo.naturalWidth; x.drawImage(logo, 110, 80, lw, lh);
-        // company line under the company name, inside the name's width
-        var tl = ['Manufacturer and Exporter of Safety Garments', 'and Motorbike Apparels, Since 2010'], tx = 110 + lw * 0.322, tw = lw * 0.672, fs = 30;
-        do { x.font = font(700, fs, '"Barlow Condensed",' + head); fs -= .5; } while (fs > 10 && Math.max(x.measureText(tl[0]).width, x.measureText(tl[1]).width) > tw);
-        fs += .5; x.fillStyle = '#ffffff'; x.textBaseline = 'top'; x.fillText(tl[0], tx, 80 + lh * 0.785); x.fillText(tl[1], tx, 80 + lh * 0.785 + fs * 1.1); x.textBaseline = 'alphabetic'; }
+      if (logo.complete && logo.naturalWidth){ var lw = 580, lh = lw * logo.naturalHeight / logo.naturalWidth; x.drawImage(logo, 110, 80, lw, lh); }
       x.fillStyle = '#d9e021'; x.fillRect(110, 286, 90, 6);
-      x.fillStyle = 'rgba(255,255,255,.8)'; x.font = font(600, 34, body); x.fillText('MANUFACTURER & EXPORTER  ·  SINCE 2010', 110, 350);
+      x.fillStyle = 'rgba(255,255,255,.8)'; var ml = 'MANUFACTURER AND EXPORTER OF SAFETY GARMENTS AND MOTORBIKE APPARELS, SINCE 2010', ms = 34; do { x.font = font(600, ms, body); ms -= .5; } while (ms > 14 && x.measureText(ml).width > W - 220); x.fillText(ml, 110, 350);
       var rows = [['Email', email], ['Export', email2], ['Phone / WhatsApp', phone], ['Web', web], ['Location', 'Sialkot, Pakistan']];
       rows.forEach(function(row, k){ var y = 440 + k * 86;
         x.fillStyle = 'rgba(255,255,255,.55)'; x.font = font(600, 26, body); x.fillText(row[0].toUpperCase(), 110, y);
