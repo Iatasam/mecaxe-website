@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Technical Data Sheet | MECAXE International</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#2a2c30}
+body{font-family:'Barlow',system-ui,sans-serif;color:#16181c}
+/* loading screen */
+#busy{position:fixed;inset:0;display:grid;place-items:center;background:#16181c;color:#fff;z-index:9;font:600 16px 'Barlow',sans-serif;text-align:center}
+#busy i{display:block;width:42px;height:42px;margin:0 auto 14px;border:4px solid rgba(217,224,33,.25);border-top-color:#d9e021;border-radius:50%;animation:sp 1s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+/* viewer */
+#bar{display:none;position:fixed;top:0;left:0;right:0;height:54px;background:#16181c;color:#fff;align-items:center;justify-content:space-between;padding:0 18px;z-index:5;font:600 15px 'Barlow',sans-serif}
+#bar img{height:30px}
+#bar a{color:#16181c;background:#d9e021;text-decoration:none;padding:9px 18px;border-radius:30px;font-weight:700}
+#view{display:none;position:fixed;top:54px;left:0;right:0;bottom:0;width:100%;height:calc(100% - 54px);border:0;background:#525659}
+body.ready #bar{display:flex}body.ready.has-viewer #view{display:block}body.ready.has-viewer #sheet{display:none}
+body.ready:not(.has-viewer) #sheet{margin-top:70px}
+/* the sheet (A4 at 96 dpi) */
+#sheet{width:794px;margin:0 auto}
+.page{width:794px;height:1122px;position:relative;overflow:hidden;background:#fff;padding:52px 52px 0;font-size:13.6px;line-height:1.38;font-weight:500}
+h1,h2,.doc b,.std b{font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.01em}
+.top{display:flex;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:3px solid #16181c}
+.top img{height:48px}
+.doc{text-align:right;font-size:11.5px;line-height:1.5;color:#555}
+.doc b{display:block;font-size:20px;color:#16181c;letter-spacing:.04em;text-transform:uppercase}
+.hero{display:grid;grid-template-columns:1fr 270px;gap:30px;margin-top:22px}
+.tag{display:inline-block;background:#d9e021;color:#16181c;font-weight:700;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;padding:3px 10px;border-radius:2px}
+h1{font-size:37px;line-height:1;margin:10px 0 8px}
+.sku{font-size:13px;color:#555;margin-bottom:14px}.sku b{color:#16181c}
+.lead{color:#333}
+.bul{margin-top:14px;list-style:none}
+.bul li{padding:3px 0 3px 22px;position:relative;border-bottom:1px solid #ecebe6}
+.bul li::before{content:"";position:absolute;left:2px;top:9px;width:9px;height:9px;background:#a7bd05;transform:rotate(45deg)}
+.main{background:#f3f2ee;border-radius:12px;display:flex;align-items:center;justify-content:center;height:265px;overflow:hidden}
+.main img{max-height:250px;max-width:250px;object-fit:contain}
+.views{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:18px}
+.views figure{background:#f3f2ee;border-radius:12px;text-align:center;padding:8px 0;height:112px;display:flex;align-items:center;justify-content:center}
+.views img{max-height:96px;max-width:90%;object-fit:contain}
+h2{font-size:20px;text-transform:uppercase;letter-spacing:.04em;margin:22px 0 9px;display:flex;align-items:center;gap:11px}
+h2::before{content:"";width:30px;height:3px;background:#a7bd05}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:5px 11px;border-bottom:1px solid #e4e2dc;vertical-align:top}
+th{width:34%;font-weight:600;color:#444;background:#f7f6f2}
+.std{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.std div{border:1px solid #e4e2dc;border-left:4px solid #a7bd05;border-radius:7px;padding:9px 11px}
+.std b{display:block;font-size:16px}
+.std span{font-size:11.8px;color:#555}
+.note{font-size:10.8px;color:#666;margin-top:8px;font-style:italic}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.sz td,.sz th{text-align:center;padding:5px 3px}.sz th{width:auto}
+.care p{font-size:12.6px;color:#333;margin-bottom:8px}
+.about{font-size:12.6px;color:#333}
+.foot{position:absolute;left:0;right:0;bottom:0;background:#16181c;color:#fff;padding:13px 52px 16px;display:flex;justify-content:space-between;align-items:center;font-size:11.2px;line-height:1.55}
+.foot img{height:44px}.foot b{color:#d9e021}
+.pg{position:absolute;left:50%;transform:translateX(-50%);bottom:5px;font-size:10px;color:#888}
+.tight .page{font-size:12.6px}.tight table{font-size:12px}.tight th,.tight td{padding:4px 10px}.tight h2{margin:16px 0 7px}
+</style></head>
+<body>
+<div id="busy"><div><i></i>Preparing the technical sheet…</div></div>
+<div id="bar"><img src="assets/logo-light.webp" alt="MECAXE International"><a id="dl" href="#" download>Download PDF</a></div>
+<iframe id="view" title="Technical data sheet"></iframe>
+<div id="sheet"></div>
+
+<script src="assets/js/html2pdf.bundle.min.js"></script>
+<script>
+(function(){
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  var d = null;
+  try { var raw = decodeURIComponent(escape(atob(location.hash.slice(1).replace(/-/g,'+').replace(/_/g,'/')))); d = JSON.parse(raw); } catch(e){}
+  if (!d || !d.sku){ document.getElementById('busy').innerHTML = '<div>This technical sheet link is not valid.<br><a href="./" style="color:#d9e021">Back to the website</a></div>'; return; }
+  document.title = d.name + ' (' + d.sku + ') Technical Data Sheet | MECAXE International';
+
+  var C = d.contact || {};
+  var foot = '<div class="foot"><img src="assets/logo-light.webp" alt=""><div style="text-align:right"><b>MECAXE International</b> · Established 2010<br>' + esc(C.addr || '1-KM Daska Road, Pakki Kotli, Sialkot - 51310, Punjab, Pakistan') + '<br>' +
+    esc([C.e1 || 'info@mecaxe.com', C.e2 || 'export@mecaxe.com', C.e3].filter(Boolean).join(' · ')) + '<br>www.mecaxe.com · ' + esc(C.ph || '+92-303-7007998') + '</div></div>';
+  var top1 = '<div class="top"><img src="assets/logo-dark.webp" alt="MECAXE International"><div class="doc"><b>Technical Data Sheet</b>Document TDS-' + esc(d.sku) + ' · Rev. 01</div></div>';
+  var top2 = '<div class="top"><img src="assets/logo-dark.webp" alt=""><div class="doc"><b>' + esc(d.name) + '</b>' + esc(d.sku) + ' · TDS Rev. 01</div></div>';
+  var imgs = (d.images || []).filter(Boolean);
+  var views = imgs.length > 1 ? '<div class="views">' + imgs.slice(0, 3).map(function(s){ return '<figure><img src="' + esc(s) + '" alt=""></figure>'; }).join('') + '</div>' : '';
+  var specRows = (d.specs || []).map(function(s){ return '<tr><th>' + esc(s[0]) + '</th><td>' + esc(s[1]) + '</td></tr>'; });
+  if (d.colors && d.colors.length) specRows.push('<tr><th>Colour</th><td>' + esc(d.colors.join(', ')) + '</td></tr>');
+  if (d.sizes && d.sizes.length) specRows.push('<tr><th>Sizes</th><td>' + esc(d.sizes.join(' · ')) + '</td></tr>');
+  var specs = specRows.length ? '<section id="specs"><h2>Specifications</h2><table>' + specRows.join('') + '</table></section>' : '';
+  var std = (d.std && d.std.length) ? '<section><h2>Applicable standards</h2><div class="std">' + d.std.map(function(s){ return '<div><b>' + esc(s[0]) + '</b><span>' + esc(s[1]) + (s[2] ? ': ' + esc(s[2]) : '') + '</span></div>'; }).join('') +
+    '</div><p class="note">The standards listed are those that apply to this product type. Tested performance levels are not shown on this sheet and are confirmed per order.</p></section>' : '';
+  var GL = {'6':[152,160],'7':[178,171],'8':[203,182],'9':[229,192],'10':[254,204],'11':[279,215],'12':[305,229]};
+  var gs = (d.sizes || []).filter(function(s){ return GL[s]; });
+  var sizeGuide = d.glove && gs.length ? '<h2>Size guide</h2><table class="sz"><tr><th>Size</th>' + gs.map(function(s){ return '<th>' + s + '</th>'; }).join('') + '</tr><tr><th>Hand circumference (mm)</th>' + gs.map(function(s){ return '<td>' + GL[s][0] + '</td>'; }).join('') +
+    '</tr><tr><th>Hand length (mm)</th>' + gs.map(function(s){ return '<td>' + GL[s][1] + '</td>'; }).join('') + '</tr></table><p class="note">Hand sizes follow the EN ISO 21420 sizing table.</p>' : '';
+  var order = '<h2>Order information</h2><table><tr><th>MOQ</th><td>50 pieces per item, 20 pieces per style</td></tr><tr><th>Samples</th><td>Ready in 7 working days</td></tr>' +
+    '<tr><th>Customisation</th><td>Private label, custom logo and colours on request</td></tr><tr><th>Packing</th><td>As per buyer requirement</td></tr></table>';
+  var care = (d.care || []).length ? '<h2>Care &amp; use</h2><div class="care">' + d.care.map(function(t){ return '<p>' + esc(t) + '</p>'; }).join('') + '</div>' : '';
+  var about = '<h2>About MECAXE</h2><p class="about">Manufacturer of safety workwear, work gloves, motorbike wear, uniforms and costumes in Sialkot, Pakistan, since 2010. Leather tanning, fabric processing and finishing under one roof in an 85,000 sq ft facility with 350+ skilled workers, supplying buyers in 40+ countries.</p>';
+
+  var hero = '<div class="hero"><div><span class="tag">' + esc(d.cat) + '</span><h1>' + esc(d.name) + '</h1>' +
+      '<p class="sku">Article <b>' + esc(d.sku) + '</b>' + (d.spec ? ' · ' + esc(d.spec) : '') + '</p>' +
+      (d.desc ? '<p class="lead">' + esc(d.desc) + '</p>' : '') +
+      ((d.bullets || []).length ? '<ul class="bul">' + d.bullets.map(function(b){ return '<li>' + esc(b) + '</li>'; }).join('') + '</ul>' : '') +
+    '</div><div class="main">' + (imgs[0] ? '<img src="' + esc(imgs[0]) + '" alt="">' : '') + '</div></div>';
+  // blocks are laid out page by page; a block that does not fit starts a new page
+  var blocks = [hero, views, specs, std, '<div class="two"><div>' + sizeGuide + order + '</div><div>' + care + about + '</div></div>'].filter(Boolean);
+  var sheet = document.getElementById('sheet');
+  function newPage(n){ var s = document.createElement('section'); s.className = 'page'; s.innerHTML = (n ? top2 : top1) + foot + '<span class="pg"></span>'; sheet.appendChild(s); return s; }
+  function room(pg){ return pg.querySelector('.foot').getBoundingClientRect().top - 8; }
+  function put(pg, el){ pg.insertBefore(el, pg.querySelector('.foot')); return el.getBoundingClientRect().bottom <= room(pg); }
+  function layout(){
+    sheet.innerHTML = '';
+    var pages = [newPage(0)], cur = pages[0];
+    function next(){ cur = newPage(pages.length); pages.push(cur); }
+    blocks.forEach(function(html){
+      var t = document.createElement('div'); t.innerHTML = html; var el = t.firstChild;
+      if (put(cur, el)) return;
+      var tb = el.id === 'specs' && el.querySelector('table');
+      if (tb && tb.rows.length > 2){   // split a long specifications table over two pages
+        var rest = document.createElement('table');
+        while (tb.rows.length > 1 && el.getBoundingClientRect().bottom > room(cur)) rest.insertBefore(tb.rows[tb.rows.length - 1], rest.firstChild);
+        if (tb.rows.length >= 2 && rest.rows.length){ next(); var s2 = document.createElement('section'); s2.appendChild(rest); put(cur, s2); return; }
+        while (rest.rows.length) tb.appendChild(rest.rows[0]);
+      }
+      if (cur.children.length > 3){ cur.removeChild(el); next(); if (put(cur, el)) return; }
+      if (el.classList.contains('two')){   // still too tall: put the two columns one under the other
+        var a = el.children[0], b = el.children[1]; cur.removeChild(el);
+        if (!put(cur, a)) sheet.classList.add('tight');
+        if (!put(cur, b)){ cur.removeChild(b); next(); if (!put(cur, b)) sheet.classList.add('tight'); }
+      } else sheet.classList.add('tight');
+    });
+    pages.forEach(function(pg, i){ pg.querySelector('.pg').textContent = 'Page ' + (i + 1) + ' / ' + pages.length; });
+  }
+  layout();
+
+  var file = 'MECAXE ' + d.sku + ' Technical Data Sheet.pdf';
+  var imgsReady = Promise.all([].map.call(document.querySelectorAll('#sheet img'), function(im){ return im.complete ? 1 : new Promise(function(r){ im.onload = im.onerror = r; }); }));
+  Promise.all([imgsReady, document.fonts ? document.fonts.ready : 1]).then(function(){
+    return html2pdf().set({margin:0, filename:file, image:{type:'jpeg', quality:.9}, html2canvas:{scale:2, useCORS:true, backgroundColor:'#ffffff', scrollY:0, windowWidth:794},
+      jsPDF:{unit:'px', format:[794, 1122], hotfixes:['px_scaling'], orientation:'portrait', compress:true}, pagebreak:{mode:[]}})
+      .from(document.getElementById('sheet')).outputPdf('blob');
+  }).then(function(blob){
+    var url = URL.createObjectURL(blob), dl = document.getElementById('dl');
+    dl.href = url; dl.download = file;
+    var canView = navigator.pdfViewerEnabled !== false && !/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
+    if (canView){ document.getElementById('view').src = url; document.body.classList.add('has-viewer'); }
+    document.body.classList.add('ready'); document.getElementById('busy').remove();
+  }).catch(function(){ document.body.classList.add('ready'); document.getElementById('busy').remove(); document.getElementById('dl').onclick = function(e){ e.preventDefault(); print(); }; document.getElementById('dl').textContent = 'Print / Save PDF'; });
+})();
+</script>
+</body></html>

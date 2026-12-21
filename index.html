@@ -2508,6 +2508,9 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 .rail{padding-bottom:clamp(20px,2.2vw,30px)!important}
 .rail .rail-count{display:none!important}
 .c-live .cinfo>.ccard.cc-x:nth-child(1) .cc-ic{grid-row:span 4}.c-live .cinfo>.ccard.cc-x:nth-child(1) strong{grid-column:2}
+.pp-tds{width:100%;padding:16px;margin-top:10px;background:#16181c;border-color:#16181c;color:#d9e021;text-decoration:none}
+.pp-tds svg{width:20px;height:20px;flex:none}
+.pp-tds:hover{background:#000;color:#e6ee5a}
 </style>
 </head>
 <body>
@@ -4605,6 +4608,20 @@ function MXBOOT(DATA){
       '<a class="pname" href="#product-'+p.id+'">'+esc(p.name)+'</a><span class="pspec">'+esc(p.spec)+'</span></article>';
   }
 
+  // ---------- Technical data sheet: product data packed into the link; datasheet.html turns it into a PDF ----------
+  function tdsLink(p){
+    var strip = function(s){ return String(s || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim(); };
+    var care = []; try { care = careFor(p).split(/<\/p>\s*<p>/).map(strip).filter(Boolean); } catch(e){}
+    var std = []; try { std = stdFor(p).map(function(k){ return [STD[k][0], STD[k][1], STD[k][2]]; }); } catch(e){}
+    var m = String(mainOf(p) || ''), c = SITE.contact || {};
+    var d = {sku:p.sku, name:p.name, cat:p.cat, spec:p.spec, desc:p.desc, bullets:p.bullets, specs:p.specs, sizes:p.sizes,
+      colors:(p.colors || []).map(function(x){ return x.name; }).filter(Boolean), images:ppImgs(p, 0).slice(0, 4), std:std, care:care,
+      glove:/Gloves?$/.test(p.cat || '') || m === 'Work Gloves' || m === 'Motorbike Gloves',
+      contact:{addr:[c.address_line_1, c.address_line_2].filter(Boolean).join(' '), e1:c.email_1, e2:c.email_2, e3:c.email_3, ph:c.phone_1}};
+    var b64 = btoa(unescape(encodeURIComponent(JSON.stringify(d)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    return 'datasheet.html#' + b64;
+  }
+
   // ---------- Product page ----------
   var ppState = null, PP360 = null, SC3_USE, SCSPIN = 0;   // SC3_USE is set from the CMS pictures further up
   function ppImgs(p, ci){
@@ -4651,6 +4668,7 @@ function MXBOOT(DATA){
             '<div class="pp-opt"><div class="pp-row"><span class="pp-label">Size</span><a class="pp-sizelink" href="#size-chart">Get the Right Size</a></div><div class="pp-sizes" id="pp-sizes"></div></div>'+
             '<div class="pp-opt"><span class="pp-label">Quantity</span><div class="pp-qty"><button type="button" id="pp-minus" aria-label="Decrease quantity">−</button><input id="pp-qty" type="number" min="1" value="1" aria-label="Quantity"><button type="button" id="pp-plus" aria-label="Increase quantity">+</button></div></div>'+
             '<button class="pill pill-dark pp-add" type="button" id="pp-add">Add to inquiry</button>'+
+            '<a class="pill pp-tds" id="pp-tds" href="'+tdsLink(p)+'" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v5h5M9 13h6M9 17h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Technical Sheet (PDF)</a>'+
             '<div class="pp-act"><button class="pill pp-buy" type="button" id="pp-buy">Request a Quotation</button>'+
             waProdBtn(p, 'pp-wa2', '')+'</div>'+
             '<div class="pp-notes"><h3>Product notes</h3>'+notes+'</div>'+
