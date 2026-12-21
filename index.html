@@ -4612,7 +4612,7 @@ function MXBOOT(DATA){
   function tdsLink(p){
     var strip = function(s){ return String(s || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim(); };
     var care = []; try { care = careFor(p).split(/<\/p>\s*<p>/).map(strip).filter(Boolean); } catch(e){}
-    var std = []; try { std = stdFor(p).map(function(k){ return [STD[k][0], STD[k][1], STD[k][2]]; }); } catch(e){}
+    var std = []; try { std = stdFor(p).map(function(k){ return [STD[k][0], STD[k][1], STD[k][2], STD_ICON[STD[k][3]] || '', STD[k][4] ? 1 : 0]; }); } catch(e){}
     var m = String(mainOf(p) || ''), c = SITE.contact || {};
     var d = {sku:p.sku, name:p.name, cat:p.cat, spec:p.spec, desc:p.desc, bullets:p.bullets, specs:p.specs, sizes:p.sizes,
       colors:(p.colors || []).map(function(x){ return x.name; }).filter(Boolean), images:ppImgs(p, 0).slice(0, 4), std:std, care:care,

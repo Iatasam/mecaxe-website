@@ -48,7 +48,10 @@ table{width:100%;border-collapse:collapse;font-size:13px}
 th,td{text-align:left;padding:5px 11px;border-bottom:1px solid #e4e2dc;vertical-align:top}
 th{width:34%;font-weight:600;color:#444;background:#f7f6f2}
 .std{display:grid;grid-template-columns:1fr 1fr;gap:11px}
-.std div{border:1px solid #e4e2dc;border-left:4px solid #a7bd05;border-radius:7px;padding:9px 11px}
+.std div{border:1px solid #e4e2dc;border-left:4px solid #a7bd05;border-radius:7px;padding:9px 11px;display:flex;gap:10px;align-items:flex-start}
+.si{flex:none;width:38px;height:38px;border-radius:8px;background:#16181c;color:#d9e021;display:grid;place-items:center}.si svg{width:26px;height:26px}
+.ce{display:flex;align-items:center;gap:12px;margin:0 0 11px}.ce i{width:62px;height:44px;color:#16181c;display:block}.ce i svg{width:62px;height:44px}
+.ce span{font-size:11.8px;color:#555;line-height:1.35}.ce b{display:block;font-family:'Barlow Condensed',sans-serif;font-size:16px;color:#16181c}
 .std b{display:block;font-size:16px}
 .std span{font-size:11.8px;color:#555}
 .note{font-size:10.8px;color:#666;margin-top:8px;font-style:italic}
@@ -87,7 +90,12 @@ th{width:34%;font-weight:600;color:#444;background:#f7f6f2}
   if (d.colors && d.colors.length) specRows.push('<tr><th>Colour</th><td>' + esc(d.colors.join(', ')) + '</td></tr>');
   if (d.sizes && d.sizes.length) specRows.push('<tr><th>Sizes</th><td>' + esc(d.sizes.join(' · ')) + '</td></tr>');
   var specs = specRows.length ? '<section id="specs"><h2>Specifications</h2><table>' + specRows.join('') + '</table></section>' : '';
-  var std = (d.std && d.std.length) ? '<section><h2>Applicable standards</h2><div class="std">' + d.std.map(function(s){ return '<div><b>' + esc(s[0]) + '</b><span>' + esc(s[1]) + (s[2] ? ': ' + esc(s[2]) : '') + '</span></div>'; }).join('') +
+  var CE = '<svg viewBox="0 0 64 44"><path d="M27 6A16 16 0 1 0 27 38" fill="none" stroke="currentColor" stroke-width="4.4"/><path d="M57 6A16 16 0 1 0 57 38M43 22h12" fill="none" stroke="currentColor" stroke-width="4.4"/></svg>';
+  var ppe = (d.std || []).some(function(s){ return s[4]; });
+  function icon(s){ return /^<g[\s>]/.test(s[3] || '') && !/<script|on\w+=/i.test(s[3]) ? '<i class="si"><svg viewBox="0 0 24 24">' + s[3] + '</svg></i>' : ''; }
+  var std = (d.std && d.std.length) ? '<section><h2>Applicable standards</h2>' +
+    (ppe ? '<div class="ce"><i>' + CE + '</i><span><b>EU PPE</b>Regulation (EU) 2016/425</span></div>' : '') +
+    '<div class="std">' + d.std.map(function(s){ return '<div>' + icon(s) + '<p><b>' + esc(s[0]) + '</b><span>' + esc(s[1]) + (s[2] ? ': ' + esc(s[2]) : '') + '</span></p></div>'; }).join('') +
     '</div><p class="note">The standards listed are those that apply to this product type. Tested performance levels are not shown on this sheet and are confirmed per order.</p></section>' : '';
   var GL = {'6':[152,160],'7':[178,171],'8':[203,182],'9':[229,192],'10':[254,204],'11':[279,215],'12':[305,229]};
   var gs = (d.sizes || []).filter(function(s){ return GL[s]; });
