@@ -5598,7 +5598,7 @@ function MXBOOT(DATA){
       var clear = $('[data-rail-clear]', r);
       if (clear) clear.addEventListener('click', function(){ try { localStorage.removeItem('mecaxe-recent'); } catch(err){} r.remove(); });
       // Slow continuous glide (ping-pong); pauses on hover, touch, focus or drag
-      var gdir = 1, gpos = null, glast = 0, ghold = 0, SPEED = 28;   // px per second
+      var gdir = 1, gpos = null, glast = 0, ghold = 0, SPEED = 70;   // px per second
       track.classList.add('rail-glide');
       function glide(t){
         if (!document.body.contains(r)) return;
