@@ -7810,7 +7810,9 @@ window.MXDATA.then(MXBOOT);
     'html.bc .ranges{background:var(--cream,#f6f5f1)!important;color:#111}',
     'html.bc .ranges .rng-head h2{color:#111!important}html.bc .ranges .rng-head p{color:#555!important}',
     'html.bc.slant .sl-tp{background:#16181c}',
-    'html.bc .rng-all{background:var(--cream,#f6f5f1)!important;padding:20px 16px 18px!important;margin-top:0}html.bc .rng-all a{color:#111!important}',
+    'html.bc .rng-all{background:#0e1828!important;padding:22px 16px 8px!important;margin-top:0}',
+    'html.bc .ranges+.rich{background:linear-gradient(180deg,#0e1828 0,rgba(14,24,40,0) 160px),linear-gradient(115deg,#0e1828 0%,#13233a 55%,#1b3150 100%)!important;border-top:0!important;margin-top:0!important}',
+    '@media (min-width:1101px){html.bc .rng-head>div:first-child{position:relative}html.bc .rng-head>div:first-child::before,html.bc .rng-head>div:first-child::after{content:"";position:absolute;top:50%;height:11px;transform:translateY(-50%);background:linear-gradient(#d9e021 0 3px,transparent 3px 8px,#d9e021 8px 11px)}html.bc .rng-head>div:first-child::before{right:calc(100% + var(--lgo,20px));width:var(--lgw,60px)}html.bc .rng-head>div:first-child::after{left:calc(100% + var(--rgo,16px));width:var(--rgw,40px)}}',
     'html.bc .rng-all a{font-size:18px!important}html.bc .rng-all a svg{width:22px;height:22px}',
     'html.bc #col-title{font-family:"Barlow Condensed",var(--font-head)!important;font-weight:700!important;letter-spacing:0!important;line-height:1!important}',
     'html.bc.slant .sl-tp{background:var(--cream,#f6f5f1)!important}html.bc.slant .rng-tabs button:not([aria-selected="true"])>span{color:#111!important}html.bc.slant .rng-tabs button:not([aria-selected="true"])>small{color:rgba(17,17,17,.55)!important}',
@@ -7819,6 +7821,23 @@ window.MXDATA.then(MXBOOT);
     'html.bc .rng-grid{gap:0!important}'
   ].join('');
   document.head.appendChild(st);
+})();
+</script>
+<script>
+/* Product ranges: centre the two lime lines in the empty space left and right of the heading */
+(function () {
+  function fit() {
+    var d = document.querySelector('.rng-head>div:first-child'), t = document.querySelector('.rng-tabs');
+    if (!d || !t) return;
+    var r = d.getBoundingClientRect(), tr = t.getBoundingClientRect();
+    var L = r.left, R = tr.left - r.right;
+    var lw = Math.max(0, Math.min(140, L * 0.6)), rw = Math.max(0, Math.min(140, R * 0.6));
+    d.style.setProperty('--lgw', lw + 'px'); d.style.setProperty('--lgo', ((L - lw) / 2) + 'px');
+    d.style.setProperty('--rgw', rw + 'px'); d.style.setProperty('--rgo', ((R - rw) / 2) + 'px');
+  }
+  window.addEventListener('resize', fit);
+  window.addEventListener('load', fit);
+  setTimeout(fit, 400); setTimeout(fit, 1500);
 })();
 </script>
 </body>
