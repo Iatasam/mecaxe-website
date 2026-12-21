@@ -2485,6 +2485,7 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 .pp-wa2 svg{width:30px!important;height:30px!important;color:#fff}.pp-wa2 svg path:last-child{fill:#25D366}
 .pp-wa2:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(37,211,102,.38)}
 .pp-more{border-top:0!important;padding-top:0!important;margin-top:clamp(36px,4vw,56px)}.pp-cols{border-top:0!important;padding-top:0!important;margin-top:0!important}
+#col-title{font-family:var(--font-head)!important;font-weight:600!important;letter-spacing:-.01em!important;text-transform:none!important}
 </style>
 </head>
 <body>
@@ -7745,7 +7746,8 @@ window.MXDATA.then(MXBOOT);
   st.textContent = '.hd-b{font-family:"Barlow Condensed",var(--font-head)!important;font-weight:700!important;letter-spacing:0!important;line-height:1!important}';
   document.head.appendChild(st);
   function white(el){ var c = getComputedStyle(el).color.match(/\d+(\.\d+)?/g); return c && +c[0] > 225 && +c[1] > 225 && +c[2] > 225 && (c[3] === undefined || +c[3] > .7); }
-  function run(){ document.querySelectorAll('h1, h2').forEach(function(h){ if (!h.classList.contains('hd-b') && h.offsetParent && white(h)) h.classList.add('hd-b'); }); }
+  function run(){ document.querySelectorAll('h1, h2').forEach(function(h){ if (h.id === 'col-title') return;   // "Explore our product ranges" keeps the category-name font
+    if (!h.classList.contains('hd-b') && h.offsetParent && white(h)) h.classList.add('hd-b'); }); }
   var t = 0; function later(){ clearTimeout(t); t = setTimeout(run, 120); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
   window.addEventListener('load', run); window.addEventListener('hashchange', later);
