@@ -235,6 +235,10 @@ content:
         - s-safer.webp
         - s-organic.webp
         - s-recycled-2.webp
+        - q-sustainability.webp
+        - q-compliance.webp
+        - q-strength.webp
+        - q-faq.webp
         - f-sample.webp
         - f-sewing.webp
         - factory-building-sm.webp
