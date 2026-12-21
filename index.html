@@ -2501,6 +2501,11 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 .rail .rc-media{aspect-ratio:6/5}
 .rail-track{grid-auto-columns:clamp(210px,18vw,262px)}
 .rc{border-color:transparent!important}.rc:hover,.rc:focus-within{border-color:transparent!important;box-shadow:0 28px 40px -24px rgba(0,0,0,.9)!important}
+/* Footer contact details in Barlow; product rails without the progress line */
+.f-contact :is(li,a,span,p,address,div,small,b):not(h3):not(h3 *){font-family:'Barlow',var(--font-body)!important;font-weight:500!important;font-size:15px!important}
+.rail .rail-progress,.rail .rail-progress+*{display:none!important}
+.rail>.container:last-child{display:none}
+.rail{padding-bottom:clamp(20px,2.2vw,30px)!important}
 </style>
 </head>
 <body>
@@ -7769,7 +7774,7 @@ window.MXDATA.then(MXBOOT);
 <!-- Main white headings in Barlow Condensed Bold -->
 <script>
 (function(){
-  var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap'; document.head.appendChild(l);
+  var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=Barlow:wght@500&family=Barlow+Condensed:wght@500;600;700&display=swap'; document.head.appendChild(l);
   var st = document.createElement('style');
   st.textContent = '.hd-b{font-family:"Barlow Condensed",var(--font-head)!important;font-weight:700!important;letter-spacing:0!important;line-height:1!important}';
   document.head.appendChild(st);
