@@ -6943,6 +6943,7 @@ function MXBOOT(DATA){
     var email = String(c.email_1 || EMAIL1 || '').trim(), email2 = String(c.email_2 || 'export@mecaxe.com').trim();
     var phone = String(c.phone_1 || '+92-303-7007998').trim(), web = 'www.mecaxe.com';
     var logo = new Image(); logo.src = 'assets/logo-light.webp';
+    var CARD_ICONS = [['Safety Workwear','icon-work'],['Motorbike Apparel','icon-moto'],['Uniforms & Costumes','icon-uniform']].map(function(a){ var im = new Image(); im.onload = function(){ draw(); }; im.src = 'assets/img/' + a[1] + '.png'; return {name:a[0], img:im}; });
     function rr(X, Y, w, h, r){ x.beginPath(); x.moveTo(X + r, Y); x.arcTo(X + w, Y, X + w, Y + h, r); x.arcTo(X + w, Y + h, X, Y + h, r); x.arcTo(X, Y + h, X, Y, r); x.arcTo(X, Y, X + w, Y, r); x.closePath(); }
     function font(w, px, fam){ return w + ' ' + px + 'px ' + fam; }
     function draw(){
@@ -6958,9 +6959,12 @@ function MXBOOT(DATA){
       rows.forEach(function(row, k){ var y = 440 + k * 86;
         x.fillStyle = 'rgba(255,255,255,.55)'; x.font = font(600, 26, body); x.fillText(row[0].toUpperCase(), 110, y);
         x.fillStyle = '#ffffff'; x.font = font(600, 38, body); x.fillText(row[1], 110, y + 43); });
+      CARD_ICONS.forEach(function(it, k){ var cx = W - 110 - 56 - (2 - k) * 150, cy = 490, S = 72;
+        if (it.img.complete && it.img.naturalWidth){ var r = Math.min(S / it.img.naturalWidth, S / it.img.naturalHeight), iw = it.img.naturalWidth * r, ih = it.img.naturalHeight * r; x.drawImage(it.img, cx - iw / 2, cy - ih / 2, iw, ih); }
+        x.textAlign = 'center'; x.fillStyle = 'rgba(255,255,255,.8)'; x.font = font(600, 18, body); var w = it.name.split(' ');
+        x.fillText(w.slice(0, -1).join(' ').toUpperCase(), cx, cy + 66); x.fillText(w[w.length - 1].toUpperCase(), cx, cy + 88);
+      });
       x.textAlign = 'right';
-      x.fillStyle = 'rgba(255,255,255,.9)'; x.font = font(700, 30, body); x.fillText('SAFETY WORKWEAR', W - 110, 480);
-      x.fillText('MOTORBIKE APPAREL', W - 110, 530); x.fillText('UNIFORMS & COSTUMES', W - 110, 580);
       rr(W - 110 - 330, 650, 330, 92, 46); x.strokeStyle = 'rgba(255,255,255,.7)'; x.lineWidth = 3; x.stroke();
       x.fillStyle = '#fff'; x.font = font(700, 40, head); x.textAlign = 'center'; x.fillText('40+  ·  OEM', W - 275, 710);
       x.fillStyle = 'rgba(255,255,255,.55)'; x.font = font(600, 22, body); x.fillText('EXPORT COUNTRIES · PRIVATE LABEL', W - 275, 780);
