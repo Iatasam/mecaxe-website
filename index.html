@@ -7963,5 +7963,37 @@ window.MXDATA.then(MXBOOT);
   if (document.readyState !== 'loading') start(); else document.addEventListener('DOMContentLoaded', start);
 })();
 </script>
+<script>
+/* Keyboard: Left / Right arrows change the product photo on a product page, or the slide of the main home banner */
+(function(){
+  document.addEventListener('keydown', function(e){
+    if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    var t = e.target, tag = t && t.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (t && t.isContentEditable)) return;
+    if (document.getElementById('mxpop') || document.querySelector('dialog[open]')) return;
+    var dir = (e.key === 'ArrowRight') !== (document.documentElement.dir === 'rtl') ? 1 : -1;
+    // product page gallery
+    var th = document.getElementById('pp-thumbs');
+    if (th && th.offsetParent && !th.hidden){
+      var bs = [].slice.call(th.querySelectorAll('[data-view],[data-v3]'));
+      if (bs.length > 1){
+        var cur = bs.findIndex(function(b){ return b.getAttribute('aria-pressed') === 'true'; });
+        if (cur < 0) cur = 0;
+        e.preventDefault(); bs[(cur + dir + bs.length) % bs.length].click(); return;
+      }
+    }
+    // home banner slider, while it is on screen
+    var hero = document.querySelector('.hero');
+    if (hero && hero.offsetParent){
+      var r = hero.getBoundingClientRect();
+      if (r.bottom > 120 && r.top < innerHeight - 120){
+        var btn = hero.querySelector(dir > 0 ? '[data-next]' : '[data-prev]');
+        if (btn){ e.preventDefault(); btn.click(); }
+      }
+    }
+  });
+})();
+</script>
 </body>
 </html>
