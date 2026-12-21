@@ -4075,7 +4075,6 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
   </form>
   <div class="q-done" id="q-done" hidden>
     <p id="q-done-text"></p>
-    <button class="pill pill-dark" type="button" id="q-done-close">Close</button>
   </div>
 </dialog>
 
@@ -6514,7 +6513,6 @@ function MXBOOT(DATA){
   function closeQuote(){ if (typeof dlg.close === 'function') dlg.close(); else dlg.removeAttribute('open'); }
   $$('[data-open-quote]').forEach(function(b){ b.addEventListener('click', function(){ openQuote(); if (b.dataset.quoteMsg) $('#q-msg').value = b.dataset.quoteMsg; closeMega(); }); });
   $('#q-close').addEventListener('click', closeQuote);
-  $('#q-done-close').addEventListener('click', closeQuote);
   dlg.addEventListener('click', function(e){ if (e.target === dlg) closeQuote(); });
   function sendLinks(subject, body){
     return '<span class="q-send"><a class="pill pill-dark" href="' + esc(waLink('Hello MECAXE International,\n\n' + body)) + '" target="_blank" rel="noopener">Send on WhatsApp</a>' +
@@ -6527,7 +6525,7 @@ function MXBOOT(DATA){
     var qb = 'Quotation request\nName: ' + qv('q-name') + (qv('q-company') ? '\nCompany: ' + qv('q-company') : '') + '\nEmail: ' + qv('q-email') + (qv('q-country') ? '\nCountry: ' + qv('q-country') : '') +
       '\nProduct line: ' + qv('q-line') + (qv('q-qty') ? '\nQuantity: ' + qv('q-qty') + ' pcs' : '') + (qv('q-msg') ? '\n\n' + qv('q-msg') : '');
     $('#q-done-text').innerHTML = 'Thanks, ' + esc(qv('q-name')) + '. Your request is ready. Choose how to send it to us:' + sendLinks('Quotation request from ' + qv('q-name'), qb);
-    e.target.hidden = true; $('#q-done').hidden = false; $('#q-done-close').focus();
+    e.target.hidden = true; $('#q-done').hidden = false; $('#q-close').focus();
   });
 
   $$('.f-social a[data-empty]').forEach(function(a){ a.addEventListener('click', function(e){ e.preventDefault(); }); });
