@@ -2515,21 +2515,21 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 /* Business card popup */
 #mxpop{position:fixed;inset:0;z-index:2147483600;display:grid;place-items:center;padding:16px;background:rgba(8,12,20,.55);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);opacity:0;transition:opacity .35s}
 #mxpop.in{opacity:1}
-#mxpop .pw{position:relative;width:min(420px,100%);background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 30px 80px -20px rgba(0,0,0,.6);transform:translateY(16px) scale(.97);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+#mxpop .pw{position:relative;width:min(560px,100%);background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 30px 80px -20px rgba(0,0,0,.6);transform:translateY(16px) scale(.97);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
 #mxpop.in .pw{transform:none}
-#mxpop .ph{background:linear-gradient(160deg,#2f5687,#0d1a2c);padding:26px 26px 24px}
+#mxpop .ph{background:linear-gradient(160deg,#2f5687,#0d1a2c);padding:34px 36px 32px}
 #mxpop .ph img{width:100%;display:block;border-radius:12px;box-shadow:0 16px 30px -12px rgba(0,0,0,.6);animation:mxFloat 4.5s ease-in-out infinite}
 @keyframes mxFloat{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(-.6deg)}}
-#mxpop .x{position:absolute;top:10px;right:10px;z-index:2;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:20px;line-height:1;cursor:pointer}
+#mxpop .x{position:absolute;top:12px;right:12px;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:23px;line-height:1;cursor:pointer}
 #mxpop .x:hover{background:rgba(255,255,255,.3)}
-#mxpop .pb{padding:20px 24px 22px;text-align:center}
-#mxpop h3{font:700 26px/1.1 'Barlow Condensed',var(--font-head),sans-serif;color:#16181c;margin:0 0 6px}
-#mxpop p{font-size:14px;color:#555;margin:0 0 16px;line-height:1.45}
+#mxpop .pb{padding:26px 32px 28px;text-align:center}
+#mxpop h3{font:700 32px/1.1 'Barlow Condensed',var(--font-head),sans-serif;color:#16181c;margin:0 0 6px}
+#mxpop p{font-size:16px;color:#555;margin:0 0 20px;line-height:1.45}
 #mxpop .btns{display:flex;gap:10px}
-#mxpop .btns button{flex:1;padding:13px;border-radius:12px;font:700 15px var(--font-body);cursor:pointer}
+#mxpop .btns button{flex:1;padding:16px;border-radius:13px;font:700 16.5px var(--font-body);cursor:pointer}
 #mxpop .b1{border:0;background:#d9e021;color:#16181c}#mxpop .b1:hover{background:#c8cf12}
 #mxpop .b2{border:1.5px solid #16181c;background:#fff;color:#16181c}#mxpop .b2:hover{background:#16181c;color:#fff}
-#mxpop .later{display:block;margin:12px auto 0;background:none;border:0;color:#777;font-size:13px;text-decoration:underline;cursor:pointer}
+#mxpop .later{display:block;margin:14px auto 0;background:none;border:0;color:#777;font-size:14px;text-decoration:underline;cursor:pointer}
 @media (prefers-reduced-motion:reduce){#mxpop .ph img{animation:none;transform:rotate(-2deg)}}
 </style>
 </head>
@@ -7933,13 +7933,14 @@ window.MXDATA.then(MXBOOT);
 })();
 </script>
 <script>
-/* Business card popup: 2 s after the site opens; closes only with the cross or Maybe later (then not again for 7 days) */
+/* Business card popup: 2 s after the site opens; closes with the cross, Maybe later, Esc, or after Save / Share (then not again for 7 days) */
 (function(){
   var KEY = 'mx-card-pop', cv = document.getElementById('vcard');
   if (!cv || !cv.getContext) return;
   try { var t = +localStorage.getItem(KEY) || 0; if (Date.now() - t < 7 * 864e5) return; } catch(e){}
   function jpg(){ var c = document.createElement('canvas'); c.width = cv.width; c.height = cv.height; var x = c.getContext('2d'); x.fillStyle = '#ffffff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(cv, 0, 0); return c; }
-  function close(){ try { localStorage.setItem(KEY, String(Date.now())); } catch(e){} var d = document.getElementById('mxpop'); if (!d) return; d.classList.remove('in'); setTimeout(function(){ d.remove(); }, 380); }
+  function close(){ try { localStorage.setItem(KEY, String(Date.now())); } catch(e){} var d = document.getElementById('mxpop'); if (!d) return; d.classList.remove('in'); setTimeout(function(){ d.remove(); }, 380); document.removeEventListener('keydown', esc); }
+  function esc(e){ if (e.key === 'Escape') close(); }
   function open(){
     if (document.getElementById('mxpop') || document.querySelector('dialog[open]')) return;
     var src = cv.toDataURL('image/png'), d = document.createElement('div');
@@ -7951,9 +7952,10 @@ window.MXDATA.then(MXBOOT);
     d.querySelector('.x').onclick = close; d.querySelector('.later').onclick = close;
     d.querySelector('.b1').onclick = function(){
       var a = document.createElement('a'); a.download = 'MECAXE-International-Business-Card.jpg'; a.href = jpg().toDataURL('image/jpeg', .92);
-      document.body.appendChild(a); a.click(); a.remove();
+      document.body.appendChild(a); a.click(); a.remove(); setTimeout(close, 500);
     };
-    d.querySelector('.b2').onclick = function(){ var s = document.getElementById('vcard-share'); if (s) s.click(); };
+    d.querySelector('.b2').onclick = function(){ var s = document.getElementById('vcard-share'); if (s) s.click(); setTimeout(close, 500); };
+    document.addEventListener('keydown', esc);
     [700, 1600, 3000].forEach(function(ms){ setTimeout(function(){ var im = d.querySelector('.ph img'); if (im) im.src = cv.toDataURL('image/png'); }, ms); });
   }
   // 2 seconds after the page opens; the rest of the website keeps loading behind it
