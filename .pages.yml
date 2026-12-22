@@ -2948,7 +2948,7 @@ content:
       label: 'Label: Leather or textile for your next riding jacket?'
       type: string
     - name: t16
-      label: 'Label: All news (link on the home news banner)'
+      label: 'Label: View all articles (link on the home news banner)'
       type: string
   - name: footer_more
     label: 'Footer: column headings and links (every text on it)'

@@ -3499,7 +3499,7 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
     <button class="j-next" type="button" id="j-next" aria-label="Next article"><svg aria-hidden="true"><use href="#i-arrow"/></svg><span id="j-next-title" data-cms="home_more.t15">Leather or textile for your next riding jacket?</span></button>
   </div>
   <div class="j-art j-fade" id="j-art"></div>
-  <a class="j-all" href="#news"><span data-cms="home_more.t16">All news</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <a class="j-all" href="#news"><span data-cms="home_more.t16">View all articles</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   <div class="j-tabs" id="j-tabs" role="tablist" aria-label="News"></div>
 </section>
 
@@ -6482,10 +6482,6 @@ function MXBOOT(DATA){
     function go(n){ ji = n; renderJournal(ji, true); mark(); }
     function tick(){ clearTimeout(timer); if (hover || reduce) return; timer = setTimeout(function(){ go((ji + 1) % COUNT); tick(); }, DELAY); }
     tabs.forEach(function(b){ b.addEventListener('click', function(){ go(+b.dataset.j); tick(); }); });
-    sec.addEventListener('mouseenter', function(){ hover = true; clearTimeout(timer); mark(); });
-    sec.addEventListener('mouseleave', function(){ hover = false; mark(); tick(); });
-    sec.addEventListener('focusin', function(){ hover = true; clearTimeout(timer); });
-    sec.addEventListener('focusout', function(){ hover = false; tick(); });
     if ('IntersectionObserver' in window){
       new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) tick(); else clearTimeout(timer); }); }).observe(sec);
     } else tick();
