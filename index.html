@@ -2584,7 +2584,7 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 .j-tab.on{opacity:1;background:rgba(255,255,255,.07)}
 .j-tab i{position:absolute;left:0;top:-1px;height:3px;width:0;background:#a7bd05}
 .j-tab.on i{width:100%}
-.j-tab.on.run i{animation:jProg 2s linear forwards}
+.j-tab.on.run i{animation:jProg 3.5s linear forwards}
 @keyframes jProg{from{width:0}to{width:100%}}
 @media (max-width:900px){
   .journal{height:auto;min-height:540px;padding-bottom:150px}
@@ -6469,10 +6469,10 @@ function MXBOOT(DATA){
   }
   $('#j-next').addEventListener('click', function(){ ji = (ji + 1) % ARTICLES.length; renderJournal(ji, true); });
   renderJournal(0, false);
-  // Journal: tabs along the bottom + slides change by themselves every 2 seconds (stops while the mouse is on it)
+  // Journal: tabs along the bottom + slides change by themselves every 3.5 seconds
   (function(){
     var box = $('#j-tabs'), sec = $('#journal'); if (!box || !sec) return;
-    var COUNT = Math.min(4, ARTICLES.length), DELAY = 2000, timer = null, hover = false;
+    var COUNT = Math.min(4, ARTICLES.length), DELAY = 3500, timer = null, hover = false;
     box.style.setProperty('--n', COUNT);
     box.innerHTML = ARTICLES.slice(0, COUNT).map(function(A, n){
       return '<button type="button" role="tab" class="j-tab" data-j="' + n + '"><span>' + esc(A.title) + '</span><i></i></button>';
