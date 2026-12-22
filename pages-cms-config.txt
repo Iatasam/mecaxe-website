@@ -239,6 +239,14 @@ content:
         - q-compliance.webp
         - q-strength.webp
         - q-faq.webp
+        - cert-amfori-bsci.webp
+        - cert-iso.webp
+        - cert-sedex-ce.webp
+        - cert-ctpat.webp
+        - cert-wrap.webp
+        - cert-reach.webp
+        - cert-sialkot-chamber.webp
+        - cert-pgmea.webp
         - f-sample.webp
         - f-sewing.webp
         - factory-building-sm.webp
@@ -1082,7 +1090,7 @@ content:
     - name: logo
       label: Logo or picture (optional)
       type: image
-      description: PNG or JPG; it is shown in a white circle. Leave empty to show the drawn badge with the texts below.
+      description: PNG, JPG or WEBP; the logo is shown as it is (it grows when the mouse is on it). Leave empty to show the drawn badge with the texts below.
       options: *id001
     - name: top_text
       label: Small text along the top

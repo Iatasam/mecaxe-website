@@ -119,59 +119,36 @@
   ],
   "reel": [
     {
-      "top_text": "FBR PAKISTAN",
-      "bottom_text": "REGISTERED",
-      "icon": "Document with tick"
+      "logo": "/assets/img/cert-amfori-bsci.webp",
+      "top_text": "amfori BSCI"
     },
     {
-      "top_text": "REGISTERED",
-      "bottom_text": "FACTORY",
-      "icon": "Factory"
+      "logo": "/assets/img/cert-iso.webp",
+      "top_text": "ISO 9001, 14001, 45001"
     },
     {
-      "top_text": "HIGH VISIBILITY",
-      "bottom_text": "EN ISO 20471",
-      "icon": "Hi-vis vest"
+      "logo": "/assets/img/cert-sedex-ce.webp",
+      "top_text": "Sedex and CE"
     },
     {
-      "top_text": "WORK GLOVES",
-      "bottom_text": "EN 388",
-      "icon": "Work glove"
+      "logo": "/assets/img/cert-ctpat.webp",
+      "top_text": "CTPAT"
     },
     {
-      "top_text": "HEAT & FLAME",
-      "bottom_text": "EN ISO 11612",
-      "icon": "Flame"
+      "logo": "/assets/img/cert-wrap.webp",
+      "top_text": "WRAP Certified Facility"
     },
     {
-      "top_text": "WELDING",
-      "bottom_text": "EN ISO 11611",
-      "icon": "Welding"
+      "logo": "/assets/img/cert-reach.webp",
+      "top_text": "REACH Compliance"
     },
     {
-      "top_text": "PROTECTIVE",
-      "bottom_text": "EN ISO 13688",
-      "icon": "Protective garment"
+      "logo": "/assets/img/cert-sialkot-chamber.webp",
+      "top_text": "Sialkot Chamber of Commerce and Industry"
     },
     {
-      "top_text": "MOTORCYCLE",
-      "bottom_text": "EN 17092",
-      "icon": "Motorcycle"
-    },
-    {
-      "top_text": "IMPACT PROTECTION",
-      "bottom_text": "EN 1621",
-      "icon": "Impact shield"
-    },
-    {
-      "top_text": "MOTO GLOVES",
-      "bottom_text": "EN 13594",
-      "icon": "Motorbike glove"
-    },
-    {
-      "top_text": "ARC FLASH",
-      "bottom_text": "IEC 61482-2",
-      "icon": "Arc flash"
+      "logo": "/assets/img/cert-pgmea.webp",
+      "top_text": "Pakistan Gloves Manufacturers and Exporters Association"
     }
   ],
   "images": {
