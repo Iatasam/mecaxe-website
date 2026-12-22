@@ -2539,6 +2539,60 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 .cr-track li:hover .cr-plain{transform:scale(1.4)}
 .cert-reel:hover .cr-track{animation-play-state:paused}
 @media (max-width:760px){ .cert-reel .cr-track li{padding:22px 20px} .cr-plain{height:62px} }
+
+/* ---------- Home: Partner with MECAXE — photo cards with text on the picture ---------- */
+#ways .ways-head{display:flex;justify-content:space-between;align-items:end;gap:40px;text-align:left;margin-bottom:34px}
+#ways .ways-head h2{font-family:"Barlow Condensed";font-weight:700;font-size:clamp(34px,3.3vw,46px);line-height:1;margin:0}
+.ways-eb{display:block;color:#a7bd05;font-weight:700;font-size:13px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:10px}
+.ways-sub{color:#aab3c2!important;max-width:40ch;margin:0;font-size:15.5px}
+.ways-sub:empty{display:none}
+#ways .cards4{gap:18px;counter-reset:wc}
+#ways .rcard{position:relative;display:flex!important;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:0;aspect-ratio:3/4;border-radius:14px;overflow:hidden;text-align:left;isolation:isolate;counter-increment:wc;padding:22px 22px 20px}
+#ways .rcard .rmedia{position:absolute;inset:0;aspect-ratio:auto;border-radius:0;margin:0;z-index:-2}
+#ways .rcard .rmedia img{width:100%;height:100%;object-fit:cover}
+#ways .rcard::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,12,20,0) 28%,rgba(8,12,20,.6) 55%,rgba(8,12,20,.94) 82%);pointer-events:none}
+#ways .rcard::after{content:"0" counter(wc);position:absolute;top:16px;left:18px;font-family:"Barlow Condensed";font-weight:700;font-size:20px;color:#a7bd05;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+#ways .rcard h3{margin:0 0 8px!important;font-family:"Barlow Condensed"!important;font-weight:700!important;font-size:28px!important;letter-spacing:0!important;line-height:1.05;color:#fff}
+#ways .rcard p{margin:0 0 14px;font-size:14px!important;line-height:1.45;color:#d3d8e0!important;max-width:none}
+#ways .rcard .pill{margin:0;padding:0;background:none!important;border:0!important;box-shadow:none!important;color:#a7bd05!important;font-weight:700;font-size:14.5px;display:inline-flex;align-items:center;gap:8px;text-align:left;min-height:0}
+#ways .rcard .pill::after{content:"";width:18px;height:18px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .3s}
+#ways .rcard:hover .pill::after{transform:translateX(5px)}
+#ways .rcard .pill:hover{color:#c6dc0a!important}
+@media (max-width:1180px){ #ways .rcard h3{font-size:24px!important} }
+@media (max-width:1000px){ #ways .ways-head{flex-direction:column;align-items:start;gap:12px} }
+@media (max-width:1180px) and (min-width:601px){ #ways .rcard{aspect-ratio:4/3} }
+@media (max-width:600px){ #ways .rcard{aspect-ratio:4/5} }
+
+/* ---------- Home: News — full photo with text on it, tabs along the bottom, changes every 2 seconds ---------- */
+.journal{position:relative;display:block!important;min-height:0;height:clamp(520px,42vw,600px);background:#0b1320;overflow:hidden}
+.journal .vtabs,.journal .j-next{display:none!important}
+.journal .j-art{position:absolute;inset:0;z-index:0;min-height:0}
+.journal .j-art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,15,26,.95) 0%,rgba(9,15,26,.78) 40%,rgba(9,15,26,.12) 76%);pointer-events:none}
+.journal .j-art.out{opacity:.35}
+.journal .j-art img{transform:scale(1.06);transition:transform 2.6s ease-out}
+.journal .j-art:not(.out) img{transform:scale(1)}
+.journal .j-text{position:relative;z-index:1;max-width:1340px;margin:0 auto;padding:clamp(48px,5vw,70px) 64px 0;display:block;color:#fff;transition:opacity .38s,transform .38s}
+.journal .j-text.out{opacity:0;transform:translateY(14px)}
+.journal .j-text::before{content:"News";display:block;color:#a7bd05;font-weight:700;font-size:13px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:14px}
+.journal .j-text h2{font-family:"Barlow Condensed";font-weight:700;font-size:clamp(40px,4vw,56px);line-height:1;margin:0 0 16px;max-width:14ch;color:#fff}
+.journal .j-text p{max-width:46ch;color:#cfd5de;font-size:16px;margin:0}
+.journal .j-text .pill{margin-top:26px;background:#a7bd05!important;color:#13233a!important;border:0!important;font-weight:700;padding:14px 30px}
+.journal .j-text .pill:hover{background:#c6dc0a!important}
+.j-tabs{position:absolute;left:0;right:0;bottom:0;z-index:2;display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));border-top:1px solid rgba(255,255,255,.15)}
+.j-tab{position:relative;background:none;border:0;color:#fff;text-align:left;padding:20px 26px 22px;font-size:14.5px;font-weight:600;line-height:1.35;cursor:var(--cur-p,pointer);transition:background .3s;opacity:.72}
+.j-tab:hover{opacity:1;background:rgba(255,255,255,.05)}
+.j-tab.on{opacity:1;background:rgba(255,255,255,.07)}
+.j-tab i{position:absolute;left:0;top:-1px;height:3px;width:0;background:#a7bd05}
+.j-tab.on i{width:100%}
+.j-tab.on.run i{animation:jProg 2s linear forwards}
+@keyframes jProg{from{width:0}to{width:100%}}
+@media (max-width:900px){
+  .journal{height:auto;min-height:540px;padding-bottom:150px}
+  .journal .j-art::after{background:linear-gradient(180deg,rgba(9,15,26,.55) 0%,rgba(9,15,26,.9) 70%)}
+  .journal .j-text{padding:44px 22px 0}
+  .j-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .j-tab{padding:14px 16px;font-size:13px}
+}
 </style>
 </head>
 <body>
@@ -3380,7 +3434,9 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
   <div class="ways-side ways-r" id="ways-r" aria-hidden="true"></div>
   <div class="container">
     <div class="head-row ways-head" data-reveal>
-      <h2 id="ways-title" data-cms="partner.title">Partner with MECAXE INTERNATIONAL</h2>
+      <div><span class="ways-eb" data-cms="partner.eyebrow">Ways to work with us</span>
+      <h2 id="ways-title" data-cms="partner.title">Partner with MECAXE INTERNATIONAL</h2></div>
+      <p class="ways-sub" data-cms="partner.text">From bulk wholesale to fully branded team kits, choose the way that fits your business.</p>
     </div>
     <div class="cards4">
       <div class="rcard" data-reveal>
@@ -3421,6 +3477,7 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
     <button class="j-next" type="button" id="j-next" aria-label="Next article"><svg aria-hidden="true"><use href="#i-arrow"/></svg><span id="j-next-title" data-cms="home_more.t15">Leather or textile for your next riding jacket?</span></button>
   </div>
   <div class="j-art j-fade" id="j-art"></div>
+  <div class="j-tabs" id="j-tabs" role="tablist" aria-label="News"></div>
 </section>
 
 <!-- Standards & registrations reel -->
@@ -6389,6 +6446,28 @@ function MXBOOT(DATA){
   }
   $('#j-next').addEventListener('click', function(){ ji = (ji + 1) % ARTICLES.length; renderJournal(ji, true); });
   renderJournal(0, false);
+  // Journal: tabs along the bottom + slides change by themselves every 2 seconds (stops while the mouse is on it)
+  (function(){
+    var box = $('#j-tabs'), sec = $('#journal'); if (!box || !sec) return;
+    var COUNT = Math.min(4, ARTICLES.length), DELAY = 2000, timer = null, hover = false;
+    box.style.setProperty('--n', COUNT);
+    box.innerHTML = ARTICLES.slice(0, COUNT).map(function(A, n){
+      return '<button type="button" role="tab" class="j-tab" data-j="' + n + '"><span>' + esc(A.title) + '</span><i></i></button>';
+    }).join('');
+    var tabs = $$('.j-tab', box);
+    function mark(){ tabs.forEach(function(b, n){ var on = n === ji; b.classList.toggle('on', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); b.classList.remove('run'); if (on){ void b.offsetWidth; if (!hover && !reduce) b.classList.add('run'); } }); }
+    function go(n){ ji = n; renderJournal(ji, true); mark(); }
+    function tick(){ clearTimeout(timer); if (hover || reduce) return; timer = setTimeout(function(){ go((ji + 1) % COUNT); tick(); }, DELAY); }
+    tabs.forEach(function(b){ b.addEventListener('click', function(){ go(+b.dataset.j); tick(); }); });
+    sec.addEventListener('mouseenter', function(){ hover = true; clearTimeout(timer); mark(); });
+    sec.addEventListener('mouseleave', function(){ hover = false; mark(); tick(); });
+    sec.addEventListener('focusin', function(){ hover = true; clearTimeout(timer); });
+    sec.addEventListener('focusout', function(){ hover = false; tick(); });
+    if ('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) tick(); else clearTimeout(timer); }); }).observe(sec);
+    } else tick();
+    mark();
+  })();
 
   // ---------- Currency ----------
   $$('[data-currency]').forEach(function(sel){

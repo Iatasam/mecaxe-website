@@ -1843,6 +1843,9 @@ content:
     label: 'Home: "Partner with MECAXE"'
     type: object
     fields:
+    - name: eyebrow
+      label: Small line above heading
+      type: string
     - name: title
       label: Heading
       type: string
