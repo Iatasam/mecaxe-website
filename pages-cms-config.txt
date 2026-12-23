@@ -212,6 +212,10 @@ content:
         values:
         - (choose a picture)
         - cov-back.webp
+        - bib-y-front.webp
+        - bib-y-back.webp
+        - bib-o-front.webp
+        - bib-o-back.webp
         - cov-front.webp
         - cov-left.webp
         - cov-right.webp
