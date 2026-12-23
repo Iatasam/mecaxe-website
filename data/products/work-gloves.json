@@ -1274,6 +1274,81 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1286",
+   "title": "Blue Shield Fleece-Lined Welding Gloves",
+   "published": true,
+   "featured": true,
+   "sub_category": "Tig & Welding Gloves",
+   "also_in": [
+    "Heat Resistant Gloves"
+   ],
+   "tag": "New",
+   "spec": "Split leather · Fleece lined · 14 inch",
+   "description": "Classic 14 inch welding gloves in rich royal-blue split leather, made to keep hands and forearms protected from sparks, spatter and radiant heat. A soft fleece lining adds warmth and comfort and helps take the sting out of hot work, while welted seams in white keep the stitching away from direct heat and add strength where gloves wear fastest. The long gauntlet cuff, neatly finished with black piping, covers the wrist and forearm for MIG, stick and general fabrication work. Also available in 10, 12, 16 and 18 inch lengths.",
+   "images": [
+    "/assets/img/mx1286-front-w.webp",
+    "/assets/img/mx1286-palm-w.webp",
+    "/assets/img/mx1286-side-w.webp"
+   ],
+   "colors": [
+    {
+     "name": "Royal blue",
+     "main": "#1f3fb0",
+     "trim": "#9fd0ef",
+     "image": "/assets/img/mx1286-front-w.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Royal-blue split leather for heat and spark protection",
+    "Soft fleece lining for warmth and comfort",
+    "Welted seams in white, black piping on the cuff",
+    "14 inch length, also in 10, 12, 16 and 18 inch"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 21420 · EN 388 · EN 407 · EN 12477 Type A"
+    },
+    {
+     "label": "Material",
+     "value": "Split cowhide leather, royal blue"
+    },
+    {
+     "label": "Lining",
+     "value": "Fleece lining"
+    },
+    {
+     "label": "Seams",
+     "value": "Welted seams in white"
+    },
+    {
+     "label": "Cuff",
+     "value": "Gauntlet cuff with black piping"
+    },
+    {
+     "label": "Length",
+     "value": "14 inch; also available in 10, 12, 16 and 18 inch"
+    },
+    {
+     "label": "Use",
+     "value": "MIG and stick welding, fabrication, foundry and hot work"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 3,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1273",
    "title": "Arc Forge TIG Welding Gloves",
    "published": true,
