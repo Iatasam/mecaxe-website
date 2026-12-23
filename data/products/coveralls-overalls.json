@@ -1023,6 +1023,82 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1283",
+   "title": "Dual Zip Two-Tone Coverall, Grey",
+   "published": true,
+   "featured": true,
+   "sub_category": "Zip Front Coveralls",
+   "also_in": [],
+   "tag": "New",
+   "spec": "Poly-cotton twill · Dual front zips",
+   "description": "A modern work coverall built around two full-length front zips, so it goes on and comes off fast, even over boots and other layers. The hard-wearing yet breathable poly-cotton twill keeps technicians, mechanics and plant crews comfortable all day, while black reinforced panels on the knees, elbows and pocket edges take the knocks where wear is highest. An elasticated back waist, Velcro cuff adjusters and plenty of well-placed pockets make it a practical, smart-looking choice for every shift.",
+   "images": [
+    "/assets/img/cov-dz-front.webp",
+    "/assets/img/cov-dz-back.webp",
+    "/assets/img/cov-dz-d1.webp",
+    "/assets/img/cov-dz-d2.webp",
+    "/assets/img/cov-dz-d3.webp",
+    "/assets/img/cov-dz-d4.webp",
+    "/assets/img/cov-dz-d5.webp"
+   ],
+   "colors": [
+    {
+     "name": "Grey / black",
+     "main": "#6e7073",
+     "trim": "#1c1d1f",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Two full-length front zips for quick on and off",
+    "Black reinforced panels on knees, elbows and pockets",
+    "Elasticated back waist and Velcro cuff adjusters",
+    "Chest pockets with Velcro flaps, hand, back and thigh pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Polyester-cotton twill, hard-wearing and breathable"
+    },
+    {
+     "label": "Closure",
+     "value": "Dual full-length YKK front zips, stand-up collar"
+    },
+    {
+     "label": "Reinforcement",
+     "value": "Black panels on knees, elbows and pocket openings"
+    },
+    {
+     "label": "Waist and cuffs",
+     "value": "Elasticated back waist, adjustable Velcro cuffs"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 chest with Velcro flaps, 2 hand, 2 back, thigh pocket with tool loop"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 4,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1282",
    "title": "Classic Poly-Cotton Boiler Suit, Navy",
    "published": true,
