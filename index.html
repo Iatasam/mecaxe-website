@@ -2650,6 +2650,11 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 .pp-main .garment.pphoto{width:94%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;filter:none!important}
 html.pp2 .pp-main .garment.pphoto{filter:none!important}
 .pp-thumb .garment.pphoto{width:90%;aspect-ratio:1/1;object-fit:cover;border-radius:6px}
+
+/* Detail photos fill the whole picture area, no frame */
+.pp-main .garment.pphoto,html.pp2 .pp-main .garment.pphoto{width:100%!important;height:100%!important;max-width:none!important;aspect-ratio:auto;object-fit:cover;border-radius:0}
+.pp-thumb .garment.pphoto{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border-radius:0}
+.pp-thumb:has(.pphoto){padding:0;overflow:hidden}
 </style>
 </head>
 <body>
@@ -4774,7 +4779,8 @@ function MXBOOT(DATA){
   function ppView(p, ci, n){
     var moto = p.nk === 'm';
     // 1st and 2nd photo on the same light panel; the 3rd onwards keep the coloured panels
-    var bgs = moto ? ['#ebe9e3','#ebe9e3','linear-gradient(160deg,#6b2a26,#2a1312)','linear-gradient(160deg,#4b4f56,#1c1e22)'] : p.nk === 'u' ? ['#ebe9e3','#ebe9e3','linear-gradient(160deg,#2f6fe4,#0f2a66)','linear-gradient(160deg,#4e4278,#1d1833)'] : ['#ebe9e3','#ebe9e3','linear-gradient(160deg,#3b5578,#14233a)','linear-gradient(160deg,#3b5578,#14233a)'];
+    // every picture sits on the same light panel (no coloured frames)
+    var bgs = ['#ebe9e3','#ebe9e3','#ebe9e3','#ebe9e3'];
     var src = ppImgs(p, ci)[n] || '';
     return {bg:bgs[n < 2 ? n : 2 + ((n - 2) % 2)], label:'Image ' + (n + 1), svg: src ? '<img class="garment pimg" src="'+esc(src)+'" alt="'+esc(p.name)+'" decoding="async" onload="if(this.naturalWidth&&Math.abs(this.naturalWidth-this.naturalHeight)<4)this.classList.add(\'pphoto\')">' : '<span class="garment pimg-ph" aria-hidden="true"></span>'};
   }
