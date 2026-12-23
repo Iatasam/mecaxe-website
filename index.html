@@ -2635,6 +2635,16 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 .j-tab.on,.j-tab:hover{opacity:1!important}
 .j-tab.on{color:#fff}
 @media (max-width:900px){ .j-tab{font-size:15px!important} }
+
+/* Product gallery: arrows to scroll the thumbnail strip when there are more pictures than fit */
+.pp-gallery{position:relative}
+.pp-tn{position:absolute;z-index:3;width:34px;display:none;align-items:center;justify-content:center;border:0;padding:0;background:linear-gradient(90deg,rgba(244,242,237,.98),rgba(244,242,237,.75));color:#13233a;cursor:var(--cur-p,pointer)}
+.pp-tn.nx{background:linear-gradient(270deg,rgba(244,242,237,.98),rgba(244,242,237,.75))}
+.pp-tn svg{width:22px;height:22px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.15));transition:transform .2s}
+.pp-tn:hover svg{transform:scale(1.18)}
+.pp-tn.pv:hover svg{transform:scale(1.18) translateX(-2px)}.pp-tn.nx:hover svg{transform:scale(1.18) translateX(2px)}
+.pp-tn.on{display:flex}
+.pp-tn[disabled]{opacity:.3;cursor:default}
 </style>
 </head>
 <body>
@@ -8125,6 +8135,52 @@ window.MXDATA.then(MXBOOT);
       }
     }
   });
+})();
+</script>
+
+<script>
+/* Product gallery: prev/next arrows for the thumbnail strip, and keep the chosen thumbnail in view */
+(function(){
+  var SV = function(d){ return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+d+'"/></svg>'; };
+  function setup(){
+    var th = document.getElementById('pp-thumbs'); if (!th) return;
+    var g = th.parentNode; if (!g || g.querySelector('.pp-tn')) return;
+    var pv = document.createElement('button'), nx = document.createElement('button');
+    pv.type = nx.type = 'button'; pv.className = 'pp-tn pv'; nx.className = 'pp-tn nx';
+    pv.setAttribute('aria-label','Previous pictures'); nx.setAttribute('aria-label','More pictures');
+    pv.innerHTML = SV('M15 5l-7 7 7 7'); nx.innerHTML = SV('M9 5l7 7-7 7');
+    g.appendChild(pv); g.appendChild(nx);
+    function step(d){ th.scrollBy({left: d * Math.max(120, th.clientWidth * .7), behavior:'smooth'}); }
+    pv.addEventListener('click', function(){ step(document.documentElement.dir === 'rtl' ? 1 : -1); });
+    nx.addEventListener('click', function(){ step(document.documentElement.dir === 'rtl' ? -1 : 1); });
+    function place(){
+      var horiz = getComputedStyle(th).flexDirection.indexOf('row') === 0;
+      var over = !th.hidden && horiz && th.scrollWidth > th.clientWidth + 4;
+      pv.classList.toggle('on', over); nx.classList.toggle('on', over);
+      if (!over) return;
+      var top = th.offsetTop, hgt = th.offsetHeight, left = th.offsetLeft, w = th.offsetWidth;
+      [pv, nx].forEach(function(b){ b.style.top = top + 'px'; b.style.height = hgt + 'px'; });
+      pv.style.left = left + 'px'; nx.style.left = (left + w - 34) + 'px';
+      var sl = Math.abs(th.scrollLeft), max = th.scrollWidth - th.clientWidth;
+      pv.disabled = sl < 4; nx.disabled = sl > max - 4;
+    }
+    th.addEventListener('scroll', place, {passive:true});
+    addEventListener('resize', place);
+    new MutationObserver(function(){
+      place();
+      var on = th.querySelector('[aria-pressed="true"]');
+      if (on && th.scrollWidth > th.clientWidth){
+        var a = on.offsetLeft - th.offsetLeft - 40, b = a + on.offsetWidth + 80;
+        if (a < th.scrollLeft) th.scrollTo({left:a, behavior:'smooth'});
+        else if (b > th.scrollLeft + th.clientWidth) th.scrollTo({left:b - th.clientWidth, behavior:'smooth'});
+      }
+    }).observe(th, {childList:true, subtree:true, attributes:true, attributeFilter:['aria-pressed','hidden']});
+    setTimeout(place, 300); setTimeout(place, 1200);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(place);
+    var imgs = th.getElementsByTagName('img'); th.addEventListener('load', place, true);
+  }
+  var t = setInterval(function(){ if (document.getElementById('pp-thumbs')){ setup(); } }, 600);
+  setTimeout(function(){ clearInterval(t); setInterval(setup, 2000); }, 20000);
 })();
 </script>
 </body>
