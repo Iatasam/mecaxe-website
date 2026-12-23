@@ -944,6 +944,85 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1281",
+   "title": "Hi-Vis Stretch Coverall, Yellow",
+   "published": true,
+   "featured": true,
+   "sub_category": "Zip Front Coveralls",
+   "also_in": [],
+   "tag": "New",
+   "spec": "EN ISO 20471 · Knee pad ready · Stretch",
+   "description": "A full hi-vis coverall that keeps the wearer seen, protected and moving freely from the first task to the last. The 276 gsm yellow poly-cotton stretch twill stands up to industrial laundering, while 250 gsm two-way stretch navy panels with a C0 water-repellent finish guard the high-wear zones. Segmented reflective tape wraps the body, arms and legs, and 600D Oxford-reinforced knee pad pockets make kneeling work far easier on the knees. A funnel collar, covered front zip, ID card holder and well-placed pockets complete a coverall built for long, demanding shifts.",
+   "images": [
+    "/assets/img/cov-hvy-front.webp",
+    "/assets/img/cov-hvy-back.webp",
+    "/assets/img/cov-hvy-d1.webp",
+    "/assets/img/cov-hvy-d2.webp",
+    "/assets/img/cov-hvy-d3.webp",
+    "/assets/img/cov-hvy-d4.webp"
+   ],
+   "colors": [
+    {
+     "name": "Hi-vis yellow / navy",
+     "main": "#e6f21b",
+     "trim": "#1f2a44",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "276 gsm hi-vis poly-cotton stretch twill, industrial-wash ready",
+    "Two-way stretch navy panels with C0 water-repellent finish",
+    "Bottom-loading knee pad pockets reinforced with 600D Oxford",
+    "Funnel collar, covered front zip and Velcro cuff adjusters"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "276 gsm hi-vis polyester-cotton stretch twill; 250 gsm two-way stretch navy twill, C0 DWR finish"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 20471:2013+A1:2016 · EN ISO 13688:2013 · EN 14404:2004+A1:2010 (with knee pad 366360)"
+    },
+    {
+     "label": "Knees",
+     "value": "Bottom-loading knee pad pockets, 600D Oxford reinforcement"
+    },
+    {
+     "label": "Tape",
+     "value": "Segmented reflective tape on body, arms and legs"
+    },
+    {
+     "label": "Closure",
+     "value": "Covered front zip, funnel collar with Velcro tab"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 chest zip, side and access pockets, 2 thigh cargo with flap and zip, 2 back, ID card holder"
+    },
+    {
+     "label": "Cuffs",
+     "value": "Adjustable Velcro"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 4,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1110",
    "title": "Arctic Insulated Coverall",
    "published": true,

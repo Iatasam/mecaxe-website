@@ -236,6 +236,12 @@ content:
         - cov-hv-d2.webp
         - cov-hv-d3.webp
         - cov-hv-d4.webp
+        - cov-hvy-front.webp
+        - cov-hvy-back.webp
+        - cov-hvy-d1.webp
+        - cov-hvy-d2.webp
+        - cov-hvy-d3.webp
+        - cov-hvy-d4.webp
         - cov-front.webp
         - cov-left.webp
         - cov-right.webp
