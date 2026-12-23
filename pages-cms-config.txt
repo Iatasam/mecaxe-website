@@ -216,6 +216,8 @@ content:
         - bib-y-back.webp
         - bib-o-front.webp
         - bib-o-back.webp
+        - bib-fr-front.webp
+        - bib-fr-back.webp
         - cov-front.webp
         - cov-left.webp
         - cov-right.webp

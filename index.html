@@ -4948,6 +4948,13 @@ function MXBOOT(DATA){
       TEX.forEach(function(k){ add(k); }); if (leather) add('l17075');
     }
     if (/hi-vis|high-vis|hi vis|high visibility/.test(txt) && !/Gloves?$/.test(c) && L.indexOf('c20471') < 0) L.unshift('c20471');
+    // Standards written in the product's "Standard" spec always show first, in the order written
+    var stdTxt = (p.specs || []).filter(function(s){ return /^standards?$/i.test(String(s.label || s[0] || '')); }).map(function(s){ return String(s.value || s[1] || ''); }).join(' ');
+    if (stdTxt){
+      var MAP = [[/11612/,'c11612'],[/11611/,'c11611'],[/61482/,'c61482'],[/1149/,'c1149'],[/20471/,'c20471'],[/13688/,'c13688'],[/14404/,'c14404'],[/\b343\b/,'c343'],[/\b342\b/,'c342']];
+      var ex = []; MAP.forEach(function(r){ if (r[0].test(stdTxt)) ex.push(r[1]); });
+      if (ex.length){ L = ex.concat(L.filter(function(k){ return ex.indexOf(k) < 0; })); }
+    }
     add('reach');
     return L;
   }

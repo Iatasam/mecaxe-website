@@ -1719,6 +1719,80 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1277",
+   "title": "FR Multi-Norm Hi-Vis Bib & Brace",
+   "published": true,
+   "featured": true,
+   "sub_category": "Bib & Brace",
+   "also_in": [
+    "FR Trousers",
+    "Arc Flash Gear"
+   ],
+   "tag": "New",
+   "spec": "Flame retardant · Antistatic · Arc · Hi-vis",
+   "description": "One bib and brace that answers several site risks at once. The inherently flame-retardant, antistatic fabric resists heat, flame and electric arc, while the hi-vis yellow body with black wear zones and FR reflective tape keeps the wearer visible around traffic and machinery. Adjustable elastic braces, a roomy bib pocket, thigh cargo pockets and a shaped, hard-wearing cut keep it comfortable through long shifts in petrochemical, utilities and heavy industry.",
+   "images": [
+    "/assets/img/bib-fr-front.webp",
+    "/assets/img/bib-fr-back.webp"
+   ],
+   "colors": [
+    {
+     "name": "Hi-vis yellow / black",
+     "main": "#e2f03a",
+     "trim": "#16181b",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Flame retardant, antistatic and arc protection in one garment",
+    "Hi-vis yellow with black wear zones and FR reflective tape",
+    "Adjustable elastic braces with side buckles",
+    "Bib, hip, thigh cargo and back pockets"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Inherent FR hi-vis blend: 60% modacrylic, 39% cotton, 1% antistatic fibre, 300 gsm"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 11612 (A1 B1 C1) · IEC 61482-2 (Class 1) · EN 1149-5 · EN ISO 20471 (Class 1) · EN ISO 13688"
+    },
+    {
+     "label": "Tape",
+     "value": "FR reflective tape, 2 bands per leg"
+    },
+    {
+     "label": "Braces",
+     "value": "Adjustable elastic straps with buckles"
+    },
+    {
+     "label": "Pockets",
+     "value": "Bib with pen slots, hip, thigh cargo, back"
+    },
+    {
+     "label": "Thread",
+     "value": "Inherent FR thread throughout"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 3,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1025",
    "title": "Bib & Brace Overall",
    "published": true,
