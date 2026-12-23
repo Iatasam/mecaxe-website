@@ -1860,6 +1860,89 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1279",
+   "title": "Insulated Duck Canvas Bib Overall",
+   "published": true,
+   "featured": true,
+   "sub_category": "Bib & Brace",
+   "also_in": [],
+   "tag": "New",
+   "spec": "12 oz cotton duck · Quilted insulation",
+   "description": "A heavy-duty winter bib overall made to keep you warm and working when the temperature drops. The 12 oz ringspun cotton duck canvas shrugs off snags and abrasion, and a quilted polyester lining traps heat without bulk. Full-length leg zips with snap storm flaps let you pull it on over boots in seconds, while a brass YKK front zip, swivel-clip braces and plenty of storage, including a hammer loop and ruler pocket, make it as practical on site as it is in the yard.",
+   "images": [
+    "/assets/img/bib-ins-front.webp",
+    "/assets/img/bib-ins-back.webp",
+    "/assets/img/bib-ins-d1.webp",
+    "/assets/img/bib-ins-d2.webp",
+    "/assets/img/bib-ins-d3.webp",
+    "/assets/img/bib-ins-d4.webp",
+    "/assets/img/bib-ins-d5.webp",
+    "/assets/img/bib-ins-d6.webp",
+    "/assets/img/bib-ins-d7.webp",
+    "/assets/img/bib-ins-d8.webp"
+   ],
+   "colors": [
+    {
+     "name": "Brown duck",
+     "main": "#b9804f",
+     "trim": "#2a2420",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "12 oz ringspun cotton duck canvas",
+    "Quilted polyester insulated lining",
+    "Full-length leg zips with snap storm flaps",
+    "Hammer loop, ruler pocket and zipped bib pocket"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "12 oz (approx. 400 gsm) ringspun cotton duck canvas"
+    },
+    {
+     "label": "Lining",
+     "value": "Quilted polyester insulation"
+    },
+    {
+     "label": "Closure",
+     "value": "Brass YKK front zip with snap at the top"
+    },
+    {
+     "label": "Braces",
+     "value": "Adjustable canvas straps with brass slides and swivel clips"
+    },
+    {
+     "label": "Legs",
+     "value": "Full-length side zips with snap storm flaps"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 bib chest, zipped bib, 2 hand, 2 back, ruler pocket, hammer loop"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 5,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1025",
    "title": "Bib & Brace Overall",
    "published": true,

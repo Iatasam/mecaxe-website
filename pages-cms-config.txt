@@ -220,6 +220,16 @@ content:
         - bib-fr-back.webp
         - bib-canvas-front.webp
         - bib-canvas-back.webp
+        - bib-ins-front.webp
+        - bib-ins-back.webp
+        - bib-ins-d1.webp
+        - bib-ins-d2.webp
+        - bib-ins-d3.webp
+        - bib-ins-d4.webp
+        - bib-ins-d5.webp
+        - bib-ins-d6.webp
+        - bib-ins-d7.webp
+        - bib-ins-d8.webp
         - cov-front.webp
         - cov-left.webp
         - cov-right.webp
