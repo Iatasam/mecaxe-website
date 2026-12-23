@@ -1349,6 +1349,75 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1287",
+   "title": "Premium Grain Cowhide Driver Gloves",
+   "published": true,
+   "featured": true,
+   "sub_category": "Driver Gloves",
+   "also_in": [],
+   "tag": "New",
+   "spec": "A-grade cowhide grain · Adjustable wrist strap",
+   "description": "Premium driver gloves cut from A-grade cowhide grain leather that is smooth, supple and naturally hard-wearing. The soft leather moulds to the hand for a close, comfortable fit with good feel for steering, handling materials and light to medium work. A keystone thumb gives free, natural movement, and an adjustable wrist strap with a buckle keeps the glove snug and stops dirt getting in. The slit cuff is neatly finished with black binding for easy on and off and a clean, durable edge.",
+   "images": [
+    "/assets/img/mx1287-front-w.webp",
+    "/assets/img/mx1287-palm-w.webp",
+    "/assets/img/mx1287-side-w.webp"
+   ],
+   "colors": [
+    {
+     "name": "Pearl white",
+     "main": "#eceeee",
+     "trim": "#151515",
+     "image": "/assets/img/mx1287-front-w.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "A-grade cowhide grain leather, soft and durable",
+    "Keystone thumb for natural movement and grip",
+    "Adjustable wrist strap with buckle for a snug fit",
+    "Slit cuff with black binding for easy on and off"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 21420 · EN 388"
+    },
+    {
+     "label": "Material",
+     "value": "Cowhide grain leather, A grade, palm and back"
+    },
+    {
+     "label": "Thumb",
+     "value": "Keystone thumb"
+    },
+    {
+     "label": "Wrist",
+     "value": "Adjustable webbing strap with buckle"
+    },
+    {
+     "label": "Cuff",
+     "value": "Slit cuff with black binding"
+    },
+    {
+     "label": "Use",
+     "value": "Driving, logistics, warehousing, construction, farming, general handling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 3,
+    "rating_2": 3,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1273",
    "title": "Arc Forge TIG Welding Gloves",
    "published": true,
