@@ -218,6 +218,8 @@ content:
         - bib-o-back.webp
         - bib-fr-front.webp
         - bib-fr-back.webp
+        - bib-canvas-front.webp
+        - bib-canvas-back.webp
         - cov-front.webp
         - cov-left.webp
         - cov-right.webp
