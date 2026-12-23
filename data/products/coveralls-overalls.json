@@ -1099,6 +1099,79 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1284",
+   "title": "Heavy Denim Work Coverall",
+   "published": true,
+   "featured": true,
+   "sub_category": "Zip Front Coveralls",
+   "also_in": [],
+   "tag": "New",
+   "spec": "80% cotton / 20% nylon denim · 425 gsm",
+   "description": "A rugged denim coverall with the strength for hard daily work and the classic look of real workwear. Heavy 425 gsm denim, woven from 80% cotton for comfort and 20% nylon for extra toughness, stands up to abrasion, snags and repeated washing. A brass YKK front zip sits under a flap closed with branded metal buttons, the elasticated waist with side loops lets you fine-tune the fit, and button-adjustable cuffs keep the sleeves where you want them in the workshop, on the farm or on site.",
+   "images": [
+    "/assets/img/cov-den-front.webp",
+    "/assets/img/cov-den-back.webp",
+    "/assets/img/cov-den-d1.webp",
+    "/assets/img/cov-den-d2.webp"
+   ],
+   "colors": [
+    {
+     "name": "Indigo denim",
+     "main": "#2b3a52",
+     "trim": "#c9ccd2",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "Heavy 425 gsm denim, 80% cotton / 20% nylon",
+    "YKK front zip under a flap with branded metal buttons",
+    "Elasticated waist with self-fabric side loops",
+    "Two flap chest pockets and button-adjustable cuffs"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Denim, 80% cotton / 20% nylon, 425 gsm"
+    },
+    {
+     "label": "Closure",
+     "value": "YKK front zip covered by a flap with branded metal buttons"
+    },
+    {
+     "label": "Waist",
+     "value": "Elasticated, with self-fabric loops on both sides"
+    },
+    {
+     "label": "Cuffs",
+     "value": "Adjustable with button closures"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 chest with button flaps, 2 hand, 2 back with button flaps"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 5,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1282",
    "title": "Classic Poly-Cotton Boiler Suit, Navy",
    "published": true,
