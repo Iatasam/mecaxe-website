@@ -2645,6 +2645,11 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 .pp-tn.pv:hover svg{transform:scale(1.18) translateX(-2px)}.pp-tn.nx:hover svg{transform:scale(1.18) translateX(2px)}
 .pp-tn.on{display:flex}
 .pp-tn[disabled]{opacity:.3;cursor:default}
+
+/* Square detail photos in the product gallery: thin frame instead of a wide coloured border */
+.pp-main .garment.pphoto{width:94%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;filter:none!important}
+html.pp2 .pp-main .garment.pphoto{filter:none!important}
+.pp-thumb .garment.pphoto{width:90%;aspect-ratio:1/1;object-fit:cover;border-radius:6px}
 </style>
 </head>
 <body>
@@ -4769,9 +4774,9 @@ function MXBOOT(DATA){
   function ppView(p, ci, n){
     var moto = p.nk === 'm';
     // 1st and 2nd photo on the same light panel; the 3rd onwards keep the coloured panels
-    var bgs = moto ? ['#ebe9e3','#ebe9e3','linear-gradient(160deg,#6b2a26,#2a1312)','linear-gradient(160deg,#4b4f56,#1c1e22)'] : p.nk === 'u' ? ['#ebe9e3','#ebe9e3','linear-gradient(160deg,#2f6fe4,#0f2a66)','linear-gradient(160deg,#4e4278,#1d1833)'] : ['#ebe9e3','#ebe9e3','linear-gradient(160deg,#ff8a3d,#d44c0c)','linear-gradient(160deg,#3b5578,#14233a)'];
+    var bgs = moto ? ['#ebe9e3','#ebe9e3','linear-gradient(160deg,#6b2a26,#2a1312)','linear-gradient(160deg,#4b4f56,#1c1e22)'] : p.nk === 'u' ? ['#ebe9e3','#ebe9e3','linear-gradient(160deg,#2f6fe4,#0f2a66)','linear-gradient(160deg,#4e4278,#1d1833)'] : ['#ebe9e3','#ebe9e3','linear-gradient(160deg,#3b5578,#14233a)','linear-gradient(160deg,#3b5578,#14233a)'];
     var src = ppImgs(p, ci)[n] || '';
-    return {bg:bgs[n < 2 ? n : 2 + ((n - 2) % 2)], label:'Image ' + (n + 1), svg: src ? '<img class="garment pimg" src="'+esc(src)+'" alt="'+esc(p.name)+'" decoding="async">' : '<span class="garment pimg-ph" aria-hidden="true"></span>'};
+    return {bg:bgs[n < 2 ? n : 2 + ((n - 2) % 2)], label:'Image ' + (n + 1), svg: src ? '<img class="garment pimg" src="'+esc(src)+'" alt="'+esc(p.name)+'" decoding="async" onload="if(this.naturalWidth&&Math.abs(this.naturalWidth-this.naturalHeight)<4)this.classList.add(\'pphoto\')">' : '<span class="garment pimg-ph" aria-hidden="true"></span>'};
   }
   function renderProduct(id){
     var p = ALL[id];
