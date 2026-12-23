@@ -256,6 +256,12 @@ content:
         - cov-den-back.webp
         - cov-den-d1.webp
         - cov-den-d2.webp
+        - mx1285-front.webp
+        - mx1285-front-w.webp
+        - mx1285-palm.webp
+        - mx1285-palm-w.webp
+        - mx1285-angle.webp
+        - mx1285-angle-w.webp
         - cov-front.webp
         - cov-left.webp
         - cov-right.webp

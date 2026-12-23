@@ -1199,6 +1199,77 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1285",
+   "title": "Tread Guard TPR Impact Gloves",
+   "published": true,
+   "featured": true,
+   "sub_category": "Mechanic & Impact Gloves",
+   "also_in": [
+    "Assembly & Precision Gloves"
+   ],
+   "tag": "New",
+   "spec": "TPR impact back · Silicone grip palm · Neoprene cuff",
+   "description": "Heavy-duty impact gloves that protect the back of the hand without slowing the work down. Tough black TPR guards with a tyre-tread pattern cover the knuckles, fingers and thumb, set on a bright yellow stretch back that keeps hands easy to spot. The palm and fingers carry a printed silicone grip pattern for a sure hold on tools, pipes and parts, with an extra grip patch between the thumb and index finger for better control when handling. A soft lining adds comfort on long shifts, and the neoprene cuff closes with a hook-and-loop strap and pull tab for a secure, quick fit.",
+   "images": [
+    "/assets/img/mx1285-front-w.webp",
+    "/assets/img/mx1285-palm-w.webp",
+    "/assets/img/mx1285-angle-w.webp"
+   ],
+   "colors": [
+    {
+     "name": "Yellow / black",
+     "main": "#f2c218",
+     "trim": "#151515",
+     "image": "/assets/img/mx1285-front-w.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Black TPR guards on knuckles, fingers and thumb",
+    "Silicone printed palm and fingers for strong grip",
+    "Extra grip patch between thumb and index finger",
+    "Neoprene cuff with hook-and-loop strap and pull tab"
+   ],
+   "specs": [
+    {
+     "label": "Back",
+     "value": "Yellow stretch fabric with black TPR impact guards"
+    },
+    {
+     "label": "Palm",
+     "value": "Silicone printed grip pattern on palm and fingers"
+    },
+    {
+     "label": "Thumb crotch",
+     "value": "Reinforced grip patch between thumb and index finger"
+    },
+    {
+     "label": "Lining",
+     "value": "Soft inner lining for comfort"
+    },
+    {
+     "label": "Cuff",
+     "value": "Neoprene cuff, hook-and-loop strap with pull tab"
+    },
+    {
+     "label": "Use",
+     "value": "Oil & gas, construction, mining, assembly, maintenance, heavy handling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 4,
+    "rating_3": 5
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1273",
    "title": "Arc Forge TIG Welding Gloves",
    "published": true,
