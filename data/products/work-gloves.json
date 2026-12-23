@@ -1238,6 +1238,10 @@
    ],
    "specs": [
     {
+     "label": "Standard",
+     "value": "EN ISO 21420 · EN 388 · ANSI/ISEA 138 (impact)"
+    },
+    {
      "label": "Back",
      "value": "Yellow stretch fabric with black TPR impact guards"
     },
