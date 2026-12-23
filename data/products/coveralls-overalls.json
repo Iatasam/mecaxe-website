@@ -1023,6 +1023,74 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1282",
+   "title": "Classic Poly-Cotton Boiler Suit, Navy",
+   "published": true,
+   "featured": true,
+   "sub_category": "Boiler Suits",
+   "also_in": [],
+   "tag": "New",
+   "spec": "65/35 poly / BCI cotton twill · 250 gsm",
+   "description": "A dependable everyday boiler suit for workshops, plants, warehouses and maintenance crews. The 250 gsm 2/1 twill blends 65% polyester for strength and colour hold with 35% BCI cotton for comfort, so it keeps its shape wash after wash. Elastic at the sides of the waist gives a neat, comfortable fit, and six practical pockets keep tools and essentials within easy reach all day.",
+   "images": [
+    "/assets/img/cov-navy-front.webp",
+    "/assets/img/cov-navy-back.webp",
+    "/assets/img/cov-navy-d1.webp"
+   ],
+   "colors": [
+    {
+     "name": "Navy",
+     "main": "#3f4a5c",
+     "trim": "#2a3240",
+     "image": ""
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+   ],
+   "bullets": [
+    "2/1 twill, 65% polyester / 35% BCI cotton, 250 gsm",
+    "Elasticated waist sides for a snug, comfortable fit",
+    "2 chest pockets, 2 side pockets and 2 back pockets",
+    "Concealed front closure and classic shirt collar"
+   ],
+   "specs": [
+    {
+     "label": "Fabric",
+     "value": "Twill 2/1, 65% polyester / 35% BCI cotton, 250 gsm"
+    },
+    {
+     "label": "Waist",
+     "value": "Elastic at both sides"
+    },
+    {
+     "label": "Pockets",
+     "value": "2 chest, 2 side, 2 back"
+    },
+    {
+     "label": "Closure",
+     "value": "Concealed front placket"
+    },
+    {
+     "label": "Standard",
+     "value": "EN ISO 13688"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 4,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1110",
    "title": "Arctic Insulated Coverall",
    "published": true,

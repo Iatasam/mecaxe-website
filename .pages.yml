@@ -242,6 +242,9 @@ content:
         - cov-hvy-d2.webp
         - cov-hvy-d3.webp
         - cov-hvy-d4.webp
+        - cov-navy-front.webp
+        - cov-navy-back.webp
+        - cov-navy-d1.webp
         - cov-front.webp
         - cov-left.webp
         - cov-right.webp
