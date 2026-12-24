@@ -1418,6 +1418,77 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1288",
+   "title": "Impact Pro Grain Cowhide Driver Gloves",
+   "published": true,
+   "featured": true,
+   "sub_category": "Driver Gloves",
+   "also_in": [
+    "Mechanic & Impact Gloves"
+   ],
+   "tag": "New",
+   "spec": "Cowhide grain · TPR impact guards · Shirred wrist",
+   "description": "A tough driver glove that adds real impact protection to the comfort of soft leather. The full palm and back are cut from supple tan cowhide grain leather that wears well and gives a natural, sure grip on tools and loads. Moulded TPR guards in black and hi-vis yellow cover the knuckles, fingers and thumb, and a large back-of-hand shield takes the force of knocks and pinches. A keystone thumb allows free movement, double-stitched seams add strength, and the shirred elastic wrist with a slip-on cuff keeps the fit snug and easy to put on and take off.",
+   "images": [
+    "/assets/img/mx1288-front-w.webp",
+    "/assets/img/mx1288-palm-w.webp",
+    "/assets/img/mx1288-side-w.webp"
+   ],
+   "colors": [
+    {
+     "name": "Tan / hi-vis yellow",
+     "main": "#c97a32",
+     "trim": "#d9f22c",
+     "image": "/assets/img/mx1288-front-w.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Tan cowhide grain leather palm and back",
+    "TPR guards on knuckles, fingers, thumb and back of hand",
+    "Keystone thumb and double-stitched seams",
+    "Shirred elastic wrist with slip-on cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 21420 · EN 388 · ANSI/ISEA 138 (impact)"
+    },
+    {
+     "label": "Material",
+     "value": "Cowhide grain leather, palm and back"
+    },
+    {
+     "label": "Impact protection",
+     "value": "Moulded TPR guards on knuckles, fingers, thumb and back of hand"
+    },
+    {
+     "label": "Thumb",
+     "value": "Keystone thumb"
+    },
+    {
+     "label": "Wrist",
+     "value": "Shirred elastic wrist, slip-on cuff"
+    },
+    {
+     "label": "Use",
+     "value": "Oil & gas, drilling, construction, mining, rigging, heavy handling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 3,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1273",
    "title": "Arc Forge TIG Welding Gloves",
    "published": true,
