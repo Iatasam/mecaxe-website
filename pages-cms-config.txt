@@ -280,6 +280,12 @@ content:
         - mx1288-palm-w.webp
         - mx1288-side.webp
         - mx1288-side-w.webp
+        - mx1289-front.webp
+        - mx1289-front-w.webp
+        - mx1289-palm.webp
+        - mx1289-palm-w.webp
+        - mx1289-side.webp
+        - mx1289-side-w.webp
         - cov-front.webp
         - cov-left.webp
         - cov-right.webp

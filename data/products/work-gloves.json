@@ -1489,6 +1489,82 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1289",
+   "title": "Arctic Grip Insulated Winter Work Gloves",
+   "published": true,
+   "featured": true,
+   "sub_category": "Winter Gloves",
+   "also_in": [
+    "Assembly & Precision Gloves",
+    "Cut-Resistant Gloves"
+   ],
+   "tag": "New",
+   "spec": "Thinsulate™ insulation · Cut D palm liner · Touchscreen tip",
+   "description": "Insulated winter work gloves that keep hands warm, protected and nimble when the temperature drops well below freezing. The back is made from water-repellent synthetic suede with reinforced fingertips and flex zones over the knuckles, plus foam-padded knuckle protection that softens knocks. Inside, Thinsulate™ insulation, a 4 mm foam layer and a soft microfleece lining lock in warmth, while a cut-resistant liner in the palm (level D) adds protection when handling sharp parts. A silicone-printed palm and fingers hold firmly in wet and icy conditions, the index fingertip works on touchscreens without taking the glove off, and a neoprene cuff with a pull tab seals out the cold.",
+   "images": [
+    "/assets/img/mx1289-front-w.webp",
+    "/assets/img/mx1289-palm-w.webp",
+    "/assets/img/mx1289-side-w.webp"
+   ],
+   "colors": [
+    {
+     "name": "Black / grey",
+     "main": "#151515",
+     "trim": "#9aa0a6",
+     "image": "/assets/img/mx1289-front-w.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Thinsulate™ insulation, 4 mm foam and microfleece lining",
+    "Cut-resistant palm liner, level D",
+    "Silicone-printed grip palm and touchscreen index fingertip",
+    "Water-repellent suede back with padded knuckles and neoprene cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 21420 · EN 388 (cut level D) · EN 511 (cold)"
+    },
+    {
+     "label": "Back",
+     "value": "Water-repellent synthetic suede, reinforced fingertips, knuckle flex zones, foam-padded knuckle guard, reflective piping"
+    },
+    {
+     "label": "Palm",
+     "value": "Silicone-printed grip on palm and fingers, cut-resistant liner (level D)"
+    },
+    {
+     "label": "Insulation",
+     "value": "Thinsulate™ insulation, 4.0 mm foam layer, microfleece lining"
+    },
+    {
+     "label": "Touchscreen",
+     "value": "Conductive index fingertip"
+    },
+    {
+     "label": "Cuff",
+     "value": "Neoprene cuff with pull tab"
+    },
+    {
+     "label": "Use",
+     "value": "Cold stores, winter construction, logistics, outdoor maintenance, assembly"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 5,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1273",
    "title": "Arc Forge TIG Welding Gloves",
    "published": true,
