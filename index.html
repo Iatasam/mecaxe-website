@@ -4484,7 +4484,7 @@ function MXBOOT(DATA){
   function reelBadge(it){
     var lg = String(it.logo || '').trim(), top = String(it.top_text || ''), bot = String(it.bottom_text || ''), lab = (bot + ' ' + top).trim();
     var inner;
-    if (lg) inner = '<img class="cr-plain" src="' + esc(mxPath(lg)) + '" alt="' + esc(lab) + '" loading="lazy" decoding="async">';
+    if (lg) inner = '<img class="cr-plain" src="' + esc(mxPath(lg)) + '" alt="' + esc(lab) + '" decoding="async">';
     else {
       var key = 'document'; Object.keys(REEL_KEYS).forEach(function(k){ if (String(it.icon || '').toLowerCase() === k || String(it.icon || '') === REEL_KEYS[k]) key = k; });
       inner = '<svg class="cr-logo" viewBox="0 0 120 120" role="img" aria-label="' + esc(lab) + '"><circle cx="60" cy="60" r="58" fill="#13233a"/><circle cx="60" cy="60" r="53" fill="none" stroke="#a7bd05" stroke-width="1.6" stroke-dasharray="2 3"/><circle cx="60" cy="60" r="38" fill="#fff"/>' +
@@ -6314,7 +6314,17 @@ function MXBOOT(DATA){
     if (!n) return;
     fpR.half = cards[n].offsetLeft - cards[0].offsetLeft;
     fpR.speed = fpR.half / Math.max(24, n * 4.2);
+    // same pace as the Standards logo reel (pixels per second), so both banners move together
+    fpSync(true);
     fpWrap(); fpApply();
+  }
+  // match the Standards logo reel's pace (its logos load late, so re-check now and then)
+  var fpSyncAt = 0;
+  function fpSync(force){
+    var now = performance.now(); if (!force && now - fpSyncAt < 1500) return; fpSyncAt = now;
+    var cr = $('.cert-reel .cr-track'); if (!cr) return;
+    var dur = parseFloat(getComputedStyle(cr).animationDuration) || 0, w = cr.scrollWidth / 2;
+    if (dur > 0 && w > 200){ var imgs = cr.getElementsByTagName("img"), ok = true; for (var q = 0; q < imgs.length; q++) if (!imgs[q].complete){ ok = false; break; } if (ok) fpR.speed = w / dur; }
   }
   function fpStep(){ var c = $('#fp-row .fp-card'), t = $('#fp-row'); if (!c || !t) return 300; return c.offsetWidth + parseFloat(getComputedStyle(t).columnGap || getComputedStyle(t).gap || 22); }
   function fpMove(dir){
@@ -6329,6 +6339,7 @@ function MXBOOT(DATA){
   function fpLoop(now){
     if (!fpR.vis || document.hidden){ fpR.run = false; fpR.last = 0; return; }   // off screen: no work at all until it comes back
     var dt = fpR.last ? Math.min(64, now - fpR.last) / 1000 : 0; fpR.last = now;
+    fpSync();
     if (fpR.tween) fpR.tween(now);
     else if (!fpR.hold && !reduce && fpR.half > 0) { fpR.x += fpR.speed * dt; if (fpR.x >= fpR.half) fpR.x -= fpR.half; }
     fpApply();
@@ -6348,6 +6359,9 @@ function MXBOOT(DATA){
     refreshPrices();
   }
   $$('.fp-tabs button').forEach(function(b){ b.addEventListener('click', function(){ renderLine(b.dataset.fp); }); });
+  addEventListener('resize', function(){ fpMeasure(); });
+  addEventListener('load', function(){ fpMeasure(); });
+  setTimeout(fpMeasure, 2500);
   (function(){
     var reel = $('#fp-reel'); if (!reel) return;
     reel.addEventListener('mouseenter', function(){ fpR.hold = true; });
