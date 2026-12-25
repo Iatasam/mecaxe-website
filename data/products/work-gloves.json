@@ -1565,6 +1565,77 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1290",
+   "title": "Flex Back Grain Cowhide Driver Gloves",
+   "published": true,
+   "featured": true,
+   "sub_category": "Driver Gloves",
+   "also_in": [
+    "Assembly & Precision Gloves"
+   ],
+   "tag": "New",
+   "spec": "Cowhide grain palm · Stretch fabric back",
+   "description": "A light, flexible driver glove that pairs a hard-wearing leather palm with a breathable stretch back. The palm, fingertips and thumb are cut from smooth, golden cowhide grain leather for natural grip and good feel on tools, wheels and materials. A ribbed stretch fabric back moves with the hand and keeps it cooler over long shifts, while leather fingertip caps add wear protection where it is needed most. A keystone thumb, neat double stitching and a shirred elastic wrist with a slip-on cuff give a close, comfortable fit that is quick to put on and take off.",
+   "images": [
+    "/assets/img/mx1290-front-w.webp",
+    "/assets/img/mx1290-palm-w.webp",
+    "/assets/img/mx1290-side-w.webp"
+   ],
+   "colors": [
+    {
+     "name": "Golden tan",
+     "main": "#e3a52a",
+     "trim": "#c48a1e",
+     "image": "/assets/img/mx1290-front-w.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Cowhide grain leather palm, fingertips and thumb",
+    "Breathable ribbed stretch fabric back",
+    "Keystone thumb and double-stitched seams",
+    "Shirred elastic wrist with slip-on cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 21420 · EN 388"
+    },
+    {
+     "label": "Palm",
+     "value": "Cowhide grain leather"
+    },
+    {
+     "label": "Back",
+     "value": "Ribbed stretch fabric with leather fingertip caps"
+    },
+    {
+     "label": "Thumb",
+     "value": "Keystone thumb"
+    },
+    {
+     "label": "Wrist",
+     "value": "Shirred elastic wrist, slip-on cuff with binding"
+    },
+    {
+     "label": "Use",
+     "value": "Driving, logistics, warehousing, assembly, maintenance, general handling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 2,
+    "rating_2": 3,
+    "rating_3": 2
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1273",
    "title": "Arc Forge TIG Welding Gloves",
    "published": true,

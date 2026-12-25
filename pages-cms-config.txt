@@ -286,6 +286,12 @@ content:
         - mx1289-palm-w.webp
         - mx1289-side.webp
         - mx1289-side-w.webp
+        - mx1290-front.webp
+        - mx1290-front-w.webp
+        - mx1290-palm.webp
+        - mx1290-palm-w.webp
+        - mx1290-side.webp
+        - mx1290-side-w.webp
         - cov-front.webp
         - cov-left.webp
         - cov-right.webp
