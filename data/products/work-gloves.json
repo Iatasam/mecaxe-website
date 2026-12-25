@@ -2287,6 +2287,82 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1300",
+      "title": "Bloom Guard 14\" Synthetic Leather Gauntlet Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Assembly & Precision Gloves",
+      "also_in": [],
+      "tag": "New",
+      "spec": "Dual-Tone Synthetic Leather · Double-Layer Palm · 14\" Gauntlet",
+      "description": "An elegant long-cuff glove crafted entirely from premium synthetic leather in a refined dual-tone colourway, designed for gardening, pruning and outdoor upkeep around the home. A double-layer synthetic leather palm overlay provides markedly superior tensile strength and abrasion resistance compared with a single-layer palm, so the glove stands up to spades, rakes, shears and other everyday garden tools. The back of the hand and the fingertips are also fully clad in synthetic leather, protecting the hand on every side, while tailored synthetic leather fourchettes give the fingers a neat, flexible fit. A shirred elastic wrist keeps the glove secure, and the 14-inch synthetic leather gauntlet, finished with a decorative floral print, shields the forearm from thorns, brambles and scratches while still opening wide for easy donning.",
+      "images": [
+        "/assets/img/mx1300-front-w.webp",
+        "/assets/img/mx1300-palm-w.webp",
+        "/assets/img/mx1300-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Slate Blue / Olive Green",
+          "main": "#5f7f95",
+          "trim": "#9aa23f",
+          "image": "/assets/img/mx1300-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "bullets": [
+        "Premium dual-tone synthetic leather throughout",
+        "Double-layer palm overlay for enhanced abrasion resistance",
+        "Synthetic leather back, fingertips and fourchettes",
+        "14-inch gauntlet with floral print guards against thorns"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Material",
+          "value": "Premium Dual-Tone Synthetic Leather Throughout"
+        },
+        {
+          "label": "Palm",
+          "value": "Double-Layer Synthetic Leather Palm Overlay For Enhanced Tensile And Abrasion Performance"
+        },
+        {
+          "label": "Back",
+          "value": "Synthetic Leather Back Of Hand With Reinforced Fingertip Caps"
+        },
+        {
+          "label": "Fourchettes",
+          "value": "Tailored Synthetic Leather Fourchettes"
+        },
+        {
+          "label": "Wrist",
+          "value": "Shirred Elasticated Wrist"
+        },
+        {
+          "label": "Cuff",
+          "value": "14 Inch (Approx. 35 cm) Synthetic Leather Gauntlet With Decorative Floral Print"
+        },
+        {
+          "label": "Use",
+          "value": "Gardening, Rose Pruning, Hedge Trimming, Landscaping And Thorn Protection"
+        }
+      ],
+      "ratings": {
+        "rating_1": 2,
+        "rating_2": 1,
+        "rating_3": 1
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Arc Forge TIG Welding Gloves",
       "published": true,
