@@ -4976,7 +4976,7 @@ function MXBOOT(DATA){
                  [/11612/,'c11612'],[/11611/,'c11611'],[/61482/,'c61482'],[/1149/,'c1149'],[/20471/,'c20471'],[/13688/,'c13688'],[/14404/,'c14404'],[/\b343\b/,'c343'],[/\b342\b/,'c342']];
       var ex = []; MAP.forEach(function(r){ var m = r[0].exec(stdTxt); if (m) ex.push([m.index, r[1]]); });
       ex.sort(function(x, y){ return x[0] - y[0]; }); ex = ex.map(function(x){ return x[1]; });
-      if (ex.length){ L = ex; }   // the product's own Standard line decides the list
+      if (ex.length){ L = ex.concat(L.filter(function(k){ return ex.indexOf(k) < 0 && k !== 'g60903'; })); }   // the product's own Standard line comes first; electrical insulation only if written there
     }
     add('reach');
     return L;
