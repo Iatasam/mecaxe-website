@@ -2003,6 +2003,75 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1296",
+      "title": "AirFlex Goat Grain Mesh Back Assembly Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Assembly & Precision Gloves",
+      "also_in": [],
+      "tag": "New",
+      "spec": "Goat grain palm · breathable mesh back · neoprene cuff",
+      "description": "A light, close-fitting assembly glove built for jobs that need a precise touch and cool hands. The palm and fingertips are made from soft white goat grain leather that gives a natural feel and a sure grip on small parts, tools and panels, while a grey goatskin wing thumb wraps the thumb in one piece for free movement and less seam wear. A black leather patch reinforces the palm where pressure and rubbing are highest. The back is breathable mesh fabric that lets heat and sweat escape during long shifts, and the stretch neoprene cuff with a hook and loop strap and rubber MECAXE logo tab locks the glove neatly at the wrist.",
+      "images": [
+        "/assets/img/mx1296-front-w.webp",
+        "/assets/img/mx1296-side-w.webp",
+        "/assets/img/mx1296-palm-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "White / grey / black",
+          "main": "#f2f2f2",
+          "trim": "#141414",
+          "image": "/assets/img/mx1296-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Soft white goat grain leather palm and fingertips",
+        "Goatskin wing thumb for free thumb movement",
+        "Breathable mesh back keeps hands cool",
+        "Neoprene cuff with strap and rubber logo tab"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "CE · EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Palm",
+          "value": "White goat grain leather with leather palm reinforcement patch"
+        },
+        {
+          "label": "Thumb",
+          "value": "Grey goatskin wing thumb"
+        },
+        {
+          "label": "Back",
+          "value": "Breathable mesh fabric"
+        },
+        {
+          "label": "Cuff",
+          "value": "Neoprene cuff with hook and loop strap and rubber logo tab"
+        },
+        {
+          "label": "Use",
+          "value": "Assembly, light maintenance, automotive, warehousing and precision handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 2,
+        "rating_2": 1,
+        "rating_3": 1
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Arc Forge TIG Welding Gloves",
       "published": true,

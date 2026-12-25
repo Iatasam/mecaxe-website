@@ -324,6 +324,12 @@ content:
         - mx1295-side-w.webp
         - mx1295-palm.webp
         - mx1295-palm-w.webp
+        - mx1296-front.webp
+        - mx1296-front-w.webp
+        - mx1296-side.webp
+        - mx1296-side-w.webp
+        - mx1296-palm.webp
+        - mx1296-palm-w.webp
         - cov-front.webp
         - cov-left.webp
         - cov-right.webp
