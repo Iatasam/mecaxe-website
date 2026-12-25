@@ -2214,6 +2214,79 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1299",
+      "title": "ProTouch Goatskin Palm Assembly Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Assembly & Precision Gloves",
+      "also_in": [],
+      "tag": "New",
+      "spec": "Grain Goatskin Palm · Stretch Fabric Back · Neoprene Cuff",
+      "description": "A refined assembly glove engineered for tasks that demand tactile sensitivity and a precise, second-skin fit. The palm, thumb and reinforced fingertips are crafted from supple white grain goatskin, whose naturally dense, lanolin-rich fibre delivers excellent abrasion resistance and a confident grip on small components, fasteners and tools. The back is constructed from a soft, breathable stretch knit that flexes with every movement and dissipates heat during extended shifts, while leather-capped index and middle fingertips resist wear where contact is most frequent. A contoured neoprene cuff with a moulded rubber-branded hook-and-loop closure secures the glove firmly at the wrist and allows quick, effortless donning and removal.",
+      "images": [
+        "/assets/img/mx1299-front-w.webp",
+        "/assets/img/mx1299-side-w.webp",
+        "/assets/img/mx1299-palm-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Black / White",
+          "main": "#141414",
+          "trim": "#f2f2f2",
+          "image": "/assets/img/mx1299-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Supple white grain goatskin palm and thumb",
+        "Breathable stretch knit back for unrestricted dexterity",
+        "Leather-reinforced index and middle fingertips",
+        "Neoprene cuff with moulded rubber hook-and-loop closure"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Palm",
+          "value": "Premium White Grain Goatskin Palm And Thumb"
+        },
+        {
+          "label": "Back",
+          "value": "Breathable Black Stretch Knit Fabric"
+        },
+        {
+          "label": "Fingertips",
+          "value": "Grain Goatskin Reinforcement On Index And Middle Fingertips"
+        },
+        {
+          "label": "Cuff",
+          "value": "Contoured Neoprene Cuff"
+        },
+        {
+          "label": "Closure",
+          "value": "Hook-And-Loop Wrist Strap With Moulded Rubber MECAXE Tab"
+        },
+        {
+          "label": "Use",
+          "value": "Precision Assembly, Light Maintenance, Automotive, Electronics And Warehousing"
+        }
+      ],
+      "ratings": {
+        "rating_1": 2,
+        "rating_2": 1,
+        "rating_3": 1
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Arc Forge TIG Welding Gloves",
       "published": true,
