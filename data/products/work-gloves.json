@@ -1927,6 +1927,82 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1295",
+      "title": "Impact Shield Goat Grain Driver Gloves with KEVLAR® Lining",
+      "published": true,
+      "featured": true,
+      "sub_category": "Driver Gloves",
+      "also_in": [
+        "Mechanic & Impact Gloves",
+        "Cut-Resistant Gloves"
+      ],
+      "tag": "New",
+      "spec": "Goat grain leather · TPE impact back · KEVLAR® lining",
+      "description": "A tough driver glove that combines the soft feel of goat grain leather with serious impact and cut protection. The smooth white goat grain shell stays supple and comfortable all day, while moulded TPE guards over the knuckles, fingers and thumb soften knocks and pinch-point hits on site. Inside, a KEVLAR® lining adds a strong layer of cut resistance without making the glove bulky. A padded knuckle panel, keystone thumb and shirred elastic wrist give a natural, secure fit, and the slip-on cuff with a bound edge makes it quick to pull on and long-lasting. Built for construction, oil and gas, rigging, warehousing and heavy handling where hands face both sharp edges and impacts.",
+      "images": [
+        "/assets/img/mx1295-front-w.webp",
+        "/assets/img/mx1295-side-w.webp",
+        "/assets/img/mx1295-palm-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "White / black",
+          "main": "#f2f2f2",
+          "trim": "#141414",
+          "image": "/assets/img/mx1295-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Soft goat grain leather palm and back",
+        "Moulded TPE guards on knuckles, fingers and thumb",
+        "KEVLAR® lining for added cut resistance",
+        "Keystone thumb, elastic wrist and slip-on cuff"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Material",
+          "value": "Goat grain leather palm and back"
+        },
+        {
+          "label": "Impact protection",
+          "value": "Moulded TPE guards on knuckles, fingers and thumb, padded knuckle panel"
+        },
+        {
+          "label": "Lining",
+          "value": "KEVLAR® lining"
+        },
+        {
+          "label": "Thumb",
+          "value": "Keystone thumb"
+        },
+        {
+          "label": "Wrist and cuff",
+          "value": "Shirred elastic wrist, slip-on cuff with bound edge"
+        },
+        {
+          "label": "Use",
+          "value": "Construction, oil and gas, rigging, warehousing and heavy handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 4,
+        "rating_2": 4,
+        "rating_3": 3
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Arc Forge TIG Welding Gloves",
       "published": true,
