@@ -154,6 +154,7 @@ html.intro-enter #hero .hslide.active .hproduct,html.intro-enter #hero .hslide.a
 .sus-mats{background:#fff}
 @media (max-width:980px){.sfc-grid,.smc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:620px){.sfc-grid,.smc-grid{grid-template-columns:1fr}.smc{aspect-ratio:4/3.4}}
+.cat-list .cl-tg,.cat-list .cl-pl{display:none!important}
 </style>
 <noscript><style>#mx-intro{display:none}</style></noscript>
 <script>
@@ -5506,8 +5507,7 @@ function MXBOOT(DATA){
         var sl = slugify(sub), items = colItems(sl), on = sl === cur, pid = 'clp-' + sl;
         return '<section class="cl-sub'+(on ? ' open' : '')+'"><div class="cl-row">'+
             '<a class="cl-st'+(on ? ' on' : '')+'" href="#collection-'+sl+'"'+(on ? ' aria-current="page"' : '')+'><span class="cl-ic" style="background:'+bg+'">'+(items[0] ? pimg(items.filter(function(q){ return q.images && q.images.length; })[0] || items[0], 0, 'cl-g') : '')+'</span><span>'+esc(sub)+'</span><small>'+items.length+'</small></a>'+
-            '<button class="cl-tg" type="button" aria-expanded="'+on+'" aria-controls="'+pid+'" aria-label="'+esc(sub)+'">'+CL_CHEV+'</button></div>'+
-          '<div class="cl-pl" id="'+pid+'"><ul>'+items.map(function(p){ return '<li><a href="#product-'+p.id+'"><span>'+esc(p.name)+'</span>'+(p.tag ? '<em>'+esc(p.tag)+'</em>' : '')+'</a></li>'; }).join('')+'</ul></div></section>';
+            '</div></section>';   // sub-categories only: no product drop-down under them
       }).join('')+'</div></div>';
   }
   function colListHTML(catName, cur){ return '<nav class="cat-list" aria-label="Category list" data-cat="'+(catName ? slugify(catName) : '')+'">'+clInner(catName, cur)+'</nav>'; }
