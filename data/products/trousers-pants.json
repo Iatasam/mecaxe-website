@@ -47,19 +47,19 @@
     },
     {
      "label": "Fabric",
-     "value": "Poly-cotton canvas, 300 gsm"
+     "value": "Polyester-Cotton Canvas, 300 gsm"
     },
     {
      "label": "Reinforcement",
-     "value": "Cordura® pocket edges"
+     "value": "Cordura® Pocket Edges"
     },
     {
      "label": "Pockets",
-     "value": "8, incl. 2 cargo"
+     "value": "8 Pockets Including Two Cargo"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -112,7 +112,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton-elastane canvas, 280 gsm"
+     "value": "Polyester-Cotton-Elastane Canvas, 280 gsm"
     },
     {
      "label": "Standard",
@@ -120,11 +120,11 @@
     },
     {
      "label": "Pockets",
-     "value": "8, incl. 2 cargo"
+     "value": "8 Pockets Including Two Cargo"
     },
     {
      "label": "Fit",
-     "value": "Athletic"
+     "value": "Athletic Fit"
     }
    ],
    "ratings": {
@@ -177,7 +177,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton ripstop, 240 gsm"
+     "value": "Polyester-Cotton Ripstop, 240 gsm"
     },
     {
      "label": "Standard",
@@ -185,11 +185,11 @@
     },
     {
      "label": "Pockets",
-     "value": "8, incl. 2 cargo"
+     "value": "8 Pockets Including Two Cargo"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -242,7 +242,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton canvas, 300 gsm with fleece lining"
+     "value": "Polyester-Cotton Canvas, 300 gsm, With Fleece Lining"
     },
     {
      "label": "Standard",
@@ -250,11 +250,11 @@
     },
     {
      "label": "Pockets",
-     "value": "8, incl. 2 cargo"
+     "value": "8 Pockets Including Two Cargo"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -307,7 +307,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton canvas, 300 gsm"
+     "value": "Polyester-Cotton Canvas, 300 gsm"
     },
     {
      "label": "Standard",
@@ -315,11 +315,11 @@
     },
     {
      "label": "Pockets",
-     "value": "8, incl. 2 cargo"
+     "value": "8 Pockets Including Two Cargo"
     },
     {
      "label": "Fit",
-     "value": "Slim, tapered"
+     "value": "Slim Tapered Fit"
     }
    ],
    "ratings": {
@@ -372,7 +372,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "100% cotton canvas, 340 gsm"
+     "value": "100% Cotton Canvas, 340 gsm"
     },
     {
      "label": "Standard",
@@ -380,11 +380,11 @@
     },
     {
      "label": "Pockets",
-     "value": "8, incl. 2 cargo"
+     "value": "8 Pockets Including Two Cargo"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -437,23 +437,23 @@
    "specs": [
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 14404 knee pads"
+     "value": "EN ISO 13688 · EN 14404 Knee Pads"
     },
     {
      "label": "Fabric",
-     "value": "Poly-cotton stretch canvas, 280 gsm"
+     "value": "Polyester-Cotton Stretch Canvas, 280 gsm"
     },
     {
      "label": "Knees",
-     "value": "Cordura®, pad pockets"
+     "value": "Cordura® Knees With Knee-Pad Pockets"
     },
     {
-     "label": "Holster pockets",
-     "value": "Detachable"
+     "label": "Holster Pockets",
+     "value": "Detachable Holster Pockets"
     },
     {
      "label": "Fit",
-     "value": "Ergonomic, stretch panels"
+     "value": "Ergonomic Fit With Stretch Panels"
     }
    ],
    "ratings": {
@@ -506,19 +506,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Polyamide-elastane stretch, 260 gsm"
+     "value": "Polyamide-Elastane Stretch, 260 gsm"
     },
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 14404 knee pads"
+     "value": "EN ISO 13688 · EN 14404 Knee Pads"
     },
     {
      "label": "Knees",
-     "value": "Cordura® reinforced"
+     "value": "Cordura® Reinforced Knees"
     },
     {
      "label": "Fit",
-     "value": "Ergonomic"
+     "value": "Ergonomic Fit"
     }
    ],
    "ratings": {
@@ -571,19 +571,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton stretch canvas, 280 gsm"
+     "value": "Polyester-Cotton Stretch Canvas, 280 gsm"
     },
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 14404 knee pads"
+     "value": "EN ISO 13688 · EN 14404 Knee Pads"
     },
     {
      "label": "Knees",
-     "value": "Cordura® reinforced"
+     "value": "Cordura® Reinforced Knees"
     },
     {
      "label": "Pockets",
-     "value": "12, incl. 2 holster"
+     "value": "12 Pockets Including Two Holster Pockets"
     }
    ],
    "ratings": {
@@ -636,19 +636,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton stretch canvas, 280 gsm"
+     "value": "Polyester-Cotton Stretch Canvas, 280 gsm"
     },
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 14404 knee pads"
+     "value": "EN ISO 13688 · EN 14404 Knee Pads"
     },
     {
      "label": "Knees",
-     "value": "Cordura® reinforced"
+     "value": "Cordura® Reinforced Knees"
     },
     {
      "label": "Pockets",
-     "value": "14, incl. tool loops"
+     "value": "14 Pockets Including Tool Loops"
     }
    ],
    "ratings": {
@@ -701,19 +701,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Stretch canvas with thermal lining"
+     "value": "Stretch Canvas With Thermal Lining"
     },
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 14404 knee pads"
+     "value": "EN ISO 13688 · EN 14404 Knee Pads"
     },
     {
      "label": "Knees",
-     "value": "Cordura® reinforced"
+     "value": "Cordura® Reinforced Knees"
     },
     {
      "label": "Fit",
-     "value": "Ergonomic"
+     "value": "Ergonomic Fit"
     }
    ],
    "ratings": {
@@ -766,19 +766,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton ripstop, 220 gsm"
+     "value": "Polyester-Cotton Ripstop, 220 gsm"
     },
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 14404 knee pads"
+     "value": "EN ISO 13688 · EN 14404 Knee Pads"
     },
     {
      "label": "Knees",
-     "value": "Cordura® reinforced"
+     "value": "Cordura® Reinforced Knees"
     },
     {
      "label": "Fit",
-     "value": "Ergonomic"
+     "value": "Ergonomic Fit"
     }
    ],
    "ratings": {
@@ -831,23 +831,23 @@
    "specs": [
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 14404 type 2"
+     "value": "EN ISO 13688 · EN 14404 Type 2"
     },
     {
      "label": "Fabric",
-     "value": "Poly-cotton canvas, 280 gsm"
+     "value": "Polyester-Cotton Canvas, 280 gsm"
     },
     {
      "label": "Knees",
-     "value": "Cordura® reinforced, pad pockets"
+     "value": "Cordura® Reinforced Knees With Knee-Pad Pockets"
     },
     {
      "label": "Pockets",
-     "value": "2 front, 2 back, 2 cargo"
+     "value": "Two Front, Two Rear And Two Cargo Pockets"
     },
     {
      "label": "Tape",
-     "value": "Reflective band"
+     "value": "Retroreflective Band"
     }
    ],
    "ratings": {
@@ -900,19 +900,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton canvas, 280 gsm"
+     "value": "Polyester-Cotton Canvas, 280 gsm"
     },
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 14404 type 2"
+     "value": "EN ISO 13688 · EN 14404 Type 2"
     },
     {
      "label": "Knees",
-     "value": "Double Cordura®, adjustable pad pockets"
+     "value": "Double-Layer Cordura® Knees With Adjustable Knee-Pad Pockets"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -965,19 +965,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton-elastane, 270 gsm"
+     "value": "Polyester-Cotton-Elastane, 270 gsm"
     },
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 14404 type 2"
+     "value": "EN ISO 13688 · EN 14404 Type 2"
     },
     {
      "label": "Knees",
-     "value": "Cordura® reinforced, pad pockets"
+     "value": "Cordura® Reinforced Knees With Knee-Pad Pockets"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -1030,19 +1030,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton canvas, 280 gsm"
+     "value": "Polyester-Cotton Canvas, 280 gsm"
     },
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 14404 type 2"
+     "value": "EN ISO 13688 · EN 14404 Type 2"
     },
     {
      "label": "Knees",
-     "value": "Coated Cordura®, pad pockets"
+     "value": "Coated Cordura® Knees With Knee-Pad Pockets"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -1095,19 +1095,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton canvas, 280 gsm"
+     "value": "Polyester-Cotton Canvas, 280 gsm"
     },
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 14404 type 2"
+     "value": "EN ISO 13688 · EN 14404 Type 2"
     },
     {
      "label": "Knees",
-     "value": "Cordura® reinforced, pad pockets"
+     "value": "Cordura® Reinforced Knees With Knee-Pad Pockets"
     },
     {
      "label": "Fit",
-     "value": "Regular, straight leg"
+     "value": "Regular Fit, Straight Leg"
     }
    ],
    "ratings": {
@@ -1160,19 +1160,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton canvas, 280 gsm"
+     "value": "Polyester-Cotton Canvas, 280 gsm"
     },
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 14404 type 2"
+     "value": "EN ISO 13688 · EN 14404 Type 2"
     },
     {
      "label": "Knees",
-     "value": "Cordura® reinforced, pad pockets"
+     "value": "Cordura® Reinforced Knees With Knee-Pad Pockets"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     }
    ],
    "ratings": {
@@ -1229,19 +1229,19 @@
     },
     {
      "label": "Fabric",
-     "value": "65/35 poly-cotton twill, 245 gsm"
+     "value": "65/35 Polyester-Cotton Twill, 245 gsm"
     },
     {
      "label": "Pockets",
-     "value": "Brush, rule, back"
+     "value": "Brush, Rule And Rear Pockets"
     },
     {
      "label": "Knees",
-     "value": "Double layer"
+     "value": "Double-Layer Knees"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -1294,7 +1294,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton-elastane, 240 gsm"
+     "value": "Polyester-Cotton-Elastane, 240 gsm"
     },
     {
      "label": "Standard",
@@ -1302,11 +1302,11 @@
     },
     {
      "label": "Pockets",
-     "value": "Brush, rule, back"
+     "value": "Brush, Rule And Rear Pockets"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -1359,7 +1359,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "65/35 poly-cotton twill, 245 gsm"
+     "value": "65/35 Polyester-Cotton Twill, 245 gsm"
     },
     {
      "label": "Standard",
@@ -1367,11 +1367,11 @@
     },
     {
      "label": "Pockets",
-     "value": "Bib, brush, rule"
+     "value": "Bib, Brush And Rule Pockets"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -1424,7 +1424,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "65/35 poly-cotton twill, 245 gsm"
+     "value": "65/35 Polyester-Cotton Twill, 245 gsm"
     },
     {
      "label": "Standard",
@@ -1432,11 +1432,11 @@
     },
     {
      "label": "Pockets",
-     "value": "Holster, brush, rule"
+     "value": "Holster, Brush And Rule Pockets"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -1489,7 +1489,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton twill, 200 gsm"
+     "value": "Polyester-Cotton Twill, 200 gsm"
     },
     {
      "label": "Standard",
@@ -1497,11 +1497,11 @@
     },
     {
      "label": "Pockets",
-     "value": "Brush, rule, back"
+     "value": "Brush, Rule And Rear Pockets"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -1554,7 +1554,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Cotton canvas, 300 gsm"
+     "value": "Cotton Canvas, 300 gsm"
     },
     {
      "label": "Standard",
@@ -1562,11 +1562,11 @@
     },
     {
      "label": "Pockets",
-     "value": "Brush, rule, back"
+     "value": "Brush, Rule And Rear Pockets"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -1617,7 +1617,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "250 gsm hi-vis polyester twill, 2-way stretch navy twill"
+     "value": "250 gsm High-Visibility Polyester Twill With Two-Way Stretch Navy Twill"
     },
     {
      "label": "Standard",
@@ -1625,19 +1625,19 @@
     },
     {
      "label": "Knees",
-     "value": "Reinforced navy panels, bottom-loading pad pockets"
+     "value": "Reinforced Navy Panels With Bottom-Loading Knee-Pad Pockets"
     },
     {
      "label": "Pockets",
-     "value": "Zipped bib, chest flap, zipped thigh cargo, back"
+     "value": "Zipped Bib, Chest Flap, Zipped Thigh Cargo And Rear Pockets"
     },
     {
      "label": "Braces",
-     "value": "Adjustable elastic straps with quick-release clips"
+     "value": "Adjustable Elastic Braces With Quick-Release Clips"
     },
     {
      "label": "Tape",
-     "value": "Segmented reflective tape, bib and legs"
+     "value": "Segmented Retroreflective Tape On Bib And Legs"
     }
    ],
    "ratings": {
@@ -1688,7 +1688,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "250 gsm hi-vis polyester twill, 2-way stretch navy twill"
+     "value": "250 gsm High-Visibility Polyester Twill With Two-Way Stretch Navy Twill"
     },
     {
      "label": "Standard",
@@ -1696,19 +1696,19 @@
     },
     {
      "label": "Knees",
-     "value": "Reinforced navy panels, bottom-loading pad pockets"
+     "value": "Reinforced Navy Panels With Bottom-Loading Knee-Pad Pockets"
     },
     {
      "label": "Pockets",
-     "value": "Zipped bib, chest flap, zipped thigh cargo, back"
+     "value": "Zipped Bib, Chest Flap, Zipped Thigh Cargo And Rear Pockets"
     },
     {
      "label": "Braces",
-     "value": "Adjustable elastic straps with quick-release clips"
+     "value": "Adjustable Elastic Braces With Quick-Release Clips"
     },
     {
      "label": "Tape",
-     "value": "Segmented reflective tape, bib and legs"
+     "value": "Segmented Retroreflective Tape On Bib And Legs"
     }
    ],
    "ratings": {
@@ -1762,7 +1762,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Inherent FR hi-vis blend: 60% modacrylic, 39% cotton, 1% antistatic fibre, 300 gsm"
+     "value": "Inherently Flame-Resistant High-Visibility Blend: 60% Modacrylic, 39% Cotton, 1% Antistatic Fibre, 300 gsm"
     },
     {
      "label": "Standard",
@@ -1770,19 +1770,19 @@
     },
     {
      "label": "Tape",
-     "value": "FR reflective tape, 2 bands per leg"
+     "value": "Flame-Retardant Retroreflective Tape, Two Bands Per Leg"
     },
     {
      "label": "Braces",
-     "value": "Adjustable elastic straps with buckles"
+     "value": "Adjustable Elastic Braces With Buckles"
     },
     {
      "label": "Pockets",
-     "value": "Bib with pen slots, hip, thigh cargo, back"
+     "value": "Bib With Pen Slots, Hip, Thigh Cargo And Rear Pockets"
     },
     {
      "label": "Thread",
-     "value": "Inherent FR thread throughout"
+     "value": "Inherently Flame-Resistant Thread Throughout"
     }
    ],
    "ratings": {
@@ -1833,19 +1833,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Heavy cotton canvas with waxed finish, olive canvas lower legs"
+     "value": "Heavyweight Waxed Cotton Canvas With Olive Canvas Lower Legs"
     },
     {
      "label": "Braces",
-     "value": "Elastic cotton, cross-back, bridle leather tabs, adjustable"
+     "value": "Elasticated Cotton Cross-Back Braces With Bridle Leather Tabs, Adjustable"
     },
     {
      "label": "Fit",
-     "value": "Generous cut with gusseted sides, made for layering"
+     "value": "Generous Cut With Gusseted Sides, Designed For Layering"
     },
     {
      "label": "Pockets",
-     "value": "Bib with flap and snap, 2 hand, 2 cargo with flaps, 2 back with flaps"
+     "value": "Bib Pocket With Snap Flap, Two Hand, Two Cargo With Flaps, Two Rear With Flaps"
     },
     {
      "label": "Standard",
@@ -1908,27 +1908,27 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "12 oz (approx. 400 gsm) ringspun cotton duck canvas"
+     "value": "12 oz (Approx. 400 gsm) Ring-Spun Cotton Duck Canvas"
     },
     {
      "label": "Lining",
-     "value": "Quilted polyester insulation"
+     "value": "Quilted Polyester Insulation"
     },
     {
      "label": "Closure",
-     "value": "Brass YKK front zip with snap at the top"
+     "value": "Brass YKK Front Zip With Snap At The Top"
     },
     {
      "label": "Braces",
-     "value": "Adjustable canvas straps with brass slides and swivel clips"
+     "value": "Adjustable Canvas Braces With Brass Slides And Swivel Clips"
     },
     {
      "label": "Legs",
-     "value": "Full-length side zips with snap storm flaps"
+     "value": "Full-Length Side Zips With Snap Storm Flaps"
     },
     {
      "label": "Pockets",
-     "value": "2 bib chest, zipped bib, 2 hand, 2 back, ruler pocket, hammer loop"
+     "value": "Two Bib Chest, Zipped Bib, Two Hand, Two Rear, Ruler Pocket And Hammer Loop"
     },
     {
      "label": "Standard",
@@ -1989,19 +1989,19 @@
     },
     {
      "label": "Fabric",
-     "value": "Poly-cotton canvas, 280 gsm"
+     "value": "Polyester-Cotton Canvas, 280 gsm"
     },
     {
      "label": "Braces",
-     "value": "Adjustable, elastic"
+     "value": "Adjustable Elastic Braces"
     },
     {
      "label": "Knees",
-     "value": "Double layer"
+     "value": "Double-Layer Knees"
     },
     {
      "label": "Pockets",
-     "value": "Bib, hip, back, rule"
+     "value": "Bib, Hip, Rear And Rule Pockets"
     }
    ],
    "ratings": {
@@ -2054,7 +2054,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton-elastane, 270 gsm"
+     "value": "Polyester-Cotton-Elastane, 270 gsm"
     },
     {
      "label": "Standard",
@@ -2062,11 +2062,11 @@
     },
     {
      "label": "Knees",
-     "value": "Double layer, pad pockets"
+     "value": "Double-Layer Knees With Knee-Pad Pockets"
     },
     {
      "label": "Pockets",
-     "value": "Bib, hip, back, rule"
+     "value": "Bib, Hip, Rear And Rule Pockets"
     }
    ],
    "ratings": {
@@ -2119,7 +2119,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton canvas, 280 gsm"
+     "value": "Polyester-Cotton Canvas, 280 gsm"
     },
     {
      "label": "Standard",
@@ -2127,11 +2127,11 @@
     },
     {
      "label": "Knees",
-     "value": "Double layer, pad pockets"
+     "value": "Double-Layer Knees With Knee-Pad Pockets"
     },
     {
      "label": "Pockets",
-     "value": "Bib, holster, hip, rule"
+     "value": "Bib, Holster, Hip And Rule Pockets"
     }
    ],
    "ratings": {
@@ -2184,7 +2184,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Polyester oxford, padded"
+     "value": "Padded Polyester Oxford"
     },
     {
      "label": "Standard",
@@ -2192,11 +2192,11 @@
     },
     {
      "label": "Knees",
-     "value": "Double layer, pad pockets"
+     "value": "Double-Layer Knees With Knee-Pad Pockets"
     },
     {
      "label": "Pockets",
-     "value": "Bib, hip, back, rule"
+     "value": "Bib, Hip, Rear And Rule Pockets"
     }
    ],
    "ratings": {
@@ -2249,7 +2249,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton canvas, 280 gsm"
+     "value": "Polyester-Cotton Canvas, 280 gsm"
     },
     {
      "label": "Standard",
@@ -2257,11 +2257,11 @@
     },
     {
      "label": "Knees",
-     "value": "Double layer, pad pockets"
+     "value": "Double-Layer Knees With Knee-Pad Pockets"
     },
     {
      "label": "Pockets",
-     "value": "Bib, hip, back, rule"
+     "value": "Bib, Hip, Rear And Rule Pockets"
     }
    ],
    "ratings": {
@@ -2314,7 +2314,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "100% cotton drill, 300 gsm"
+     "value": "100% Cotton Drill, 300 gsm"
     },
     {
      "label": "Standard",
@@ -2322,11 +2322,11 @@
     },
     {
      "label": "Knees",
-     "value": "Double layer, pad pockets"
+     "value": "Double-Layer Knees With Knee-Pad Pockets"
     },
     {
      "label": "Pockets",
-     "value": "Bib, hip, back, rule"
+     "value": "Bib, Hip, Rear And Rule Pockets"
     }
    ],
    "ratings": {

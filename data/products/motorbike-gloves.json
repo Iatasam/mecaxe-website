@@ -44,19 +44,19 @@
     },
     {
      "label": "Leather",
-     "value": "Goat and cowhide"
+     "value": "Goatskin And Cowhide"
     },
     {
      "label": "Knuckles",
-     "value": "Hard shell guard"
+     "value": "Hard-Shell Knuckle Guard"
     },
     {
      "label": "Cuff",
-     "value": "Gauntlet with closure"
+     "value": "Gauntlet Cuff With Closure"
     },
     {
      "label": "Palm",
-     "value": "Double layer"
+     "value": "Double-Layer Palm"
     }
    ],
    "ratings": {
@@ -110,15 +110,15 @@
     },
     {
      "label": "Leather",
-     "value": "Kangaroo and cowhide"
+     "value": "Kangaroo And Cowhide"
     },
     {
      "label": "Knuckles",
-     "value": "Hard shell guard"
+     "value": "Hard-Shell Knuckle Guard"
     },
     {
      "label": "Palm",
-     "value": "Double layer, sliders"
+     "value": "Double-Layer Palm With Sliders"
     }
    ],
    "ratings": {
@@ -172,15 +172,15 @@
     },
     {
      "label": "Leather",
-     "value": "Goat and cowhide"
+     "value": "Goatskin And Cowhide"
     },
     {
      "label": "Knuckles",
-     "value": "Titanium sliders"
+     "value": "Titanium Knuckle Sliders"
     },
     {
      "label": "Palm",
-     "value": "Double layer, sliders"
+     "value": "Double-Layer Palm With Sliders"
     }
    ],
    "ratings": {
@@ -234,15 +234,15 @@
     },
     {
      "label": "Leather",
-     "value": "Goat and cowhide"
+     "value": "Goatskin And Cowhide"
     },
     {
      "label": "Knuckles",
-     "value": "Hard shell guard"
+     "value": "Hard-Shell Knuckle Guard"
     },
     {
      "label": "Palm",
-     "value": "Double layer, sliders"
+     "value": "Double-Layer Palm With Sliders"
     }
    ],
    "ratings": {
@@ -296,15 +296,15 @@
     },
     {
      "label": "Leather",
-     "value": "Perforated goatskin"
+     "value": "Perforated Goatskin"
     },
     {
      "label": "Knuckles",
-     "value": "Hard shell guard"
+     "value": "Hard-Shell Knuckle Guard"
     },
     {
      "label": "Palm",
-     "value": "Double layer, sliders"
+     "value": "Double-Layer Palm With Sliders"
     }
    ],
    "ratings": {
@@ -358,15 +358,15 @@
     },
     {
      "label": "Leather",
-     "value": "Goatskin, women's fit"
+     "value": "Goatskin, Women's Fit"
     },
     {
      "label": "Knuckles",
-     "value": "Hard shell guard"
+     "value": "Hard-Shell Knuckle Guard"
     },
     {
      "label": "Palm",
-     "value": "Double layer, sliders"
+     "value": "Double-Layer Palm With Sliders"
     }
    ],
    "ratings": {
@@ -420,15 +420,15 @@
     },
     {
      "label": "Shell",
-     "value": "Full-grain cowhide"
+     "value": "Full-Grain Cowhide"
     },
     {
      "label": "Insert",
-     "value": "Waterproof"
+     "value": "Waterproof Breathable Insert"
     },
     {
      "label": "Cuff",
-     "value": "Medium gauntlet"
+     "value": "Medium Gauntlet Cuff"
     }
    ],
    "ratings": {
@@ -482,15 +482,15 @@
     },
     {
      "label": "Shell",
-     "value": "Leather and textile"
+     "value": "Leather And Technical Textile"
     },
     {
      "label": "Insert",
-     "value": "Waterproof, breathable"
+     "value": "Waterproof Breathable Insert"
     },
     {
      "label": "Cuff",
-     "value": "Medium gauntlet"
+     "value": "Medium Gauntlet Cuff"
     }
    ],
    "ratings": {
@@ -544,15 +544,15 @@
     },
     {
      "label": "Shell",
-     "value": "Leather and textile"
+     "value": "Leather And Technical Textile"
     },
     {
      "label": "Insert",
-     "value": "Waterproof"
+     "value": "Waterproof Breathable Insert"
     },
     {
      "label": "Cuff",
-     "value": "Short"
+     "value": "Short Cuff"
     }
    ],
    "ratings": {
@@ -606,15 +606,15 @@
     },
     {
      "label": "Shell",
-     "value": "Leather and textile"
+     "value": "Leather And Technical Textile"
     },
     {
      "label": "Insert",
-     "value": "Waterproof"
+     "value": "Waterproof Breathable Insert"
     },
     {
      "label": "Cuff",
-     "value": "Medium gauntlet, visor wiper"
+     "value": "Medium Gauntlet Cuff With Visor Wiper"
     }
    ],
    "ratings": {
@@ -668,15 +668,15 @@
     },
     {
      "label": "Shell",
-     "value": "Leather and textile, women's fit"
+     "value": "Leather And Technical Textile, Women's Fit"
     },
     {
      "label": "Insert",
-     "value": "Waterproof"
+     "value": "Waterproof Breathable Insert"
     },
     {
      "label": "Cuff",
-     "value": "Medium gauntlet"
+     "value": "Medium Gauntlet Cuff"
     }
    ],
    "ratings": {
@@ -730,15 +730,15 @@
     },
     {
      "label": "Leather",
-     "value": "Perforated goatskin"
+     "value": "Perforated Goatskin"
     },
     {
      "label": "Knuckles",
-     "value": "Padded guard"
+     "value": "Padded Knuckle Guard"
     },
     {
      "label": "Cuff",
-     "value": "Short, hook and loop"
+     "value": "Short Cuff With Hook-And-Loop Closure"
     },
     {
      "label": "Season",
@@ -796,11 +796,11 @@
     },
     {
      "label": "Shell",
-     "value": "Polyester mesh, leather palm"
+     "value": "Polyester Mesh With Leather Palm"
     },
     {
      "label": "Knuckles",
-     "value": "Padded guard"
+     "value": "Padded Knuckle Guard"
     },
     {
      "label": "Season",
@@ -858,11 +858,11 @@
     },
     {
      "label": "Shell",
-     "value": "Perforated goatskin"
+     "value": "Perforated Goatskin"
     },
     {
      "label": "Knuckles",
-     "value": "Padded guard"
+     "value": "Padded Knuckle Guard"
     },
     {
      "label": "Season",
@@ -920,11 +920,11 @@
     },
     {
      "label": "Shell",
-     "value": "Perforated leather and mesh"
+     "value": "Perforated Leather And Mesh"
     },
     {
      "label": "Knuckles",
-     "value": "Padded guard"
+     "value": "Padded Knuckle Guard"
     },
     {
      "label": "Season",
@@ -982,11 +982,11 @@
     },
     {
      "label": "Shell",
-     "value": "Perforated cowhide"
+     "value": "Perforated Cowhide"
     },
     {
      "label": "Knuckles",
-     "value": "Padded guard"
+     "value": "Padded Knuckle Guard"
     },
     {
      "label": "Season",
@@ -1044,11 +1044,11 @@
     },
     {
      "label": "Shell",
-     "value": "Mesh and leather, women's fit"
+     "value": "Mesh And Leather, Women's Fit"
     },
     {
      "label": "Knuckles",
-     "value": "Padded guard"
+     "value": "Padded Knuckle Guard"
     },
     {
      "label": "Season",
@@ -1108,19 +1108,19 @@
     },
     {
      "label": "Shell",
-     "value": "Leather and textile"
+     "value": "Leather And Technical Textile"
     },
     {
      "label": "Insert",
-     "value": "Waterproof"
+     "value": "Waterproof Breathable Insert"
     },
     {
      "label": "Insulation",
-     "value": "Thermal lining"
+     "value": "Thermal Lining"
     },
     {
      "label": "Cuff",
-     "value": "Long gauntlet"
+     "value": "Long Gauntlet Cuff"
     }
    ],
    "ratings": {
@@ -1174,15 +1174,15 @@
     },
     {
      "label": "Shell",
-     "value": "Leather and textile"
+     "value": "Leather And Technical Textile"
     },
     {
      "label": "Insert",
-     "value": "Waterproof"
+     "value": "Waterproof Breathable Insert"
     },
     {
      "label": "Insulation",
-     "value": "Heavy thermal lining"
+     "value": "Heavyweight Thermal Lining"
     }
    ],
    "ratings": {
@@ -1236,15 +1236,15 @@
     },
     {
      "label": "Shell",
-     "value": "Full-grain cowhide"
+     "value": "Full-Grain Cowhide"
     },
     {
      "label": "Insert",
-     "value": "Waterproof"
+     "value": "Waterproof Breathable Insert"
     },
     {
      "label": "Insulation",
-     "value": "Thermal lining"
+     "value": "Thermal Lining"
     }
    ],
    "ratings": {
@@ -1298,15 +1298,15 @@
     },
     {
      "label": "Shell",
-     "value": "Textile, lobster style"
+     "value": "Technical Textile, Lobster-Style Construction"
     },
     {
      "label": "Insert",
-     "value": "Waterproof"
+     "value": "Waterproof Breathable Insert"
     },
     {
      "label": "Insulation",
-     "value": "Thermal lining"
+     "value": "Thermal Lining"
     }
    ],
    "ratings": {
@@ -1360,15 +1360,15 @@
     },
     {
      "label": "Shell",
-     "value": "Leather and textile"
+     "value": "Leather And Technical Textile"
     },
     {
      "label": "Insert",
-     "value": "Laminated waterproof"
+     "value": "Laminated Waterproof Insert"
     },
     {
      "label": "Insulation",
-     "value": "Thermal lining"
+     "value": "Thermal Lining"
     }
    ],
    "ratings": {
@@ -1422,15 +1422,15 @@
     },
     {
      "label": "Shell",
-     "value": "Leather and textile, women's fit"
+     "value": "Leather And Technical Textile, Women's Fit"
     },
     {
      "label": "Insert",
-     "value": "Waterproof"
+     "value": "Waterproof Breathable Insert"
     },
     {
      "label": "Insulation",
-     "value": "Thermal lining"
+     "value": "Thermal Lining"
     }
    ],
    "ratings": {

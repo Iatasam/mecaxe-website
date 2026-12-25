@@ -49,11 +49,11 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "65/35 poly-cotton, 140 gsm"
+     "value": "65/35 Polyester-Cotton, 140 gsm"
     },
     {
-     "label": "Minimum order",
-     "value": "100 pieces per colour"
+     "label": "Minimum Order",
+     "value": "100 Pieces Per Colour"
     }
    ],
    "ratings": {
@@ -107,7 +107,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton ripstop, 220 gsm"
+     "value": "Polyester-Cotton Ripstop, 220 gsm"
     }
    ],
    "ratings": {
@@ -160,7 +160,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "3-layer softshell, 10,000 mm"
+     "value": "Three-Layer Softshell, 10,000 mm"
     }
    ],
    "ratings": {

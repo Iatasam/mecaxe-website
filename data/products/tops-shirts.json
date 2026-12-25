@@ -53,19 +53,19 @@
     },
     {
      "label": "Fabric",
-     "value": "65/35 poly-cotton pique, 220 gsm"
+     "value": "65/35 Polyester-Cotton Piqué, 220 gsm"
     },
     {
      "label": "Collar",
-     "value": "Knitted"
+     "value": "Knitted Collar"
     },
     {
      "label": "Placket",
-     "value": "3 buttons"
+     "value": "Three-Button Placket"
     },
     {
      "label": "Branding",
-     "value": "Embroidery or print"
+     "value": "Embroidery Or Print Branding"
     }
    ],
    "ratings": {
@@ -118,7 +118,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "100% cotton pique, 220 gsm"
+     "value": "100% Cotton Piqué, 220 gsm"
     },
     {
      "label": "Standard",
@@ -126,11 +126,11 @@
     },
     {
      "label": "Collar",
-     "value": "Knitted"
+     "value": "Knitted Collar"
     },
     {
      "label": "Branding",
-     "value": "Embroidery or print"
+     "value": "Embroidery Or Print Branding"
     }
    ],
    "ratings": {
@@ -183,7 +183,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Polyester bird-eye, 160 gsm"
+     "value": "Polyester Bird-Eye, 160 gsm"
     },
     {
      "label": "Standard",
@@ -191,11 +191,11 @@
     },
     {
      "label": "Collar",
-     "value": "Knitted"
+     "value": "Knitted Collar"
     },
     {
      "label": "Branding",
-     "value": "Embroidery or print"
+     "value": "Embroidery Or Print Branding"
     }
    ],
    "ratings": {
@@ -248,7 +248,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "65/35 poly-cotton pique, 220 gsm"
+     "value": "65/35 Polyester-Cotton Piqué, 220 gsm"
     },
     {
      "label": "Standard",
@@ -256,11 +256,11 @@
     },
     {
      "label": "Collar",
-     "value": "Knitted"
+     "value": "Knitted Collar"
     },
     {
      "label": "Sleeves",
-     "value": "Long, ribbed cuffs"
+     "value": "Long Sleeves With Ribbed Cuffs"
     }
    ],
    "ratings": {
@@ -313,7 +313,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "65/35 poly-cotton pique, 220 gsm"
+     "value": "65/35 Polyester-Cotton Piqué, 220 gsm"
     },
     {
      "label": "Standard",
@@ -321,11 +321,11 @@
     },
     {
      "label": "Collar",
-     "value": "Knitted"
+     "value": "Knitted Collar"
     },
     {
      "label": "Pockets",
-     "value": "Chest with pen slot"
+     "value": "Chest Pocket With Pen Slot"
     }
    ],
    "ratings": {
@@ -378,7 +378,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Poly-cotton pique, two-tone"
+     "value": "Two-Tone Polyester-Cotton Piqué"
     },
     {
      "label": "Standard",
@@ -386,11 +386,11 @@
     },
     {
      "label": "Collar",
-     "value": "Knitted"
+     "value": "Knitted Collar"
     },
     {
      "label": "Branding",
-     "value": "Embroidery or print"
+     "value": "Embroidery Or Print Branding"
     }
    ],
    "ratings": {
@@ -453,19 +453,19 @@
     },
     {
      "label": "Fabric",
-     "value": "100% ring-spun cotton, 240 gsm"
+     "value": "100% Ring-Spun Cotton, 240 gsm"
     },
     {
      "label": "Neck",
-     "value": "Ribbed crew"
+     "value": "Ribbed Crew Neck"
     },
     {
      "label": "Hems",
-     "value": "Twin-needle"
+     "value": "Twin-Needle Hems"
     },
     {
      "label": "Branding",
-     "value": "Print or embroidery"
+     "value": "Print Or Embroidery Branding"
     }
    ],
    "ratings": {
@@ -518,7 +518,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "100% ring-spun cotton, 240 gsm"
+     "value": "100% Ring-Spun Cotton, 240 gsm"
     },
     {
      "label": "Standard",
@@ -526,11 +526,11 @@
     },
     {
      "label": "Neck",
-     "value": "Ribbed crew"
+     "value": "Ribbed Crew Neck"
     },
     {
      "label": "Pockets",
-     "value": "Chest"
+     "value": "Chest Pocket"
     }
    ],
    "ratings": {
@@ -583,7 +583,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "100% ring-spun cotton, 240 gsm"
+     "value": "100% Ring-Spun Cotton, 240 gsm"
     },
     {
      "label": "Standard",
@@ -591,11 +591,11 @@
     },
     {
      "label": "Neck",
-     "value": "Ribbed crew"
+     "value": "Ribbed Crew Neck"
     },
     {
      "label": "Sleeves",
-     "value": "Long, ribbed cuffs"
+     "value": "Long Sleeves With Ribbed Cuffs"
     }
    ],
    "ratings": {
@@ -648,7 +648,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "100% cotton, 280 gsm"
+     "value": "100% Cotton, 280 gsm"
     },
     {
      "label": "Standard",
@@ -656,11 +656,11 @@
     },
     {
      "label": "Neck",
-     "value": "Ribbed crew"
+     "value": "Ribbed Crew Neck"
     },
     {
      "label": "Branding",
-     "value": "Print or embroidery"
+     "value": "Print Or Embroidery Branding"
     }
    ],
    "ratings": {
@@ -713,7 +713,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Polyester-cotton, 180 gsm"
+     "value": "Polyester-Cotton, 180 gsm"
     },
     {
      "label": "Standard",
@@ -721,11 +721,11 @@
     },
     {
      "label": "Neck",
-     "value": "Ribbed crew"
+     "value": "Ribbed Crew Neck"
     },
     {
      "label": "Branding",
-     "value": "Print or embroidery"
+     "value": "Print Or Embroidery Branding"
     }
    ],
    "ratings": {
@@ -778,7 +778,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "100% ring-spun cotton, 240 gsm"
+     "value": "100% Ring-Spun Cotton, 240 gsm"
     },
     {
      "label": "Standard",
@@ -786,11 +786,11 @@
     },
     {
      "label": "Neck",
-     "value": "Ribbed V-neck"
+     "value": "Ribbed V-Neck"
     },
     {
      "label": "Branding",
-     "value": "Print or embroidery"
+     "value": "Print Or Embroidery Branding"
     }
    ],
    "ratings": {
@@ -847,19 +847,19 @@
     },
     {
      "label": "Fabric",
-     "value": "65/35 poly-cotton fleece, 300 gsm"
+     "value": "65/35 Polyester-Cotton Fleece, 300 gsm"
     },
     {
      "label": "Hood",
-     "value": "Lined, drawcord"
+     "value": "Lined Hood With Drawcord"
     },
     {
      "label": "Pocket",
-     "value": "Kangaroo"
+     "value": "Kangaroo Pocket"
     },
     {
      "label": "Cuffs",
-     "value": "Ribbed"
+     "value": "Ribbed Cuffs"
     }
    ],
    "ratings": {
@@ -912,7 +912,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "65/35 poly-cotton fleece, 300 gsm"
+     "value": "65/35 Polyester-Cotton Fleece, 300 gsm"
     },
     {
      "label": "Standard",
@@ -920,11 +920,11 @@
     },
     {
      "label": "Pocket",
-     "value": "Kangaroo"
+     "value": "Kangaroo Pocket"
     },
     {
      "label": "Closure",
-     "value": "Full zip"
+     "value": "Full-Length Zip"
     }
    ],
    "ratings": {
@@ -977,7 +977,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "65/35 poly-cotton fleece, 300 gsm"
+     "value": "65/35 Polyester-Cotton Fleece, 300 gsm"
     },
     {
      "label": "Standard",
@@ -985,11 +985,11 @@
     },
     {
      "label": "Pocket",
-     "value": "Kangaroo"
+     "value": "Kangaroo Pocket"
     },
     {
      "label": "Neck",
-     "value": "Crew"
+     "value": "Crew Neck"
     }
    ],
    "ratings": {
@@ -1042,7 +1042,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "65/35 poly-cotton fleece, 300 gsm"
+     "value": "65/35 Polyester-Cotton Fleece, 300 gsm"
     },
     {
      "label": "Standard",
@@ -1050,11 +1050,11 @@
     },
     {
      "label": "Pocket",
-     "value": "Kangaroo"
+     "value": "Kangaroo Pocket"
     },
     {
      "label": "Closure",
-     "value": "1/4 zip"
+     "value": "Quarter-Zip Closure"
     }
    ],
    "ratings": {
@@ -1107,7 +1107,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Fleece with sherpa lining"
+     "value": "Fleece With Sherpa Lining"
     },
     {
      "label": "Standard",
@@ -1115,11 +1115,11 @@
     },
     {
      "label": "Pocket",
-     "value": "Kangaroo"
+     "value": "Kangaroo Pocket"
     },
     {
      "label": "Cuffs",
-     "value": "Ribbed"
+     "value": "Ribbed Cuffs"
     }
    ],
    "ratings": {
@@ -1172,7 +1172,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "65/35 poly-cotton fleece, 300 gsm"
+     "value": "65/35 Polyester-Cotton Fleece, 300 gsm"
     },
     {
      "label": "Standard",
@@ -1180,11 +1180,11 @@
     },
     {
      "label": "Pocket",
-     "value": "Kangaroo"
+     "value": "Kangaroo Pocket"
     },
     {
      "label": "Finish",
-     "value": "Water-repellent"
+     "value": "Water-Repellent Finish"
     }
    ],
    "ratings": {
@@ -1241,19 +1241,19 @@
     },
     {
      "label": "Fabric",
-     "value": "100% cotton flannel, 180 gsm"
+     "value": "100% Cotton Flannel, 180 gsm"
     },
     {
      "label": "Pockets",
-     "value": "2 chest, button flaps"
+     "value": "Two Chest Pockets With Button Flaps"
     },
     {
      "label": "Cuffs",
-     "value": "Buttoned"
+     "value": "Buttoned Cuffs"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -1306,7 +1306,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "100% cotton flannel, 240 gsm"
+     "value": "100% Cotton Flannel, 240 gsm"
     },
     {
      "label": "Standard",
@@ -1314,11 +1314,11 @@
     },
     {
      "label": "Pockets",
-     "value": "2 chest, button flaps"
+     "value": "Two Chest Pockets With Button Flaps"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -1371,7 +1371,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Cotton flannel with quilted lining"
+     "value": "Cotton Flannel With Quilted Lining"
     },
     {
      "label": "Standard",
@@ -1379,11 +1379,11 @@
     },
     {
      "label": "Pockets",
-     "value": "2 chest, button flaps"
+     "value": "Two Chest Pockets With Button Flaps"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -1436,7 +1436,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Cotton flannel with sherpa lining"
+     "value": "Cotton Flannel With Sherpa Lining"
     },
     {
      "label": "Standard",
@@ -1444,11 +1444,11 @@
     },
     {
      "label": "Pockets",
-     "value": "2 chest, button flaps"
+     "value": "Two Chest Pockets With Button Flaps"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -1501,7 +1501,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Cotton twill, 150 gsm"
+     "value": "Cotton Twill, 150 gsm"
     },
     {
      "label": "Standard",
@@ -1509,11 +1509,11 @@
     },
     {
      "label": "Pockets",
-     "value": "2 chest, button flaps"
+     "value": "Two Chest Pockets With Button Flaps"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -1566,7 +1566,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "100% cotton flannel, 180 gsm"
+     "value": "100% Cotton Flannel, 180 gsm"
     },
     {
      "label": "Standard",
@@ -1574,11 +1574,11 @@
     },
     {
      "label": "Pockets",
-     "value": "2 chest, button flaps"
+     "value": "Two Chest Pockets With Button Flaps"
     },
     {
      "label": "Hood",
-     "value": "Fleece-lined"
+     "value": "Fleece-Lined Hood"
     }
    ],
    "ratings": {

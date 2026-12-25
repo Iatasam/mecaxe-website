@@ -47,19 +47,19 @@
     },
     {
      "label": "Trigger",
-     "value": "Electronic sensor"
+     "value": "Electronic Crash-Detection Sensor Trigger"
     },
     {
      "label": "Coverage",
-     "value": "Neck, chest, back"
+     "value": "Full Neck, Chest And Spinal Coverage"
     },
     {
      "label": "Power",
-     "value": "Rechargeable battery"
+     "value": "Integrated Rechargeable Lithium Battery"
     },
     {
      "label": "Wear",
-     "value": "Under or over the jacket"
+     "value": "Worn Beneath Or Over The Riding Jacket"
     }
    ],
    "ratings": {
@@ -116,15 +116,15 @@
     },
     {
      "label": "Trigger",
-     "value": "Electronic sensor"
+     "value": "Electronic Crash-Detection Sensor Trigger"
     },
     {
      "label": "Coverage",
-     "value": "Neck, chest, back, hips"
+     "value": "Extended Neck, Chest, Spine And Hip Coverage"
     },
     {
      "label": "Power",
-     "value": "Rechargeable battery"
+     "value": "Integrated Rechargeable Lithium Battery"
     }
    ],
    "ratings": {
@@ -181,15 +181,15 @@
     },
     {
      "label": "Trigger",
-     "value": "Electronic sensor"
+     "value": "Electronic Crash-Detection Sensor Trigger"
     },
     {
      "label": "Coverage",
-     "value": "Neck, chest, back"
+     "value": "Full Neck, Chest And Spinal Coverage"
     },
     {
      "label": "Power",
-     "value": "Rechargeable, 25 h"
+     "value": "Rechargeable Battery, Approx. 25 h Operating Time"
     }
    ],
    "ratings": {
@@ -246,15 +246,15 @@
     },
     {
      "label": "Trigger",
-     "value": "Electronic sensor"
+     "value": "Electronic Crash-Detection Sensor Trigger"
     },
     {
      "label": "Coverage",
-     "value": "Neck, chest, back"
+     "value": "Full Neck, Chest And Spinal Coverage"
     },
     {
      "label": "Power",
-     "value": "Rechargeable battery"
+     "value": "Integrated Rechargeable Lithium Battery"
     }
    ],
    "ratings": {
@@ -311,15 +311,15 @@
     },
     {
      "label": "Trigger",
-     "value": "Electronic sensor"
+     "value": "Electronic Crash-Detection Sensor Trigger"
     },
     {
      "label": "Coverage",
-     "value": "Neck, chest, back"
+     "value": "Full Neck, Chest And Spinal Coverage"
     },
     {
      "label": "Power",
-     "value": "Rechargeable battery"
+     "value": "Integrated Rechargeable Lithium Battery"
     }
    ],
    "ratings": {
@@ -376,15 +376,15 @@
     },
     {
      "label": "Trigger",
-     "value": "Electronic sensor"
+     "value": "Electronic Crash-Detection Sensor Trigger"
     },
     {
      "label": "Coverage",
-     "value": "Neck, chest, back"
+     "value": "Full Neck, Chest And Spinal Coverage"
     },
     {
      "label": "Power",
-     "value": "Rechargeable battery"
+     "value": "Integrated Rechargeable Lithium Battery"
     }
    ],
    "ratings": {
@@ -441,19 +441,19 @@
     },
     {
      "label": "Trigger",
-     "value": "Lanyard to bike"
+     "value": "Mechanical Lanyard Tethered To The Motorcycle"
     },
     {
      "label": "Coverage",
-     "value": "Neck, chest, back"
+     "value": "Full Neck, Chest And Spinal Coverage"
     },
     {
      "label": "Cartridge",
-     "value": "Replaceable CO2"
+     "value": "Replaceable CO2 Inflation Cartridge"
     },
     {
      "label": "Wear",
-     "value": "Over the jacket"
+     "value": "Worn Over The Riding Jacket"
     }
    ],
    "ratings": {
@@ -510,15 +510,15 @@
     },
     {
      "label": "Trigger",
-     "value": "Lanyard to bike"
+     "value": "Mechanical Lanyard Tethered To The Motorcycle"
     },
     {
      "label": "Coverage",
-     "value": "Neck, chest, back"
+     "value": "Full Neck, Chest And Spinal Coverage"
     },
     {
      "label": "Cartridge",
-     "value": "Replaceable CO2"
+     "value": "Replaceable CO2 Inflation Cartridge"
     }
    ],
    "ratings": {
@@ -575,15 +575,15 @@
     },
     {
      "label": "Trigger",
-     "value": "Lanyard to bike"
+     "value": "Mechanical Lanyard Tethered To The Motorcycle"
     },
     {
      "label": "Coverage",
-     "value": "Neck, chest, back, hips"
+     "value": "Extended Neck, Chest, Spine And Hip Coverage"
     },
     {
      "label": "Cartridge",
-     "value": "Replaceable CO2"
+     "value": "Replaceable CO2 Inflation Cartridge"
     }
    ],
    "ratings": {
@@ -640,15 +640,15 @@
     },
     {
      "label": "Trigger",
-     "value": "Lanyard to bike"
+     "value": "Mechanical Lanyard Tethered To The Motorcycle"
     },
     {
      "label": "Coverage",
-     "value": "Neck, chest, back"
+     "value": "Full Neck, Chest And Spinal Coverage"
     },
     {
      "label": "Cartridge",
-     "value": "Replaceable CO2"
+     "value": "Replaceable CO2 Inflation Cartridge"
     }
    ],
    "ratings": {
@@ -705,15 +705,15 @@
     },
     {
      "label": "Trigger",
-     "value": "Lanyard to bike"
+     "value": "Mechanical Lanyard Tethered To The Motorcycle"
     },
     {
      "label": "Coverage",
-     "value": "Chest, back"
+     "value": "Chest And Spinal Coverage"
     },
     {
      "label": "Cartridge",
-     "value": "Replaceable CO2"
+     "value": "Replaceable CO2 Inflation Cartridge"
     }
    ],
    "ratings": {
@@ -770,15 +770,15 @@
     },
     {
      "label": "Trigger",
-     "value": "Lanyard to bike"
+     "value": "Mechanical Lanyard Tethered To The Motorcycle"
     },
     {
      "label": "Coverage",
-     "value": "Neck, chest, back"
+     "value": "Full Neck, Chest And Spinal Coverage"
     },
     {
      "label": "Cartridge",
-     "value": "Replaceable CO2"
+     "value": "Replaceable CO2 Inflation Cartridge"
     }
    ],
    "ratings": {

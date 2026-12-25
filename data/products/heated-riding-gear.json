@@ -47,19 +47,19 @@
     },
     {
      "label": "Heating",
-     "value": "Chest and back"
+     "value": "Chest And Back Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     },
     {
-     "label": "Armour pockets",
-     "value": "Shoulder, elbow, back"
+     "label": "Armour Pockets",
+     "value": "Shoulder, Elbow And Back Armour Pockets"
     }
    ],
    "ratings": {
@@ -116,15 +116,15 @@
     },
     {
      "label": "Heating",
-     "value": "Chest, back, arms"
+     "value": "Chest, Back And Sleeve Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     }
    ],
    "ratings": {
@@ -181,15 +181,15 @@
     },
     {
      "label": "Heating",
-     "value": "Chest and back"
+     "value": "Chest And Back Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     }
    ],
    "ratings": {
@@ -246,15 +246,15 @@
     },
     {
      "label": "Heating",
-     "value": "Chest and back"
+     "value": "Chest And Back Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     }
    ],
    "ratings": {
@@ -311,15 +311,15 @@
     },
     {
      "label": "Heating",
-     "value": "Chest and back"
+     "value": "Chest And Back Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "7.4 V battery"
+     "value": "7.4 V Rechargeable Battery"
     }
    ],
    "ratings": {
@@ -376,15 +376,15 @@
     },
     {
      "label": "Heating",
-     "value": "Chest and back"
+     "value": "Chest And Back Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     }
    ],
    "ratings": {
@@ -438,19 +438,19 @@
     },
     {
      "label": "Heating",
-     "value": "Fingers and back of hand"
+     "value": "Finger And Back-Of-Hand Heating Zones"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     },
     {
      "label": "Insert",
-     "value": "Waterproof"
+     "value": "Waterproof Breathable Insert"
     },
     {
      "label": "Cuff",
-     "value": "Long gauntlet"
+     "value": "Long Gauntlet Cuff"
     }
    ],
    "ratings": {
@@ -504,15 +504,15 @@
     },
     {
      "label": "Heating",
-     "value": "Fingers and back of hand"
+     "value": "Finger And Back-Of-Hand Heating Zones"
     },
     {
      "label": "Power",
-     "value": "7.4 V battery"
+     "value": "7.4 V Rechargeable Battery"
     },
     {
      "label": "Cuff",
-     "value": "Long gauntlet"
+     "value": "Long Gauntlet Cuff"
     }
    ],
    "ratings": {
@@ -566,15 +566,15 @@
     },
     {
      "label": "Heating",
-     "value": "Fingers and back of hand"
+     "value": "Finger And Back-Of-Hand Heating Zones"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     },
     {
      "label": "Cuff",
-     "value": "Short, liner"
+     "value": "Short Cuff With Liner"
     }
    ],
    "ratings": {
@@ -628,15 +628,15 @@
     },
     {
      "label": "Heating",
-     "value": "Fingers, back and palm"
+     "value": "Finger, Back And Palm Heating Zones"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     },
     {
      "label": "Cuff",
-     "value": "Long gauntlet"
+     "value": "Long Gauntlet Cuff"
     }
    ],
    "ratings": {
@@ -690,15 +690,15 @@
     },
     {
      "label": "Heating",
-     "value": "Fingers and back of hand"
+     "value": "Finger And Back-Of-Hand Heating Zones"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     },
     {
      "label": "Cuff",
-     "value": "Short"
+     "value": "Short Cuff"
     }
    ],
    "ratings": {
@@ -752,15 +752,15 @@
     },
     {
      "label": "Heating",
-     "value": "Fingers and back of hand"
+     "value": "Finger And Back-Of-Hand Heating Zones"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     },
     {
      "label": "Cuff",
-     "value": "Long gauntlet, women's fit"
+     "value": "Long Gauntlet Cuff, Women's Fit"
     }
    ],
    "ratings": {
@@ -813,19 +813,19 @@
    "specs": [
     {
      "label": "Heating",
-     "value": "Chest and back"
+     "value": "Chest And Back Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     },
     {
      "label": "Fit",
-     "value": "Slim"
+     "value": "Slim Fit"
     }
    ],
    "ratings": {
@@ -878,19 +878,19 @@
    "specs": [
     {
      "label": "Heating",
-     "value": "Chest and back"
+     "value": "Chest And Back Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "7.4 V battery"
+     "value": "7.4 V Rechargeable Battery"
     },
     {
      "label": "Fit",
-     "value": "Slim"
+     "value": "Slim Fit"
     }
    ],
    "ratings": {
@@ -943,19 +943,19 @@
    "specs": [
     {
      "label": "Heating",
-     "value": "Chest, back, collar"
+     "value": "Chest, Back And Collar Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     },
     {
      "label": "Fit",
-     "value": "Slim"
+     "value": "Slim Fit"
     }
    ],
    "ratings": {
@@ -1008,19 +1008,19 @@
    "specs": [
     {
      "label": "Heating",
-     "value": "Chest and back"
+     "value": "Chest And Back Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     },
     {
      "label": "Fit",
-     "value": "Regular"
+     "value": "Regular Fit"
     }
    ],
    "ratings": {
@@ -1073,19 +1073,19 @@
    "specs": [
     {
      "label": "Heating",
-     "value": "Chest and back"
+     "value": "Chest And Back Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     },
     {
      "label": "Fit",
-     "value": "Regular, fleece"
+     "value": "Regular Fit, Fleece"
     }
    ],
    "ratings": {
@@ -1138,19 +1138,19 @@
    "specs": [
     {
      "label": "Heating",
-     "value": "Chest and back"
+     "value": "Chest And Back Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     }
    ],
    "ratings": {
@@ -1203,19 +1203,19 @@
    "specs": [
     {
      "label": "Heating",
-     "value": "Thighs"
+     "value": "Thigh Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     },
     {
      "label": "Fit",
-     "value": "Slim liner"
+     "value": "Slim-Fit Liner"
     }
    ],
    "ratings": {
@@ -1268,19 +1268,19 @@
    "specs": [
     {
      "label": "Heating",
-     "value": "Thighs"
+     "value": "Thigh Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "7.4 V battery"
+     "value": "7.4 V Rechargeable Battery"
     },
     {
      "label": "Fit",
-     "value": "Slim liner"
+     "value": "Slim-Fit Liner"
     }
    ],
    "ratings": {
@@ -1333,19 +1333,19 @@
    "specs": [
     {
      "label": "Heating",
-     "value": "Thighs"
+     "value": "Thigh Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     },
     {
      "label": "Fit",
-     "value": "Regular overpants"
+     "value": "Regular-Fit Overtrousers"
     }
    ],
    "ratings": {
@@ -1398,19 +1398,19 @@
    "specs": [
     {
      "label": "Heating",
-     "value": "Thighs"
+     "value": "Thigh Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     },
     {
      "label": "Fit",
-     "value": "Base layer"
+     "value": "Base-Layer Fit"
     }
    ],
    "ratings": {
@@ -1463,19 +1463,19 @@
    "specs": [
     {
      "label": "Heating",
-     "value": "Thighs and knees"
+     "value": "Thigh And Knee Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     },
     {
      "label": "Fit",
-     "value": "Slim liner"
+     "value": "Slim-Fit Liner"
     }
    ],
    "ratings": {
@@ -1528,19 +1528,19 @@
    "specs": [
     {
      "label": "Heating",
-     "value": "Thighs"
+     "value": "Thigh Heating Zones"
     },
     {
      "label": "Settings",
-     "value": "3 levels"
+     "value": "Three Heat Settings"
     },
     {
      "label": "Power",
-     "value": "12 V or battery"
+     "value": "12 V Or Battery Powered"
     },
     {
      "label": "Fit",
-     "value": "Women's liner"
+     "value": "Women's-Fit Liner"
     }
    ],
    "ratings": {

@@ -40,7 +40,7 @@
    "specs": [
     {
      "label": "Leather",
-     "value": "Lambskin, 0.6-0.8 mm"
+     "value": "Fine Lambskin, 0.6–0.8 mm"
     }
    ],
    "ratings": {
@@ -96,7 +96,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Polyester / spandex, wet-look finish"
+     "value": "Polyester-Spandex With Wet-Look Finish"
     }
    ],
    "ratings": {
@@ -140,7 +140,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "PU on stretch knit"
+     "value": "PU Coating On Stretch Knit"
     }
    ],
    "ratings": {

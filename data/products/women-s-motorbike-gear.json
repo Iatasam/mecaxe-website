@@ -45,19 +45,19 @@
     },
     {
      "label": "Leather",
-     "value": "1.2–1.4 mm cowhide"
+     "value": "Genuine Cowhide, 1.2–1.4 mm"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     },
     {
      "label": "Sliders",
-     "value": "Replaceable knee sliders"
+     "value": "Replaceable Knee Sliders"
     },
     {
-     "label": "Armour pockets",
-     "value": "Shoulder, elbow, hip, knee, back"
+     "label": "Armour Pockets",
+     "value": "Shoulder, Elbow, Hip, Knee And Back Armour Pockets"
     }
    ],
    "ratings": {
@@ -112,15 +112,15 @@
     },
     {
      "label": "Leather",
-     "value": "1.2–1.4 mm cowhide"
+     "value": "Genuine Cowhide, 1.2–1.4 mm"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     },
     {
      "label": "Armour",
-     "value": "CE level 2, 360° zip"
+     "value": "CE Level 2 Armour, 360° Connection Zip"
     }
    ],
    "ratings": {
@@ -175,15 +175,15 @@
     },
     {
      "label": "Leather",
-     "value": "1.3 mm cowhide"
+     "value": "Genuine Cowhide, 1.3 mm"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     },
     {
      "label": "Armour",
-     "value": "CE level 2 included"
+     "value": "CE Level 2 Armour Included"
     }
    ],
    "ratings": {
@@ -238,15 +238,15 @@
     },
     {
      "label": "Leather",
-     "value": "Perforated 1.2 mm cowhide"
+     "value": "Perforated Cowhide, 1.2 mm"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     },
     {
      "label": "Armour",
-     "value": "CE level 2 included"
+     "value": "CE Level 2 Armour Included"
     }
    ],
    "ratings": {
@@ -301,15 +301,15 @@
     },
     {
      "label": "Leather",
-     "value": "1.2–1.4 mm cowhide"
+     "value": "Genuine Cowhide, 1.2–1.4 mm"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     },
     {
      "label": "Armour",
-     "value": "CE level 2, back pocket"
+     "value": "CE Level 2 Armour, Back Protector Pocket"
     }
    ],
    "ratings": {
@@ -364,15 +364,15 @@
     },
     {
      "label": "Leather",
-     "value": "Cowhide with kangaroo panels"
+     "value": "Cowhide With Kangaroo Panels"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     },
     {
      "label": "Armour",
-     "value": "CE level 2 included"
+     "value": "CE Level 2 Armour Included"
     }
    ],
    "ratings": {
@@ -427,19 +427,19 @@
     },
     {
      "label": "Leather",
-     "value": "1.1–1.2 mm cowhide"
+     "value": "Genuine Cowhide, 1.1–1.2 mm"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     },
     {
-     "label": "Armour pockets",
-     "value": "Shoulder, elbow, back"
+     "label": "Armour Pockets",
+     "value": "Shoulder, Elbow And Back Armour Pockets"
     },
     {
      "label": "Lining",
-     "value": "Removable thermal"
+     "value": "Removable Thermal Liner"
     }
    ],
    "ratings": {
@@ -494,15 +494,15 @@
     },
     {
      "label": "Shell",
-     "value": "600D polyester"
+     "value": "600D Polyester"
     },
     {
      "label": "Armour",
-     "value": "CE level 2 shoulder and elbow"
+     "value": "CE Level 2 Shoulder And Elbow Armour"
     },
     {
      "label": "Lining",
-     "value": "Removable thermal"
+     "value": "Removable Thermal Liner"
     }
    ],
    "ratings": {
@@ -557,15 +557,15 @@
     },
     {
      "label": "Shell",
-     "value": "Textile with mesh panels"
+     "value": "Technical Textile With Mesh Panels"
     },
     {
      "label": "Armour",
-     "value": "CE level 2 shoulder and elbow"
+     "value": "CE Level 2 Shoulder And Elbow Armour"
     },
     {
      "label": "Lining",
-     "value": "Removable thermal"
+     "value": "Removable Thermal Liner"
     }
    ],
    "ratings": {
@@ -620,15 +620,15 @@
     },
     {
      "label": "Shell",
-     "value": "Vintage cowhide"
+     "value": "Vintage-Finish Cowhide"
     },
     {
      "label": "Armour",
-     "value": "CE level 2 shoulder and elbow"
+     "value": "CE Level 2 Shoulder And Elbow Armour"
     },
     {
      "label": "Lining",
-     "value": "Removable thermal"
+     "value": "Removable Thermal Liner"
     }
    ],
    "ratings": {
@@ -683,15 +683,15 @@
     },
     {
      "label": "Shell",
-     "value": "Cowhide leather"
+     "value": "Genuine Cowhide Leather"
     },
     {
      "label": "Armour",
-     "value": "CE level 2 shoulder and elbow"
+     "value": "CE Level 2 Shoulder And Elbow Armour"
     },
     {
      "label": "Lining",
-     "value": "Waterproof + thermal"
+     "value": "Waterproof And Thermal Lining"
     }
    ],
    "ratings": {
@@ -746,15 +746,15 @@
     },
     {
      "label": "Shell",
-     "value": "Fleece with aramid lining"
+     "value": "Fleece With Aramid Lining"
     },
     {
      "label": "Armour",
-     "value": "CE level 2 shoulder and elbow"
+     "value": "CE Level 2 Shoulder And Elbow Armour"
     },
     {
      "label": "Lining",
-     "value": "Removable thermal"
+     "value": "Removable Thermal Liner"
     }
    ],
    "ratings": {
@@ -809,19 +809,19 @@
     },
     {
      "label": "Shell",
-     "value": "Leather and stretch textile"
+     "value": "Leather With Stretch Textile"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     },
     {
-     "label": "Armour pockets",
-     "value": "Knee, hip"
+     "label": "Armour Pockets",
+     "value": "Knee And Hip Armour Pockets"
     },
     {
      "label": "Connection",
-     "value": "Zip to jacket"
+     "value": "Connection Zip To Jacket"
     }
    ],
    "ratings": {
@@ -876,15 +876,15 @@
     },
     {
      "label": "Shell",
-     "value": "1.1 mm cowhide"
+     "value": "Genuine Cowhide, 1.1 mm"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     },
     {
      "label": "Armour",
-     "value": "CE level 1 knee, hip"
+     "value": "CE Level 1 Knee And Hip Armour"
     }
    ],
    "ratings": {
@@ -939,15 +939,15 @@
     },
     {
      "label": "Shell",
-     "value": "Denim with aramid lining"
+     "value": "Denim With Aramid Lining"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     },
     {
      "label": "Armour",
-     "value": "CE level 1 knee, hip"
+     "value": "CE Level 1 Knee And Hip Armour"
     }
    ],
    "ratings": {
@@ -1002,15 +1002,15 @@
     },
     {
      "label": "Shell",
-     "value": "Textile with waterproof liner"
+     "value": "Technical Textile With Waterproof Liner"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     },
     {
      "label": "Armour",
-     "value": "CE level 1 knee, hip"
+     "value": "CE Level 1 Knee And Hip Armour"
     }
    ],
    "ratings": {
@@ -1065,15 +1065,15 @@
     },
     {
      "label": "Shell",
-     "value": "High-strength stretch fabric"
+     "value": "High-Tenacity Stretch Fabric"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     },
     {
      "label": "Armour",
-     "value": "CE level 1 knee, hip"
+     "value": "CE Level 1 Knee And Hip Armour"
     }
    ],
    "ratings": {
@@ -1128,15 +1128,15 @@
     },
     {
      "label": "Shell",
-     "value": "Textile, full side zips"
+     "value": "Technical Textile With Full-Length Side Zips"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     },
     {
      "label": "Armour",
-     "value": "CE level 1 knee, hip"
+     "value": "CE Level 1 Knee And Hip Armour"
     }
    ],
    "ratings": {
@@ -1190,19 +1190,19 @@
     },
     {
      "label": "Leather",
-     "value": "Goatskin"
+     "value": "Goatskin Leather"
     },
     {
      "label": "Knuckles",
-     "value": "Padded guard"
+     "value": "Padded Knuckle Guard"
     },
     {
      "label": "Cuff",
-     "value": "Short, hook and loop"
+     "value": "Short Cuff With Hook-And-Loop Closure"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     }
    ],
    "ratings": {
@@ -1256,15 +1256,15 @@
     },
     {
      "label": "Leather",
-     "value": "Goatskin"
+     "value": "Goatskin Leather"
     },
     {
      "label": "Knuckles",
-     "value": "Padded guard"
+     "value": "Padded Knuckle Guard"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     }
    ],
    "ratings": {
@@ -1318,15 +1318,15 @@
     },
     {
      "label": "Leather",
-     "value": "Perforated goatskin"
+     "value": "Perforated Goatskin"
     },
     {
      "label": "Knuckles",
-     "value": "Padded guard"
+     "value": "Padded Knuckle Guard"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     }
    ],
    "ratings": {
@@ -1380,15 +1380,15 @@
     },
     {
      "label": "Leather",
-     "value": "Goatskin"
+     "value": "Goatskin Leather"
     },
     {
      "label": "Knuckles",
-     "value": "Padded guard, thermal"
+     "value": "Padded Knuckle Guard, Thermal"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     }
    ],
    "ratings": {
@@ -1442,15 +1442,15 @@
     },
     {
      "label": "Leather",
-     "value": "Leather and textile, waterproof"
+     "value": "Leather And Textile, Waterproof"
     },
     {
      "label": "Knuckles",
-     "value": "Padded guard"
+     "value": "Padded Knuckle Guard"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     }
    ],
    "ratings": {
@@ -1504,15 +1504,15 @@
     },
     {
      "label": "Leather",
-     "value": "Goatskin"
+     "value": "Goatskin Leather"
     },
     {
      "label": "Knuckles",
-     "value": "Hard knuckle, short cuff"
+     "value": "Hard Knuckle Guard, Short Cuff"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     }
    ],
    "ratings": {

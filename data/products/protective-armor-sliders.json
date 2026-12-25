@@ -47,15 +47,15 @@
     },
     {
      "label": "Construction",
-     "value": "Segmented plates"
+     "value": "Segmented Articulated Plates"
     },
     {
      "label": "Fit",
-     "value": "Adjustable waist belt"
+     "value": "Adjustable Waist Belt"
     },
     {
      "label": "Ventilation",
-     "value": "Perforated"
+     "value": "Perforated For Ventilation"
     }
    ],
    "ratings": {
@@ -112,15 +112,15 @@
     },
     {
      "label": "Construction",
-     "value": "Segmented plates"
+     "value": "Segmented Articulated Plates"
     },
     {
      "label": "Fit",
-     "value": "Jacket pocket"
+     "value": "Fits Jacket Armour Pocket"
     },
     {
      "label": "Ventilation",
-     "value": "Perforated"
+     "value": "Perforated For Ventilation"
     }
    ],
    "ratings": {
@@ -177,15 +177,15 @@
     },
     {
      "label": "Construction",
-     "value": "Segmented plates"
+     "value": "Segmented Articulated Plates"
     },
     {
      "label": "Fit",
-     "value": "Jacket pocket"
+     "value": "Fits Jacket Armour Pocket"
     },
     {
      "label": "Ventilation",
-     "value": "Perforated"
+     "value": "Perforated For Ventilation"
     }
    ],
    "ratings": {
@@ -242,15 +242,15 @@
     },
     {
      "label": "Construction",
-     "value": "Segmented, long"
+     "value": "Segmented, Extended Length"
     },
     {
      "label": "Fit",
-     "value": "Adjustable waist belt"
+     "value": "Adjustable Waist Belt"
     },
     {
      "label": "Ventilation",
-     "value": "Perforated"
+     "value": "Perforated For Ventilation"
     }
    ],
    "ratings": {
@@ -307,15 +307,15 @@
     },
     {
      "label": "Construction",
-     "value": "Viscoelastic foam"
+     "value": "Viscoelastic Memory Foam"
     },
     {
      "label": "Fit",
-     "value": "Adjustable waist belt"
+     "value": "Adjustable Waist Belt"
     },
     {
      "label": "Ventilation",
-     "value": "Perforated"
+     "value": "Perforated For Ventilation"
     }
    ],
    "ratings": {
@@ -372,15 +372,15 @@
     },
     {
      "label": "Construction",
-     "value": "Segmented plates"
+     "value": "Segmented Articulated Plates"
     },
     {
      "label": "Fit",
-     "value": "Adjustable waist belt"
+     "value": "Adjustable Waist Belt"
     },
     {
      "label": "Ventilation",
-     "value": "Perforated"
+     "value": "Perforated For Ventilation"
     }
    ],
    "ratings": {
@@ -430,15 +430,15 @@
     },
     {
      "label": "Shell",
-     "value": "Hard polymer"
+     "value": "Rigid Polymer Shell"
     },
     {
      "label": "Fit",
-     "value": "Adjustable straps"
+     "value": "Adjustable Straps"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -488,15 +488,15 @@
     },
     {
      "label": "Shell",
-     "value": "Hard polymer"
+     "value": "Rigid Polymer Shell"
     },
     {
      "label": "Fit",
-     "value": "Trouser pockets"
+     "value": "Fits Trouser Armour Pockets"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -546,15 +546,15 @@
     },
     {
      "label": "Shell",
-     "value": "Hard polymer"
+     "value": "Rigid Polymer Shell"
     },
     {
      "label": "Fit",
-     "value": "Trouser pockets"
+     "value": "Fits Trouser Armour Pockets"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -604,15 +604,15 @@
     },
     {
      "label": "Shell",
-     "value": "Hard polymer, hinged"
+     "value": "Hinged Rigid Polymer Shell"
     },
     {
      "label": "Fit",
-     "value": "Adjustable straps"
+     "value": "Adjustable Straps"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -662,15 +662,15 @@
     },
     {
      "label": "Shell",
-     "value": "Hard polymer, shin plate"
+     "value": "Rigid Polymer Shell With Shin Plate"
     },
     {
      "label": "Fit",
-     "value": "Adjustable straps"
+     "value": "Adjustable Straps"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -720,15 +720,15 @@
     },
     {
      "label": "Shell",
-     "value": "Viscoelastic foam sleeve"
+     "value": "Viscoelastic Foam Sleeve"
     },
     {
      "label": "Fit",
-     "value": "Adjustable straps"
+     "value": "Adjustable Straps"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -778,15 +778,15 @@
     },
     {
      "label": "Material",
-     "value": "Viscoelastic foam"
+     "value": "Viscoelastic Memory Foam"
     },
     {
      "label": "Fit",
-     "value": "Jacket pockets"
+     "value": "Fits Jacket Armour Pockets"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -836,15 +836,15 @@
     },
     {
      "label": "Material",
-     "value": "Viscoelastic foam"
+     "value": "Viscoelastic Memory Foam"
     },
     {
      "label": "Fit",
-     "value": "Jacket pockets"
+     "value": "Fits Jacket Armour Pockets"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -894,15 +894,15 @@
     },
     {
      "label": "Material",
-     "value": "Viscoelastic foam"
+     "value": "Viscoelastic Memory Foam"
     },
     {
      "label": "Fit",
-     "value": "Jacket shoulder pockets"
+     "value": "Fits Jacket Shoulder Pockets"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -952,15 +952,15 @@
     },
     {
      "label": "Material",
-     "value": "Viscoelastic foam"
+     "value": "Viscoelastic Memory Foam"
     },
     {
      "label": "Fit",
-     "value": "Straps"
+     "value": "Strap Fitting"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -1010,15 +1010,15 @@
     },
     {
      "label": "Material",
-     "value": "Hard polymer and foam"
+     "value": "Hard Polymer And Foam"
     },
     {
      "label": "Fit",
-     "value": "Jacket pockets"
+     "value": "Fits Jacket Armour Pockets"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -1068,15 +1068,15 @@
     },
     {
      "label": "Material",
-     "value": "Viscoelastic foam"
+     "value": "Viscoelastic Memory Foam"
     },
     {
      "label": "Fit",
-     "value": "Straps, forearm"
+     "value": "Strap Fitting, Forearm"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -1122,19 +1122,19 @@
    "specs": [
     {
      "label": "Material",
-     "value": "Nylon polymer"
+     "value": "Nylon Polymer"
     },
     {
      "label": "Fitting",
-     "value": "Hook and loop"
+     "value": "Hook-And-Loop Fitting"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     },
     {
      "label": "Fits",
-     "value": "Most leather suits"
+     "value": "Fits Most Leather Suits"
     }
    ],
    "ratings": {
@@ -1180,19 +1180,19 @@
    "specs": [
     {
      "label": "Material",
-     "value": "Soft polymer"
+     "value": "Soft Polymer"
     },
     {
      "label": "Fitting",
-     "value": "Hook and loop"
+     "value": "Hook-And-Loop Fitting"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     },
     {
      "label": "Fits",
-     "value": "Most leather suits"
+     "value": "Fits Most Leather Suits"
     }
    ],
    "ratings": {
@@ -1238,19 +1238,19 @@
    "specs": [
     {
      "label": "Material",
-     "value": "Polymer with titanium"
+     "value": "Polymer With Titanium"
     },
     {
      "label": "Fitting",
-     "value": "Hook and loop"
+     "value": "Hook-And-Loop Fitting"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     },
     {
      "label": "Fits",
-     "value": "Most leather suits"
+     "value": "Fits Most Leather Suits"
     }
    ],
    "ratings": {
@@ -1296,19 +1296,19 @@
    "specs": [
     {
      "label": "Material",
-     "value": "Nylon polymer, custom print"
+     "value": "Nylon Polymer, Custom Print"
     },
     {
      "label": "Fitting",
-     "value": "Hook and loop"
+     "value": "Hook-And-Loop Fitting"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     },
     {
      "label": "Fits",
-     "value": "Most leather suits"
+     "value": "Fits Most Leather Suits"
     }
    ],
    "ratings": {
@@ -1354,19 +1354,19 @@
    "specs": [
     {
      "label": "Material",
-     "value": "Nylon polymer"
+     "value": "Nylon Polymer"
     },
     {
      "label": "Fitting",
-     "value": "Hook and loop"
+     "value": "Hook-And-Loop Fitting"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     },
     {
      "label": "Fits",
-     "value": "Most leather suits, elbow"
+     "value": "Fits Most Leather Suits, Elbow"
     }
    ],
    "ratings": {
@@ -1412,19 +1412,19 @@
    "specs": [
     {
      "label": "Material",
-     "value": "Neoprene cover"
+     "value": "Neoprene Cover"
     },
     {
      "label": "Fitting",
-     "value": "Hook and loop"
+     "value": "Hook-And-Loop Fitting"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     },
     {
      "label": "Fits",
-     "value": "Most leather suits"
+     "value": "Fits Most Leather Suits"
     }
    ],
    "ratings": {

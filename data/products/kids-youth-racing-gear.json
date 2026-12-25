@@ -43,19 +43,19 @@
     },
     {
      "label": "Leather",
-     "value": "1.0–1.2 mm cowhide"
+     "value": "Genuine Cowhide, 1.0–1.2 mm"
     },
     {
      "label": "Sizes",
-     "value": "Junior"
+     "value": "Junior Sizing"
     },
     {
      "label": "Sliders",
-     "value": "Knee sliders"
+     "value": "Knee Sliders"
     },
     {
      "label": "Armour",
-     "value": "Shoulder, elbow, knee"
+     "value": "Shoulder, Elbow And Knee Armour"
     }
    ],
    "ratings": {
@@ -108,15 +108,15 @@
     },
     {
      "label": "Leather",
-     "value": "1.0–1.2 mm cowhide"
+     "value": "Genuine Cowhide, 1.0–1.2 mm"
     },
     {
      "label": "Sizes",
-     "value": "Junior"
+     "value": "Junior Sizing"
     },
     {
      "label": "Armour",
-     "value": "CE shoulder, elbow, knee, zip"
+     "value": "CE Shoulder, Elbow And Knee Armour, Connection Zip"
     }
    ],
    "ratings": {
@@ -169,15 +169,15 @@
     },
     {
      "label": "Leather",
-     "value": "1.2 mm cowhide"
+     "value": "Genuine Cowhide, 1.2 mm"
     },
     {
      "label": "Sizes",
-     "value": "Junior"
+     "value": "Junior Sizing"
     },
     {
      "label": "Armour",
-     "value": "CE shoulder, elbow, knee"
+     "value": "CE Shoulder, Elbow And Knee Armour"
     }
    ],
    "ratings": {
@@ -230,15 +230,15 @@
     },
     {
      "label": "Leather",
-     "value": "Perforated 1.0 mm cowhide"
+     "value": "Perforated Cowhide, 1.0 mm"
     },
     {
      "label": "Sizes",
-     "value": "Junior"
+     "value": "Junior Sizing"
     },
     {
      "label": "Armour",
-     "value": "CE shoulder, elbow, knee"
+     "value": "CE Shoulder, Elbow And Knee Armour"
     }
    ],
    "ratings": {
@@ -291,15 +291,15 @@
     },
     {
      "label": "Leather",
-     "value": "Textile with leather panels"
+     "value": "Technical Textile With Leather Panels"
     },
     {
      "label": "Sizes",
-     "value": "Junior"
+     "value": "Junior Sizing"
     },
     {
      "label": "Armour",
-     "value": "CE shoulder, elbow, knee"
+     "value": "CE Shoulder, Elbow And Knee Armour"
     }
    ],
    "ratings": {
@@ -352,15 +352,15 @@
     },
     {
      "label": "Leather",
-     "value": "1.0–1.2 mm cowhide"
+     "value": "Genuine Cowhide, 1.0–1.2 mm"
     },
     {
      "label": "Sizes",
-     "value": "Junior, custom design"
+     "value": "Junior Sizing, Custom Design"
     },
     {
      "label": "Armour",
-     "value": "CE shoulder, elbow, knee"
+     "value": "CE Shoulder, Elbow And Knee Armour"
     }
    ],
    "ratings": {
@@ -409,19 +409,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Polyester mesh"
+     "value": "Polyester Mesh"
     },
     {
      "label": "Sizes",
-     "value": "Youth"
+     "value": "Youth Sizing"
     },
     {
      "label": "Print",
-     "value": "Sublimated"
+     "value": "Sublimation Print"
     },
     {
      "label": "Branding",
-     "value": "Custom names and numbers"
+     "value": "Custom Names And Numbers"
     }
    ],
    "ratings": {
@@ -470,19 +470,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Ultra-light polyester"
+     "value": "Ultra-Lightweight Polyester"
     },
     {
      "label": "Sizes",
-     "value": "Youth"
+     "value": "Youth Sizing"
     },
     {
      "label": "Print",
-     "value": "Sublimated"
+     "value": "Sublimation Print"
     },
     {
      "label": "Branding",
-     "value": "Custom names and numbers"
+     "value": "Custom Names And Numbers"
     }
    ],
    "ratings": {
@@ -531,19 +531,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Polyester with laser vents"
+     "value": "Polyester With Laser-Cut Ventilation"
     },
     {
      "label": "Sizes",
-     "value": "Youth"
+     "value": "Youth Sizing"
     },
     {
      "label": "Print",
-     "value": "Sublimated"
+     "value": "Sublimation Print"
     },
     {
      "label": "Branding",
-     "value": "Custom names and numbers"
+     "value": "Custom Names And Numbers"
     }
    ],
    "ratings": {
@@ -592,19 +592,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Polyester mesh"
+     "value": "Polyester Mesh"
     },
     {
      "label": "Sizes",
-     "value": "Youth"
+     "value": "Youth Sizing"
     },
     {
      "label": "Print",
-     "value": "Sublimated, zip neck"
+     "value": "Sublimation Print With Zip Neck"
     },
     {
      "label": "Branding",
-     "value": "Custom names and numbers"
+     "value": "Custom Names And Numbers"
     }
    ],
    "ratings": {
@@ -653,19 +653,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Polyester mesh"
+     "value": "Polyester Mesh"
     },
     {
      "label": "Sizes",
-     "value": "Youth"
+     "value": "Youth Sizing"
     },
     {
      "label": "Print",
-     "value": "Sublimated, custom design"
+     "value": "Sublimation Print, Custom Design"
     },
     {
      "label": "Branding",
-     "value": "Custom names and numbers"
+     "value": "Custom Names And Numbers"
     }
    ],
    "ratings": {
@@ -714,19 +714,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Polyester mesh, thumb loops"
+     "value": "Polyester Mesh With Thumb Loops"
     },
     {
      "label": "Sizes",
-     "value": "Youth"
+     "value": "Youth Sizing"
     },
     {
      "label": "Print",
-     "value": "Sublimated"
+     "value": "Sublimation Print"
     },
     {
      "label": "Branding",
-     "value": "Custom names and numbers"
+     "value": "Custom Names And Numbers"
     }
    ],
    "ratings": {
@@ -775,19 +775,19 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "600D polyester"
+     "value": "600D Polyester"
     },
     {
      "label": "Sizes",
-     "value": "Youth"
+     "value": "Youth Sizing"
     },
     {
      "label": "Knees",
-     "value": "Leather panels"
+     "value": "Leather Knee Panels"
     },
     {
      "label": "Closure",
-     "value": "Ratchet buckle"
+     "value": "Ratchet Buckle Closure"
     }
    ],
    "ratings": {
@@ -836,19 +836,19 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "Stretch polyester"
+     "value": "Stretch Polyester"
     },
     {
      "label": "Sizes",
-     "value": "Youth"
+     "value": "Youth Sizing"
     },
     {
      "label": "Knees",
-     "value": "Leather panels"
+     "value": "Leather Knee Panels"
     },
     {
      "label": "Closure",
-     "value": "Ratchet buckle"
+     "value": "Ratchet Buckle Closure"
     }
    ],
    "ratings": {
@@ -897,19 +897,19 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "600D polyester with vents"
+     "value": "600D Polyester With Ventilation"
     },
     {
      "label": "Sizes",
-     "value": "Youth"
+     "value": "Youth Sizing"
     },
     {
      "label": "Knees",
-     "value": "Leather panels"
+     "value": "Leather Knee Panels"
     },
     {
      "label": "Closure",
-     "value": "Ratchet buckle"
+     "value": "Ratchet Buckle Closure"
     }
    ],
    "ratings": {
@@ -958,19 +958,19 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "Cordura® panels"
+     "value": "Cordura® Reinforcement Panels"
     },
     {
      "label": "Sizes",
-     "value": "Youth"
+     "value": "Youth Sizing"
     },
     {
      "label": "Knees",
-     "value": "Leather panels"
+     "value": "Leather Knee Panels"
     },
     {
      "label": "Closure",
-     "value": "Ratchet buckle"
+     "value": "Ratchet Buckle Closure"
     }
    ],
    "ratings": {
@@ -1019,19 +1019,19 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "600D polyester"
+     "value": "600D Polyester"
     },
     {
      "label": "Sizes",
-     "value": "Youth"
+     "value": "Youth Sizing"
     },
     {
      "label": "Knees",
-     "value": "Leather panels"
+     "value": "Leather Knee Panels"
     },
     {
      "label": "Closure",
-     "value": "Ratchet, custom print"
+     "value": "Ratchet Closure, Custom Print"
     }
    ],
    "ratings": {
@@ -1080,19 +1080,19 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "600D polyester"
+     "value": "600D Polyester"
     },
     {
      "label": "Sizes",
-     "value": "Youth"
+     "value": "Youth Sizing"
     },
     {
      "label": "Knees",
-     "value": "Leather panels"
+     "value": "Leather Knee Panels"
     },
     {
      "label": "Closure",
-     "value": "Adjustable waist"
+     "value": "Adjustable Waist"
     }
    ],
    "ratings": {
@@ -1141,19 +1141,19 @@
    "specs": [
     {
      "label": "Palm",
-     "value": "Synthetic suede"
+     "value": "Synthetic Suede"
     },
     {
      "label": "Back",
-     "value": "Stretch mesh"
+     "value": "Stretch Mesh"
     },
     {
      "label": "Sizes",
-     "value": "Youth XS–L"
+     "value": "Youth Sizes XS–L"
     },
     {
      "label": "Cuff",
-     "value": "Slip-on"
+     "value": "Slip-On Cuff"
     }
    ],
    "ratings": {
@@ -1202,19 +1202,19 @@
    "specs": [
     {
      "label": "Palm",
-     "value": "Synthetic suede"
+     "value": "Synthetic Suede"
     },
     {
      "label": "Back",
-     "value": "Mesh with knuckle padding"
+     "value": "Mesh With Knuckle Padding"
     },
     {
      "label": "Sizes",
-     "value": "Youth XS–L"
+     "value": "Youth Sizes XS–L"
     },
     {
      "label": "Cuff",
-     "value": "Slip-on"
+     "value": "Slip-On Cuff"
     }
    ],
    "ratings": {
@@ -1263,19 +1263,19 @@
    "specs": [
     {
      "label": "Palm",
-     "value": "Goatskin"
+     "value": "Goatskin Leather"
     },
     {
      "label": "Back",
-     "value": "Leather, EN 13594 level 1"
+     "value": "Leather, EN 13594 Level 1"
     },
     {
      "label": "Sizes",
-     "value": "Youth XS–L"
+     "value": "Youth Sizes XS–L"
     },
     {
      "label": "Cuff",
-     "value": "Slip-on"
+     "value": "Slip-On Cuff"
     }
    ],
    "ratings": {
@@ -1324,19 +1324,19 @@
    "specs": [
     {
      "label": "Palm",
-     "value": "Synthetic suede"
+     "value": "Synthetic Suede"
     },
     {
      "label": "Back",
-     "value": "Insulated softshell"
+     "value": "Insulated Softshell"
     },
     {
      "label": "Sizes",
-     "value": "Youth XS–L"
+     "value": "Youth Sizes XS–L"
     },
     {
      "label": "Cuff",
-     "value": "Slip-on"
+     "value": "Slip-On Cuff"
     }
    ],
    "ratings": {
@@ -1385,19 +1385,19 @@
    "specs": [
     {
      "label": "Palm",
-     "value": "Synthetic suede"
+     "value": "Synthetic Suede"
     },
     {
      "label": "Back",
-     "value": "Vented stretch mesh"
+     "value": "Ventilated Stretch Mesh"
     },
     {
      "label": "Sizes",
-     "value": "Youth XS–L"
+     "value": "Youth Sizes XS–L"
     },
     {
      "label": "Cuff",
-     "value": "Slip-on"
+     "value": "Slip-On Cuff"
     }
    ],
    "ratings": {
@@ -1446,19 +1446,19 @@
    "specs": [
     {
      "label": "Palm",
-     "value": "Synthetic suede"
+     "value": "Synthetic Suede"
     },
     {
      "label": "Back",
-     "value": "Stretch mesh, custom print"
+     "value": "Stretch Mesh With Custom Print"
     },
     {
      "label": "Sizes",
-     "value": "Youth XS–L"
+     "value": "Youth Sizes XS–L"
     },
     {
      "label": "Cuff",
-     "value": "Slip-on"
+     "value": "Slip-On Cuff"
     }
    ],
    "ratings": {

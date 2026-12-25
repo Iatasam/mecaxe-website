@@ -49,15 +49,15 @@
     },
     {
      "label": "Fabric",
-     "value": "3-layer softshell, 300 gsm"
+     "value": "Three-Layer Softshell, 300 gsm"
     },
     {
      "label": "Tape",
-     "value": "50 mm reflective"
+     "value": "50 mm Retroreflective Tape"
     },
     {
      "label": "Cuffs",
-     "value": "Adjustable"
+     "value": "Adjustable Cuffs"
     }
    ],
    "ratings": {
@@ -110,19 +110,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "3-layer softshell, fleece-backed"
+     "value": "Three-Layer Fleece-Backed Softshell"
     },
     {
      "label": "Standard",
      "value": "EN ISO 13688"
     },
     {
-     "label": "Water column",
-     "value": "8,000 mm"
+     "label": "Water Column",
+     "value": "8,000 mm Hydrostatic Head"
     },
     {
      "label": "Cuffs",
-     "value": "Adjustable"
+     "value": "Adjustable Cuffs"
     }
    ],
    "ratings": {
@@ -175,19 +175,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "3-layer softshell, 300 gsm"
+     "value": "Three-Layer Softshell, 300 gsm"
     },
     {
      "label": "Standard",
      "value": "EN ISO 13688"
     },
     {
-     "label": "Water column",
-     "value": "8,000 mm"
+     "label": "Water Column",
+     "value": "8,000 mm Hydrostatic Head"
     },
     {
      "label": "Hood",
-     "value": "Detachable"
+     "value": "Detachable Hood"
     }
    ],
    "ratings": {
@@ -240,19 +240,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "2-layer softshell, 220 gsm"
+     "value": "Two-Layer Softshell, 220 gsm"
     },
     {
      "label": "Standard",
      "value": "EN ISO 13688"
     },
     {
-     "label": "Water column",
-     "value": "8,000 mm"
+     "label": "Water Column",
+     "value": "8,000 mm Hydrostatic Head"
     },
     {
      "label": "Cuffs",
-     "value": "Adjustable"
+     "value": "Adjustable Cuffs"
     }
    ],
    "ratings": {
@@ -305,19 +305,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "3-layer softshell, 300 gsm"
+     "value": "Three-Layer Softshell, 300 gsm"
     },
     {
      "label": "Standard",
      "value": "EN ISO 13688"
     },
     {
-     "label": "Water column",
-     "value": "10,000 mm"
+     "label": "Water Column",
+     "value": "10,000 mm Hydrostatic Head"
     },
     {
      "label": "Cuffs",
-     "value": "Adjustable"
+     "value": "Adjustable Cuffs"
     }
    ],
    "ratings": {
@@ -370,19 +370,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "3-layer softshell, 300 gsm"
+     "value": "Three-Layer Softshell, 300 gsm"
     },
     {
      "label": "Standard",
      "value": "EN ISO 13688"
     },
     {
-     "label": "Water column",
-     "value": "8,000 mm"
+     "label": "Water Column",
+     "value": "8,000 mm Hydrostatic Head"
     },
     {
      "label": "Fit",
-     "value": "Women's"
+     "value": "Women's Fit"
     }
    ],
    "ratings": {
@@ -435,23 +435,23 @@
    "specs": [
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 343 class 2"
+     "value": "EN ISO 13688 · EN 343 Class 2"
     },
     {
      "label": "Shell",
-     "value": "Polyester, water-repellent"
+     "value": "Water-Repellent Polyester"
     },
     {
      "label": "Padding",
-     "value": "Polyester wadding"
+     "value": "Polyester Wadding"
     },
     {
      "label": "Tape",
-     "value": "50 mm reflective"
+     "value": "50 mm Retroreflective Tape"
     },
     {
      "label": "Pockets",
-     "value": "2 hand, 1 chest, 1 inner"
+     "value": "Two Hand, One Chest And One Inner Pocket"
     }
    ],
    "ratings": {
@@ -504,19 +504,19 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "Polyester oxford, water-repellent"
+     "value": "Water-Repellent Polyester Oxford"
     },
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 343 class 2"
+     "value": "EN ISO 13688 · EN 343 Class 2"
     },
     {
      "label": "Padding",
-     "value": "Quilted polyester wadding"
+     "value": "Quilted Polyester Wadding"
     },
     {
      "label": "Pockets",
-     "value": "2 hand, 1 chest, 1 inner"
+     "value": "Two Hand, One Chest And One Inner Pocket"
     }
    ],
    "ratings": {
@@ -569,19 +569,19 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "Polyester oxford, water-repellent"
+     "value": "Water-Repellent Polyester Oxford"
     },
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 343 class 2"
+     "value": "EN ISO 13688 · EN 343 Class 2"
     },
     {
      "label": "Padding",
-     "value": "Polyester wadding"
+     "value": "Polyester Wadding"
     },
     {
      "label": "Pockets",
-     "value": "2 hand, 1 chest, 1 inner, 1 sleeve"
+     "value": "Two Hand, One Chest, One Inner And One Sleeve Pocket"
     }
    ],
    "ratings": {
@@ -634,19 +634,19 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "Polyester oxford, water-repellent"
+     "value": "Water-Repellent Polyester Oxford"
     },
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 343 class 3"
+     "value": "EN ISO 13688 · EN 343 Class 3"
     },
     {
      "label": "Padding",
-     "value": "Polyester wadding"
+     "value": "Polyester Wadding"
     },
     {
      "label": "Pockets",
-     "value": "2 hand, 1 chest, 1 inner"
+     "value": "Two Hand, One Chest And One Inner Pocket"
     }
    ],
    "ratings": {
@@ -699,19 +699,19 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "Polyester oxford, water-repellent"
+     "value": "Water-Repellent Polyester Oxford"
     },
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 343 class 2"
+     "value": "EN ISO 13688 · EN 343 Class 2"
     },
     {
      "label": "Padding",
-     "value": "Light, 80 gsm"
+     "value": "Lightweight Padding, 80 gsm"
     },
     {
      "label": "Pockets",
-     "value": "2 hand, 1 chest, 1 inner"
+     "value": "Two Hand, One Chest And One Inner Pocket"
     }
    ],
    "ratings": {
@@ -764,19 +764,19 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "Polyester oxford, two-tone"
+     "value": "Two-Tone Polyester Oxford"
     },
     {
      "label": "Standard",
-     "value": "EN ISO 13688 · EN 343 class 2"
+     "value": "EN ISO 13688 · EN 343 Class 2"
     },
     {
      "label": "Padding",
-     "value": "Polyester wadding"
+     "value": "Polyester Wadding"
     },
     {
      "label": "Pockets",
-     "value": "2 hand, 1 chest, 1 inner"
+     "value": "Two Hand, One Chest And One Inner Pocket"
     }
    ],
    "ratings": {
@@ -833,19 +833,19 @@
     },
     {
      "label": "Leather",
-     "value": "Split suede cowhide, 1.1–1.3 mm"
+     "value": "Split Suede Cowhide, 1.1–1.3 mm"
     },
     {
      "label": "Lining",
-     "value": "Quilted polyester"
+     "value": "Quilted Polyester Lining"
     },
     {
      "label": "Closure",
-     "value": "Front zip with storm flap"
+     "value": "Front Zip With Storm Flap"
     },
     {
      "label": "Pockets",
-     "value": "2 hand, 1 chest, 1 inner"
+     "value": "Two Hand, One Chest And One Inner Pocket"
     }
    ],
    "ratings": {
@@ -898,7 +898,7 @@
    "specs": [
     {
      "label": "Leather",
-     "value": "Split suede cowhide, 1.1–1.3 mm"
+     "value": "Split Suede Cowhide, 1.1–1.3 mm"
     },
     {
      "label": "Standard",
@@ -906,11 +906,11 @@
     },
     {
      "label": "Closure",
-     "value": "Front zip with storm flap"
+     "value": "Front Zip With Storm Flap"
     },
     {
      "label": "Lining",
-     "value": "Quilted with sherpa collar"
+     "value": "Quilted Lining With Sherpa Collar"
     }
    ],
    "ratings": {
@@ -963,19 +963,19 @@
    "specs": [
     {
      "label": "Leather",
-     "value": "Split suede cowhide, 1.1–1.3 mm"
+     "value": "Split Suede Cowhide, 1.1–1.3 mm"
     },
     {
      "label": "Standard",
-     "value": "EN ISO 11611 class 1"
+     "value": "EN ISO 11611 Class 1"
     },
     {
      "label": "Closure",
-     "value": "Front zip with storm flap"
+     "value": "Front Zip With Storm Flap"
     },
     {
      "label": "Pockets",
-     "value": "2 hand, 1 chest, 1 inner"
+     "value": "Two Hand, One Chest And One Inner Pocket"
     }
    ],
    "ratings": {
@@ -1028,7 +1028,7 @@
    "specs": [
     {
      "label": "Leather",
-     "value": "Split suede cowhide, 1.1–1.3 mm"
+     "value": "Split Suede Cowhide, 1.1–1.3 mm"
     },
     {
      "label": "Standard",
@@ -1036,11 +1036,11 @@
     },
     {
      "label": "Closure",
-     "value": "Press studs"
+     "value": "Press-Stud Closure"
     },
     {
      "label": "Pockets",
-     "value": "2 hand, 1 chest, 1 inner"
+     "value": "Two Hand, One Chest And One Inner Pocket"
     }
    ],
    "ratings": {
@@ -1093,7 +1093,7 @@
    "specs": [
     {
      "label": "Leather",
-     "value": "Split suede cowhide, 1.1–1.3 mm"
+     "value": "Split Suede Cowhide, 1.1–1.3 mm"
     },
     {
      "label": "Standard",
@@ -1101,11 +1101,11 @@
     },
     {
      "label": "Closure",
-     "value": "Front zip"
+     "value": "Full-Length Front Zip"
     },
     {
      "label": "Pockets",
-     "value": "2 hand, 1 chest, 1 inner"
+     "value": "Two Hand, One Chest And One Inner Pocket"
     }
    ],
    "ratings": {
@@ -1158,7 +1158,7 @@
    "specs": [
     {
      "label": "Leather",
-     "value": "Split suede cowhide, 1.1–1.3 mm"
+     "value": "Split Suede Cowhide, 1.1–1.3 mm"
     },
     {
      "label": "Standard",
@@ -1166,11 +1166,11 @@
     },
     {
      "label": "Closure",
-     "value": "Front zip with storm flap"
+     "value": "Front Zip With Storm Flap"
     },
     {
      "label": "Pockets",
-     "value": "4 bellow, 1 inner"
+     "value": "Four Bellows Pockets And One Inner Pocket"
     }
    ],
    "ratings": {
@@ -1227,19 +1227,19 @@
     },
     {
      "label": "Fabric",
-     "value": "Polyester anti-pill fleece, 320 gsm"
+     "value": "Anti-Pill Polyester Fleece, 320 gsm"
     },
     {
      "label": "Shoulders",
-     "value": "Reinforced panels"
+     "value": "Reinforced Shoulder Panels"
     },
     {
      "label": "Closure",
-     "value": "Full-length zip"
+     "value": "Full-Length Zip"
     },
     {
      "label": "Pockets",
-     "value": "Chest, 2 hand"
+     "value": "Chest Pocket And Two Hand Pockets"
     }
    ],
    "ratings": {
@@ -1292,7 +1292,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Polyester anti-pill fleece, 400 gsm"
+     "value": "Anti-Pill Polyester Fleece, 400 gsm"
     },
     {
      "label": "Standard",
@@ -1300,11 +1300,11 @@
     },
     {
      "label": "Closure",
-     "value": "Full-length zip"
+     "value": "Full-Length Zip"
     },
     {
      "label": "Pockets",
-     "value": "Chest, 2 hand"
+     "value": "Chest Pocket And Two Hand Pockets"
     }
    ],
    "ratings": {
@@ -1357,7 +1357,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Polyester micro fleece, 200 gsm"
+     "value": "Polyester Microfleece, 200 gsm"
     },
     {
      "label": "Standard",
@@ -1365,11 +1365,11 @@
     },
     {
      "label": "Closure",
-     "value": "Full-length zip"
+     "value": "Full-Length Zip"
     },
     {
      "label": "Pockets",
-     "value": "Chest, 2 hand"
+     "value": "Chest Pocket And Two Hand Pockets"
     }
    ],
    "ratings": {
@@ -1422,7 +1422,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Bonded fleece with windproof membrane"
+     "value": "Bonded Fleece With Windproof Membrane"
     },
     {
      "label": "Standard",
@@ -1430,11 +1430,11 @@
     },
     {
      "label": "Closure",
-     "value": "Full-length zip"
+     "value": "Full-Length Zip"
     },
     {
      "label": "Pockets",
-     "value": "Chest, 2 hand"
+     "value": "Chest Pocket And Two Hand Pockets"
     }
    ],
    "ratings": {
@@ -1487,7 +1487,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Fleece with sherpa lining"
+     "value": "Fleece With Sherpa Lining"
     },
     {
      "label": "Standard",
@@ -1495,11 +1495,11 @@
     },
     {
      "label": "Closure",
-     "value": "Full-length zip"
+     "value": "Full-Length Zip"
     },
     {
      "label": "Pockets",
-     "value": "Chest, 2 hand"
+     "value": "Chest Pocket And Two Hand Pockets"
     }
    ],
    "ratings": {
@@ -1552,7 +1552,7 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Polyester anti-pill fleece, 320 gsm"
+     "value": "Anti-Pill Polyester Fleece, 320 gsm"
     },
     {
      "label": "Standard",
@@ -1560,11 +1560,11 @@
     },
     {
      "label": "Closure",
-     "value": "Half zip"
+     "value": "Half-Zip Closure"
     },
     {
      "label": "Pockets",
-     "value": "Chest, 2 hand"
+     "value": "Chest Pocket And Two Hand Pockets"
     }
    ],
    "ratings": {
@@ -1621,19 +1621,19 @@
     },
     {
      "label": "Shell",
-     "value": "Ripstop polyester, water-repellent"
+     "value": "Water-Repellent Ripstop Polyester"
     },
     {
      "label": "Padding",
-     "value": "Polyester wadding"
+     "value": "Polyester Wadding"
     },
     {
      "label": "Pockets",
-     "value": "2 zipped hand, 1 inner"
+     "value": "Two Zipped Hand Pockets And One Inner Pocket"
     },
     {
      "label": "Collar",
-     "value": "Stand-up, fleece-lined"
+     "value": "Fleece-Lined Stand-Up Collar"
     }
    ],
    "ratings": {
@@ -1686,7 +1686,7 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "3-layer softshell"
+     "value": "Three-Layer Softshell"
     },
     {
      "label": "Standard",
@@ -1694,11 +1694,11 @@
     },
     {
      "label": "Padding",
-     "value": "Polyester wadding"
+     "value": "Polyester Wadding"
     },
     {
      "label": "Pockets",
-     "value": "2 zipped hand, 1 inner"
+     "value": "Two Zipped Hand Pockets And One Inner Pocket"
     }
    ],
    "ratings": {
@@ -1751,7 +1751,7 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "Polyester fleece, 300 gsm"
+     "value": "Polyester Fleece, 300 gsm"
     },
     {
      "label": "Standard",
@@ -1759,11 +1759,11 @@
     },
     {
      "label": "Padding",
-     "value": "Polyester wadding"
+     "value": "Polyester Wadding"
     },
     {
      "label": "Pockets",
-     "value": "2 zipped hand, 1 inner"
+     "value": "Two Zipped Hand Pockets And One Inner Pocket"
     }
    ],
    "ratings": {
@@ -1816,7 +1816,7 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "Ripstop polyester, water-repellent"
+     "value": "Water-Repellent Ripstop Polyester"
     },
     {
      "label": "Standard",
@@ -1824,11 +1824,11 @@
     },
     {
      "label": "Padding",
-     "value": "Polyester wadding"
+     "value": "Polyester Wadding"
     },
     {
      "label": "Pockets",
-     "value": "10, incl. radio and pen"
+     "value": "10 Pockets Including Radio And Pen"
     }
    ],
    "ratings": {
@@ -1881,7 +1881,7 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "Ripstop polyester, water-repellent"
+     "value": "Water-Repellent Ripstop Polyester"
     },
     {
      "label": "Standard",
@@ -1889,11 +1889,11 @@
     },
     {
      "label": "Padding",
-     "value": "Synthetic down-feel"
+     "value": "Synthetic Down-Feel Insulation"
     },
     {
      "label": "Pockets",
-     "value": "2 zipped hand, 1 inner"
+     "value": "Two Zipped Hand Pockets And One Inner Pocket"
     }
    ],
    "ratings": {
@@ -1946,7 +1946,7 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "Ripstop polyester, water-repellent"
+     "value": "Water-Repellent Ripstop Polyester"
     },
     {
      "label": "Standard",
@@ -1954,11 +1954,11 @@
     },
     {
      "label": "Padding",
-     "value": "Polyester wadding"
+     "value": "Polyester Wadding"
     },
     {
      "label": "Pockets",
-     "value": "2 zipped hand, 1 chest"
+     "value": "Two Zipped Hand Pockets And One Chest Pocket"
     }
    ],
    "ratings": {
@@ -2022,15 +2022,15 @@
     },
     {
      "label": "Shell",
-     "value": "300D Oxford, PU coated"
+     "value": "PU-Coated 300D Oxford"
     },
     {
      "label": "Lining",
-     "value": "Polar fleece, quilted sleeves"
+     "value": "Polar Fleece Lining With Quilted Sleeves"
     },
     {
      "label": "Hood",
-     "value": "Detachable"
+     "value": "Detachable Hood"
     }
    ],
    "ratings": {
@@ -2083,19 +2083,19 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "300D Oxford, PU coated"
+     "value": "PU-Coated 300D Oxford"
     },
     {
      "label": "Standard",
-     "value": "EN 343 class 3 · EN 342"
+     "value": "EN 343 Class 3 · EN 342"
     },
     {
      "label": "Lining",
-     "value": "Heavy quilted padding, 220 gsm"
+     "value": "Heavyweight Quilted Padding, 220 gsm"
     },
     {
      "label": "Length",
-     "value": "Hip length"
+     "value": "Hip Length"
     }
    ],
    "ratings": {
@@ -2148,19 +2148,19 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "300D Oxford, PU coated"
+     "value": "PU-Coated 300D Oxford"
     },
     {
      "label": "Standard",
-     "value": "EN 343 class 3 · EN 342"
+     "value": "EN 343 Class 3 · EN 342"
     },
     {
      "label": "Lining",
-     "value": "Removable fleece jacket"
+     "value": "Removable Fleece Inner Jacket"
     },
     {
      "label": "Length",
-     "value": "Hip length"
+     "value": "Hip Length"
     }
    ],
    "ratings": {
@@ -2213,19 +2213,19 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "Polyester with breathable membrane"
+     "value": "Polyester With Breathable Membrane"
     },
     {
      "label": "Standard",
-     "value": "EN 343 class 3 · EN 342"
+     "value": "EN 343 Class 3 · EN 342"
     },
     {
      "label": "Lining",
-     "value": "Quilted padding"
+     "value": "Quilted Thermal Padding"
     },
     {
      "label": "Length",
-     "value": "Hip length"
+     "value": "Hip Length"
     }
    ],
    "ratings": {
@@ -2278,19 +2278,19 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "300D Oxford, PU coated"
+     "value": "PU-Coated 300D Oxford"
     },
     {
      "label": "Standard",
-     "value": "EN 343 class 3 · EN 342"
+     "value": "EN 343 Class 3 · EN 342"
     },
     {
      "label": "Lining",
-     "value": "Quilted padding"
+     "value": "Quilted Thermal Padding"
     },
     {
      "label": "Length",
-     "value": "Thigh length"
+     "value": "Thigh Length"
     }
    ],
    "ratings": {
@@ -2343,19 +2343,19 @@
    "specs": [
     {
      "label": "Shell",
-     "value": "300D Oxford, PU coated"
+     "value": "PU-Coated 300D Oxford"
     },
     {
      "label": "Standard",
-     "value": "EN 343 class 3 · EN 342"
+     "value": "EN 343 Class 3 · EN 342"
     },
     {
      "label": "Lining",
-     "value": "Light padding, 100 gsm"
+     "value": "Lightweight Padding, 100 gsm"
     },
     {
      "label": "Length",
-     "value": "Hip length"
+     "value": "Hip Length"
     }
    ],
    "ratings": {
@@ -2414,15 +2414,15 @@
     },
     {
      "label": "Fabric",
-     "value": "PU-coated polyester"
+     "value": "PU-Coated Polyester"
     },
     {
      "label": "Seams",
-     "value": "Fully taped"
+     "value": "Fully Taped Seams"
     },
     {
      "label": "Hood",
-     "value": "Roll-away"
+     "value": "Roll-Away Hood"
     }
    ],
    "ratings": {
@@ -2475,19 +2475,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "PU on polyester knit"
+     "value": "PU Coating On Polyester Knit"
     },
     {
      "label": "Standard",
-     "value": "EN 343 class 3"
+     "value": "EN 343 Class 3"
     },
     {
      "label": "Seams",
-     "value": "Fully taped"
+     "value": "Fully Taped Seams"
     },
     {
      "label": "Hood",
-     "value": "Roll-away"
+     "value": "Roll-Away Hood"
     }
    ],
    "ratings": {
@@ -2540,19 +2540,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "Polyester with breathable membrane"
+     "value": "Polyester With Breathable Membrane"
     },
     {
      "label": "Standard",
-     "value": "EN 343 class 3"
+     "value": "EN 343 Class 3"
     },
     {
      "label": "Seams",
-     "value": "Fully taped"
+     "value": "Fully Taped Seams"
     },
     {
      "label": "Hood",
-     "value": "Roll-away"
+     "value": "Roll-Away Hood"
     }
    ],
    "ratings": {
@@ -2605,19 +2605,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "PU-coated polyester"
+     "value": "PU-Coated Polyester"
     },
     {
      "label": "Standard",
-     "value": "EN 343 class 3"
+     "value": "EN 343 Class 3"
     },
     {
      "label": "Seams",
-     "value": "Fully taped"
+     "value": "Fully Taped Seams"
     },
     {
      "label": "Fit",
-     "value": "Elasticated waist"
+     "value": "Elasticated Waist"
     }
    ],
    "ratings": {
@@ -2670,19 +2670,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "PU-coated polyester"
+     "value": "PU-Coated Polyester"
     },
     {
      "label": "Standard",
-     "value": "EN 343 class 3"
+     "value": "EN 343 Class 3"
     },
     {
      "label": "Seams",
-     "value": "Fully taped"
+     "value": "Fully Taped Seams"
     },
     {
      "label": "Contents",
-     "value": "Jacket and trousers"
+     "value": "Jacket And Trousers"
     }
    ],
    "ratings": {
@@ -2735,19 +2735,19 @@
    "specs": [
     {
      "label": "Fabric",
-     "value": "PU-coated polyester"
+     "value": "PU-Coated Polyester"
     },
     {
      "label": "Standard",
-     "value": "EN 343 class 3"
+     "value": "EN 343 Class 3"
     },
     {
      "label": "Seams",
-     "value": "Fully taped"
+     "value": "Fully Taped Seams"
     },
     {
      "label": "Fit",
-     "value": "One size"
+     "value": "One Size Fits Most"
     }
    ],
    "ratings": {

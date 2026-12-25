@@ -47,19 +47,19 @@
     },
     {
      "label": "Outer",
-     "value": "Cotton-poly fleece"
+     "value": "Cotton-Polyester Fleece"
     },
     {
      "label": "Lining",
-     "value": "Aramid fibre"
+     "value": "Aramid Fibre Lining"
     },
     {
-     "label": "Armour pockets",
-     "value": "Shoulder, elbow, back"
+     "label": "Armour Pockets",
+     "value": "Shoulder, Elbow And Back Armour Pockets"
     },
     {
      "label": "Closure",
-     "value": "Front zip"
+     "value": "Full-Length Front Zip"
     }
    ],
    "ratings": {
@@ -116,15 +116,15 @@
     },
     {
      "label": "Outer",
-     "value": "Cotton-poly fleece, full zip"
+     "value": "Cotton-Polyester Fleece, Full Zip"
     },
     {
      "label": "Lining",
-     "value": "Aramid fibre"
+     "value": "Aramid Fibre Lining"
     },
     {
      "label": "Armour",
-     "value": "CE level 1 shoulder and elbow"
+     "value": "CE Level 1 Shoulder And Elbow Armour"
     }
    ],
    "ratings": {
@@ -181,15 +181,15 @@
     },
     {
      "label": "Outer",
-     "value": "Cotton-poly fleece, pull-over"
+     "value": "Cotton-Polyester Fleece, Pull-Over"
     },
     {
      "label": "Lining",
-     "value": "Aramid fibre"
+     "value": "Aramid Fibre Lining"
     },
     {
      "label": "Armour",
-     "value": "CE level 1 shoulder and elbow"
+     "value": "CE Level 1 Shoulder And Elbow Armour"
     }
    ],
    "ratings": {
@@ -246,15 +246,15 @@
     },
     {
      "label": "Outer",
-     "value": "Softshell"
+     "value": "Technical Softshell"
     },
     {
      "label": "Lining",
-     "value": "Aramid fibre"
+     "value": "Aramid Fibre Lining"
     },
     {
      "label": "Armour",
-     "value": "CE level 1 shoulder and elbow"
+     "value": "CE Level 1 Shoulder And Elbow Armour"
     }
    ],
    "ratings": {
@@ -311,15 +311,15 @@
     },
     {
      "label": "Outer",
-     "value": "Cotton-poly fleece"
+     "value": "Cotton-Polyester Fleece"
     },
     {
      "label": "Lining",
-     "value": "Single-layer abrasion fabric"
+     "value": "Single-Layer Abrasion-Resistant Lining"
     },
     {
      "label": "Armour",
-     "value": "CE level 1 shoulder and elbow"
+     "value": "CE Level 1 Shoulder And Elbow Armour"
     }
    ],
    "ratings": {
@@ -376,15 +376,15 @@
     },
     {
      "label": "Outer",
-     "value": "Cotton-poly fleece, women's fit"
+     "value": "Cotton-Polyester Fleece, Women's Fit"
     },
     {
      "label": "Lining",
-     "value": "Aramid fibre"
+     "value": "Aramid Fibre Lining"
     },
     {
      "label": "Armour",
-     "value": "CE level 1 shoulder and elbow"
+     "value": "CE Level 1 Shoulder And Elbow Armour"
     }
    ],
    "ratings": {
@@ -441,19 +441,19 @@
     },
     {
      "label": "Outer",
-     "value": "Cotton flannel"
+     "value": "Cotton Flannel"
     },
     {
      "label": "Lining",
-     "value": "Aramid fibre"
+     "value": "Aramid Fibre Lining"
     },
     {
-     "label": "Armour pockets",
-     "value": "Shoulder, elbow"
+     "label": "Armour Pockets",
+     "value": "Shoulder And Elbow Armour Pockets"
     },
     {
      "label": "Closure",
-     "value": "Press studs"
+     "value": "Press-Stud Closure"
     }
    ],
    "ratings": {
@@ -510,15 +510,15 @@
     },
     {
      "label": "Outer",
-     "value": "Cotton flannel, 240 gsm"
+     "value": "Cotton Flannel, 240 gsm"
     },
     {
      "label": "Lining",
-     "value": "Aramid fibre"
+     "value": "Aramid Fibre Lining"
     },
     {
      "label": "Armour",
-     "value": "CE level 1 shoulder and elbow"
+     "value": "CE Level 1 Shoulder And Elbow Armour"
     }
    ],
    "ratings": {
@@ -575,15 +575,15 @@
     },
     {
      "label": "Outer",
-     "value": "Flannel with sherpa lining"
+     "value": "Flannel With Sherpa Lining"
     },
     {
      "label": "Lining",
-     "value": "Aramid fibre"
+     "value": "Aramid Fibre Lining"
     },
     {
      "label": "Armour",
-     "value": "CE level 1 shoulder and elbow"
+     "value": "CE Level 1 Shoulder And Elbow Armour"
     }
    ],
    "ratings": {
@@ -640,15 +640,15 @@
     },
     {
      "label": "Outer",
-     "value": "Cotton flannel with hood"
+     "value": "Cotton Flannel With Hood"
     },
     {
      "label": "Lining",
-     "value": "Aramid fibre"
+     "value": "Aramid Fibre Lining"
     },
     {
      "label": "Armour",
-     "value": "CE level 1 shoulder and elbow"
+     "value": "CE Level 1 Shoulder And Elbow Armour"
     }
    ],
    "ratings": {
@@ -705,15 +705,15 @@
     },
     {
      "label": "Outer",
-     "value": "Cotton flannel, 160 gsm"
+     "value": "Cotton Flannel, 160 gsm"
     },
     {
      "label": "Lining",
-     "value": "Aramid fibre"
+     "value": "Aramid Fibre Lining"
     },
     {
      "label": "Armour",
-     "value": "CE level 1 shoulder and elbow"
+     "value": "CE Level 1 Shoulder And Elbow Armour"
     }
    ],
    "ratings": {
@@ -770,15 +770,15 @@
     },
     {
      "label": "Outer",
-     "value": "Cotton flannel, women's fit"
+     "value": "Cotton Flannel, Women's Fit"
     },
     {
      "label": "Lining",
-     "value": "Aramid fibre"
+     "value": "Aramid Fibre Lining"
     },
     {
      "label": "Armour",
-     "value": "CE level 1 shoulder and elbow"
+     "value": "CE Level 1 Shoulder And Elbow Armour"
     }
    ],
    "ratings": {

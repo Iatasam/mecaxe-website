@@ -36,19 +36,19 @@
    "specs": [
     {
      "label": "Leather",
-     "value": "Cowhide"
+     "value": "Genuine Cowhide Leather"
     },
     {
      "label": "Capacity",
-     "value": "2 × 15 L"
+     "value": "Twin Panniers, 2 × 15 L"
     },
     {
      "label": "Fittings",
-     "value": "Quick release"
+     "value": "Quick-Release Mounting Fittings"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -94,19 +94,19 @@
    "specs": [
     {
      "label": "Material",
-     "value": "Waterproof textile"
+     "value": "Waterproof Technical Textile"
     },
     {
      "label": "Capacity",
-     "value": "2 × 15 L"
+     "value": "Twin Panniers, 2 × 15 L"
     },
     {
      "label": "Fittings",
-     "value": "Quick release"
+     "value": "Quick-Release Mounting Fittings"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -152,19 +152,19 @@
    "specs": [
     {
      "label": "Material",
-     "value": "Cowhide"
+     "value": "Genuine Cowhide Leather"
     },
     {
      "label": "Capacity",
-     "value": "2 × 18–24 L"
+     "value": "Twin Panniers, 2 × 18–24 L"
     },
     {
      "label": "Fittings",
-     "value": "Quick release"
+     "value": "Quick-Release Mounting Fittings"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -210,19 +210,19 @@
    "specs": [
     {
      "label": "Material",
-     "value": "Cowhide"
+     "value": "Genuine Cowhide Leather"
     },
     {
      "label": "Capacity",
-     "value": "2 × 15 L"
+     "value": "Twin Panniers, 2 × 15 L"
     },
     {
      "label": "Fittings",
-     "value": "Throw-over straps"
+     "value": "Throw-Over Saddle Straps"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -268,19 +268,19 @@
    "specs": [
     {
      "label": "Material",
-     "value": "Cowhide, studded"
+     "value": "Studded Genuine Cowhide Leather"
     },
     {
      "label": "Capacity",
-     "value": "2 × 15 L"
+     "value": "Twin Panniers, 2 × 15 L"
     },
     {
      "label": "Fittings",
-     "value": "Quick release"
+     "value": "Quick-Release Mounting Fittings"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -326,19 +326,19 @@
    "specs": [
     {
      "label": "Material",
-     "value": "ABS hard shell"
+     "value": "Impact-Resistant ABS Hard Shell"
     },
     {
      "label": "Capacity",
-     "value": "2 × 15 L"
+     "value": "Twin Panniers, 2 × 15 L"
     },
     {
      "label": "Fittings",
-     "value": "Quick release"
+     "value": "Quick-Release Mounting Fittings"
     },
     {
      "label": "Pair",
-     "value": "Left and right"
+     "value": "Matched Left And Right Pair"
     }
    ],
    "ratings": {
@@ -384,19 +384,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "12–16 L"
+     "value": "Expandable 12–16 L"
     },
     {
      "label": "Mount",
-     "value": "Magnetic"
+     "value": "Magnetic Quick-Fit Mount"
     },
     {
      "label": "Window",
-     "value": "Touchscreen compatible"
+     "value": "Touchscreen-Compatible Transparent Window"
     },
     {
-     "label": "Rain cover",
-     "value": "Included"
+     "label": "Rain Cover",
+     "value": "Integrated Rain Cover Included"
     }
    ],
    "ratings": {
@@ -442,19 +442,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "12–16 L"
+     "value": "Expandable 12–16 L"
     },
     {
      "label": "Mount",
-     "value": "Straps"
+     "value": "Adjustable Strap Mount"
     },
     {
      "label": "Window",
-     "value": "Touchscreen compatible"
+     "value": "Touchscreen-Compatible Transparent Window"
     },
     {
-     "label": "Rain cover",
-     "value": "Included"
+     "label": "Rain Cover",
+     "value": "Integrated Rain Cover Included"
     }
    ],
    "ratings": {
@@ -500,19 +500,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "12–16 L"
+     "value": "Expandable 12–16 L"
     },
     {
      "label": "Mount",
-     "value": "Tank ring"
+     "value": "Tank-Ring Locking Mount"
     },
     {
      "label": "Window",
-     "value": "Touchscreen compatible"
+     "value": "Touchscreen-Compatible Transparent Window"
     },
     {
-     "label": "Rain cover",
-     "value": "Included"
+     "label": "Rain Cover",
+     "value": "Integrated Rain Cover Included"
     }
    ],
    "ratings": {
@@ -558,19 +558,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "12–16 L"
+     "value": "Expandable 12–16 L"
     },
     {
      "label": "Mount",
-     "value": "Magnetic"
+     "value": "Magnetic Quick-Fit Mount"
     },
     {
      "label": "Window",
-     "value": "Touchscreen compatible"
+     "value": "Touchscreen-Compatible Transparent Window"
     },
     {
-     "label": "Rain cover",
-     "value": "Not needed, waterproof"
+     "label": "Rain Cover",
+     "value": "Fully Waterproof, No Rain Cover Required"
     }
    ],
    "ratings": {
@@ -616,19 +616,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "5 L"
+     "value": "Compact 5 L"
     },
     {
      "label": "Mount",
-     "value": "Magnetic"
+     "value": "Magnetic Quick-Fit Mount"
     },
     {
      "label": "Window",
-     "value": "Touchscreen compatible"
+     "value": "Touchscreen-Compatible Transparent Window"
     },
     {
-     "label": "Rain cover",
-     "value": "Included"
+     "label": "Rain Cover",
+     "value": "Integrated Rain Cover Included"
     }
    ],
    "ratings": {
@@ -674,19 +674,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "12–16 L"
+     "value": "Expandable 12–16 L"
     },
     {
      "label": "Mount",
-     "value": "Magnetic, leather"
+     "value": "Magnetic Mount, Leather Construction"
     },
     {
      "label": "Window",
-     "value": "Touchscreen compatible"
+     "value": "Touchscreen-Compatible Transparent Window"
     },
     {
-     "label": "Rain cover",
-     "value": "Included"
+     "label": "Rain Cover",
+     "value": "Integrated Rain Cover Included"
     }
    ],
    "ratings": {
@@ -732,19 +732,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "25–35 L"
+     "value": "Expandable 25–35 L"
     },
     {
      "label": "Mount",
-     "value": "Straps"
+     "value": "Adjustable Strap Mount"
     },
     {
      "label": "Visibility",
-     "value": "Reflective band"
+     "value": "Retroreflective Safety Band"
     },
     {
-     "label": "Rain cover",
-     "value": "Included"
+     "label": "Rain Cover",
+     "value": "Integrated Rain Cover Included"
     }
    ],
    "ratings": {
@@ -790,19 +790,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "40 L"
+     "value": "Generous 40 L"
     },
     {
      "label": "Mount",
-     "value": "Straps"
+     "value": "Adjustable Strap Mount"
     },
     {
      "label": "Visibility",
-     "value": "Reflective band"
+     "value": "Retroreflective Safety Band"
     },
     {
-     "label": "Rain cover",
-     "value": "Included"
+     "label": "Rain Cover",
+     "value": "Integrated Rain Cover Included"
     }
    ],
    "ratings": {
@@ -848,19 +848,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "10 L"
+     "value": "Compact 10 L"
     },
     {
      "label": "Mount",
-     "value": "Straps"
+     "value": "Adjustable Strap Mount"
     },
     {
      "label": "Visibility",
-     "value": "Reflective band"
+     "value": "Retroreflective Safety Band"
     },
     {
-     "label": "Rain cover",
-     "value": "Included"
+     "label": "Rain Cover",
+     "value": "Integrated Rain Cover Included"
     }
    ],
    "ratings": {
@@ -906,19 +906,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "20 L"
+     "value": "Versatile 20 L"
     },
     {
      "label": "Mount",
-     "value": "Straps"
+     "value": "Adjustable Strap Mount"
     },
     {
      "label": "Visibility",
-     "value": "Reflective band"
+     "value": "Retroreflective Safety Band"
     },
     {
-     "label": "Rain cover",
-     "value": "Included"
+     "label": "Rain Cover",
+     "value": "Integrated Rain Cover Included"
     }
    ],
    "ratings": {
@@ -964,19 +964,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "25–35 L"
+     "value": "Expandable 25–35 L"
     },
     {
      "label": "Mount",
-     "value": "Straps, backpack straps"
+     "value": "Strap Mount With Convertible Backpack Harness"
     },
     {
      "label": "Visibility",
-     "value": "Reflective band"
+     "value": "Retroreflective Safety Band"
     },
     {
-     "label": "Rain cover",
-     "value": "Included"
+     "label": "Rain Cover",
+     "value": "Integrated Rain Cover Included"
     }
    ],
    "ratings": {
@@ -1022,19 +1022,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "50 L"
+     "value": "High-Capacity 50 L"
     },
     {
      "label": "Mount",
-     "value": "Rack"
+     "value": "Rack-Mounted Fitting"
     },
     {
      "label": "Visibility",
-     "value": "Reflective band"
+     "value": "Retroreflective Safety Band"
     },
     {
-     "label": "Rain cover",
-     "value": "Included"
+     "label": "Rain Cover",
+     "value": "Integrated Rain Cover Included"
     }
    ],
    "ratings": {
@@ -1080,19 +1080,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "20 L"
+     "value": "Versatile 20 L"
     },
     {
      "label": "Hydration",
-     "value": "2 L sleeve"
+     "value": "Integrated 2 L Hydration Sleeve"
     },
     {
      "label": "Straps",
-     "value": "Chest and waist"
+     "value": "Adjustable Chest And Waist Straps"
     },
     {
-     "label": "Rain cover",
-     "value": "Included"
+     "label": "Rain Cover",
+     "value": "Integrated Rain Cover Included"
     }
    ],
    "ratings": {
@@ -1138,19 +1138,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "20 L"
+     "value": "Versatile 20 L"
     },
     {
      "label": "Hydration",
-     "value": "2 L sleeve"
+     "value": "Integrated 2 L Hydration Sleeve"
     },
     {
      "label": "Straps",
-     "value": "Chest and waist"
+     "value": "Adjustable Chest And Waist Straps"
     },
     {
-     "label": "Rain cover",
-     "value": "Not needed, waterproof"
+     "label": "Rain Cover",
+     "value": "Fully Waterproof, No Rain Cover Required"
     }
    ],
    "ratings": {
@@ -1196,19 +1196,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "20 L"
+     "value": "Versatile 20 L"
     },
     {
      "label": "Hydration",
-     "value": "Laptop sleeve instead"
+     "value": "Padded Laptop Sleeve In Place Of Hydration"
     },
     {
      "label": "Straps",
-     "value": "Chest and waist"
+     "value": "Adjustable Chest And Waist Straps"
     },
     {
-     "label": "Rain cover",
-     "value": "Included"
+     "label": "Rain Cover",
+     "value": "Integrated Rain Cover Included"
     }
    ],
    "ratings": {
@@ -1254,19 +1254,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "22 L, hard shell"
+     "value": "22 L Rigid Hard Shell"
     },
     {
      "label": "Hydration",
-     "value": "2 L sleeve"
+     "value": "Integrated 2 L Hydration Sleeve"
     },
     {
      "label": "Straps",
-     "value": "Chest and waist"
+     "value": "Adjustable Chest And Waist Straps"
     },
     {
-     "label": "Rain cover",
-     "value": "Included"
+     "label": "Rain Cover",
+     "value": "Integrated Rain Cover Included"
     }
    ],
    "ratings": {
@@ -1312,19 +1312,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "5 L"
+     "value": "Compact 5 L"
     },
     {
      "label": "Hydration",
-     "value": "3 L bladder"
+     "value": "Integrated 3 L Hydration Bladder"
     },
     {
      "label": "Straps",
-     "value": "Chest and waist"
+     "value": "Adjustable Chest And Waist Straps"
     },
     {
-     "label": "Rain cover",
-     "value": "Included"
+     "label": "Rain Cover",
+     "value": "Integrated Rain Cover Included"
     }
    ],
    "ratings": {
@@ -1370,19 +1370,19 @@
    "specs": [
     {
      "label": "Capacity",
-     "value": "18 L, leather"
+     "value": "18 L Genuine Leather Construction"
     },
     {
      "label": "Hydration",
-     "value": "2 L sleeve"
+     "value": "Integrated 2 L Hydration Sleeve"
     },
     {
      "label": "Straps",
-     "value": "Chest and waist"
+     "value": "Adjustable Chest And Waist Straps"
     },
     {
-     "label": "Rain cover",
-     "value": "Included"
+     "label": "Rain Cover",
+     "value": "Integrated Rain Cover Included"
     }
    ],
    "ratings": {

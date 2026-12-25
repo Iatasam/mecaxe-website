@@ -44,19 +44,19 @@
         },
         {
           "label": "Palm",
-          "value": "Split cowhide leather"
+          "value": "Split Cowhide Leather Palm"
         },
         {
           "label": "Back",
-          "value": "Leather"
+          "value": "Genuine Leather Back"
         },
         {
           "label": "Cuff",
-          "value": "Canvas safety cuff"
+          "value": "Rubberised Canvas Safety Cuff"
         },
         {
           "label": "Lining",
-          "value": "Cotton"
+          "value": "Cotton Lining"
         }
       ],
       "ratings": {
@@ -110,15 +110,15 @@
         },
         {
           "label": "Palm",
-          "value": "Grain cowhide leather"
+          "value": "Grain Cowhide Leather Palm"
         },
         {
           "label": "Cuff",
-          "value": "Canvas safety cuff"
+          "value": "Rubberised Canvas Safety Cuff"
         },
         {
           "label": "Lining",
-          "value": "Cotton"
+          "value": "Cotton Lining"
         }
       ],
       "ratings": {
@@ -172,15 +172,15 @@
         },
         {
           "label": "Palm",
-          "value": "Split cowhide leather"
+          "value": "Split Cowhide Leather Palm"
         },
         {
           "label": "Cuff",
-          "value": "Canvas safety cuff"
+          "value": "Rubberised Canvas Safety Cuff"
         },
         {
           "label": "Lining",
-          "value": "Fleece"
+          "value": "Fleece Lining"
         }
       ],
       "ratings": {
@@ -234,15 +234,15 @@
         },
         {
           "label": "Palm",
-          "value": "Split cowhide leather"
+          "value": "Split Cowhide Leather Palm"
         },
         {
           "label": "Cuff",
-          "value": "Hi-vis canvas"
+          "value": "High-Visibility Canvas Safety Cuff"
         },
         {
           "label": "Lining",
-          "value": "Cotton"
+          "value": "Cotton Lining"
         }
       ],
       "ratings": {
@@ -296,15 +296,15 @@
         },
         {
           "label": "Palm",
-          "value": "Split cowhide, reinforced"
+          "value": "Reinforced Split Cowhide Palm"
         },
         {
           "label": "Cuff",
-          "value": "Canvas safety cuff"
+          "value": "Rubberised Canvas Safety Cuff"
         },
         {
           "label": "Lining",
-          "value": "Cotton"
+          "value": "Cotton Lining"
         }
       ],
       "ratings": {
@@ -358,15 +358,15 @@
         },
         {
           "label": "Palm",
-          "value": "Split leather, value grade"
+          "value": "Economy-Grade Split Leather Palm"
         },
         {
           "label": "Cuff",
-          "value": "Canvas safety cuff"
+          "value": "Rubberised Canvas Safety Cuff"
         },
         {
           "label": "Lining",
-          "value": "Cotton"
+          "value": "Cotton Lining"
         }
       ],
       "ratings": {
@@ -420,19 +420,19 @@
         },
         {
           "label": "Leather",
-          "value": "Cowhide grain"
+          "value": "Premium Grain Cowhide Leather"
         },
         {
           "label": "Back",
-          "value": "Elasticated"
+          "value": "Shirred Elasticated Back"
         },
         {
           "label": "Thumb",
-          "value": "Keystone"
+          "value": "Keystone Thumb Construction"
         },
         {
           "label": "Use",
-          "value": "Driving, handling"
+          "value": "Driving And General Material Handling"
         }
       ],
       "ratings": {
@@ -486,15 +486,15 @@
         },
         {
           "label": "Leather",
-          "value": "Goatskin grain"
+          "value": "Premium Grain Goatskin Leather"
         },
         {
           "label": "Back",
-          "value": "Elasticated"
+          "value": "Shirred Elasticated Back"
         },
         {
           "label": "Use",
-          "value": "Driving, handling"
+          "value": "Driving And General Material Handling"
         }
       ],
       "ratings": {
@@ -548,15 +548,15 @@
         },
         {
           "label": "Leather",
-          "value": "Cowhide grain"
+          "value": "Premium Grain Cowhide Leather"
         },
         {
           "label": "Back",
-          "value": "Elasticated, thermal lined"
+          "value": "Shirred Elasticated Back, Thermal Lined"
         },
         {
           "label": "Use",
-          "value": "Driving, handling"
+          "value": "Driving And General Material Handling"
         }
       ],
       "ratings": {
@@ -610,15 +610,15 @@
         },
         {
           "label": "Leather",
-          "value": "Pigskin grain"
+          "value": "Grain Pigskin Leather"
         },
         {
           "label": "Back",
-          "value": "Elasticated"
+          "value": "Shirred Elasticated Back"
         },
         {
           "label": "Use",
-          "value": "Driving, handling"
+          "value": "Driving And General Material Handling"
         }
       ],
       "ratings": {
@@ -672,15 +672,15 @@
         },
         {
           "label": "Leather",
-          "value": "Deerskin grain"
+          "value": "Grain Deerskin Leather"
         },
         {
           "label": "Back",
-          "value": "Elasticated"
+          "value": "Shirred Elasticated Back"
         },
         {
           "label": "Use",
-          "value": "Driving, handling"
+          "value": "Driving And General Material Handling"
         }
       ],
       "ratings": {
@@ -730,19 +730,19 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 388 · Cut level B"
+          "value": "EN 388 · Cut Level B"
         },
         {
           "label": "Leather",
-          "value": "Cowhide grain"
+          "value": "Premium Grain Cowhide Leather"
         },
         {
           "label": "Back",
-          "value": "Elasticated"
+          "value": "Shirred Elasticated Back"
         },
         {
           "label": "Use",
-          "value": "Driving, handling"
+          "value": "Driving And General Material Handling"
         }
       ],
       "ratings": {
@@ -792,23 +792,23 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 12477 type A · EN 407"
+          "value": "EN 12477 Type A · EN 407"
         },
         {
           "label": "Palm",
-          "value": "Goatskin grain"
+          "value": "Grain Goatskin Leather Palm"
         },
         {
           "label": "Cuff",
-          "value": "15 cm split leather"
+          "value": "15 cm Split Leather Gauntlet Cuff"
         },
         {
           "label": "Stitching",
-          "value": "Heat-resistant thread"
+          "value": "Heat-Resistant Stitching Thread"
         },
         {
           "label": "Use",
-          "value": "TIG welding"
+          "value": "TIG Welding"
         }
       ],
       "ratings": {
@@ -858,19 +858,19 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 12477 type A · EN 407"
+          "value": "EN 12477 Type A · EN 407"
         },
         {
           "label": "Palm",
-          "value": "Split cowhide"
+          "value": "Split Cowhide Leather Palm"
         },
         {
           "label": "Cuff",
-          "value": "15 cm split leather"
+          "value": "15 cm Split Leather Gauntlet Cuff"
         },
         {
           "label": "Use",
-          "value": "MIG welding"
+          "value": "MIG Welding"
         }
       ],
       "ratings": {
@@ -920,19 +920,19 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 12477 type A · EN 407"
+          "value": "EN 12477 Type A · EN 407"
         },
         {
           "label": "Palm",
-          "value": "Split cowhide"
+          "value": "Split Cowhide Leather Palm"
         },
         {
           "label": "Cuff",
-          "value": "15 cm split leather"
+          "value": "15 cm Split Leather Gauntlet Cuff"
         },
         {
           "label": "Use",
-          "value": "Stick (MMA) welding"
+          "value": "Stick (MMA) Welding"
         }
       ],
       "ratings": {
@@ -982,19 +982,19 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 12477 type B"
+          "value": "EN 12477 Type B"
         },
         {
           "label": "Palm",
-          "value": "Goatskin grain"
+          "value": "Grain Goatskin Leather Palm"
         },
         {
           "label": "Cuff",
-          "value": "15 cm split leather"
+          "value": "15 cm Split Leather Gauntlet Cuff"
         },
         {
           "label": "Use",
-          "value": "MIG and stick welding"
+          "value": "MIG And Stick (MMA) Welding"
         }
       ],
       "ratings": {
@@ -1044,19 +1044,19 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 12477 type A · EN 407 level 4"
+          "value": "EN 12477 Type A · EN 407 Level 4"
         },
         {
           "label": "Palm",
-          "value": "Split cowhide"
+          "value": "Split Cowhide Leather Palm"
         },
         {
           "label": "Cuff",
-          "value": "15 cm split leather"
+          "value": "15 cm Split Leather Gauntlet Cuff"
         },
         {
           "label": "Use",
-          "value": "MIG and stick welding"
+          "value": "MIG And Stick (MMA) Welding"
         }
       ],
       "ratings": {
@@ -1106,19 +1106,19 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 12477 type A · EN 407"
+          "value": "EN 12477 Type A · EN 407"
         },
         {
           "label": "Palm",
-          "value": "Split cowhide"
+          "value": "Split Cowhide Leather Palm"
         },
         {
           "label": "Cuff",
-          "value": "20 cm split leather"
+          "value": "20 cm Split Leather Gauntlet Cuff"
         },
         {
           "label": "Use",
-          "value": "MIG and stick welding"
+          "value": "MIG And Stick (MMA) Welding"
         }
       ],
       "ratings": {
@@ -1172,23 +1172,23 @@
       "specs": [
         {
           "label": "Palm",
-          "value": "Orange textured grip material"
+          "value": "Orange Textured High-Friction Grip Palm"
         },
         {
           "label": "Back",
-          "value": "Orange breathable mesh fabric"
+          "value": "Orange Breathable Mesh Back"
         },
         {
-          "label": "Impact protection",
-          "value": "Flexible yellow TPR guards on back, knuckles, fingers and thumb"
+          "label": "Impact Protection",
+          "value": "Flexible Yellow TPR Impact Guards On Back, Knuckles, Fingers And Thumb"
         },
         {
           "label": "Cuff",
-          "value": "Hook-and-loop wrist strap with pull tab"
+          "value": "Hook-And-Loop Wrist Closure With Pull Tab"
         },
         {
           "label": "Use",
-          "value": "Oil & gas, construction, mining, heavy-duty work, maintenance, assembly"
+          "value": "Oil And Gas, Construction, Mining, Heavy-Duty Industry, Maintenance And Assembly"
         }
       ],
       "ratings": {
@@ -1239,31 +1239,31 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN ISO 21420 · EN 388 · ANSI/ISEA 138 (impact)"
+          "value": "EN ISO 21420 · EN 388 · ANSI/ISEA 138 (Impact)"
         },
         {
           "label": "Back",
-          "value": "Yellow stretch fabric with black TPR impact guards"
+          "value": "Yellow Stretch Fabric With Black TPR Impact Guards"
         },
         {
           "label": "Palm",
-          "value": "Silicone printed grip pattern on palm and fingers"
+          "value": "Silicone-Printed Grip Pattern On Palm And Fingers"
         },
         {
-          "label": "Thumb crotch",
-          "value": "Reinforced grip patch between thumb and index finger"
+          "label": "Thumb Crotch",
+          "value": "Reinforced Grip Patch Between Thumb And Index Finger"
         },
         {
           "label": "Lining",
-          "value": "Soft inner lining for comfort"
+          "value": "Soft Inner Comfort Lining"
         },
         {
           "label": "Cuff",
-          "value": "Neoprene cuff, hook-and-loop strap with pull tab"
+          "value": "Neoprene Cuff With Hook-And-Loop Strap And Pull Tab"
         },
         {
           "label": "Use",
-          "value": "Oil & gas, construction, mining, assembly, maintenance, heavy handling"
+          "value": "Oil And Gas, Construction, Mining, Assembly, Maintenance And Heavy Handling"
         }
       ],
       "ratings": {
@@ -1318,27 +1318,27 @@
         },
         {
           "label": "Material",
-          "value": "Split cowhide leather, royal blue"
+          "value": "Royal Blue Split Cowhide Leather"
         },
         {
           "label": "Lining",
-          "value": "Fleece lining"
+          "value": "Insulating Fleece Lining"
         },
         {
           "label": "Seams",
-          "value": "Welted seams in white"
+          "value": "White Welted Seams"
         },
         {
           "label": "Cuff",
-          "value": "Gauntlet cuff with black piping"
+          "value": "Gauntlet Cuff With Black Piping"
         },
         {
           "label": "Length",
-          "value": "14 inch; also available in 10, 12, 16 and 18 inch"
+          "value": "14 Inch Length; Also Available In 10, 12, 16 And 18 Inch"
         },
         {
           "label": "Use",
-          "value": "MIG and stick welding, fabrication, foundry and hot work"
+          "value": "MIG And Stick Welding, Fabrication, Foundry And Hot Work"
         }
       ],
       "ratings": {
@@ -1391,23 +1391,23 @@
         },
         {
           "label": "Material",
-          "value": "Cowhide grain leather, A grade, palm and back"
+          "value": "A-Grade Grain Cowhide Leather Palm And Back"
         },
         {
           "label": "Thumb",
-          "value": "Keystone thumb"
+          "value": "Keystone Thumb Construction"
         },
         {
           "label": "Wrist",
-          "value": "Adjustable webbing strap with buckle"
+          "value": "Adjustable Webbing Wrist Strap With Buckle"
         },
         {
           "label": "Cuff",
-          "value": "Slit cuff with black binding"
+          "value": "Slit Cuff With Black Binding"
         },
         {
           "label": "Use",
-          "value": "Driving, logistics, warehousing, construction, farming, general handling"
+          "value": "Driving, Logistics, Warehousing, Construction, Agriculture And General Handling"
         }
       ],
       "ratings": {
@@ -1458,27 +1458,27 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN ISO 21420 · EN 388 · ANSI/ISEA 138 (impact)"
+          "value": "EN ISO 21420 · EN 388 · ANSI/ISEA 138 (Impact)"
         },
         {
           "label": "Material",
-          "value": "Cowhide grain leather, palm and back"
+          "value": "Grain Cowhide Leather Palm And Back"
         },
         {
-          "label": "Impact protection",
-          "value": "Moulded TPR guards on knuckles, fingers, thumb and back of hand"
+          "label": "Impact Protection",
+          "value": "Moulded TPR Impact Guards On Knuckles, Fingers, Thumb And Back Of Hand"
         },
         {
           "label": "Thumb",
-          "value": "Keystone thumb"
+          "value": "Keystone Thumb Construction"
         },
         {
           "label": "Wrist",
-          "value": "Shirred elastic wrist, slip-on cuff"
+          "value": "Shirred Elasticated Wrist, Slip-On Cuff"
         },
         {
           "label": "Use",
-          "value": "Oil & gas, drilling, construction, mining, rigging, heavy handling"
+          "value": "Oil And Gas, Drilling, Construction, Mining, Rigging And Heavy Handling"
         }
       ],
       "ratings": {
@@ -1530,31 +1530,31 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN ISO 21420 · EN 388 (cut level D) · EN 511 (cold)"
+          "value": "EN ISO 21420 · EN 388 (Cut Level D) · EN 511 (Cold)"
         },
         {
           "label": "Back",
-          "value": "Water-repellent synthetic suede, reinforced fingertips, knuckle flex zones, foam-padded knuckle guard, reflective piping"
+          "value": "Water-Repellent Synthetic Suede With Reinforced Fingertips, Knuckle Flex Zones, Foam-Padded Knuckle Guard And Retroreflective Piping"
         },
         {
           "label": "Palm",
-          "value": "Silicone-printed grip on palm and fingers, cut-resistant liner (level D)"
+          "value": "Silicone-Printed Grip On Palm And Fingers With Cut-Resistant Liner (Level D)"
         },
         {
           "label": "Insulation",
-          "value": "Thinsulate™ insulation, 4.0 mm foam layer, microfleece lining"
+          "value": "Thinsulate™ Insulation With 4.0 mm Foam Layer And Microfleece Lining"
         },
         {
           "label": "Touchscreen",
-          "value": "Conductive index fingertip"
+          "value": "Conductive Touchscreen-Compatible Index Fingertip"
         },
         {
           "label": "Cuff",
-          "value": "Neoprene cuff with pull tab"
+          "value": "Neoprene Cuff With Pull Tab"
         },
         {
           "label": "Use",
-          "value": "Cold stores, winter construction, logistics, outdoor maintenance, assembly"
+          "value": "Cold Stores, Winter Construction, Logistics, Outdoor Maintenance And Assembly"
         }
       ],
       "ratings": {
@@ -1609,23 +1609,23 @@
         },
         {
           "label": "Palm",
-          "value": "Cowhide grain leather"
+          "value": "Grain Cowhide Leather Palm"
         },
         {
           "label": "Back",
-          "value": "Ribbed stretch fabric with leather fingertip caps"
+          "value": "Ribbed Stretch Fabric With Leather Fingertip Caps"
         },
         {
           "label": "Thumb",
-          "value": "Keystone thumb"
+          "value": "Keystone Thumb Construction"
         },
         {
           "label": "Wrist",
-          "value": "Shirred elastic wrist, slip-on cuff with binding"
+          "value": "Shirred Elasticated Wrist, Slip-On Cuff With Binding"
         },
         {
           "label": "Use",
-          "value": "Driving, logistics, warehousing, assembly, maintenance, general handling"
+          "value": "Driving, Logistics, Warehousing, Assembly, Maintenance And General Handling"
         }
       ],
       "ratings": {
@@ -1682,23 +1682,23 @@
         },
         {
           "label": "Palm",
-          "value": "Goatskin leather with reverse goatskin reinforcement patches"
+          "value": "Goatskin Leather Palm With Reverse Goatskin Reinforcement Patches"
         },
         {
           "label": "Back",
-          "value": "Nomex® flame-resistant fabric back and fourchettes"
+          "value": "Nomex® Flame-Resistant Back And Fourchettes"
         },
         {
           "label": "Lining",
-          "value": "Full Kevlar® lining"
+          "value": "Full Kevlar® Lining"
         },
         {
-          "label": "Wrist and cuff",
-          "value": "Elastic wrist, long gauntlet cuff with inner leather strip"
+          "label": "Wrist And Cuff",
+          "value": "Elasticated Wrist, Long Gauntlet Cuff With Inner Leather Strip"
         },
         {
           "label": "Use",
-          "value": "TIG and MIG welding, electrical work, foundry and hot work"
+          "value": "TIG And MIG Welding, Electrical Work, Foundry And Hot Work"
         }
       ],
       "ratings": {
@@ -1755,27 +1755,27 @@
         },
         {
           "label": "Palm",
-          "value": "Water-resistant cowhide leather, reinforced leather patch over aramid (Kevlar®) layer"
+          "value": "Water-Resistant Cowhide Leather With Reinforced Leather Patch Over Aramid (Kevlar®) Layer"
         },
         {
           "label": "Knuckles",
-          "value": "Moulded hard shell knuckle protector, padded leather finger guards"
+          "value": "Moulded Hard-Shell Knuckle Protector With Padded Leather Finger Guards"
         },
         {
           "label": "Fingertips",
-          "value": "Water-resistant cowhide leather nail tips"
+          "value": "Water-Resistant Cowhide Leather Fingertip Reinforcements"
         },
         {
           "label": "Back",
-          "value": "Stretch spandex fabric"
+          "value": "Stretch Spandex Back"
         },
         {
           "label": "Cuff",
-          "value": "Neoprene cuff, vinyl hook-and-loop closure, pull loop, wrist length"
+          "value": "Neoprene Cuff With Vinyl Hook-And-Loop Closure, Pull Loop, Wrist Length"
         },
         {
           "label": "Use",
-          "value": "Fast roping, police and military duty, security, shooting, motorcycling"
+          "value": "Fast Roping, Police And Military Duty, Security, Shooting And Motorcycling"
         }
       ],
       "ratings": {
@@ -1831,23 +1831,23 @@
         },
         {
           "label": "Back",
-          "value": "0.6 mm goatskin back, knuckle and fourchettes with padded knuckle guard"
+          "value": "0.6 mm Goatskin Back, Knuckles And Fourchettes With Padded Knuckle Guard"
         },
         {
           "label": "Palm",
-          "value": "Goatskin base palm with cowhide split leather reinforcement patch"
+          "value": "Goatskin Base Palm With Split Cowhide Reinforcement Patch"
         },
         {
           "label": "Thumb",
-          "value": "Goatskin thumb and thumb crotch"
+          "value": "Goatskin Thumb And Thumb Crotch"
         },
         {
-          "label": "Wrist and cuff",
-          "value": "Shirred elastic wrist, logo-printed strap, split leather gauntlet with cotton binding"
+          "label": "Wrist And Cuff",
+          "value": "Shirred Elasticated Wrist, Logo-Printed Strap, Split Leather Gauntlet With Cotton Binding"
         },
         {
           "label": "Use",
-          "value": "TIG welding, light MIG welding, fabrication and hot work"
+          "value": "TIG Welding, Light MIG Welding, Fabrication And Hot Work"
         }
       ],
       "ratings": {
@@ -1900,23 +1900,23 @@
         },
         {
           "label": "Material",
-          "value": "Top-grade goat grain leather, palm and back"
+          "value": "Top-Grade Grain Goatskin Leather Palm And Back"
         },
         {
           "label": "Thumb",
-          "value": "Keystone thumb"
+          "value": "Keystone Thumb Construction"
         },
         {
           "label": "Wrist",
-          "value": "Shirred elastic back"
+          "value": "Shirred Elasticated Back"
         },
         {
           "label": "Cuff",
-          "value": "Straight slip-on cuff with bound edge"
+          "value": "Straight Slip-On Cuff With Bound Edge"
         },
         {
           "label": "Use",
-          "value": "Driving, warehousing, landscaping, construction and general handling"
+          "value": "Driving, Warehousing, Landscaping, Construction And General Handling"
         }
       ],
       "ratings": {
@@ -1972,27 +1972,27 @@
         },
         {
           "label": "Material",
-          "value": "Goat grain leather palm and back"
+          "value": "Grain Goatskin Leather Palm And Back"
         },
         {
-          "label": "Impact protection",
-          "value": "Moulded TPE guards on knuckles, fingers and thumb, padded knuckle panel"
+          "label": "Impact Protection",
+          "value": "Moulded TPE Impact Guards On Knuckles, Fingers And Thumb With Padded Knuckle Panel"
         },
         {
           "label": "Lining",
-          "value": "KEVLAR® lining"
+          "value": "KEVLAR® Cut-Resistant Lining"
         },
         {
           "label": "Thumb",
-          "value": "Keystone thumb"
+          "value": "Keystone Thumb Construction"
         },
         {
-          "label": "Wrist and cuff",
-          "value": "Shirred elastic wrist, slip-on cuff with bound edge"
+          "label": "Wrist And Cuff",
+          "value": "Shirred Elasticated Wrist, Slip-On Cuff With Bound Edge"
         },
         {
           "label": "Use",
-          "value": "Construction, oil and gas, rigging, warehousing and heavy handling"
+          "value": "Construction, Oil And Gas, Rigging, Warehousing And Heavy Handling"
         }
       ],
       "ratings": {
@@ -2045,23 +2045,23 @@
         },
         {
           "label": "Palm",
-          "value": "White goat grain leather with leather palm reinforcement patch"
+          "value": "White Grain Goatskin Palm With Leather Reinforcement Patch"
         },
         {
           "label": "Thumb",
-          "value": "Grey goatskin wing thumb"
+          "value": "Grey Goatskin Wing Thumb"
         },
         {
           "label": "Back",
-          "value": "Breathable mesh fabric"
+          "value": "Breathable Mesh Back"
         },
         {
           "label": "Cuff",
-          "value": "Neoprene cuff with hook and loop strap and rubber logo tab"
+          "value": "Neoprene Cuff With Hook-And-Loop Strap And Rubber Logo Tab"
         },
         {
           "label": "Use",
-          "value": "Assembly, light maintenance, automotive, warehousing and precision handling"
+          "value": "Assembly, Light Maintenance, Automotive, Warehousing And Precision Handling"
         }
       ],
       "ratings": {
@@ -2112,23 +2112,23 @@
         },
         {
           "label": "Palm",
-          "value": "White cowhide grain leather, 0.9–1.1 mm, with leather cuff patch"
+          "value": "White Grain Cowhide Leather, 0.9–1.1 mm, With Leather Cuff Patch"
         },
         {
           "label": "Back",
-          "value": "Jean fabric back with cowhide grain knuckle strap and fingertips"
+          "value": "Jean Fabric Back With Grain Cowhide Knuckle Strap And Fingertips"
         },
         {
           "label": "Wrist",
-          "value": "Shirred elastic on back"
+          "value": "Shirred Elasticated Back"
         },
         {
           "label": "Cuff",
-          "value": "Rubberised safety cuff laminated with jean fabric, black binding"
+          "value": "Rubberised Safety Cuff Laminated With Jean Fabric, Black Binding"
         },
         {
           "label": "Use",
-          "value": "Construction, rigging, warehousing, farming and general handling"
+          "value": "Construction, Rigging, Warehousing, Agriculture And General Handling"
         }
       ],
       "ratings": {
@@ -2183,27 +2183,27 @@
         },
         {
           "label": "Material",
-          "value": "White cowhide grain leather, 0.9–1.1 mm, oil-resistant treatment"
+          "value": "White Grain Cowhide Leather, 0.9–1.1 mm, Oil-Resistant Treatment"
         },
         {
           "label": "Lining",
-          "value": "Thinsulate™ thermal insulation"
+          "value": "Thinsulate™ Thermal Insulation"
         },
         {
           "label": "Palm",
-          "value": "Leather palm patch with concealed gel padding"
+          "value": "Leather Palm Patch With Concealed Gel Padding"
         },
         {
           "label": "Pattern",
-          "value": "Keystone thumb, gunn-cut middle finger, polyester thread stitching"
+          "value": "Keystone Thumb, Gunn-Cut Middle Finger, Polyester Thread Stitching"
         },
         {
-          "label": "Wrist and cuff",
-          "value": "Shirred elastic back, slip-on cuff with bound edge"
+          "label": "Wrist And Cuff",
+          "value": "Shirred Elasticated Back, Slip-On Cuff With Bound Edge"
         },
         {
           "label": "Use",
-          "value": "Cold stores, winter outdoor work, logistics, construction and oily handling"
+          "value": "Cold Stores, Winter Outdoor Work, Logistics, Construction And Oily Handling"
         }
       ],
       "ratings": {
@@ -2252,31 +2252,31 @@
       "specs": [
         {
           "label": "Length",
-          "value": "14 in (approx. 35 cm). Also 10, 12, 16 and 18 in"
+          "value": "14 In (Approx. 35 cm); Also 10, 12, 16 And 18 In"
         },
         {
           "label": "Leather",
-          "value": "Premium cow split leather"
+          "value": "Premium Split Cowhide Leather"
         },
         {
           "label": "Reinforcement",
-          "value": "Grain leather patches on index finger and thumb"
+          "value": "Grain Leather Reinforcement On Index Finger And Thumb"
         },
         {
           "label": "Lining",
-          "value": "Thinsulate fleece"
+          "value": "Thinsulate™ Fleece Lining"
         },
         {
           "label": "Cuff",
-          "value": "Long gauntlet cuff"
+          "value": "Long Gauntlet Cuff"
         },
         {
           "label": "Stitching",
-          "value": "Red contrast stitching"
+          "value": "Red Contrast Stitching"
         },
         {
           "label": "Use",
-          "value": "TIG and MIG welding, fabrication, metalwork, workshop use"
+          "value": "TIG And MIG Welding, Fabrication, Metalwork And Workshop Use"
         }
       ],
       "ratings": {
@@ -2327,27 +2327,27 @@
       "specs": [
         {
           "label": "Leather",
-          "value": "White cow grain leather, cow split leather reinforcements"
+          "value": "White Grain Cowhide With Split Cowhide Reinforcements"
         },
         {
           "label": "Palm",
-          "value": "Reinforced split leather palm patch"
+          "value": "Reinforced Split Leather Palm Patch"
         },
         {
           "label": "Back",
-          "value": "Split leather support strap across the knuckles"
+          "value": "Split Leather Support Strap Across The Knuckles"
         },
         {
           "label": "Lining",
-          "value": "Thinsulate"
+          "value": "Thinsulate™ Lining"
         },
         {
           "label": "Cuff",
-          "value": "Knit rib cuff, elasticated wrist"
+          "value": "Knit Rib Cuff With Elasticated Wrist"
         },
         {
           "label": "Use",
-          "value": "Driving, loading, warehousing, construction and outdoor work in cold weather"
+          "value": "Driving, Loading, Warehousing, Construction And Cold-Weather Outdoor Work"
         }
       ],
       "ratings": {
@@ -2397,23 +2397,23 @@
       "specs": [
         {
           "label": "Padding",
-          "value": "Inner foam padding to reduce vibration"
+          "value": "Inner Foam Padding For Vibration Dampening"
         },
         {
           "label": "Back",
-          "value": "Hi-vis yellow knit with TPR impact guards"
+          "value": "High-Visibility Yellow Knit With TPR Impact Guards"
         },
         {
           "label": "Palm",
-          "value": "Textured grid grip palm, reinforced stitching"
+          "value": "Textured Grid Grip Palm With Reinforced Stitching"
         },
         {
           "label": "Cuff",
-          "value": "Slip-on neoprene cuff with pull loop"
+          "value": "Slip-On Neoprene Cuff With Pull Loop"
         },
         {
           "label": "Use",
-          "value": "Power tools, drilling, oil and gas, construction"
+          "value": "Power Tools, Drilling, Oil And Gas, Construction"
         }
       ],
       "ratings": {
@@ -2461,23 +2461,23 @@
       "specs": [
         {
           "label": "Back",
-          "value": "Breathable stretch fabric with TPR impact guards"
+          "value": "Breathable Stretch Fabric With TPR Impact Guards"
         },
         {
           "label": "Palm",
-          "value": "Reinforced synthetic suede, double stitched"
+          "value": "Reinforced Synthetic Suede, Double-Stitched"
         },
         {
           "label": "Cuff",
-          "value": "Hook-and-loop strap with pull tab"
+          "value": "Hook-And-Loop Strap With Pull Tab"
         },
         {
           "label": "Branding",
-          "value": "3D rubber logo, custom logo on request"
+          "value": "3D Rubber Logo, Custom Branding On Request"
         },
         {
           "label": "Use",
-          "value": "Mechanics, construction, rigging and maintenance"
+          "value": "Mechanics, Construction, Rigging And Maintenance"
         }
       ],
       "ratings": {
@@ -2527,23 +2527,23 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 388 · EN 388 P (impact)"
+          "value": "EN 388 · EN 388 P (Impact)"
         },
         {
           "label": "Palm",
-          "value": "Synthetic leather"
+          "value": "Synthetic Leather Palm"
         },
         {
           "label": "Back",
-          "value": "TPR impact guards"
+          "value": "TPR Impact Guards"
         },
         {
           "label": "Cuff",
-          "value": "Hook and loop"
+          "value": "Hook-And-Loop Closure"
         },
         {
           "label": "Use",
-          "value": "Mechanics, rigging, oil and gas"
+          "value": "Mechanics, Rigging, Oil And Gas"
         }
       ],
       "ratings": {
@@ -2593,19 +2593,19 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 388 · EN 388 P (impact)"
+          "value": "EN 388 · EN 388 P (Impact)"
         },
         {
           "label": "Palm",
-          "value": "Nitrile coated"
+          "value": "Nitrile-Coated Palm"
         },
         {
           "label": "Back",
-          "value": "TPR impact guards"
+          "value": "TPR Impact Guards"
         },
         {
           "label": "Use",
-          "value": "Mechanics, rigging, oil and gas"
+          "value": "Mechanics, Rigging, Oil And Gas"
         }
       ],
       "ratings": {
@@ -2655,23 +2655,23 @@
       "specs": [
         {
           "label": "Back",
-          "value": "Hi-vis yellow knit with TPR impact guards"
+          "value": "High-Visibility Yellow Knit With TPR Impact Guards"
         },
         {
           "label": "Palm",
-          "value": "Textured grip palm, reinforced stitching"
+          "value": "Textured Grip Palm With Reinforced Stitching"
         },
         {
           "label": "Protection",
-          "value": "Cut resistance and impact protection"
+          "value": "Cut Resistance With Impact Protection"
         },
         {
           "label": "Cuff",
-          "value": "Slip-on neoprene cuff with pull tab"
+          "value": "Slip-On Neoprene Cuff With Pull Tab"
         },
         {
           "label": "Use",
-          "value": "Oil and gas, mining, construction, heavy handling"
+          "value": "Oil And Gas, Mining, Construction And Heavy Handling"
         }
       ],
       "ratings": {
@@ -2721,23 +2721,23 @@
       "specs": [
         {
           "label": "Palm",
-          "value": "Full grip palm, textured grippy material, reinforced stitching"
+          "value": "Full-Coverage Textured High-Friction Palm With Reinforced Stitching"
         },
         {
           "label": "Back",
-          "value": "Hi-vis orange knit with TPR finger and knuckle guards"
+          "value": "High-Visibility Orange Knit With TPR Finger And Knuckle Guards"
         },
         {
           "label": "Cuff",
-          "value": "Elasticated wrist, pull-on cuff with pull tab"
+          "value": "Elasticated Wrist, Pull-On Cuff With Pull Tab"
         },
         {
           "label": "Branding",
-          "value": "Logo patch on the cuff, custom logo on request"
+          "value": "Logo Patch On The Cuff, Custom Branding On Request"
         },
         {
           "label": "Use",
-          "value": "Oil and gas, mechanics, construction and heavy handling"
+          "value": "Oil And Gas, Mechanics, Construction And Heavy Handling"
         }
       ],
       "ratings": {
@@ -2797,15 +2797,15 @@
         },
         {
           "label": "Palm",
-          "value": "Synthetic leather"
+          "value": "Synthetic Leather Palm"
         },
         {
           "label": "Back",
-          "value": "TPR impact guards"
+          "value": "TPR Impact Guards"
         },
         {
           "label": "Use",
-          "value": "Mechanics, rigging, oil and gas"
+          "value": "Mechanics, Rigging, Oil And Gas"
         }
       ],
       "ratings": {
@@ -2855,19 +2855,19 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 388 · EN 388 P (impact)"
+          "value": "EN 388 · EN 388 P (Impact)"
         },
         {
           "label": "Palm",
-          "value": "Synthetic leather, touchscreen"
+          "value": "Synthetic Leather, Touchscreen-Compatible"
         },
         {
           "label": "Back",
-          "value": "TPR impact guards"
+          "value": "TPR Impact Guards"
         },
         {
           "label": "Use",
-          "value": "Mechanics, rigging, oil and gas"
+          "value": "Mechanics, Rigging, Oil And Gas"
         }
       ],
       "ratings": {
@@ -2917,19 +2917,19 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 388 · EN 388 P (impact)"
+          "value": "EN 388 · EN 388 P (Impact)"
         },
         {
           "label": "Palm",
-          "value": "Synthetic leather"
+          "value": "Synthetic Leather Palm"
         },
         {
           "label": "Back",
-          "value": "TPR guards, thermal lined"
+          "value": "TPR Impact Guards, Thermal Lined"
         },
         {
           "label": "Use",
-          "value": "Mechanics, rigging, oil and gas"
+          "value": "Mechanics, Rigging, Oil And Gas"
         }
       ],
       "ratings": {
@@ -2979,19 +2979,19 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 388 · EN 388 P (impact)"
+          "value": "EN 388 · EN 388 P (Impact)"
         },
         {
           "label": "Palm",
-          "value": "Synthetic leather"
+          "value": "Synthetic Leather Palm"
         },
         {
           "label": "Back",
-          "value": "Stretch spandex"
+          "value": "Stretch Spandex Back"
         },
         {
           "label": "Use",
-          "value": "Mechanics, rigging, oil and gas"
+          "value": "Mechanics, Rigging, Oil And Gas"
         }
       ],
       "ratings": {
@@ -3040,27 +3040,27 @@
       "specs": [
         {
           "label": "Palm",
-          "value": "Black Amara synthetic suede"
+          "value": "Black Amara Synthetic Suede Palm"
         },
         {
           "label": "Back",
-          "value": "Green breathable mesh fabric"
+          "value": "Green Breathable Mesh Back"
         },
         {
-          "label": "Fingertips & thumb",
-          "value": "Black Amara"
+          "label": "Fingertips & Thumb",
+          "value": "Black Amara Fingertips And Thumb"
         },
         {
           "label": "Reflective",
-          "value": "Grey reflective stripes on the back"
+          "value": "Grey Retroreflective Stripes On The Back"
         },
         {
           "label": "Cuff",
-          "value": "Hook-and-loop wrist strap with pull tab"
+          "value": "Hook-And-Loop Wrist Closure With Pull Tab"
         },
         {
           "label": "Use",
-          "value": "Assembly, maintenance, warehousing, light handling"
+          "value": "Assembly, Maintenance, Warehousing And Light Handling"
         }
       ],
       "ratings": {
@@ -3109,23 +3109,23 @@
       "specs": [
         {
           "label": "Palm",
-          "value": "Grey synthetic leather"
+          "value": "Grey Synthetic Leather Palm"
         },
         {
           "label": "Back",
-          "value": "Blue breathable knit fabric"
+          "value": "Blue Breathable Knit Back"
         },
         {
           "label": "Hi-vis",
-          "value": "Fluorescent yellow fingertips, thumb and raised back bars"
+          "value": "Fluorescent Yellow Fingertips, Thumb And Raised Back Bars"
         },
         {
           "label": "Cuff",
-          "value": "Hook-and-loop wrist strap with pull tab"
+          "value": "Hook-And-Loop Wrist Closure With Pull Tab"
         },
         {
           "label": "Use",
-          "value": "Assembly, maintenance, warehousing, light handling"
+          "value": "Assembly, Maintenance, Warehousing And Light Handling"
         }
       ],
       "ratings": {
@@ -3174,23 +3174,23 @@
       "specs": [
         {
           "label": "Palm",
-          "value": "Black synthetic leather with red stitching"
+          "value": "Black Synthetic Leather With Red Contrast Stitching"
         },
         {
           "label": "Back",
-          "value": "Breathable mesh fabric"
+          "value": "Breathable Mesh Back"
         },
         {
-          "label": "Thumb & sides",
-          "value": "Red breathable mesh fabric"
+          "label": "Thumb & Sides",
+          "value": "Red Breathable Mesh Thumb And Sides"
         },
         {
           "label": "Cuff",
-          "value": "Hook-and-loop wrist strap with reflective strip"
+          "value": "Hook-And-Loop Wrist Strap With Retroreflective Strip"
         },
         {
           "label": "Use",
-          "value": "Assembly, maintenance, warehousing, light handling"
+          "value": "Assembly, Maintenance, Warehousing And Light Handling"
         }
       ],
       "ratings": {
@@ -3238,23 +3238,23 @@
       "specs": [
         {
           "label": "Palm",
-          "value": "Tan Amara synthetic suede"
+          "value": "Tan Amara Synthetic Suede Palm"
         },
         {
           "label": "Back",
-          "value": "Black four-way stretch fabric"
+          "value": "Black Four-Way Stretch Back"
         },
         {
           "label": "Design",
-          "value": "Orange stitched grid and embroidered logo on the back"
+          "value": "Orange Stitched Grid And Embroidered Logo On The Back"
         },
         {
           "label": "Cuff",
-          "value": "Neoprene with hook-and-loop strap"
+          "value": "Neoprene Cuff With Hook-And-Loop Strap"
         },
         {
           "label": "Use",
-          "value": "Assembly, maintenance, warehousing, light handling"
+          "value": "Assembly, Maintenance, Warehousing And Light Handling"
         }
       ],
       "ratings": {
@@ -3302,27 +3302,27 @@
       "specs": [
         {
           "label": "Palm",
-          "value": "Pink Amara synthetic suede"
+          "value": "Pink Amara Synthetic Suede Palm"
         },
         {
           "label": "Back",
-          "value": "Fluorescent yellow breathable mesh fabric"
+          "value": "Fluorescent Yellow Breathable Mesh Back"
         },
         {
           "label": "Reflective",
-          "value": "Grey hi-vis reflective fabric on fingertips and back"
+          "value": "Grey High-Visibility Retroreflective Fabric On Fingertips And Back"
         },
         {
           "label": "Reinforcement",
-          "value": "Black Amara on thumb and fingers"
+          "value": "Black Amara Reinforcement On Thumb And Fingers"
         },
         {
           "label": "Cuff",
-          "value": "Black neoprene with hook-and-loop strap"
+          "value": "Black Neoprene Cuff With Hook-And-Loop Strap"
         },
         {
           "label": "Use",
-          "value": "Assembly, logistics, roadside and low-light work"
+          "value": "Assembly, Logistics, Roadside And Low-Light Work"
         }
       ],
       "ratings": {
@@ -3370,27 +3370,27 @@
       "specs": [
         {
           "label": "Grip",
-          "value": "Silicone printing on fingertips and palm"
+          "value": "Silicone-Printed Grip On Fingertips And Palm"
         },
         {
           "label": "Fingertips",
-          "value": "Touchscreen capable"
+          "value": "Touchscreen-Compatible Fingertips"
         },
         {
           "label": "Back",
-          "value": "Black stretch fabric with synthetic leather overlay"
+          "value": "Black Stretch Fabric With Synthetic Leather Overlay"
         },
         {
           "label": "Reinforcement",
-          "value": "Perforated thumb crotch patch"
+          "value": "Perforated Thumb-Crotch Reinforcement Patch"
         },
         {
           "label": "Cuff",
-          "value": "Hook-and-loop wrist strap"
+          "value": "Hook-And-Loop Wrist Strap"
         },
         {
           "label": "Use",
-          "value": "Assembly, warehousing, maintenance, light handling"
+          "value": "Assembly, Warehousing, Maintenance And Light Handling"
         }
       ],
       "ratings": {
@@ -3444,19 +3444,19 @@
         },
         {
           "label": "Palm",
-          "value": "Coated grip"
+          "value": "Coated Grip Palm"
         },
         {
           "label": "Back",
-          "value": "Breathable knit"
+          "value": "Breathable Knit Back"
         },
         {
           "label": "Cuff",
-          "value": "Knit wrist, reflective band"
+          "value": "Knit Wrist With Retroreflective Band"
         },
         {
           "label": "Use",
-          "value": "Handling, construction, logistics"
+          "value": "Material Handling, Construction And Logistics"
         }
       ],
       "ratings": {
@@ -3510,15 +3510,15 @@
         },
         {
           "label": "Liner",
-          "value": "Nylon knit, 15 gauge"
+          "value": "Seamless 15-Gauge Nylon Knit Liner"
         },
         {
           "label": "Coating",
-          "value": "PU palm"
+          "value": "Polyurethane Palm Coating"
         },
         {
           "label": "Use",
-          "value": "Assembly, warehouse"
+          "value": "Assembly And Warehousing"
         }
       ],
       "ratings": {
@@ -3572,15 +3572,15 @@
         },
         {
           "label": "Liner",
-          "value": "Nylon knit, 15 gauge"
+          "value": "Seamless 15-Gauge Nylon Knit Liner"
         },
         {
           "label": "Coating",
-          "value": "Nitrile foam"
+          "value": "Nitrile Foam Coating"
         },
         {
           "label": "Use",
-          "value": "Assembly, warehouse"
+          "value": "Assembly And Warehousing"
         }
       ],
       "ratings": {
@@ -3634,15 +3634,15 @@
         },
         {
           "label": "Liner",
-          "value": "Nylon knit, 15 gauge"
+          "value": "Seamless 15-Gauge Nylon Knit Liner"
         },
         {
           "label": "Coating",
-          "value": "PVC micro dots"
+          "value": "PVC Micro-Dot Coating"
         },
         {
           "label": "Use",
-          "value": "Assembly, warehouse"
+          "value": "Assembly And Warehousing"
         }
       ],
       "ratings": {
@@ -3696,15 +3696,15 @@
         },
         {
           "label": "Liner",
-          "value": "Nylon knit, 15 gauge"
+          "value": "Seamless 15-Gauge Nylon Knit Liner"
         },
         {
           "label": "Coating",
-          "value": "PU palm"
+          "value": "Polyurethane Palm Coating"
         },
         {
           "label": "Use",
-          "value": "Assembly, warehouse"
+          "value": "Assembly And Warehousing"
         }
       ],
       "ratings": {
@@ -3758,15 +3758,15 @@
         },
         {
           "label": "Liner",
-          "value": "Bamboo fibre, 18 gauge"
+          "value": "Seamless 18-Gauge Bamboo Fibre Liner"
         },
         {
           "label": "Coating",
-          "value": "PU palm"
+          "value": "Polyurethane Palm Coating"
         },
         {
           "label": "Use",
-          "value": "Assembly, warehouse"
+          "value": "Assembly And Warehousing"
         }
       ],
       "ratings": {
@@ -3816,19 +3816,19 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 388 · Cut level C"
+          "value": "EN 388 · Cut Level C"
         },
         {
           "label": "Shell",
-          "value": "HPPE knit, 13 gauge"
+          "value": "Seamless 13-Gauge HPPE Knit Shell"
         },
         {
           "label": "Coating",
-          "value": "Nitrile foam"
+          "value": "Nitrile Foam Coating"
         },
         {
           "label": "Use",
-          "value": "Glass, sheet metal"
+          "value": "Glass And Sheet Metal Handling"
         }
       ],
       "ratings": {
@@ -3878,19 +3878,19 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 388 · Cut level D"
+          "value": "EN 388 · Cut Level D"
         },
         {
           "label": "Shell",
-          "value": "HPPE knit, 13 gauge"
+          "value": "Seamless 13-Gauge HPPE Knit Shell"
         },
         {
           "label": "Coating",
-          "value": "Nitrile foam"
+          "value": "Nitrile Foam Coating"
         },
         {
           "label": "Use",
-          "value": "Glass, sheet metal"
+          "value": "Glass And Sheet Metal Handling"
         }
       ],
       "ratings": {
@@ -3940,19 +3940,19 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 388 · Cut level F"
+          "value": "EN 388 · Cut Level F"
         },
         {
           "label": "Shell",
-          "value": "HPPE knit, 13 gauge"
+          "value": "Seamless 13-Gauge HPPE Knit Shell"
         },
         {
           "label": "Coating",
-          "value": "Nitrile foam"
+          "value": "Nitrile Foam Coating"
         },
         {
           "label": "Use",
-          "value": "Glass, sheet metal"
+          "value": "Glass And Sheet Metal Handling"
         }
       ],
       "ratings": {
@@ -4002,19 +4002,19 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 388 · Cut level C"
+          "value": "EN 388 · Cut Level C"
         },
         {
           "label": "Shell",
-          "value": "HPPE knit with sleeve"
+          "value": "HPPE Knit Shell With Integrated Sleeve"
         },
         {
           "label": "Coating",
-          "value": "Nitrile foam"
+          "value": "Nitrile Foam Coating"
         },
         {
           "label": "Use",
-          "value": "Glass, sheet metal"
+          "value": "Glass And Sheet Metal Handling"
         }
       ],
       "ratings": {
@@ -4064,19 +4064,19 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 388 · Cut level C"
+          "value": "EN 388 · Cut Level C"
         },
         {
           "label": "Shell",
-          "value": "HPPE knit, 13 gauge"
+          "value": "Seamless 13-Gauge HPPE Knit Shell"
         },
         {
           "label": "Coating",
-          "value": "Sandy nitrile"
+          "value": "Sandy-Finish Nitrile Coating"
         },
         {
           "label": "Use",
-          "value": "Glass, sheet metal"
+          "value": "Glass And Sheet Metal Handling"
         }
       ],
       "ratings": {
@@ -4126,19 +4126,19 @@
       "specs": [
         {
           "label": "Standard",
-          "value": "EN 388 · Cut level C"
+          "value": "EN 388 · Cut Level C"
         },
         {
           "label": "Shell",
-          "value": "HPPE with thermal liner"
+          "value": "HPPE Shell With Thermal Liner"
         },
         {
           "label": "Coating",
-          "value": "Nitrile foam"
+          "value": "Nitrile Foam Coating"
         },
         {
           "label": "Use",
-          "value": "Glass, sheet metal"
+          "value": "Glass And Sheet Metal Handling"
         }
       ],
       "ratings": {
@@ -4192,19 +4192,19 @@
         },
         {
           "label": "Palm",
-          "value": "Coated grip"
+          "value": "Coated Grip Palm"
         },
         {
           "label": "Lining",
-          "value": "Thermal brushed acrylic"
+          "value": "Brushed Acrylic Thermal Lining"
         },
         {
           "label": "Cuff",
-          "value": "Knit wrist"
+          "value": "Knit Wrist Cuff"
         },
         {
           "label": "Use",
-          "value": "Cold stores, winter sites"
+          "value": "Cold Stores And Winter Sites"
         }
       ],
       "ratings": {
@@ -4258,15 +4258,15 @@
         },
         {
           "label": "Palm",
-          "value": "Fully latex coated"
+          "value": "Fully Latex-Coated Palm"
         },
         {
           "label": "Lining",
-          "value": "Thermal brushed acrylic"
+          "value": "Brushed Acrylic Thermal Lining"
         },
         {
           "label": "Use",
-          "value": "Cold stores, winter sites"
+          "value": "Cold Stores And Winter Sites"
         }
       ],
       "ratings": {
@@ -4320,15 +4320,15 @@
         },
         {
           "label": "Palm",
-          "value": "Coated grip"
+          "value": "Coated Grip Palm"
         },
         {
           "label": "Lining",
-          "value": "Thinsulate™-type insulation"
+          "value": "Thinsulate™-Type Thermal Insulation"
         },
         {
           "label": "Use",
-          "value": "Cold stores, winter sites"
+          "value": "Cold Stores And Winter Sites"
         }
       ],
       "ratings": {
@@ -4382,15 +4382,15 @@
         },
         {
           "label": "Palm",
-          "value": "Coated grip"
+          "value": "Coated Grip Palm"
         },
         {
           "label": "Lining",
-          "value": "Thermal brushed acrylic"
+          "value": "Brushed Acrylic Thermal Lining"
         },
         {
           "label": "Use",
-          "value": "Roadworks, logistics"
+          "value": "Roadworks And Logistics"
         }
       ],
       "ratings": {
@@ -4444,15 +4444,15 @@
         },
         {
           "label": "Palm",
-          "value": "Cowhide leather"
+          "value": "Cowhide Leather Palm"
         },
         {
           "label": "Lining",
-          "value": "Thermal brushed acrylic"
+          "value": "Brushed Acrylic Thermal Lining"
         },
         {
           "label": "Use",
-          "value": "Cold stores, winter sites"
+          "value": "Cold Stores And Winter Sites"
         }
       ],
       "ratings": {
@@ -4506,15 +4506,15 @@
         },
         {
           "label": "Palm",
-          "value": "Nitrile, touchscreen"
+          "value": "Nitrile Palm, Touchscreen-Compatible"
         },
         {
           "label": "Lining",
-          "value": "Thermal brushed acrylic"
+          "value": "Brushed Acrylic Thermal Lining"
         },
         {
           "label": "Use",
-          "value": "Cold stores, winter sites"
+          "value": "Cold Stores And Winter Sites"
         }
       ],
       "ratings": {
@@ -4564,27 +4564,27 @@
       "specs": [
         {
           "label": "Leather",
-          "value": "Goatskin leather (white panels)"
+          "value": "Goatskin Leather (White Panels)"
         },
         {
           "label": "Palm",
-          "value": "Amara synthetic suede with padding"
+          "value": "Padded Amara Synthetic Suede Palm"
         },
         {
           "label": "Back",
-          "value": "Breathable four-way stretch fabric"
+          "value": "Breathable Four-Way Stretch Back"
         },
         {
           "label": "Protection",
-          "value": "Rubber knuckle and finger guards"
+          "value": "Rubber Knuckle And Finger Guards"
         },
         {
           "label": "Cuff",
-          "value": "Hook-and-loop wrist strap, bound edge"
+          "value": "Hook-And-Loop Wrist Strap With Bound Edge"
         },
         {
           "label": "Use",
-          "value": "Power tools, heavy equipment, construction, maintenance"
+          "value": "Power Tools, Heavy Equipment, Construction And Maintenance"
         }
       ],
       "ratings": {
@@ -4634,23 +4634,23 @@
       "specs": [
         {
           "label": "Material",
-          "value": "Genuine cow grain leather, 0.9–1.0 mm"
+          "value": "Genuine Grain Cowhide Leather, 0.9–1.0 mm"
         },
         {
           "label": "Palm",
-          "value": "Gel padding for vibration and shock absorption"
+          "value": "Gel Padding For Vibration And Shock Absorption"
         },
         {
           "label": "Back",
-          "value": "TPR impact guards on fingers, knuckles and thumb"
+          "value": "TPR Impact Guards On Fingers, Knuckles And Thumb"
         },
         {
           "label": "Cuff",
-          "value": "Elasticated wrist, bound leather cuff"
+          "value": "Elasticated Wrist With Bound Leather Cuff"
         },
         {
           "label": "Use",
-          "value": "Power tools, heavy equipment, construction, oil and gas"
+          "value": "Power Tools, Heavy Equipment, Construction, Oil And Gas"
         }
       ],
       "ratings": {
@@ -4704,19 +4704,19 @@
         },
         {
           "label": "Palm",
-          "value": "Gel padding"
+          "value": "Gel-Padded Palm"
         },
         {
           "label": "Back",
-          "value": "Breathable spandex"
+          "value": "Breathable Spandex Back"
         },
         {
           "label": "Cuff",
-          "value": "Hook and loop"
+          "value": "Hook-And-Loop Closure"
         },
         {
           "label": "Use",
-          "value": "Power tools, breakers"
+          "value": "Power Tools And Breakers"
         }
       ],
       "ratings": {
@@ -4770,15 +4770,15 @@
         },
         {
           "label": "Palm",
-          "value": "Gel padding, full finger"
+          "value": "Gel-Padded Palm, Full-Finger"
         },
         {
           "label": "Back",
-          "value": "Breathable spandex"
+          "value": "Breathable Spandex Back"
         },
         {
           "label": "Use",
-          "value": "Power tools, breakers"
+          "value": "Power Tools And Breakers"
         }
       ],
       "ratings": {
@@ -4832,15 +4832,15 @@
         },
         {
           "label": "Palm",
-          "value": "Gel padding, fingerless"
+          "value": "Gel-Padded Palm, Fingerless"
         },
         {
           "label": "Back",
-          "value": "Breathable spandex"
+          "value": "Breathable Spandex Back"
         },
         {
           "label": "Use",
-          "value": "Power tools, breakers"
+          "value": "Power Tools And Breakers"
         }
       ],
       "ratings": {
@@ -4894,15 +4894,15 @@
         },
         {
           "label": "Palm",
-          "value": "Leather with gel padding"
+          "value": "Leather Palm With Gel Padding"
         },
         {
           "label": "Back",
-          "value": "Breathable spandex"
+          "value": "Breathable Spandex Back"
         },
         {
           "label": "Use",
-          "value": "Power tools, breakers"
+          "value": "Power Tools And Breakers"
         }
       ],
       "ratings": {
@@ -4956,15 +4956,15 @@
         },
         {
           "label": "Palm",
-          "value": "Gel padding"
+          "value": "Gel-Padded Palm"
         },
         {
           "label": "Back",
-          "value": "TPR impact guards"
+          "value": "TPR Impact Guards"
         },
         {
           "label": "Use",
-          "value": "Power tools, breakers"
+          "value": "Power Tools And Breakers"
         }
       ],
       "ratings": {
@@ -5018,15 +5018,15 @@
         },
         {
           "label": "Palm",
-          "value": "Gel padding"
+          "value": "Gel-Padded Palm"
         },
         {
           "label": "Back",
-          "value": "Thermal lined"
+          "value": "Thermal-Lined Back"
         },
         {
           "label": "Use",
-          "value": "Power tools, breakers"
+          "value": "Power Tools And Breakers"
         }
       ],
       "ratings": {
@@ -5080,15 +5080,15 @@
         },
         {
           "label": "Material",
-          "value": "Natural rubber"
+          "value": "Natural Rubber"
         },
         {
           "label": "Length",
-          "value": "36 cm"
+          "value": "36 cm Length"
         },
         {
           "label": "Use",
-          "value": "Electrical work"
+          "value": "Electrical Work"
         }
       ],
       "ratings": {
@@ -5142,15 +5142,15 @@
         },
         {
           "label": "Material",
-          "value": "Natural rubber"
+          "value": "Natural Rubber"
         },
         {
           "label": "Length",
-          "value": "36 cm"
+          "value": "36 cm Length"
         },
         {
           "label": "Use",
-          "value": "Electrical work"
+          "value": "Electrical Work"
         }
       ],
       "ratings": {
@@ -5204,15 +5204,15 @@
         },
         {
           "label": "Material",
-          "value": "Natural rubber"
+          "value": "Natural Rubber"
         },
         {
           "label": "Length",
-          "value": "36 cm"
+          "value": "36 cm Length"
         },
         {
           "label": "Use",
-          "value": "Electrical work"
+          "value": "Electrical Work"
         }
       ],
       "ratings": {
@@ -5266,15 +5266,15 @@
         },
         {
           "label": "Material",
-          "value": "Natural rubber"
+          "value": "Natural Rubber"
         },
         {
           "label": "Length",
-          "value": "36 cm"
+          "value": "36 cm Length"
         },
         {
           "label": "Use",
-          "value": "Electrical work"
+          "value": "Electrical Work"
         }
       ],
       "ratings": {
@@ -5328,15 +5328,15 @@
         },
         {
           "label": "Material",
-          "value": "Goatskin leather"
+          "value": "Goatskin Leather"
         },
         {
           "label": "Length",
-          "value": "36 cm"
+          "value": "36 cm Length"
         },
         {
           "label": "Use",
-          "value": "Electrical work"
+          "value": "Electrical Work"
         }
       ],
       "ratings": {
@@ -5390,15 +5390,15 @@
         },
         {
           "label": "Material",
-          "value": "Natural rubber"
+          "value": "Natural Rubber"
         },
         {
           "label": "Length",
-          "value": "36 cm"
+          "value": "36 cm Length"
         },
         {
           "label": "Use",
-          "value": "Electrical work"
+          "value": "Electrical Work"
         }
       ],
       "ratings": {
@@ -5452,15 +5452,15 @@
         },
         {
           "label": "Shell",
-          "value": "Aluminised fabric and leather"
+          "value": "Aluminised Fabric And Leather Shell"
         },
         {
           "label": "Lining",
-          "value": "Insulating"
+          "value": "Insulating Thermal Lining"
         },
         {
           "label": "Use",
-          "value": "Foundries, hot parts"
+          "value": "Foundries And Hot-Part Handling"
         }
       ],
       "ratings": {
@@ -5514,15 +5514,15 @@
         },
         {
           "label": "Shell",
-          "value": "Aramid knit"
+          "value": "Aramid Knit Shell"
         },
         {
           "label": "Lining",
-          "value": "Insulating"
+          "value": "Insulating Thermal Lining"
         },
         {
           "label": "Use",
-          "value": "Foundries, hot parts"
+          "value": "Foundries And Hot-Part Handling"
         }
       ],
       "ratings": {
@@ -5576,15 +5576,15 @@
         },
         {
           "label": "Shell",
-          "value": "Aramid with silicone grip"
+          "value": "Aramid Shell With Silicone Grip"
         },
         {
           "label": "Lining",
-          "value": "Insulating"
+          "value": "Insulating Thermal Lining"
         },
         {
           "label": "Use",
-          "value": "Foundries, hot parts"
+          "value": "Foundries And Hot-Part Handling"
         }
       ],
       "ratings": {
@@ -5638,15 +5638,15 @@
         },
         {
           "label": "Shell",
-          "value": "Aluminised leather"
+          "value": "Aluminised Leather Shell"
         },
         {
           "label": "Lining",
-          "value": "Insulating"
+          "value": "Insulating Thermal Lining"
         },
         {
           "label": "Use",
-          "value": "Foundries, hot parts"
+          "value": "Foundries And Hot-Part Handling"
         }
       ],
       "ratings": {
@@ -5700,15 +5700,15 @@
         },
         {
           "label": "Shell",
-          "value": "Aramid with silicone"
+          "value": "Aramid Shell With Silicone Dots"
         },
         {
           "label": "Lining",
-          "value": "Insulating"
+          "value": "Insulating Thermal Lining"
         },
         {
           "label": "Use",
-          "value": "Foundries, hot parts"
+          "value": "Foundries And Hot-Part Handling"
         }
       ],
       "ratings": {
@@ -5762,15 +5762,15 @@
         },
         {
           "label": "Shell",
-          "value": "Cowhide, lined"
+          "value": "Lined Cowhide Shell"
         },
         {
           "label": "Lining",
-          "value": "Insulating"
+          "value": "Insulating Thermal Lining"
         },
         {
           "label": "Use",
-          "value": "Foundries, hot parts"
+          "value": "Foundries And Hot-Part Handling"
         }
       ],
       "ratings": {
