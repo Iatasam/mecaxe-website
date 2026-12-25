@@ -2139,6 +2139,81 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1298",
+      "title": "Frost Guard Insulated Cowhide Grain Driver Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Driver Gloves",
+      "also_in": [
+        "Winter Gloves"
+      ],
+      "tag": "New",
+      "spec": "0.9–1.1 mm cowhide grain · Thinsulate™ insulation · gel padded palm",
+      "description": "A warm, well-protected driver glove for cold, wet and oily work. The shell is white cowhide grain leather in 0.9–1.1 mm thickness, treated to resist oil, so it keeps a dependable grip and stands up to rubbing and tearing while staying light on the hand. Thinsulate™ insulation inside holds in warmth without the bulk, so fingers stay nimble in freezers, cold stores and outdoor winter jobs. A leather palm patch with hidden gel pockets cushions the hand against pressure and knocks when lifting and carrying heavy goods. The keystone thumb and gunn-cut middle finger let the hand move naturally, strong polyester stitching holds the seams together, and the shirred elastic back keeps the wrist snug.",
+      "images": [
+        "/assets/img/mx1298-front-w.webp",
+        "/assets/img/mx1298-side-w.webp",
+        "/assets/img/mx1298-palm-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "White",
+          "main": "#f2f2f2",
+          "trim": "#141414",
+          "image": "/assets/img/mx1298-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Oil-resistant white cowhide grain leather, 0.9–1.1 mm",
+        "Thinsulate™ insulation for warmth without bulk",
+        "Palm patch with concealed gel pockets",
+        "Keystone thumb, gunn-cut fingers and elastic back"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388 · EN 511"
+        },
+        {
+          "label": "Material",
+          "value": "White cowhide grain leather, 0.9–1.1 mm, oil-resistant treatment"
+        },
+        {
+          "label": "Lining",
+          "value": "Thinsulate™ thermal insulation"
+        },
+        {
+          "label": "Palm",
+          "value": "Leather palm patch with concealed gel padding"
+        },
+        {
+          "label": "Pattern",
+          "value": "Keystone thumb, gunn-cut middle finger, polyester thread stitching"
+        },
+        {
+          "label": "Wrist and cuff",
+          "value": "Shirred elastic back, slip-on cuff with bound edge"
+        },
+        {
+          "label": "Use",
+          "value": "Cold stores, winter outdoor work, logistics, construction and oily handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 2
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Arc Forge TIG Welding Gloves",
       "published": true,
