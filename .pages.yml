@@ -298,6 +298,13 @@ content:
         - mx1291-palm-w.webp
         - mx1291-side.webp
         - mx1291-side-w.webp
+        - mx1292-front.webp
+        - mx1292-front-w.webp
+        - mx1292-palm.webp
+        - mx1292-palm-w.webp
+        - mx1292-angle.webp
+        - mx1292-angle-w.webp
+        - mx1292-ride.webp
         - cov-front.webp
         - cov-left.webp
         - cov-right.webp
@@ -4102,7 +4109,7 @@ content:
         type: string
         description: 'Type the sub-category exactly as written under Product categories (e.g. Cargo Trousers). Capital letters and spaces do not matter. If it does not match, the product still shows in
           its main category. Current sub-categories here: Rigger Gloves, Driver Gloves, Tig & Welding Gloves, Mechanic & Impact Gloves, Assembly & Precision Gloves, Cut-Resistant Gloves, Winter Gloves,
-          Anti-Vibration Gloves, Electrical Gloves, Heat Resistant Gloves.'
+          Anti-Vibration Gloves, Electrical Gloves, Heat Resistant Gloves, Tactical Gloves.'
       - name: also_in
         label: Also show in other sub-categories (optional)
         type: string
@@ -9258,7 +9265,7 @@ content:
         label: Sub-category
         type: string
         description: 'Type the sub-category exactly as written under Product categories (e.g. Cargo Trousers). Capital letters and spaces do not matter. If it does not match, the product still shows in
-          its main category. Current sub-categories here: Caps & Berets, Duty Belts, Patches & Epaulettes, Ties & Lanyards.'
+          its main category. Current sub-categories here: Caps & Berets, Duty Belts, Patches & Epaulettes, Ties & Lanyards, Police & Military Gloves.'
       - name: also_in
         label: Also show in other sub-categories (optional)
         type: string

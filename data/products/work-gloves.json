@@ -1709,6 +1709,83 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1292",
+   "title": "Fast Rope Hard Knuckle Tactical Gloves",
+   "published": true,
+   "featured": true,
+   "sub_category": "Tactical Gloves",
+   "also_in": [
+    "Police & Military Gloves",
+    "Mechanic & Impact Gloves"
+   ],
+   "tag": "New",
+   "spec": "WR cowhide palm · Hard knuckle shell · Aramid palm layer",
+   "description": "Tough tactical gloves made for fast roping, duty work and demanding operations where grip and protection both matter. Water-resistant cowhide leather covers the palm, with a reinforced leather patch over an aramid layer underneath for safer rope handling and extra protection against heat and abrasion. A moulded hard shell guards the knuckles, padded leather overlays protect the fingers, and water-resistant leather fingertips add wear strength where it counts. The stretch spandex back moves freely with the hand, while a hook-and-loop wrist closure on a neoprene cuff, with a pull loop, gives a snug, secure fit for police, military, security and riding use.",
+   "images": [
+    "/assets/img/mx1292-front-w.webp",
+    "/assets/img/mx1292-palm-w.webp",
+    "/assets/img/mx1292-angle-w.webp",
+    "/assets/img/mx1292-ride.webp"
+   ],
+   "colors": [
+    {
+     "name": "Black",
+     "main": "#151515",
+     "trim": "#3a3a3a",
+     "image": "/assets/img/mx1292-front-w.webp"
+    }
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL"
+   ],
+   "bullets": [
+    "Water-resistant cowhide leather palm and fingertips",
+    "Reinforced palm patch with aramid layer for fast roping",
+    "Moulded hard shell knuckles and padded finger guards",
+    "Spandex back, neoprene cuff with hook-and-loop closure"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 21420 · EN 388"
+    },
+    {
+     "label": "Palm",
+     "value": "Water-resistant cowhide leather, reinforced leather patch over aramid (Kevlar®) layer"
+    },
+    {
+     "label": "Knuckles",
+     "value": "Moulded hard shell knuckle protector, padded leather finger guards"
+    },
+    {
+     "label": "Fingertips",
+     "value": "Water-resistant cowhide leather nail tips"
+    },
+    {
+     "label": "Back",
+     "value": "Stretch spandex fabric"
+    },
+    {
+     "label": "Cuff",
+     "value": "Neoprene cuff, vinyl hook-and-loop closure, pull loop, wrist length"
+    },
+    {
+     "label": "Use",
+     "value": "Fast roping, police and military duty, security, shooting, motorcycling"
+    }
+   ],
+   "ratings": {
+    "rating_1": 4,
+    "rating_2": 3,
+    "rating_3": 4
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1273",
    "title": "Arc Forge TIG Welding Gloves",
    "published": true,

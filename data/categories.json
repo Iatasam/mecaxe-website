@@ -106,7 +106,8 @@
      "Winter Gloves",
      "Anti-Vibration Gloves",
      "Electrical Gloves",
-     "Heat Resistant Gloves"
+     "Heat Resistant Gloves",
+     "Tactical Gloves"
     ],
     "picture": "",
     "video": "",
@@ -547,12 +548,13 @@
    {
     "name": "Uniform Accessories",
     "file": "uniform-accessories",
-    "description": "Caps and berets, duty belts, patches, epaulettes, ties and lanyards.",
+    "description": "Caps and berets, duty belts, patches, epaulettes, ties, lanyards and tactical gloves.",
     "subs": [
      "Caps & Berets",
      "Duty Belts",
      "Patches & Epaulettes",
-     "Ties & Lanyards"
+     "Ties & Lanyards",
+     "Police & Military Gloves"
     ],
     "picture": "",
     "video": "",
