@@ -2363,6 +2363,81 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1301",
+      "title": "Hi-Vis Amara Palm Driver & Assembly Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Driver Gloves",
+      "also_in": [
+        "Assembly & Precision Gloves"
+      ],
+      "tag": "New",
+      "spec": "Grey Amara Palm · Fluorescent Four-Way Stretch Back · Retroreflective Piping",
+      "description": "A high-visibility work glove that pairs the dexterity of an assembly glove with the everyday durability of a driver glove. The back is tailored from fluorescent yellow four-way stretch fabric that moves freely with the hand and keeps the wearer conspicuous on busy sites, roadsides and loading bays, while retroreflective piping framing the knuckle panel returns light from vehicle headlamps in low-light conditions. The palm, fingers and fingertip caps are constructed from soft grey Amara synthetic suede, delivering a supple, tactile grip that remains consistent in dry and damp conditions and resists abrasion over long shifts. A black absorbent towelling thumb lets the wearer wipe away sweat and grime on the go, and the shirred elasticated wrist with a slip-on cuff and pull tab ensures a snug fit and fast donning.",
+      "images": [
+        "/assets/img/mx1301-front-w.webp",
+        "/assets/img/mx1301-palm-w.webp",
+        "/assets/img/mx1301-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Fluorescent Yellow / Grey",
+          "main": "#d8f53a",
+          "trim": "#6e6e6c",
+          "image": "/assets/img/mx1301-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Fluorescent yellow four-way stretch back",
+        "Retroreflective piping for low-light visibility",
+        "Grey Amara synthetic suede palm and fingertips",
+        "Black towelling sweat-wipe thumb"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Back",
+          "value": "Fluorescent Yellow Four-Way Stretch Fabric With Retroreflective Piping"
+        },
+        {
+          "label": "Palm",
+          "value": "Grey Amara Synthetic Suede Palm, Fingers And Fingertip Caps"
+        },
+        {
+          "label": "Thumb",
+          "value": "Black Absorbent Towelling Sweat-Wipe Thumb Back"
+        },
+        {
+          "label": "Wrist And Cuff",
+          "value": "Shirred Elasticated Wrist, Slip-On Cuff With Amara Pull Tab"
+        },
+        {
+          "label": "Visibility",
+          "value": "High-Visibility Fluorescent Back With Retroreflective Trim"
+        },
+        {
+          "label": "Use",
+          "value": "Driving, Logistics, Roadside Work, Warehousing, Assembly And General Maintenance"
+        }
+      ],
+      "ratings": {
+        "rating_1": 2,
+        "rating_2": 1,
+        "rating_3": 1
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Arc Forge TIG Welding Gloves",
       "published": true,
