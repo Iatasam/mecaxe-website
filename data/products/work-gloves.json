@@ -2072,6 +2072,73 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1297",
+      "title": "Classic White Cowhide Grain Rigger Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Rigger Gloves",
+      "also_in": [],
+      "tag": "New",
+      "spec": "0.9–1.1 mm cowhide grain · jean back · rubberised safety cuff",
+      "description": "A dependable rigger glove built for everyday heavy handling. The palm, fingers, thumb and knuckle strap are cut from white cowhide grain leather in 0.9–1.1 mm thickness, giving a strong, smooth grip and long wear while staying comfortable on the hand. The back is made from tough jean fabric that lets the hand breathe, and a shirred elastic across the back of the wrist keeps the fit snug so dirt and debris stay out. The rubberised safety cuff, laminated with matching jean fabric and finished with black binding, stays stiff and protects the wrist, and it lets the glove slip off quickly if it is caught. A leather pull patch on the palm side of the cuff adds extra strength where it is handled most.",
+      "images": [
+        "/assets/img/mx1297-front-w.webp",
+        "/assets/img/mx1297-side-w.webp",
+        "/assets/img/mx1297-palm-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "White / black",
+          "main": "#f2f2f2",
+          "trim": "#141414",
+          "image": "/assets/img/mx1297-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "9",
+        "10",
+        "11"
+      ],
+      "bullets": [
+        "White cowhide grain leather, 0.9–1.1 mm",
+        "Breathable jean fabric back with leather knuckle strap",
+        "Shirred elastic back for a snug wrist fit",
+        "Rubberised safety cuff laminated with jean fabric, black binding"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Palm",
+          "value": "White cowhide grain leather, 0.9–1.1 mm, with leather cuff patch"
+        },
+        {
+          "label": "Back",
+          "value": "Jean fabric back with cowhide grain knuckle strap and fingertips"
+        },
+        {
+          "label": "Wrist",
+          "value": "Shirred elastic on back"
+        },
+        {
+          "label": "Cuff",
+          "value": "Rubberised safety cuff laminated with jean fabric, black binding"
+        },
+        {
+          "label": "Use",
+          "value": "Construction, rigging, warehousing, farming and general handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 1
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Arc Forge TIG Welding Gloves",
       "published": true,
