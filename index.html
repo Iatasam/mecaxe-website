@@ -4972,9 +4972,11 @@ function MXBOOT(DATA){
     // Standards written in the product's "Standard" spec always show first, in the order written
     var stdTxt = (p.specs || []).filter(function(s){ return /^standards?$/i.test(String(s.label || s[0] || '')); }).map(function(s){ return String(s.value || s[1] || ''); }).join(' ');
     if (stdTxt){
-      var MAP = [[/11612/,'c11612'],[/11611/,'c11611'],[/61482/,'c61482'],[/1149/,'c1149'],[/20471/,'c20471'],[/13688/,'c13688'],[/14404/,'c14404'],[/\b343\b/,'c343'],[/\b342\b/,'c342']];
-      var ex = []; MAP.forEach(function(r){ if (r[0].test(stdTxt)) ex.push(r[1]); });
-      if (ex.length){ L = ex.concat(L.filter(function(k){ return ex.indexOf(k) < 0; })); }
+      var MAP = [[/21420/,'g21420'],[/\b388\b/,'g388'],[/ISEA 105/,'a105'],[/ISEA 138/,'a138'],[/\b407\b/,'g407'],[/12477/,'g12477'],[/\b511\b/,'g511'],[/10819/,'g10819'],[/60903/,'g60903'],[/13594/,'m13594'],[/17092/,'m17092'],
+                 [/11612/,'c11612'],[/11611/,'c11611'],[/61482/,'c61482'],[/1149/,'c1149'],[/20471/,'c20471'],[/13688/,'c13688'],[/14404/,'c14404'],[/\b343\b/,'c343'],[/\b342\b/,'c342']];
+      var ex = []; MAP.forEach(function(r){ var m = r[0].exec(stdTxt); if (m) ex.push([m.index, r[1]]); });
+      ex.sort(function(x, y){ return x[0] - y[0]; }); ex = ex.map(function(x){ return x[1]; });
+      if (ex.length){ L = ex; }   // the product's own Standard line decides the list
     }
     add('reach');
     return L;
