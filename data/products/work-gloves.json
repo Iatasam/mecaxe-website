@@ -1636,6 +1636,79 @@
    "theme": "auto"
   },
   {
+   "sku": "MX-1291",
+   "title": "Arc Shield Goatskin FR Welding Gloves",
+   "published": true,
+   "featured": true,
+   "sub_category": "Tig & Welding Gloves",
+   "also_in": [
+    "Heat Resistant Gloves",
+    "Electrical Gloves",
+    "Cut-Resistant Gloves"
+   ],
+   "tag": "New",
+   "spec": "Goatskin palm · Nomex® back · Kevlar® lining",
+   "description": "A welding and hot-work glove that gives real protection without losing the feel you need for detailed work. Soft goatskin leather on the palm, fingers and thumb keeps the hand nimble, while flame-resistant Nomex® fabric on the back and between the fingers adds flexibility and heat protection. A full Kevlar® lining raises cut and heat resistance throughout, and reverse goatskin patches on the palm and fingers add grip and extra wear life. The long gauntlet cuff, reinforced with a leather strip on the inside, guards the wrist and forearm, and a Kevlar®-stitched elastic wrist keeps the fit close and secure for TIG, MIG and electrical work.",
+   "images": [
+    "/assets/img/mx1291-front-w.webp",
+    "/assets/img/mx1291-palm-w.webp",
+    "/assets/img/mx1291-side-w.webp"
+   ],
+   "colors": [
+    {
+     "name": "Black / natural",
+     "main": "#141414",
+     "trim": "#e3d3a6",
+     "image": "/assets/img/mx1291-front-w.webp"
+    }
+   ],
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "bullets": [
+    "Goatskin leather palm, fingers and thumb for dexterity",
+    "Flame-resistant Nomex® back and fourchettes",
+    "Full Kevlar® lining for cut and heat protection",
+    "Reverse goatskin grip patches and long gauntlet cuff"
+   ],
+   "specs": [
+    {
+     "label": "Standard",
+     "value": "EN ISO 21420 · EN 388 · EN 407 · EN 12477 Type B"
+    },
+    {
+     "label": "Palm",
+     "value": "Goatskin leather with reverse goatskin reinforcement patches"
+    },
+    {
+     "label": "Back",
+     "value": "Nomex® flame-resistant fabric back and fourchettes"
+    },
+    {
+     "label": "Lining",
+     "value": "Full Kevlar® lining"
+    },
+    {
+     "label": "Wrist and cuff",
+     "value": "Elastic wrist, long gauntlet cuff with inner leather strip"
+    },
+    {
+     "label": "Use",
+     "value": "TIG and MIG welding, electrical work, foundry and hot work"
+    }
+   ],
+   "ratings": {
+    "rating_1": 5,
+    "rating_2": 3,
+    "rating_3": 3
+   },
+   "theme": "auto"
+  },
+  {
    "sku": "MX-1273",
    "title": "Arc Forge TIG Welding Gloves",
    "published": true,
