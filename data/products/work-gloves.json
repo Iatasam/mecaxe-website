@@ -1858,6 +1858,75 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1294",
+      "title": "Supple Goat Grain Leather Driver Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Driver Gloves",
+      "also_in": [],
+      "tag": "New",
+      "spec": "Goat grain leather · keystone thumb · elastic back wrist",
+      "description": "A classic driver glove cut from soft, top-grade goat grain leather for people who want a glove that feels broken-in from the first day. Goatskin is naturally rich in lanolin, which keeps the leather supple, smooth and comfortable while still standing up to rubbing and abrasion. The full grain palm and back give a sensitive, secure grip for driving, handling tools and materials, and the keystone thumb lets the hand flex and close naturally. A shirred elastic back holds the glove snugly at the wrist, the straight slip-on cuff makes it quick to put on and take off, and the bound cuff edge resists fraying for a neat, long-lasting finish.",
+      "images": [
+        "/assets/img/mx1294-front-w.webp",
+        "/assets/img/mx1294-side-w.webp",
+        "/assets/img/mx1294-palm-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Golden tan",
+          "main": "#e2b04a",
+          "trim": "#f2f2f2",
+          "image": "/assets/img/mx1294-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Soft, supple goat grain leather with natural lanolin",
+        "Keystone thumb for natural flexing and grip",
+        "Shirred elastic back for a snug wrist fit",
+        "Slip-on cuff with bound edge"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Material",
+          "value": "Top-grade goat grain leather, palm and back"
+        },
+        {
+          "label": "Thumb",
+          "value": "Keystone thumb"
+        },
+        {
+          "label": "Wrist",
+          "value": "Shirred elastic back"
+        },
+        {
+          "label": "Cuff",
+          "value": "Straight slip-on cuff with bound edge"
+        },
+        {
+          "label": "Use",
+          "value": "Driving, warehousing, landscaping, construction and general handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 2
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Arc Forge TIG Welding Gloves",
       "published": true,
