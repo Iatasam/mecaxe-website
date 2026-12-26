@@ -2,7 +2,7 @@
  "products": [
   {
    "sku": "MX-2001",
-   "title": "Apex One-Piece Suit",
+   "title": "Premium Leather One-Piece Race Suit",
    "published": true,
    "featured": true,
    "sub_category": "1-Piece Racing Suits",
@@ -71,7 +71,7 @@
   },
   {
    "sku": "MX-2002",
-   "title": "Apex Pro One-Piece Suit",
+   "title": "Professional One-Piece Race Suit",
    "published": true,
    "featured": false,
    "sub_category": "1-Piece Racing Suits",
