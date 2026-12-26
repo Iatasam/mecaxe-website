@@ -1130,7 +1130,7 @@
     },
     {
       "sku": "MX-1272",
-      "title": "TPR Impact Protection Gloves",
+      "title": "Impact Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Mechanic & Impact Gloves",
@@ -1200,7 +1200,7 @@
     },
     {
       "sku": "MX-1285",
-      "title": "Tread-Pattern TPR Impact Gloves",
+      "title": "TPR Impact",
       "published": true,
       "featured": true,
       "sub_category": "Mechanic & Impact Gloves",
@@ -1275,7 +1275,7 @@
     },
     {
       "sku": "MX-1286",
-      "title": "Blue Split Leather Fleece-Lined Welding Gloves",
+      "title": "Fleece Welders",
       "published": true,
       "featured": true,
       "sub_category": "Tig & Welding Gloves",
@@ -1350,7 +1350,7 @@
     },
     {
       "sku": "MX-1287",
-      "title": "Premium Grain Cowhide Driver Gloves",
+      "title": "Cowhide Drivers",
       "published": true,
       "featured": true,
       "sub_category": "Driver Gloves",
@@ -1419,7 +1419,7 @@
     },
     {
       "sku": "MX-1288",
-      "title": "Impact-Protected Grain Cowhide Driver Gloves",
+      "title": "Impact Drivers",
       "published": true,
       "featured": true,
       "sub_category": "Driver Gloves",
@@ -1490,7 +1490,7 @@
     },
     {
       "sku": "MX-1289",
-      "title": "Insulated Winter Work Gloves",
+      "title": "Winter Gloves",
       "published": true,
       "featured": true,
       "sub_category": "Winter Gloves",
@@ -1566,7 +1566,7 @@
     },
     {
       "sku": "MX-1290",
-      "title": "Stretch Back Grain Cowhide Driver Gloves",
+      "title": "Stretch Drivers",
       "published": true,
       "featured": true,
       "sub_category": "Driver Gloves",
@@ -1637,7 +1637,7 @@
     },
     {
       "sku": "MX-1291",
-      "title": "Goatskin FR Welding Gloves",
+      "title": "FR Welders",
       "published": true,
       "featured": true,
       "sub_category": "Tig & Welding Gloves",
@@ -1710,7 +1710,7 @@
     },
     {
       "sku": "MX-1292",
-      "title": "Hard Knuckle Fast-Rope Tactical Gloves",
+      "title": "Tactical Gloves",
       "published": true,
       "featured": true,
       "sub_category": "Tactical Gloves",
@@ -1787,7 +1787,7 @@
     },
     {
       "sku": "MX-1293",
-      "title": "Goatskin Gauntlet TIG Welding Gloves",
+      "title": "TIG Gauntlets",
       "published": true,
       "featured": true,
       "sub_category": "Tig & Welding Gloves",
@@ -1859,7 +1859,7 @@
     },
     {
       "sku": "MX-1294",
-      "title": "Supple Goat Grain Leather Driver Gloves",
+      "title": "Goatskin Drivers",
       "published": true,
       "featured": true,
       "sub_category": "Driver Gloves",
@@ -1928,7 +1928,7 @@
     },
     {
       "sku": "MX-1295",
-      "title": "TPE Impact Goat Grain Driver Gloves With KEVLAR® Lining",
+      "title": "Cut-Lined Drivers",
       "published": true,
       "featured": true,
       "sub_category": "Driver Gloves",
@@ -2004,7 +2004,7 @@
     },
     {
       "sku": "MX-1296",
-      "title": "Goat Grain Mesh Back Assembly Gloves",
+      "title": "Mesh Assembly",
       "published": true,
       "featured": true,
       "sub_category": "Assembly & Precision Gloves",
@@ -2073,7 +2073,7 @@
     },
     {
       "sku": "MX-1297",
-      "title": "Classic White Cowhide Grain Rigger Gloves",
+      "title": "Rigger Gloves",
       "published": true,
       "featured": true,
       "sub_category": "Rigger Gloves",
@@ -2140,7 +2140,7 @@
     },
     {
       "sku": "MX-1298",
-      "title": "Insulated White Cowhide Grain Driver Gloves",
+      "title": "Insulated Drivers",
       "published": true,
       "featured": true,
       "sub_category": "Driver Gloves",
@@ -2215,7 +2215,7 @@
     },
     {
       "sku": "MX-1299",
-      "title": "Goatskin Palm Stretch Back Assembly Gloves",
+      "title": "Goatskin Assembly",
       "published": true,
       "featured": true,
       "sub_category": "Assembly & Precision Gloves",
@@ -2288,7 +2288,7 @@
     },
     {
       "sku": "MX-1300",
-      "title": "14\" Synthetic Leather Gardening Gauntlet Gloves",
+      "title": "Garden Gauntlets",
       "published": true,
       "featured": true,
       "sub_category": "Assembly & Precision Gloves",
@@ -2364,7 +2364,7 @@
     },
     {
       "sku": "MX-1301",
-      "title": "Hi-Vis Amara Palm Driver & Assembly Gloves",
+      "title": "Hi-Vis Drivers",
       "published": true,
       "featured": true,
       "sub_category": "Driver Gloves",
@@ -2439,7 +2439,7 @@
     },
     {
       "sku": "MX-1302",
-      "title": "Blue Split & Black Grain Cowhide MIG Welding Gloves",
+      "title": "MIG Gloves",
       "published": true,
       "featured": true,
       "sub_category": "Tig & Welding Gloves",
@@ -2509,7 +2509,7 @@
     },
     {
       "sku": "MX-1303",
-      "title": "FR Grain Cowhide & Split Suede Driver Gloves",
+      "title": "FR Drivers",
       "published": true,
       "featured": true,
       "sub_category": "Driver Gloves",
@@ -2584,7 +2584,7 @@
     },
     {
       "sku": "MX-1304",
-      "title": "Padded Knuckle Grain & Split Cowhide MIG Welding Gloves",
+      "title": "Padded Welders",
       "published": true,
       "featured": true,
       "sub_category": "Tig & Welding Gloves",
@@ -2654,7 +2654,7 @@
     },
     {
       "sku": "MX-1305",
-      "title": "White Grain & Blue Split Cowhide MIG Welding Gloves",
+      "title": "MIG Welders",
       "published": true,
       "featured": true,
       "sub_category": "Tig & Welding Gloves",
@@ -2728,7 +2728,7 @@
     },
     {
       "sku": "MX-1306",
-      "title": "Goat Grain & Spandex Silicone Grip Assembly Gloves",
+      "title": "Grip Assembly",
       "published": true,
       "featured": true,
       "sub_category": "Assembly & Precision Gloves",
@@ -2801,7 +2801,7 @@
     },
     {
       "sku": "MX-1307",
-      "title": "14\" Brown Split Cowhide Welding Gauntlet Gloves",
+      "title": "Split Welders",
       "published": true,
       "featured": true,
       "sub_category": "Tig & Welding Gloves",
@@ -2869,7 +2869,7 @@
     },
     {
       "sku": "MX-1273",
-      "title": "Premium TIG Welding Gloves",
+      "title": "TIG Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Tig & Welding Gloves",
@@ -2942,7 +2942,7 @@
     },
     {
       "sku": "MX-1274",
-      "title": "Heavy-Duty Insulated Winter Driver Gloves",
+      "title": "Winter Drivers",
       "published": true,
       "featured": false,
       "sub_category": "Driver Gloves",
@@ -3013,7 +3013,7 @@
     },
     {
       "sku": "MX-1262",
-      "title": "Textured Grip Anti-Vibration Impact Gloves",
+      "title": "Anti-Vibration Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Mechanic & Impact Gloves",
@@ -3079,7 +3079,7 @@
     },
     {
       "sku": "MX-1260",
-      "title": "Heavy-Duty Impact Mechanic Gloves",
+      "title": "Mechanic Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Mechanic & Impact Gloves",
@@ -3271,7 +3271,7 @@
     },
     {
       "sku": "MX-1264",
-      "title": "Full-Grip Cut-Resistant Impact Gloves",
+      "title": "Grip-Cut Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Cut-Resistant Gloves",
@@ -3337,7 +3337,7 @@
     },
     {
       "sku": "MX-1261",
-      "title": "Cut-Resistant Grip Impact Gloves",
+      "title": "Cut-Impact Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Cut-Resistant Gloves",
@@ -3657,7 +3657,7 @@
     },
     {
       "sku": "MX-1271",
-      "title": "Green Mesh Back Assembly Gloves",
+      "title": "Green Assembly",
       "published": true,
       "featured": false,
       "sub_category": "Assembly & Precision Gloves",
@@ -3791,7 +3791,7 @@
     },
     {
       "sku": "MX-1269",
-      "title": "Red Mesh Back Assembly Gloves",
+      "title": "Red Assembly",
       "published": true,
       "featured": false,
       "sub_category": "Assembly & Precision Gloves",
@@ -3856,7 +3856,7 @@
     },
     {
       "sku": "MX-1268",
-      "title": "Tan Grip Precision Gloves",
+      "title": "Precision Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Assembly & Precision Gloves",
@@ -4432,7 +4432,7 @@
     },
     {
       "sku": "MX-1200",
-      "title": "Cut-Resistant Level C Gloves",
+      "title": "Cut-C Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Cut-Resistant Gloves",
@@ -4494,7 +4494,7 @@
     },
     {
       "sku": "MX-1201",
-      "title": "Cut-Resistant Level D Gloves",
+      "title": "Cut-D Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Cut-Resistant Gloves",
@@ -4556,7 +4556,7 @@
     },
     {
       "sku": "MX-1202",
-      "title": "Cut-Resistant Level F Gloves",
+      "title": "Cut-F Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Cut-Resistant Gloves",
@@ -4804,7 +4804,7 @@
     },
     {
       "sku": "MX-1206",
-      "title": "Thermal Grip Winter Gloves",
+      "title": "Thermal Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Winter Gloves",
@@ -5250,7 +5250,7 @@
     },
     {
       "sku": "MX-1263",
-      "title": "Leather Anti-Vibration Impact Gloves",
+      "title": "Leather Anti-Vibration",
       "published": true,
       "featured": false,
       "sub_category": "Anti-Vibration Gloves",
@@ -6064,7 +6064,7 @@
     },
     {
       "sku": "MX-1224",
-      "title": "Heat Resistant Work Gloves",
+      "title": "Heat Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Heat Resistant Gloves",

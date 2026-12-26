@@ -2,7 +2,7 @@
  "products": [
   {
    "sku": "MX-2001",
-   "title": "Premium Leather One-Piece Race Suit",
+   "title": "Leather Racesuit",
    "published": true,
    "featured": true,
    "sub_category": "1-Piece Racing Suits",
@@ -71,7 +71,7 @@
   },
   {
    "sku": "MX-2002",
-   "title": "Professional One-Piece Race Suit",
+   "title": "Pro Racesuit",
    "published": true,
    "featured": false,
    "sub_category": "1-Piece Racing Suits",
