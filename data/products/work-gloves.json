@@ -2438,6 +2438,76 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1302",
+      "title": "Cobalt Shield Grain & Split Cowhide MIG Welding Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Tig & Welding Gloves",
+      "also_in": [
+        "Heat Resistant Gloves"
+      ],
+      "tag": "New",
+      "spec": "Black Grain Cowhide Palm · Blue Split Cowhide · KEVLAR® Stitching",
+      "description": "A heavy-duty MIG welding glove engineered to withstand sustained heat, spatter and abrasion while preserving a controlled, confident grip. The palm, thumb and fingers are cut from premium black grain cowhide leather, whose dense, smooth surface offers outstanding dexterity and long-lasting wear, reinforced by a double-stitched palm overlay at the points of greatest stress. The back of the hand and the long gauntlet are made from thick royal blue split cowhide that insulates against radiant heat and deflects molten spatter, and the entire glove is sewn with heat-resistant KEVLAR® thread so the seams stay intact long after ordinary stitching would burn through. A leather pull patch at the cuff aids donning, and the extended split-leather gauntlet shields the wrist and forearm during MIG, stick and general hot work.",
+      "images": [
+        "/assets/img/mx1302-front-w.webp",
+        "/assets/img/mx1302-palm-w.webp",
+        "/assets/img/mx1302-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Royal Blue / Black",
+          "main": "#1f4fc2",
+          "trim": "#141414",
+          "image": "/assets/img/mx1302-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Premium black grain cowhide palm, thumb and fingers",
+        "Royal blue split cowhide back and gauntlet",
+        "Heat-resistant KEVLAR® thread throughout",
+        "Reinforced palm overlay and leather cuff pull patch"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388 · EN 407 · EN 12477 Type A"
+        },
+        {
+          "label": "Palm",
+          "value": "Premium Black Grain Cowhide Leather Palm, Thumb And Fingers With Double-Stitched Reinforcement Overlay"
+        },
+        {
+          "label": "Back",
+          "value": "Royal Blue Split Cowhide Leather Back Of Hand"
+        },
+        {
+          "label": "Stitching",
+          "value": "Heat-Resistant KEVLAR® Thread Throughout"
+        },
+        {
+          "label": "Cuff",
+          "value": "Extended Royal Blue Split Cowhide Gauntlet With Leather Pull Patch"
+        },
+        {
+          "label": "Use",
+          "value": "MIG Welding, Stick (MMA) Welding, Fabrication, Foundry And Hot Work"
+        }
+      ],
+      "ratings": {
+        "rating_1": 4,
+        "rating_2": 3,
+        "rating_3": 3
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Arc Forge TIG Welding Gloves",
       "published": true,
