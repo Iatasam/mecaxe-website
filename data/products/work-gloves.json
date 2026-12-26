@@ -2654,7 +2654,7 @@
     },
     {
       "sku": "MX-1305",
-      "title": "Sapphire Arc Grain Cowhide MIG Welding Gloves",
+      "title": "Azure Forge Grain Cowhide MIG Welding Gloves",
       "published": true,
       "featured": true,
       "sub_category": "Tig & Welding Gloves",
@@ -2723,6 +2723,79 @@
         "rating_1": 4,
         "rating_2": 3,
         "rating_3": 3
+      },
+      "theme": "auto"
+    },
+    {
+      "sku": "MX-1306",
+      "title": "FlexGrip Goat Grain & Spandex Assembly Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Assembly & Precision Gloves",
+      "also_in": [],
+      "tag": "New",
+      "spec": "Beige Goat Grain Palm · Breathable Spandex Back · Silicone Grip Print",
+      "description": "A refined assembly glove engineered for precision handling, all-day comfort and dependable grip. The palm, fingers and fourchettes are crafted from supple beige goat grain leather, whose naturally lanolin-rich fibre offers a soft, tactile feel together with excellent abrasion resistance, and the palm and fingers carry a bold silicone-printed grip pattern that secures tools, components and panels even under light oil or moisture. The back is tailored from black four-way stretch spandex that breathes freely and flexes with every movement, keeping hands cool through extended shifts. A conductive touchscreen-compatible thumb tip allows devices to be operated without removing the glove, while a hook-and-loop wrist closure with a moulded rubber MECAXE tab and a leather pull loop provides a secure, adjustable fit and effortless donning.",
+      "images": [
+        "/assets/img/mx1306-front-w.webp",
+        "/assets/img/mx1306-palm-w.webp",
+        "/assets/img/mx1306-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Black / Beige",
+          "main": "#141414",
+          "trim": "#d9a24f",
+          "image": "/assets/img/mx1306-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Supple beige goat grain leather palm and fingers",
+        "Silicone-printed grip pattern on palm and fingers",
+        "Breathable black four-way stretch spandex back",
+        "Touchscreen thumb tip and rubber-tab hook-and-loop closure"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Palm",
+          "value": "Beige Goat Grain Leather Palm, Fingers And Fourchettes"
+        },
+        {
+          "label": "Grip",
+          "value": "Silicone-Printed Grip Pattern On Palm And Fingers"
+        },
+        {
+          "label": "Back",
+          "value": "Black Breathable Four-Way Stretch Spandex"
+        },
+        {
+          "label": "Thumb",
+          "value": "Conductive Touchscreen-Compatible Thumb Tip"
+        },
+        {
+          "label": "Closure",
+          "value": "Hook-And-Loop Wrist Strap With Moulded Rubber MECAXE Tab And Leather Pull Loop"
+        },
+        {
+          "label": "Use",
+          "value": "Precision Assembly, Automotive, Maintenance, Logistics And Light Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 2,
+        "rating_2": 1,
+        "rating_3": 1
       },
       "theme": "auto"
     },
