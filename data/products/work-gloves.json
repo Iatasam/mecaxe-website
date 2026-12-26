@@ -2653,6 +2653,80 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1305",
+      "title": "Sapphire Arc Grain Cowhide MIG Welding Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Tig & Welding Gloves",
+      "also_in": [
+        "Heat Resistant Gloves"
+      ],
+      "tag": "New",
+      "spec": "White Grain Cowhide Shell · Blue Grain Leather Thumb · Split Cowhide Gauntlet",
+      "description": "A streamlined MIG welding glove that balances heat protection with the refined dexterity of a full grain-leather shell. The palm, back and fingers are tailored from smooth white grain cowhide leather, delivering a supple, close-fitting feel for precise torch handling and wire feeding, while a contoured palm reinforcement panel, double-stitched in heat-resistant thread, adds an extra protective layer across the high-wear grip zone. Contrasting royal blue grain-leather fourchettes and a one-piece blue grain-leather thumb reinforce the seams between the fingers and around the thumb crotch, where spatter and abrasion concentrate. An extended royal blue split cowhide gauntlet with a grain-leather pull patch shields the wrist and lower forearm, providing reliable cover during MIG, stick and general hot-work tasks.",
+      "images": [
+        "/assets/img/mx1305-front-w.webp",
+        "/assets/img/mx1305-palm-w.webp",
+        "/assets/img/mx1305-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "White / Royal Blue",
+          "main": "#f2f2f2",
+          "trim": "#1f4fc2",
+          "image": "/assets/img/mx1305-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Smooth white grain cowhide palm, back and fingers",
+        "Double-stitched contoured palm reinforcement",
+        "Blue grain-leather thumb and fourchettes",
+        "Extended split cowhide gauntlet with pull patch"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388 · EN 407 · EN 12477 Type A"
+        },
+        {
+          "label": "Shell",
+          "value": "Smooth White Grain Cowhide Leather Palm, Back And Fingers"
+        },
+        {
+          "label": "Palm",
+          "value": "Contoured Grain Leather Palm Reinforcement, Double-Stitched In Heat-Resistant Thread"
+        },
+        {
+          "label": "Thumb",
+          "value": "One-Piece Royal Blue Grain Leather Thumb"
+        },
+        {
+          "label": "Fourchettes",
+          "value": "Royal Blue Grain Leather Fourchettes Between The Fingers"
+        },
+        {
+          "label": "Cuff",
+          "value": "Extended Royal Blue Split Cowhide Gauntlet With Grain Leather Pull Patch"
+        },
+        {
+          "label": "Use",
+          "value": "MIG Welding, Stick (MMA) Welding, Fabrication, Metalworking And Hot Work"
+        }
+      ],
+      "ratings": {
+        "rating_1": 4,
+        "rating_2": 3,
+        "rating_3": 3
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Arc Forge TIG Welding Gloves",
       "published": true,
