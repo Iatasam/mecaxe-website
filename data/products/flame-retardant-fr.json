@@ -2,7 +2,7 @@
  "products": [
   {
    "sku": "MX-1146",
-   "title": "FR Coverall",
+   "title": "Inferno Coverall",
    "published": true,
    "featured": true,
    "sub_category": "FR Coveralls",
@@ -392,7 +392,7 @@
   },
   {
    "sku": "MX-1152",
-   "title": "FR Trousers",
+   "title": "Inferno Trousers",
    "published": true,
    "featured": false,
    "sub_category": "FR Trousers",
@@ -782,7 +782,7 @@
   },
   {
    "sku": "MX-1158",
-   "title": "FR Shirt",
+   "title": "Inferno Shirt",
    "published": true,
    "featured": false,
    "sub_category": "FR Shirts",
@@ -1172,7 +1172,7 @@
   },
   {
    "sku": "MX-1164",
-   "title": "Arc Jacket",
+   "title": "Volt Jacket",
    "published": true,
    "featured": false,
    "sub_category": "Arc Flash Gear",

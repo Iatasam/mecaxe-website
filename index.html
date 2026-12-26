@@ -5173,9 +5173,9 @@ function MXBOOT(DATA){
     {name:'Tops & Shirts', subs:['Work Polo Shirts','Heavyweight T-Shirts','Sweatshirts & Hoodies','Check / Flannel Work Shirts']},
     {name:'Coveralls & Overalls', subs:['Boiler Suits','Stud Front Coveralls','Zip Front Coveralls']},
     {name:'Hi-Vis Workwear', subs:['Hi-Vis Vests / Waistcoats','Hi-Vis Polos','Hi-Vis Jackets','Hi-Vis Trousers','Hi-Vis Hoodies']},
-    {name:'Flame Retardant (FR)', subs:['FR Coveralls','FR Trousers','FR Shirts','Arc Flash Gear']},
-    {name:'Work Gloves', subs:['Rigger Gloves','Driver Gloves','Tig & Welding Gloves','Mechanic & Impact Gloves','Assembly & Precision Gloves','Cut-Resistant Gloves','Winter Gloves','Anti-Vibration Gloves','Electrical Gloves','Heat Resistant Gloves','Tactical Gloves']},
-    {name:'Work Accessories', subs:['Tool Belts','Heavy Duty Belts','Braces / Suspenders','Work Socks','Tool Bags']}
+    {name:'Flame Retardant (FR)', subs:['FR Coveralls','Inferno Trousers','FR Shirts','Arc Flash Gear']},
+    {name:'Work Gloves', subs:['Ivory Riggers','Driver Gloves','Tig & Welding Gloves','Mechanic & Impact Gloves','Assembly & Precision Gloves','Cut-Resistant Gloves','Polar Gloves','Quake Gloves','Electrical Gloves','Heat Resistant Gloves','Rappel Gloves']},
+    {name:'Work Accessories', subs:['Tool Belts','Heavy Duty Belts','Braces / Suspenders','Stride Socks','Tool Bags']}
   ];
   var MW = [
     {name:'Motorcycle Leather Suits', subs:['1-Piece Racing Suits','2-Piece Racing Suits']},
@@ -5185,7 +5185,7 @@ function MXBOOT(DATA){
     {name:'Leather Vests & Club Cuts', subs:['Cruiser Leather Vests','Denim Cuts']},
     {name:'Chaps & Overpants', subs:['Leather Riding Chaps','Textile Overpants']},
     {name:'Motorbike Gloves', subs:['Racing Gauntlets','Touring Gloves','Summer Mesh Gloves','Winter Riding Gloves']},
-    {name:'Motorbike Boots & Shoes', subs:['Racing Boots','Adventure / Touring Boots','Riding Sneakers']},
+    {name:'Motorbike Boots & Shoes', subs:['Podium Boots','Adventure / Touring Boots','Riding Sneakers']},
     {name:'MX / Motocross Gear', subs:['MX Jerseys','MX Pants','MX Gloves','Off-Road Boots']},
     {name:"Women's Motorbike Gear", subs:['Ladies Leather Suits','Ladies Jackets','Ladies Pants','Ladies Gloves']},
     {name:'Kids & Youth Racing Gear', subs:['Mini-Moto Suits','Youth MX Jerseys','Youth MX Pants','Youth Gloves']},
@@ -5293,25 +5293,25 @@ function MXBOOT(DATA){
     'Hi-Vis Trousers':'Hi-vis trousers with reflective bands below the knee.',
     'Hi-Vis Hoodies':'Fleece-backed hi-vis hoodies and sweatshirts.',
     'FR Coveralls':'Flame retardant coveralls with FR reflective tape.',
-    'FR Trousers':'Flame retardant work trousers.',
+    'Inferno Trousers':'Flame retardant work trousers.',
     'FR Shirts':'Flame retardant work shirts.',
     'Arc Flash Gear':'Arc-rated garments for electrical work.',
-    'Rigger Gloves':'Leather rigger gloves for general handling.',
+    'Ivory Riggers':'Leather rigger gloves for general handling.',
     'Driver Gloves':'Soft leather driver gloves for driving and light handling.',
     'Tig & Welding Gloves':'Leather gloves for TIG, MIG and stick welding.',
     'Mechanic & Impact Gloves':'Mechanic gloves with impact protection for the back of the hand.',
     'Assembly & Precision Gloves':'Coated gloves for grip and dexterity in assembly work.',
     'Cut-Resistant Gloves':'Cut-resistant gloves for glass, sheet metal and blades.',
-    'Winter Gloves':'Insulated gloves for cold stores and winter sites.',
-    'Tactical Gloves':'Leather tactical and fast-rope gloves with hard knuckle protection.',
+    'Polar Gloves':'Insulated gloves for cold stores and winter sites.',
+    'Rappel Gloves':'Leather tactical and fast-rope gloves with hard knuckle protection.',
     'Police & Military Gloves':'Tactical, duty and fast-rope gloves for police, military and security teams.',
-    'Anti-Vibration Gloves':'Padded gloves that reduce vibration from power tools.',
+    'Quake Gloves':'Padded gloves that reduce vibration from power tools.',
     'Electrical Gloves':'Insulating gloves for electrical work.',
     'Heat Resistant Gloves':'Heat resistant gloves for foundries and hot parts.',
     'Tool Belts':'Tool belts with pouches for tools and fixings.',
     'Heavy Duty Belts':'Heavy duty work belts for trousers and tool pouches.',
     'Braces / Suspenders':'Adjustable work braces with strong clips.',
-    'Work Socks':'Cushioned work socks for long days in safety boots.',
+    'Stride Socks':'Cushioned work socks for long days in safety boots.',
     'Tool Bags':'Durable tool bags with reinforced panels and plenty of pockets.',
     'All Motorbike Wear':'Our complete motorbike range: leather suits, jackets, pants, gloves, boots, MX gear, protection, luggage and custom team gear.',
     'Motorcycle Leather Suits':'One-piece and two-piece leather racing suits for the track and fast road riding.',
@@ -5351,7 +5351,7 @@ function MXBOOT(DATA){
     'Touring Gloves':'Comfortable gloves for long-distance riding.',
     'Summer Mesh Gloves':'Perforated and mesh gloves for hot days.',
     'Winter Riding Gloves':'Insulated, waterproof gloves for cold rides.',
-    'Racing Boots':'Track boots with sliders, shin plates and ankle support.',
+    'Podium Boots':'Track boots with sliders, shin plates and ankle support.',
     'Adventure / Touring Boots':'Waterproof boots for touring and adventure riding.',
     'Riding Sneakers':'Riding shoes that look like everyday sneakers.',
     'MX Jerseys':'Lightweight, breathable motocross jerseys.',
@@ -6036,7 +6036,7 @@ function MXBOOT(DATA){
     {image:'/assets/img/cov-front.webp', name:'MX-3 Hi-Vis Coverall', category:'Coveralls & Overalls', link:'#product-mx-1109', color:'#ff6a13', size:1.08},
     {image:'/assets/img/arcforge-kit2.webp', name:'Arc Forge TIG Welding Gloves', category:'Tig & Welding Gloves', link:'#product-mx-1273', color:'#d9dbd3', size:.62},
     {image:'/assets/img/suit3d-front.webp', name:'Circuit Sport One-Piece Suit', category:'Motorcycle Leather Suits', link:'#product-mx-2003', color:'#e53935', size:1.08},
-    {image:'/assets/img/p-apex-front.webp', name:'Quilted Jacket', category:'Leather Jackets', link:'#product-mx-2337', color:'#e9e9e4', size:.74}
+    {image:'/assets/img/p-apex-front.webp', name:'Baron Jacket', category:'Leather Jackets', link:'#product-mx-2337', color:'#e9e9e4', size:.74}
   ]; }
   // ---------- Animated product showcase: filled from the CMS list of any banner; four styles, all play by themselves ----------
   function okColor(c){ c = String(c || '').trim(); return /^#[0-9a-f]{3,8}$/i.test(c) ? c : '#d9e021'; }

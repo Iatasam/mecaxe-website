@@ -653,7 +653,7 @@ content:
           - MX-1058 · Multi-Pocket Gilet
           - MX-1059 · Lightweight Down-Feel Gilet
           - MX-1060 · Hooded Bodywarmer
-          - MX-1061 · Hi-Vis Parka
+          - MX-1061 · Beacon Parka
           - MX-1062 · Arctic Parka
           - MX-1063 · 3-in-1 Parka
           - MX-1064 · Breathable Parka
@@ -708,9 +708,9 @@ content:
           - MX-1113 · Multi-Pocket Zip Coverall
           - MX-1114 · Lightweight Zip Coverall
           - MX-1115 · Two-Tone Zip Coverall
-          - MX-1116 · Site Vest
+          - MX-1116 · Sentry Vest
           - MX-1117 · Foreman Hi-Vis Vest
-          - MX-1118 · Mesh Vest
+          - MX-1118 · Breeze Vest
           - MX-1119 · Surveyor Utility Vest
           - MX-1120 · Economy Hi-Vis Vest
           - MX-1121 · Executive Hi-Vis Waistcoat
@@ -738,25 +738,25 @@ content:
           - MX-1143 · Two-Tone Hi-Vis Hoodie
           - MX-1144 · Hi-Vis Softshell Hoodie
           - MX-1145 · Hi-Vis Sherpa Hoodie
-          - MX-1146 · FR Coverall
+          - MX-1146 · Inferno Coverall
           - MX-1147 · Multinorm FR Coverall
           - MX-1148 · Inherent FR Coverall
           - MX-1149 · Hi-Vis FR Coverall
           - MX-1150 · Lightweight FR Coverall
           - MX-1151 · Arc Rated FR Coverall
-          - MX-1152 · FR Trousers
+          - MX-1152 · Inferno Trousers
           - MX-1153 · Multinorm FR Trousers
           - MX-1154 · FR Cargo Trousers
           - MX-1155 · Hi-Vis FR Trousers
           - MX-1156 · FR Bib & Brace
           - MX-1157 · Inherent FR Trousers
-          - MX-1158 · FR Shirt
+          - MX-1158 · Inferno Shirt
           - MX-1159 · Lightweight FR Shirt
           - MX-1160 · Multinorm FR Shirt
           - MX-1161 · Hi-Vis FR Shirt
           - MX-1162 · FR Polo Shirt
           - MX-1163 · FR Henley Shirt
-          - MX-1164 · Arc Jacket
+          - MX-1164 · Volt Jacket
           - MX-1165 · Arc Flash Coverall
           - MX-1166 · Arc Flash Hood
           - MX-1167 · Arc Flash Parka
@@ -792,13 +792,13 @@ content:
           - MX-1197 · Micro-Dot Grip Gloves
           - MX-1198 · ESD Assembly Gloves
           - MX-1199 · Bamboo Comfort Gloves
-          - MX-1200 · Cut-C Gloves
-          - MX-1201 · Cut-D Gloves
-          - MX-1202 · Cut-F Gloves
+          - MX-1200 · Blade-C Gloves
+          - MX-1201 · Blade-D Gloves
+          - MX-1202 · Blade-F Gloves
           - MX-1203 · Sleeved Cut Gloves
           - MX-1204 · Oil Grip Cut Gloves
           - MX-1205 · Thermal Cut Gloves
-          - MX-1206 · Thermal Gloves
+          - MX-1206 · Tundra Gloves
           - MX-1207 · Waterproof Winter Gloves
           - MX-1208 · Freezer Gloves
           - MX-1209 · Hi-Vis Winter Gloves
@@ -816,7 +816,7 @@ content:
           - MX-1221 · Class 2 Insulating Gloves
           - MX-1222 · Leather Over-Gloves
           - MX-1223 · Arc Rated Gloves
-          - MX-1224 · Heat Gloves
+          - MX-1224 · Furnace Gloves
           - MX-1225 · Aramid Heat Gloves
           - MX-1226 · Oven Mitts · Industrial
           - MX-1227 · Foundry Gauntlets
@@ -842,7 +842,7 @@ content:
           - MX-1247 · Reflective Braces
           - MX-1248 · Cushioned Work Socks · 3 Pack
           - MX-1249 · Merino Work Socks
-          - MX-1250 · Work Socks
+          - MX-1250 · Stride Socks
           - MX-1251 · Thermal Work Socks
           - MX-1252 · Bamboo Work Socks
           - MX-1253 · Knee-High Work Socks
@@ -852,8 +852,8 @@ content:
           - MX-1257 · Leather Tool Bag
           - MX-1258 · Electricians Tool Bag
           - MX-1259 · Rolling Tool Bag
-          - MX-2001 · Leather Racesuit
-          - MX-2002 · Pro Racesuit
+          - MX-2001 · Monarch Racesuit
+          - MX-2002 · Circuit Racesuit
           - MX-2003 · Circuit Sport One-Piece Suit
           - MX-2004 · Track Day One-Piece Suit
           - MX-2005 · Perforated One-Piece Suit
@@ -878,7 +878,7 @@ content:
           - MX-2024 · Laminated Textile Jacket
           - MX-2025 · Women's Textile Jacket
           - MX-2026 · Urban Mesh Jacket
-          - MX-2027 · Mesh Jacket
+          - MX-2027 · Mistral Jacket
           - MX-2028 · Mesh Sport Jacket
           - MX-2029 · Mesh Hoodie Jacket
           - MX-2030 · Mesh Touring Jacket
@@ -966,7 +966,7 @@ content:
           - MX-2112 · Two-Finger Winter Gloves
           - MX-2113 · Waterproof Winter Gauntlets
           - MX-2114 · Women's Winter Gloves
-          - MX-2115 · Racing Boots
+          - MX-2115 · Podium Boots
           - MX-2116 · Pro Racing Boots
           - MX-2117 · Sport Racing Boots
           - MX-2118 · Perforated Racing Boots

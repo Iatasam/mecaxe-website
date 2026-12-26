@@ -2,7 +2,7 @@
  "products": [
   {
    "sku": "MX-1116",
-   "title": "Site Vest",
+   "title": "Sentry Vest",
    "published": true,
    "featured": true,
    "sub_category": "Hi-Vis Vests / Waistcoats",
@@ -132,7 +132,7 @@
   },
   {
    "sku": "MX-1118",
-   "title": "Mesh Vest",
+   "title": "Breeze Vest",
    "published": true,
    "featured": false,
    "sub_category": "Hi-Vis Vests / Waistcoats",

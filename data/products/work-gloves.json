@@ -1130,7 +1130,7 @@
     },
     {
       "sku": "MX-1272",
-      "title": "Impact Gloves",
+      "title": "Bastion Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Mechanic & Impact Gloves",
@@ -1200,7 +1200,7 @@
     },
     {
       "sku": "MX-1285",
-      "title": "TPR Impact",
+      "title": "Rover Impact",
       "published": true,
       "featured": true,
       "sub_category": "Mechanic & Impact Gloves",
@@ -1275,7 +1275,7 @@
     },
     {
       "sku": "MX-1286",
-      "title": "Fleece Welders",
+      "title": "Royal Welders",
       "published": true,
       "featured": true,
       "sub_category": "Tig & Welding Gloves",
@@ -1350,7 +1350,7 @@
     },
     {
       "sku": "MX-1287",
-      "title": "Cowhide Drivers",
+      "title": "Saddle Drivers",
       "published": true,
       "featured": true,
       "sub_category": "Driver Gloves",
@@ -1419,7 +1419,7 @@
     },
     {
       "sku": "MX-1288",
-      "title": "Impact Drivers",
+      "title": "Bulwark Drivers",
       "published": true,
       "featured": true,
       "sub_category": "Driver Gloves",
@@ -1490,7 +1490,7 @@
     },
     {
       "sku": "MX-1289",
-      "title": "Winter Gloves",
+      "title": "Polar Gloves",
       "published": true,
       "featured": true,
       "sub_category": "Winter Gloves",
@@ -1566,7 +1566,7 @@
     },
     {
       "sku": "MX-1290",
-      "title": "Stretch Drivers",
+      "title": "Agile Drivers",
       "published": true,
       "featured": true,
       "sub_category": "Driver Gloves",
@@ -1637,7 +1637,7 @@
     },
     {
       "sku": "MX-1291",
-      "title": "FR Welders",
+      "title": "Phoenix Welders",
       "published": true,
       "featured": true,
       "sub_category": "Tig & Welding Gloves",
@@ -1710,7 +1710,7 @@
     },
     {
       "sku": "MX-1292",
-      "title": "Tactical Gloves",
+      "title": "Rappel Gloves",
       "published": true,
       "featured": true,
       "sub_category": "Tactical Gloves",
@@ -1787,7 +1787,7 @@
     },
     {
       "sku": "MX-1293",
-      "title": "TIG Gauntlets",
+      "title": "Argon Gauntlets",
       "published": true,
       "featured": true,
       "sub_category": "Tig & Welding Gloves",
@@ -1859,7 +1859,7 @@
     },
     {
       "sku": "MX-1294",
-      "title": "Goatskin Drivers",
+      "title": "Velvet Drivers",
       "published": true,
       "featured": true,
       "sub_category": "Driver Gloves",
@@ -1928,7 +1928,7 @@
     },
     {
       "sku": "MX-1295",
-      "title": "Cut-Lined Drivers",
+      "title": "Aegis Drivers",
       "published": true,
       "featured": true,
       "sub_category": "Driver Gloves",
@@ -2004,7 +2004,7 @@
     },
     {
       "sku": "MX-1296",
-      "title": "Mesh Assembly",
+      "title": "Zephyr Assembly",
       "published": true,
       "featured": true,
       "sub_category": "Assembly & Precision Gloves",
@@ -2073,7 +2073,7 @@
     },
     {
       "sku": "MX-1297",
-      "title": "Rigger Gloves",
+      "title": "Ivory Riggers",
       "published": true,
       "featured": true,
       "sub_category": "Rigger Gloves",
@@ -2140,7 +2140,7 @@
     },
     {
       "sku": "MX-1298",
-      "title": "Insulated Drivers",
+      "title": "Frost Drivers",
       "published": true,
       "featured": true,
       "sub_category": "Driver Gloves",
@@ -2215,7 +2215,7 @@
     },
     {
       "sku": "MX-1299",
-      "title": "Goatskin Assembly",
+      "title": "Finesse Assembly",
       "published": true,
       "featured": true,
       "sub_category": "Assembly & Precision Gloves",
@@ -2288,7 +2288,7 @@
     },
     {
       "sku": "MX-1300",
-      "title": "Garden Gauntlets",
+      "title": "Rosewood Gauntlets",
       "published": true,
       "featured": true,
       "sub_category": "Assembly & Precision Gloves",
@@ -2364,7 +2364,7 @@
     },
     {
       "sku": "MX-1301",
-      "title": "Hi-Vis Drivers",
+      "title": "Lumen Drivers",
       "published": true,
       "featured": true,
       "sub_category": "Driver Gloves",
@@ -2439,7 +2439,7 @@
     },
     {
       "sku": "MX-1302",
-      "title": "MIG Gloves",
+      "title": "Midnight Welders",
       "published": true,
       "featured": true,
       "sub_category": "Tig & Welding Gloves",
@@ -2509,7 +2509,7 @@
     },
     {
       "sku": "MX-1303",
-      "title": "FR Drivers",
+      "title": "Ember Drivers",
       "published": true,
       "featured": true,
       "sub_category": "Driver Gloves",
@@ -2584,7 +2584,7 @@
     },
     {
       "sku": "MX-1304",
-      "title": "Padded Welders",
+      "title": "Fortress Welders",
       "published": true,
       "featured": true,
       "sub_category": "Tig & Welding Gloves",
@@ -2654,7 +2654,7 @@
     },
     {
       "sku": "MX-1305",
-      "title": "MIG Welders",
+      "title": "Horizon Welders",
       "published": true,
       "featured": true,
       "sub_category": "Tig & Welding Gloves",
@@ -2728,7 +2728,7 @@
     },
     {
       "sku": "MX-1306",
-      "title": "Grip Assembly",
+      "title": "Onyx Assembly",
       "published": true,
       "featured": true,
       "sub_category": "Assembly & Precision Gloves",
@@ -2801,7 +2801,7 @@
     },
     {
       "sku": "MX-1307",
-      "title": "Split Welders",
+      "title": "Mahogany Welders",
       "published": true,
       "featured": true,
       "sub_category": "Tig & Welding Gloves",
@@ -2869,7 +2869,7 @@
     },
     {
       "sku": "MX-1273",
-      "title": "TIG Gloves",
+      "title": "Argon TIG",
       "published": true,
       "featured": false,
       "sub_category": "Tig & Welding Gloves",
@@ -2942,7 +2942,7 @@
     },
     {
       "sku": "MX-1274",
-      "title": "Winter Drivers",
+      "title": "Glacier Drivers",
       "published": true,
       "featured": false,
       "sub_category": "Driver Gloves",
@@ -3013,7 +3013,7 @@
     },
     {
       "sku": "MX-1262",
-      "title": "Anti-Vibration Gloves",
+      "title": "Quake Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Mechanic & Impact Gloves",
@@ -3079,7 +3079,7 @@
     },
     {
       "sku": "MX-1260",
-      "title": "Mechanic Gloves",
+      "title": "Torque Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Mechanic & Impact Gloves",
@@ -3271,7 +3271,7 @@
     },
     {
       "sku": "MX-1264",
-      "title": "Grip-Cut Gloves",
+      "title": "Talon Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Cut-Resistant Gloves",
@@ -3337,7 +3337,7 @@
     },
     {
       "sku": "MX-1261",
-      "title": "Cut-Impact Gloves",
+      "title": "Razor Impact",
       "published": true,
       "featured": false,
       "sub_category": "Cut-Resistant Gloves",
@@ -3657,7 +3657,7 @@
     },
     {
       "sku": "MX-1271",
-      "title": "Green Assembly",
+      "title": "Jade Assembly",
       "published": true,
       "featured": false,
       "sub_category": "Assembly & Precision Gloves",
@@ -3791,7 +3791,7 @@
     },
     {
       "sku": "MX-1269",
-      "title": "Red Assembly",
+      "title": "Crimson Assembly",
       "published": true,
       "featured": false,
       "sub_category": "Assembly & Precision Gloves",
@@ -3856,7 +3856,7 @@
     },
     {
       "sku": "MX-1268",
-      "title": "Precision Gloves",
+      "title": "Artisan Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Assembly & Precision Gloves",
@@ -4432,7 +4432,7 @@
     },
     {
       "sku": "MX-1200",
-      "title": "Cut-C Gloves",
+      "title": "Blade-C Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Cut-Resistant Gloves",
@@ -4494,7 +4494,7 @@
     },
     {
       "sku": "MX-1201",
-      "title": "Cut-D Gloves",
+      "title": "Blade-D Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Cut-Resistant Gloves",
@@ -4556,7 +4556,7 @@
     },
     {
       "sku": "MX-1202",
-      "title": "Cut-F Gloves",
+      "title": "Blade-F Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Cut-Resistant Gloves",
@@ -4804,7 +4804,7 @@
     },
     {
       "sku": "MX-1206",
-      "title": "Thermal Gloves",
+      "title": "Tundra Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Winter Gloves",
@@ -5250,7 +5250,7 @@
     },
     {
       "sku": "MX-1263",
-      "title": "Leather Anti-Vibration",
+      "title": "Damper Leathers",
       "published": true,
       "featured": false,
       "sub_category": "Anti-Vibration Gloves",
@@ -6064,7 +6064,7 @@
     },
     {
       "sku": "MX-1224",
-      "title": "Heat Gloves",
+      "title": "Furnace Gloves",
       "published": true,
       "featured": false,
       "sub_category": "Heat Resistant Gloves",
