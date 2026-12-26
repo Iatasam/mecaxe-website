@@ -2508,6 +2508,81 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1303",
+      "title": "Flame Guard FR Grain Cowhide & Split Suede Driver Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Driver Gloves",
+      "also_in": [
+        "Heat Resistant Gloves"
+      ],
+      "tag": "New",
+      "spec": "Flame-Resistant · Grain Cowhide Shell · Genuine Split Suede Palm",
+      "description": "A flame-resistant driver glove engineered for environments where intermittent heat, sparks and open flame are a constant hazard. The outer shell is crafted from premium grain cowhide leather, prized for its tight fibre structure, smooth hand-feel and inherent resistance to abrasion and heat, while the palm, thumb and fingertips are reinforced with genuine split suede leather overlays that provide a tenacious, non-slip grip and markedly extended service life in the highest-wear zones. Double-row lock stitching in flame-resistant thread secures every reinforcement panel, a keystone thumb follows the natural articulation of the hand, and the shirred elasticated back draws the glove snugly to the wrist. A straight slip-on cuff with a hemmed edge allows rapid donning and removal, making the glove equally suited to utility, oil and gas, fabrication and general hot-work duties.",
+      "images": [
+        "/assets/img/mx1303-front-w.webp",
+        "/assets/img/mx1303-palm-w.webp",
+        "/assets/img/mx1303-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Natural Tan",
+          "main": "#d9c9a3",
+          "trim": "#bfa874",
+          "image": "/assets/img/mx1303-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Flame-resistant construction for heat and spark exposure",
+        "Premium grain cowhide outer shell",
+        "Genuine split suede palm, thumb and fingertip reinforcements",
+        "Keystone thumb and shirred elasticated back"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388 · EN 407"
+        },
+        {
+          "label": "Shell",
+          "value": "Premium Grain Cowhide Leather Outer Shell"
+        },
+        {
+          "label": "Palm",
+          "value": "Genuine Split Suede Leather Palm Overlay With Reinforced Thumb And Fingertips"
+        },
+        {
+          "label": "Flame Resistance",
+          "value": "Flame-Resistant Construction With FR Thread Stitching"
+        },
+        {
+          "label": "Pattern",
+          "value": "Keystone Thumb With Double-Row Lock Stitching"
+        },
+        {
+          "label": "Wrist And Cuff",
+          "value": "Shirred Elasticated Back, Straight Slip-On Cuff With Hemmed Edge"
+        },
+        {
+          "label": "Use",
+          "value": "Utility Work, Oil And Gas, Fabrication, Hot Work, Driving And Heavy Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 3
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Arc Forge TIG Welding Gloves",
       "published": true,
