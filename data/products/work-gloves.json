@@ -2868,6 +2868,81 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1308",
+      "title": "Seismic Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Anti-Vibration Gloves",
+      "also_in": [
+        "Mechanic & Impact Gloves"
+      ],
+      "tag": "New",
+      "spec": "Gel-Padded Goat Leather Palm · Orange Four-Way Stretch Back · TPR Impact Guards",
+      "description": "A premium anti-vibration impact glove engineered for operators of power tools, breakers and heavy machinery, where sustained vibration and repeated knocks take their toll on the hands. The palm and fingers are crafted from supple black goat leather with integrated gel padding beneath, damping oscillation and absorbing shock before it reaches the joints, while preserving a confident, tactile grip on handles and controls. The back is tailored from high-visibility orange four-way stretch fabric that flexes freely and keeps the wearer conspicuous on site, armoured with moulded TPR guards across the knuckles, fingers and thumb and a contoured TPR knuckle shield that disperses impact energy. A neoprene cuff with a hook-and-loop wrist strap and moulded MECAXE badge secures a firm, adjustable fit, and a pull loop allows fast, effortless donning.",
+      "images": [
+        "/assets/img/mx1308-front-w.webp",
+        "/assets/img/mx1308-palm-w.webp",
+        "/assets/img/mx1308-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Hi-Vis Orange / Black",
+          "main": "#ff6a1f",
+          "trim": "#141414",
+          "image": "/assets/img/mx1308-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Goat leather palm with integrated gel padding",
+        "Vibration-damping, shock-absorbing construction",
+        "Moulded TPR guards on knuckles, fingers and thumb",
+        "Hi-vis orange four-way stretch back"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388 · EN ISO 10819"
+        },
+        {
+          "label": "Palm",
+          "value": "Black Goat Leather Palm And Fingers With Integrated Gel Padding"
+        },
+        {
+          "label": "Vibration Protection",
+          "value": "Gel-Padded Palm For Vibration Damping And Shock Absorption"
+        },
+        {
+          "label": "Back",
+          "value": "High-Visibility Orange Four-Way Stretch Fabric"
+        },
+        {
+          "label": "Impact Protection",
+          "value": "Moulded TPR Guards On Knuckles, Fingers And Thumb With Contoured TPR Knuckle Shield"
+        },
+        {
+          "label": "Closure",
+          "value": "Neoprene Cuff With Hook-And-Loop Wrist Strap, Moulded MECAXE Badge And Pull Loop"
+        },
+        {
+          "label": "Use",
+          "value": "Power Tools, Breakers, Drilling, Oil And Gas, Construction, Mining And Heavy Machinery"
+        }
+      ],
+      "ratings": {
+        "rating_1": 4,
+        "rating_2": 3,
+        "rating_3": 3
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
