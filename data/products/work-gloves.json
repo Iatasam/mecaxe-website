@@ -4157,6 +4157,217 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1325",
+      "title": "Ember Grip Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Mechanic & Impact Gloves",
+      "also_in": [
+        "Assembly & Precision Gloves"
+      ],
+      "tag": "New",
+      "spec": "Grey TPR Impact Guards · Grey Amara Palm With Silicone Grip · Orange Four-Way Stretch Back",
+      "description": "A high-visibility impact glove that combines bold protection with the fine control needed for precise handling. The back is tailored from fluorescent orange four-way stretch fabric with a black stretch cuff panel, armoured with grey moulded TPR guards in a honeycomb pattern across the fingers, knuckles and back of the hand, plus a TPR guard along the outside of the thumb, to disperse the force of knocks and pinch points. The palm is crafted from soft grey Amara synthetic suede, printed with a flowing black silicone grip pattern across the palm and fingers that holds firmly on tools and materials in dry or lightly oily conditions. A hook-and-loop wrist strap with a MECAXE tab and an orange-bound cuff with a pull loop secure a snug, adjustable fit.",
+      "images": [
+        "/assets/img/mx1325-front-w.webp",
+        "/assets/img/mx1325-palm-w.webp",
+        "/assets/img/mx1325-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Orange / Grey / Black",
+          "main": "#ff5a1f",
+          "trim": "#7a7c7e",
+          "image": "/assets/img/mx1325-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Grey honeycomb TPR impact guards",
+        "Grey Amara palm with black silicone grip print",
+        "Orange four-way stretch back",
+        "Hook-and-loop strap with bound cuff and pull loop"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388 · ANSI/ISEA 138"
+        },
+        {
+          "label": "Back",
+          "value": "Fluorescent Orange And Black Four-Way Stretch Fabric"
+        },
+        {
+          "label": "Impact Protection",
+          "value": "Grey Honeycomb-Pattern Moulded TPR Guards On Fingers, Knuckles, Back Of Hand And Thumb"
+        },
+        {
+          "label": "Palm",
+          "value": "Grey Amara Synthetic Suede Palm With Black Silicone-Printed Grip Pattern"
+        },
+        {
+          "label": "Closure",
+          "value": "Hook-And-Loop Wrist Strap With MECAXE Tab, Bound Cuff And Pull Loop"
+        },
+        {
+          "label": "Use",
+          "value": "Oil And Gas, Construction, Mechanics, Precision Assembly And Heavy Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 3,
+        "rating_3": 2
+      },
+      "theme": "auto"
+    },
+    {
+      "sku": "MX-1326",
+      "title": "Cobalt Welders",
+      "published": true,
+      "featured": true,
+      "sub_category": "Tig & Welding Gloves",
+      "also_in": [
+        "Heat Resistant Gloves"
+      ],
+      "tag": "New",
+      "spec": "Blue Split Leather · Black Leather Palm · Fleece Lining · 14 Inch",
+      "description": "A heavy-duty 14-inch welding glove built for sustained heat, spatter and abrasion in MIG and stick welding. The back of the hand and the extended gauntlet are crafted from thick royal blue split cowhide leather that insulates against radiant heat and deflects molten spatter, with a gathered, stitched wrist that holds the glove close to the hand. The palm, fingers and thumb are faced with durable black leather for a firm, confident grip on electrode holders and hot workpieces, and a black leather pull patch at the cuff aids donning. Inside, a soft fleece lining adds warmth, comfort and an extra layer of heat insulation, while the black bound cuff edge resists fraying for a long-lasting finish.",
+      "images": [
+        "/assets/img/mx1326-front-w.webp",
+        "/assets/img/mx1326-palm-w.webp",
+        "/assets/img/mx1326-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Royal Blue / Black",
+          "main": "#2a48c9",
+          "trim": "#141414",
+          "image": "/assets/img/mx1326-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Thick royal blue split leather back and gauntlet",
+        "Black leather palm, fingers and thumb",
+        "Soft fleece lining",
+        "14-inch gauntlet with bound edge"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388 · EN 407 · EN 12477 Type A"
+        },
+        {
+          "label": "Back",
+          "value": "Royal Blue Split Cowhide Leather With Gathered Wrist"
+        },
+        {
+          "label": "Palm",
+          "value": "Black Leather Palm, Fingers And Thumb With Leather Cuff Pull Patch"
+        },
+        {
+          "label": "Lining",
+          "value": "Soft Fleece Lining"
+        },
+        {
+          "label": "Cuff",
+          "value": "14 Inch (Approx. 35 cm) Blue Split Leather Gauntlet With Black Bound Edge"
+        },
+        {
+          "label": "Use",
+          "value": "MIG Welding, Stick (MMA) Welding, Fabrication, Foundry And Hot Work"
+        }
+      ],
+      "ratings": {
+        "rating_1": 4,
+        "rating_2": 3,
+        "rating_3": 3
+      },
+      "theme": "auto"
+    },
+    {
+      "sku": "MX-1327",
+      "title": "Glacier TIG",
+      "published": true,
+      "featured": true,
+      "sub_category": "Tig & Welding Gloves",
+      "also_in": [
+        "Heat Resistant Gloves"
+      ],
+      "tag": "New",
+      "spec": "Premium White Goat Grain Leather · Blue Split Leather Cuff · Unlined",
+      "description": "A premium unlined TIG welding glove designed for maximum fingertip feel and precise torch and filler-rod control. The palm, back, fingers and thumb are crafted from top-grade white goat grain leather, naturally rich in lanolin for a soft, supple, second-skin fit with excellent abrasion resistance, and a gathered wrist keeps the glove neatly in place. Being unlined, it delivers the close tactile sensitivity that fine TIG work demands. The extended royal blue split leather gauntlet shields the wrist and forearm from sparks, spatter and radiant heat, providing reliable coverage for TIG welding, light fabrication and precision hot work.",
+      "images": [
+        "/assets/img/mx1327-front-w.webp",
+        "/assets/img/mx1327-palm-w.webp",
+        "/assets/img/mx1327-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "White / Royal Blue",
+          "main": "#eeeee6",
+          "trim": "#2a48c9",
+          "image": "/assets/img/mx1327-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Premium white goat grain leather",
+        "Unlined for maximum dexterity",
+        "Gathered wrist for a close fit",
+        "Extended royal blue split leather gauntlet"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388 · EN 407 · EN 12477 Type B"
+        },
+        {
+          "label": "Shell",
+          "value": "Premium White Goat Grain Leather Palm, Back, Fingers And Thumb"
+        },
+        {
+          "label": "Lining",
+          "value": "Unlined For Maximum Tactile Sensitivity"
+        },
+        {
+          "label": "Wrist",
+          "value": "Gathered Elasticated Wrist"
+        },
+        {
+          "label": "Cuff",
+          "value": "Extended Royal Blue Split Leather Gauntlet"
+        },
+        {
+          "label": "Use",
+          "value": "TIG Welding, Light Fabrication, Metalwork And Precision Hot Work"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 3
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
