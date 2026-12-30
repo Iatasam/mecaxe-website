@@ -3777,6 +3777,85 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1320",
+      "title": "Rampart Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Mechanic & Impact Gloves",
+      "also_in": [
+        "Anti-Vibration Gloves"
+      ],
+      "tag": "New",
+      "spec": "Foam-Padded Amara Palm · Flexible TPR Guards · Thinsulate™ Lining",
+      "description": "A stealth-black impact and anti-vibration glove engineered for heavy tools, machinery and cold working conditions. The palm is crafted from durable Amara synthetic suede with foam padding beneath, damping vibration and cushioning the hand against repeated shock, while touchscreen-compatible Amara tips on the index finger and thumb let devices be used without removing the glove. The back is tailored from breathable mesh fabric armoured with flexible, articulated TPR guards over every finger and the thumb, dispersing the force of knocks and pinch points without restricting movement. Inside, Thinsulate™ insulation holds in warmth without bulk, and a neoprene cuff with a hook-and-loop strap and moulded rubberised MECAXE badge secures a firm, adjustable fit.",
+      "images": [
+        "/assets/img/mx1320-front-w.webp",
+        "/assets/img/mx1320-palm-w.webp",
+        "/assets/img/mx1320-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "main": "#141414",
+          "trim": "#3a3d33",
+          "image": "/assets/img/mx1320-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Amara palm with vibration-damping foam padding",
+        "Flexible articulated TPR guards on fingers and thumb",
+        "Breathable mesh back with Thinsulate™ insulation",
+        "Touchscreen Amara index and thumb tips"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388 · EN ISO 10819 · EN 511"
+        },
+        {
+          "label": "Palm",
+          "value": "Amara Synthetic Suede Palm With Vibration-Damping Foam Padding"
+        },
+        {
+          "label": "Impact Protection",
+          "value": "Flexible Articulated TPR Guards On Fingers And Thumb"
+        },
+        {
+          "label": "Back",
+          "value": "Breathable Mesh Fabric"
+        },
+        {
+          "label": "Lining",
+          "value": "Thinsulate™ Thermal Insulation"
+        },
+        {
+          "label": "Fingertips",
+          "value": "Touchscreen-Compatible Amara Index Finger And Thumb Tips"
+        },
+        {
+          "label": "Closure",
+          "value": "Neoprene Cuff With Hook-And-Loop Strap And Moulded Rubberised MECAXE Badge"
+        },
+        {
+          "label": "Use",
+          "value": "Power Tools, Heavy Machinery, Construction, Mining, Oil And Gas And Cold-Weather Operations"
+        }
+      ],
+      "ratings": {
+        "rating_1": 4,
+        "rating_2": 3,
+        "rating_3": 3
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
