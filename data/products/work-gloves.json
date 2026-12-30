@@ -3481,6 +3481,77 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1316",
+      "title": "Pearl Welders",
+      "published": true,
+      "featured": true,
+      "sub_category": "Tig & Welding Gloves",
+      "also_in": [
+        "Heat Resistant Gloves"
+      ],
+      "tag": "New",
+      "spec": "White Goat Grain Leather · Split Leather Gauntlet · Fleece Lining",
+      "description": "A refined welding glove that combines the fine dexterity of goat grain leather with warm, cushioned comfort for precise torch work. The palm, back, fingers and thumb are crafted from supple white goat grain leather, naturally rich in lanolin for a soft, sensitive feel that makes feeding filler rod and handling small parts effortless, while a grain-leather reinforcement across the palm and thumb crotch adds strength where wear concentrates. Inside, a soft fleece lining adds warmth and insulation against radiant heat and absorbs moisture during long sessions. The extended split leather gauntlet shields the wrist and forearm from sparks and spatter, providing reliable cover for TIG, light MIG and general hot-work tasks.",
+      "images": [
+        "/assets/img/mx1316-front-w.webp",
+        "/assets/img/mx1316-palm-w.webp",
+        "/assets/img/mx1316-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Pearl White",
+          "main": "#eeeeea",
+          "trim": "#cfcfca",
+          "image": "/assets/img/mx1316-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Supple white goat grain leather palm, back and fingers",
+        "Grain-leather palm and thumb crotch reinforcement",
+        "Soft fleece lining for warmth and comfort",
+        "Extended split leather gauntlet cuff"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388 · EN 407 · EN 12477 Type B"
+        },
+        {
+          "label": "Shell",
+          "value": "White Goat Grain Leather Palm, Back, Fingers And Thumb"
+        },
+        {
+          "label": "Palm",
+          "value": "Goat Grain Leather Palm Reinforcement With Reinforced Thumb Crotch"
+        },
+        {
+          "label": "Lining",
+          "value": "Soft Fleece Lining"
+        },
+        {
+          "label": "Cuff",
+          "value": "Extended Split Leather Gauntlet"
+        },
+        {
+          "label": "Use",
+          "value": "TIG Welding, Light MIG Welding, Fabrication, Metalwork And Hot Work"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 3
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
