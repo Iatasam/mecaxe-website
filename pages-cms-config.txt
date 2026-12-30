@@ -518,6 +518,18 @@ content:
         - mx1327-palm-w.webp
         - mx1327-side.webp
         - mx1327-side-w.webp
+        - mx1328-front.webp
+        - mx1328-front-w.webp
+        - mx1328-palm.webp
+        - mx1328-palm-w.webp
+        - mx1328-side.webp
+        - mx1328-side-w.webp
+        - mx1329-front.webp
+        - mx1329-front-w.webp
+        - mx1329-palm.webp
+        - mx1329-palm-w.webp
+        - mx1329-side.webp
+        - mx1329-side-w.webp
         - cov-front.webp
         - cov-left.webp
         - cov-right.webp

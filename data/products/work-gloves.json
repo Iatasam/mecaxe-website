@@ -4368,6 +4368,152 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1328",
+      "title": "Canyon Drivers",
+      "published": true,
+      "featured": true,
+      "sub_category": "Driver Gloves",
+      "also_in": [],
+      "tag": "New",
+      "spec": "Brown Split Leather Back · Grain Cowhide Palm · Keystone Thumb",
+      "description": "A rugged, hard-wearing driver glove that pairs the toughness of split leather with the smooth comfort of grain leather. The back of the hand is cut from durable brown split cowhide, prized for its abrasion resistance and natural breathability, while the palm, fingertips and fourchettes are crafted from supple brown grain cowhide that delivers a soft feel and a sure, confident grip on wheels, tools and materials. A keystone thumb follows the natural movement of the hand for greater flexibility and comfort, and a shirred elasticated back draws the glove snugly to the wrist to keep out dirt and debris. A straight slip-on cuff with a hemmed edge makes it quick to put on and take off.",
+      "images": [
+        "/assets/img/mx1328-front-w.webp",
+        "/assets/img/mx1328-palm-w.webp",
+        "/assets/img/mx1328-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Tan Brown",
+          "main": "#c98a3a",
+          "trim": "#b97a2e",
+          "image": "/assets/img/mx1328-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Brown Split Cowhide Leather Back",
+        "Brown Grain Cowhide Leather Palm, Fingertips And Fourchettes",
+        "Keystone thumb construction",
+        "Shirred elasticated back of wrist"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Back",
+          "value": "Brown Split Cowhide Leather Back"
+        },
+        {
+          "label": "Palm",
+          "value": "Brown Grain Cowhide Leather Palm, Fingertips And Fourchettes"
+        },
+        {
+          "label": "Thumb",
+          "value": "Keystone Thumb Construction"
+        },
+        {
+          "label": "Wrist",
+          "value": "Shirred Elasticated Back Of Wrist"
+        },
+        {
+          "label": "Cuff",
+          "value": "Straight Slip-On Cuff With Hemmed Edge"
+        },
+        {
+          "label": "Use",
+          "value": "Driving, Logistics, Warehousing, Construction, Agriculture And General Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 1
+      },
+      "theme": "auto"
+    },
+    {
+      "sku": "MX-1329",
+      "title": "Alpine Drivers",
+      "published": true,
+      "featured": true,
+      "sub_category": "Driver Gloves",
+      "also_in": [],
+      "tag": "New",
+      "spec": "Grey Split Leather Back · White Grain Cowhide Palm · Keystone Thumb",
+      "description": "A clean, refined driver glove that combines rugged split leather with soft, premium grain leather. The back of the hand is crafted from light grey split cowhide that resists abrasion and breathes naturally, while the palm, fingertips and fourchettes are made from supple white grain cowhide for a smooth, comfortable feel and a dependable grip. A keystone thumb allows natural flexing and reduces strain during repetitive tasks, and a shirred elasticated back keeps the glove snug at the wrist. The slip-on cuff, finished with a white leather pull tab, makes the glove quick and easy to put on and take off.",
+      "images": [
+        "/assets/img/mx1329-front-w.webp",
+        "/assets/img/mx1329-palm-w.webp",
+        "/assets/img/mx1329-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "White / Light Grey",
+          "main": "#eeeeec",
+          "trim": "#cfd0cf",
+          "image": "/assets/img/mx1329-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Light Grey Split Cowhide Leather Back",
+        "White Grain Cowhide Leather Palm, Fingertips And Fourchettes",
+        "Keystone thumb construction",
+        "Shirred elasticated back of wrist"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Back",
+          "value": "Light Grey Split Cowhide Leather Back"
+        },
+        {
+          "label": "Palm",
+          "value": "White Grain Cowhide Leather Palm, Fingertips And Fourchettes"
+        },
+        {
+          "label": "Thumb",
+          "value": "Keystone Thumb Construction"
+        },
+        {
+          "label": "Wrist",
+          "value": "Shirred Elasticated Back Of Wrist"
+        },
+        {
+          "label": "Cuff",
+          "value": "Slip-On Cuff With White Leather Pull Tab"
+        },
+        {
+          "label": "Use",
+          "value": "Driving, Logistics, Warehousing, Construction, Agriculture And General Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 1
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
