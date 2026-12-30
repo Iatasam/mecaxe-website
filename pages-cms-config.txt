@@ -464,6 +464,12 @@ content:
         - mx1318-palm-w.webp
         - mx1318-side.webp
         - mx1318-side-w.webp
+        - mx1319-front.webp
+        - mx1319-front-w.webp
+        - mx1319-palm.webp
+        - mx1319-palm-w.webp
+        - mx1319-side.webp
+        - mx1319-side-w.webp
         - cov-front.webp
         - cov-left.webp
         - cov-right.webp

@@ -3700,6 +3700,83 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1319",
+      "title": "Outback Drivers",
+      "published": true,
+      "featured": true,
+      "sub_category": "Driver Gloves",
+      "also_in": [],
+      "tag": "New",
+      "spec": "Kangaroo Leather · Suede Leather Palm · KEVLAR® Stitching · Embossed Logo Strap",
+      "description": "A premium driver glove crafted from brown kangaroo leather, renowned as one of the strongest leathers for its weight, combining a thin, supple feel with outstanding tensile strength and abrasion resistance. The palm, index finger and thumb crotch are reinforced with tan suede leather overlays that provide a sure, non-slip grip and add a protective second layer where tools and wheels cause the most wear. Every seam is sewn with KEVLAR® thread for exceptional durability, and a keystone thumb follows the natural movement of the hand. A leather hook-and-loop wrist strap with an embossed MECAXE logo secures a snug, adjustable fit, finished with a gathered wrist, a stitched cuff hem and a reinforced eyelet hang tab.",
+      "images": [
+        "/assets/img/mx1319-front-w.webp",
+        "/assets/img/mx1319-palm-w.webp",
+        "/assets/img/mx1319-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Saddle Brown",
+          "main": "#c98a3a",
+          "trim": "#b88a3c",
+          "image": "/assets/img/mx1319-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Strong, supple brown kangaroo leather",
+        "Suede leather palm, index finger and thumb reinforcement",
+        "KEVLAR® thread throughout",
+        "Leather hook-and-loop strap with embossed logo"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Shell",
+          "value": "Brown Kangaroo Leather"
+        },
+        {
+          "label": "Palm",
+          "value": "Tan Suede Leather Palm Overlay With Index Finger And Thumb Crotch Reinforcement"
+        },
+        {
+          "label": "Stitching",
+          "value": "KEVLAR® Thread Throughout"
+        },
+        {
+          "label": "Thumb",
+          "value": "Keystone Thumb Construction"
+        },
+        {
+          "label": "Closure",
+          "value": "Leather Hook-And-Loop Wrist Strap With Embossed MECAXE Logo"
+        },
+        {
+          "label": "Cuff",
+          "value": "Gathered Wrist, Stitched Cuff Hem And Reinforced Eyelet Hang Tab"
+        },
+        {
+          "label": "Use",
+          "value": "Driving, Equipment Operation, Rigging, Construction, Agriculture And General Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 2
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
