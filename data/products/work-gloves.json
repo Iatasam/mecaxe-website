@@ -3335,6 +3335,79 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1314",
+      "title": "Admiral Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Assembly & Precision Gloves",
+      "also_in": [],
+      "tag": "New",
+      "spec": "White Goat Grain Leather · Navy Breathable Polyester Back · Embossed Logo",
+      "description": "A refined assembly glove that pairs the soft, tactile feel of premium goat grain leather with cool, breathable comfort for precise hands-on work. The palm, fingers, fourchettes and thumb are crafted from supple white goat grain leather, prized for its natural lanolin content, fine hand-feel and excellent abrasion resistance, with an embossed MECAXE logo on the leather panel at the side of the hand. The back is tailored from navy breathable polyester fabric with a micro-perforated texture that lets heat and moisture escape during long shifts, and a black absorbent towelling panel on the thumb wipes away sweat and grime on the go. A shirred elasticated wrist and a white goat leather hook-and-loop strap secure a snug, adjustable fit.",
+      "images": [
+        "/assets/img/mx1314-front-w.webp",
+        "/assets/img/mx1314-palm-w.webp",
+        "/assets/img/mx1314-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "White / Navy",
+          "main": "#f2f2f2",
+          "trim": "#1f2f57",
+          "image": "/assets/img/mx1314-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Supple white goat grain leather palm, fingers and thumb",
+        "Navy breathable micro-perforated polyester back",
+        "Embossed MECAXE logo and towelling sweat-wipe thumb",
+        "Goat leather hook-and-loop wrist strap"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Palm",
+          "value": "White Goat Grain Leather Palm, Fingers, Fourchettes And Thumb"
+        },
+        {
+          "label": "Back",
+          "value": "Navy Breathable Micro-Perforated Polyester Fabric"
+        },
+        {
+          "label": "Branding",
+          "value": "Embossed MECAXE Logo On Leather Side Panel"
+        },
+        {
+          "label": "Thumb",
+          "value": "Black Absorbent Towelling Sweat-Wipe Panel"
+        },
+        {
+          "label": "Closure",
+          "value": "Shirred Elasticated Wrist With White Goat Leather Hook-And-Loop Strap"
+        },
+        {
+          "label": "Use",
+          "value": "Precision Assembly, Electronics, Automotive Finishing, Light Maintenance And Inspection"
+        }
+      ],
+      "ratings": {
+        "rating_1": 2,
+        "rating_2": 1,
+        "rating_3": 1
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
