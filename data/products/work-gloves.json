@@ -3112,11 +3112,12 @@
       ],
       "tag": "New",
       "spec": "Grey Amara Palm · Black Grip Overlays · Black Four-Way Stretch Back",
-      "description": "A refined, hard-wearing work glove that combines confident grip with close-fitting comfort for demanding hands-on tasks. The palm is crafted from soft grey Amara synthetic suede, layered with textured black grip overlays across the palm, fingers and thumb, and a high-friction reinforcement between the index finger and thumb where tools and loads bear down hardest. The back is tailored from black four-way stretch fabric for unrestricted movement, with grey Amara overlays across the fingers and knuckles that add abrasion resistance, and a soft towelling panel on the back of the thumb lets the wearer wipe away sweat and grime without stopping work. A contoured neoprene cuff with a hook-and-loop closure and moulded rubber MECAXE logo secures a snug, adjustable fit, finished with a contrast-bound cuff edge and a pull loop for quick donning.",
+      "description": "A refined, hard-wearing work glove that combines confident grip with close-fitting comfort for demanding hands-on tasks. The palm is crafted from soft grey Amara synthetic suede, layered with textured black grip overlays across the palm, fingers and thumb, and a high-friction reinforcement between the index finger and thumb where tools and loads bear down hardest. The back is tailored from black four-way stretch fabric for unrestricted movement, with grey Amara overlays across the fingers and knuckles that add abrasion resistance, a concealed elasticated pocket on the back of the hand keeps a folding knife or small tool within instant reach, and a soft towelling panel on the back of the thumb lets the wearer wipe away sweat and grime without stopping work. A contoured neoprene cuff with a hook-and-loop closure and moulded rubber MECAXE logo secures a snug, adjustable fit, finished with a contrast-bound cuff edge and a pull loop for quick donning.",
       "images": [
         "/assets/img/mx1311-front-w.webp",
         "/assets/img/mx1311-palm-w.webp",
-        "/assets/img/mx1311-side-w.webp"
+        "/assets/img/mx1311-use1.webp",
+        "/assets/img/mx1311-use2.webp"
       ],
       "colors": [
         {
@@ -3137,7 +3138,8 @@
         "Grey Amara palm with textured black grip overlays",
         "Grip reinforcement between index finger and thumb",
         "Black four-way stretch back with Amara finger overlays",
-        "Towelling thumb back and neoprene cuff with rubber logo strap"
+        "Towelling thumb back and neoprene cuff with rubber logo strap",
+        "Concealed back-of-hand pocket for a folding knife or small tool"
       ],
       "specs": [
         {
@@ -3159,6 +3161,10 @@
         {
           "label": "Thumb",
           "value": "Absorbent Towelling Sweat-Wipe Panel On Back Of Thumb"
+        },
+        {
+          "label": "Back Pocket",
+          "value": "Concealed Elasticated Back-Of-Hand Pocket For A Folding Knife Or Small Tool"
         },
         {
           "label": "Closure",
