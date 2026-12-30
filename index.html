@@ -4783,7 +4783,7 @@ function MXBOOT(DATA){
     // every picture sits on the same light panel (no coloured frames)
     var bgs = ['#ebe9e3','#ebe9e3','#ebe9e3','#ebe9e3'];
     var src = ppImgs(p, ci)[n] || '';
-    return {bg:bgs[n < 2 ? n : 2 + ((n - 2) % 2)], label:'Image ' + (n + 1), svg: src ? '<img class="garment pimg" src="'+esc(src)+'" alt="'+esc(p.name)+'" decoding="async" onload="if(this.naturalWidth&&Math.abs(this.naturalWidth-this.naturalHeight)<4)this.classList.add(\'pphoto\')">' : '<span class="garment pimg-ph" aria-hidden="true"></span>'};
+    return {bg:bgs[n < 2 ? n : 2 + ((n - 2) % 2)], label:'Image ' + (n + 1), svg: src ? '<img class="garment pimg" src="'+esc(src)+'" alt="'+esc(p.name)+'" decoding="async" onload="if(this.naturalWidth&&(Math.abs(this.naturalWidth-this.naturalHeight)<4||this.naturalHeight>this.naturalWidth*1.25))this.classList.add(\'pphoto\')">' : '<span class="garment pimg-ph" aria-hidden="true"></span>'};
   }
   function renderProduct(id){
     var p = ALL[id];
