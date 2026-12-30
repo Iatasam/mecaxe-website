@@ -2656,8 +2656,6 @@ html.pp2 .pp-main .garment.pphoto{filter:none!important}
 .pp-main .garment.pphoto,html.pp2 .pp-main .garment.pphoto{width:100%!important;height:100%!important;max-width:none!important;aspect-ratio:auto;object-fit:cover;border-radius:0}
 .pp-thumb .garment.pphoto{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border-radius:0}
 .pp-thumb:has(.pphoto){padding:0;overflow:hidden}
-.pp-main:has(.ptall){aspect-ratio:3/4}
-.pp-main .garment.ptall{object-fit:contain!important}
 </style>
 </head>
 <body>
@@ -4785,7 +4783,7 @@ function MXBOOT(DATA){
     // every picture sits on the same light panel (no coloured frames)
     var bgs = ['#ebe9e3','#ebe9e3','#ebe9e3','#ebe9e3'];
     var src = ppImgs(p, ci)[n] || '';
-    return {bg:bgs[n < 2 ? n : 2 + ((n - 2) % 2)], label:'Image ' + (n + 1), svg: src ? '<img class="garment pimg" src="'+esc(src)+'" alt="'+esc(p.name)+'" decoding="async" onload="if(this.naturalWidth&&(Math.abs(this.naturalWidth-this.naturalHeight)<4||this.naturalHeight>this.naturalWidth*1.25)){this.classList.add(\'pphoto\');if(this.naturalHeight>this.naturalWidth*1.25)this.classList.add(\'ptall\')}">' : '<span class="garment pimg-ph" aria-hidden="true"></span>'};
+    return {bg:bgs[n < 2 ? n : 2 + ((n - 2) % 2)], label:'Image ' + (n + 1), svg: src ? '<img class="garment pimg" src="'+esc(src)+'" alt="'+esc(p.name)+'" decoding="async" onload="if(this.naturalWidth&&Math.abs(this.naturalWidth-this.naturalHeight)<4)this.classList.add(\'pphoto\')">' : '<span class="garment pimg-ph" aria-hidden="true"></span>'};
   }
   function renderProduct(id){
     var p = ALL[id];
