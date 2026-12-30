@@ -4082,6 +4082,81 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1324",
+      "title": "Slate Grip Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Mechanic & Impact Gloves",
+      "also_in": [
+        "Assembly & Precision Gloves"
+      ],
+      "tag": "New",
+      "spec": "Textured Synthetic Grip Palm · Foam Padding · Grey Four-Way Stretch Back",
+      "description": "A versatile work glove designed for confident handling and precise control through long shifts. The palm, fingers and thumb are crafted from a textured synthetic grip material with a fine diamond pattern that holds firmly on tools, panels and components, cushioned by foam padding beneath that absorbs pressure and softens knocks. The back is tailored from grey four-way stretch fabric that flexes freely with the hand, with synthetic grip overlays on the fingertips and knuckles and yellow fourchettes that add a clean, durable finish, while subtle retroreflective piping along the side adds visibility in low light. A neoprene cuff with a neoprene hook-and-loop strap and a pull tab secures a snug, adjustable fit and makes the glove quick to put on and take off.",
+      "images": [
+        "/assets/img/mx1324-front-w.webp",
+        "/assets/img/mx1324-palm-w.webp",
+        "/assets/img/mx1324-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Grey / Black / Yellow",
+          "main": "#555759",
+          "trim": "#f2b705",
+          "image": "/assets/img/mx1324-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Textured synthetic grip palm with foam padding",
+        "Grey four-way stretch back",
+        "Synthetic fingertip and knuckle overlays",
+        "Neoprene cuff with neoprene hook-and-loop strap"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Palm",
+          "value": "Textured Diamond-Pattern Synthetic Grip Palm, Fingers And Thumb With Foam Padding"
+        },
+        {
+          "label": "Back",
+          "value": "Grey Four-Way Stretch Fabric With Synthetic Fingertip And Knuckle Overlays"
+        },
+        {
+          "label": "Fourchettes",
+          "value": "Yellow Synthetic Fourchettes"
+        },
+        {
+          "label": "Visibility",
+          "value": "Retroreflective Side Piping"
+        },
+        {
+          "label": "Closure",
+          "value": "Neoprene Cuff With Neoprene Hook-And-Loop Strap And Pull Tab"
+        },
+        {
+          "label": "Use",
+          "value": "Precision Assembly, Mechanics, Maintenance, Logistics And General Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 2,
+        "rating_2": 2,
+        "rating_3": 1
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
