@@ -3259,6 +3259,82 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1313",
+      "title": "Signal Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Assembly & Precision Gloves",
+      "also_in": [
+        "Driver Gloves",
+        "Mechanic & Impact Gloves"
+      ],
+      "tag": "New",
+      "spec": "Fluorescent Yellow & Orange Back · Reflective Fingertips · Grey Amara Palm With Grip Overlays",
+      "description": "A high-visibility work glove designed to keep hands seen, protected and in control on busy sites and roadsides. The back is tailored from fluorescent yellow four-way stretch fabric with a padded fluorescent orange knuckle band that cushions knocks, while grey retroreflective fabric on the fingertips returns light from headlamps and torches in low-light conditions. The palm is crafted from soft grey Amara synthetic suede, overlaid with textured black synthetic grip panels across the palm, fingers and fingertips for a firm hold on tools, wheels and materials, and reinforced with double-row stitching where wear is greatest. A black absorbent towelling panel on the back of the thumb wipes away sweat and grime on the go, and the shirred elasticated wrist and slip-on cuff with bound edge provide a snug, easy fit.",
+      "images": [
+        "/assets/img/mx1313-front-w.webp",
+        "/assets/img/mx1313-palm-w.webp",
+        "/assets/img/mx1313-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Fluorescent Yellow / Orange / Grey",
+          "main": "#d8f53a",
+          "trim": "#ff5a1f",
+          "image": "/assets/img/mx1313-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Fluorescent yellow four-way stretch back with padded orange knuckle band",
+        "Grey retroreflective fingertips for low-light visibility",
+        "Grey Amara palm with textured black synthetic grip overlays",
+        "Towelling thumb back and elasticated slip-on cuff"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Back",
+          "value": "Fluorescent Yellow Four-Way Stretch Fabric With Padded Fluorescent Orange Knuckle Band"
+        },
+        {
+          "label": "Fingertips",
+          "value": "Grey Retroreflective Fabric Fingertip Caps"
+        },
+        {
+          "label": "Palm",
+          "value": "Grey Amara Synthetic Suede Palm With Textured Black Synthetic Grip Overlays On Palm, Fingers And Fingertips"
+        },
+        {
+          "label": "Thumb",
+          "value": "Black Absorbent Towelling Sweat-Wipe Panel On Back Of Thumb"
+        },
+        {
+          "label": "Wrist And Cuff",
+          "value": "Shirred Elasticated Wrist, Slip-On Cuff With Bound Edge"
+        },
+        {
+          "label": "Use",
+          "value": "Roadworks, Logistics, Driving, Warehousing, Maintenance And Low-Light Operations"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 2
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
