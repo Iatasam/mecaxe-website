@@ -3856,6 +3856,81 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1321",
+      "title": "Shadow Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Driver Gloves",
+      "also_in": [
+        "Tactical Gloves"
+      ],
+      "tag": "New",
+      "spec": "Goat Grain Leather Palm · Softshell Back · Fleece Lining",
+      "description": "A sleek, all-black glove that combines the tactile precision of goat grain leather with the weather-ready comfort of softshell. The palm, fingertips and fourchettes are crafted from supple goat grain leather, naturally rich in lanolin for a soft, close-fitting feel and a confident grip, while a keystone thumb follows the natural movement of the hand. The back is tailored from a smooth softshell fabric that blocks wind and sheds light moisture while flexing freely, and a soft fleece lining inside adds warmth without bulk for cold mornings and outdoor duty. A shirred elasticated wrist and a hook-and-loop strap with a moulded rubber MECAXE badge secure a snug, adjustable fit, finished with a leather pull tab.",
+      "images": [
+        "/assets/img/mx1321-front-w.webp",
+        "/assets/img/mx1321-palm-w.webp",
+        "/assets/img/mx1321-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "main": "#141414",
+          "trim": "#2a2d27",
+          "image": "/assets/img/mx1321-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Supple goat grain leather palm and fingertips",
+        "Wind-resistant softshell back",
+        "Soft fleece lining for warmth",
+        "Keystone thumb and rubber-badge hook-and-loop strap"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Palm",
+          "value": "Black Goat Grain Leather Palm, Fingertips And Fourchettes"
+        },
+        {
+          "label": "Back",
+          "value": "Wind-Resistant Softshell Fabric"
+        },
+        {
+          "label": "Lining",
+          "value": "Soft Fleece Lining"
+        },
+        {
+          "label": "Thumb",
+          "value": "Keystone Thumb Construction"
+        },
+        {
+          "label": "Closure",
+          "value": "Shirred Elasticated Wrist With Hook-And-Loop Strap, Moulded Rubber MECAXE Badge And Leather Pull Tab"
+        },
+        {
+          "label": "Use",
+          "value": "Driving, Field Operations, Security Duty, Outdoor Work And Cold-Weather Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 2,
+        "rating_2": 1,
+        "rating_3": 1
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
