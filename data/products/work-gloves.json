@@ -3408,6 +3408,79 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1315",
+      "title": "Sunset Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Assembly & Precision Gloves",
+      "also_in": [],
+      "tag": "New",
+      "spec": "White Grain Cowhide Palm · Orange Four-Way Stretch Back · Thinsulate™ Lining",
+      "description": "A warm, high-visibility assembly glove that keeps hands nimble and comfortable through cold shifts. The palm, fingers and thumb are crafted from supple white grain cowhide leather, with a second layer of grain cowhide reinforcing the palm and a grain-leather knuckle band across the back where wear and knocks are most frequent. The back is tailored from bright orange four-way stretch fabric that flexes freely and keeps the wearer visible, with a black absorbent towelling panel on the thumb for wiping away sweat and grime. Inside, Thinsulate™ insulation holds in warmth without adding bulk, so fine handling stays easy in cold stores, outdoor yards and winter sites. An orange neoprene cuff with a neoprene hook-and-loop strap secures a snug, adjustable fit, finished with a grain-leather pull tab.",
+      "images": [
+        "/assets/img/mx1315-front-w.webp",
+        "/assets/img/mx1315-palm-w.webp",
+        "/assets/img/mx1315-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Orange / White",
+          "main": "#ff6a1f",
+          "trim": "#eeeeee",
+          "image": "/assets/img/mx1315-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Supple white grain cowhide palm, fingers and thumb",
+        "Grain cowhide palm reinforcement and knuckle band",
+        "Thinsulate™ insulation for warmth without bulk",
+        "Orange neoprene cuff with neoprene hook-and-loop strap"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388 · EN 511"
+        },
+        {
+          "label": "Palm",
+          "value": "White Grain Cowhide Leather Palm, Fingers And Thumb With Grain Cowhide Palm Reinforcement"
+        },
+        {
+          "label": "Back",
+          "value": "Orange Four-Way Stretch Fabric With White Grain Cowhide Knuckle Band"
+        },
+        {
+          "label": "Lining",
+          "value": "Thinsulate™ Thermal Insulation"
+        },
+        {
+          "label": "Thumb",
+          "value": "Black Absorbent Towelling Sweat-Wipe Panel"
+        },
+        {
+          "label": "Closure",
+          "value": "Orange Neoprene Cuff With Neoprene Hook-And-Loop Strap And Leather Pull Tab"
+        },
+        {
+          "label": "Use",
+          "value": "Cold-Weather Assembly, Cold Stores, Logistics, Outdoor Maintenance And Winter Sites"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 1
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
