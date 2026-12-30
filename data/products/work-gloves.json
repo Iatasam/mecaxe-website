@@ -3019,6 +3019,87 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1310",
+      "title": "Crab Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Cut-Resistant Gloves",
+      "also_in": [
+        "Mechanic & Impact Gloves",
+        "Assembly & Precision Gloves"
+      ],
+      "tag": "New",
+      "spec": "Silicone-Printed Amara Palm · KEVLAR® Lining · Breathable Mesh Back",
+      "description": "A versatile, triple-purpose work glove engineered to deliver cut resistance, impact readiness and assembly-grade dexterity in a single design. The palm is crafted from durable Amara synthetic suede, finished with an all-over silicone print that maintains a tenacious grip on tools, panels and components in dry or lightly oily conditions, and a high-friction grip reinforcement between the index finger and thumb strengthens the zone that takes the most wear. Inside, a full KEVLAR® lining adds a dependable layer of cut and slash protection, and every seam is sewn with KEVLAR® thread for exceptional strength and abrasion resistance. The back is tailored from breathable mesh fabric that keeps hands cool over long shifts, and a neoprene cuff with a hook-and-loop closure and moulded rubber MECAXE tab secures a snug, adjustable fit, with a pull loop for quick donning.",
+      "images": [
+        "/assets/img/mx1310-front-w.webp",
+        "/assets/img/mx1310-palm-w.webp",
+        "/assets/img/mx1310-side-w.webp",
+        "/assets/img/mx1310-palm-zoom.webp"
+      ],
+      "colors": [
+        {
+          "name": "Black / Yellow",
+          "main": "#141414",
+          "trim": "#f2b705",
+          "image": "/assets/img/mx1310-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Silicone-printed Amara palm for a secure grip",
+        "Full KEVLAR® lining and KEVLAR® stitching",
+        "Grip reinforcement between index finger and thumb",
+        "Breathable mesh back and neoprene cuff"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388 · ANSI/ISEA 105"
+        },
+        {
+          "label": "Palm",
+          "value": "Amara Synthetic Suede Palm With All-Over Silicone Print"
+        },
+        {
+          "label": "Lining",
+          "value": "Full KEVLAR® Cut-Resistant Lining"
+        },
+        {
+          "label": "Stitching",
+          "value": "KEVLAR® Thread Throughout"
+        },
+        {
+          "label": "Reinforcement",
+          "value": "High-Friction Grip Reinforcement Between Index Finger And Thumb"
+        },
+        {
+          "label": "Back",
+          "value": "Breathable Mesh Fabric With Contrast Piping"
+        },
+        {
+          "label": "Closure",
+          "value": "Neoprene Cuff With Hook-And-Loop Closure, Moulded Rubber MECAXE Tab And Pull Loop"
+        },
+        {
+          "label": "Use",
+          "value": "Cut-Resistant Handling, Impact-Prone Tasks, Precision Assembly, Automotive And Maintenance"
+        }
+      ],
+      "ratings": {
+        "rating_1": 4,
+        "rating_2": 3,
+        "rating_3": 2
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
