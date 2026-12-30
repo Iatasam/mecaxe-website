@@ -488,6 +488,12 @@ content:
         - mx1322-palm-w.webp
         - mx1322-side.webp
         - mx1322-side-w.webp
+        - mx1323-front.webp
+        - mx1323-front-w.webp
+        - mx1323-palm.webp
+        - mx1323-palm-w.webp
+        - mx1323-side.webp
+        - mx1323-side-w.webp
         - cov-front.webp
         - cov-left.webp
         - cov-right.webp

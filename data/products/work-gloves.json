@@ -4007,6 +4007,81 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1323",
+      "title": "Sentinel Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Tactical Gloves",
+      "also_in": [
+        "Mechanic & Impact Gloves"
+      ],
+      "tag": "New",
+      "spec": "Black Goat Grain Leather · Padded Knuckle Panel · Breathable Four-Way Stretch Back",
+      "description": "A streamlined, all-black duty glove that balances close-fitting dexterity with dependable protection. The palm and fingertips are crafted from supple black goat grain leather, naturally rich in lanolin for a soft, sensitive feel and a confident grip, with goat leather reinforcement panels across the palm and thumb for longer wear. The back is tailored from breathable four-way stretch fabric that moves freely with the hand, topped with a contoured, padded goat leather knuckle panel and leather finger overlays that cushion knocks and impacts. A touchscreen-compatible Amara tip on the index finger lets devices be used without removing the glove, and a neoprene cuff with a hook-and-loop strap and moulded rubber MECAXE badge secures a snug fit, finished with a webbing pull loop.",
+      "images": [
+        "/assets/img/mx1323-front-w.webp",
+        "/assets/img/mx1323-palm-w.webp",
+        "/assets/img/mx1323-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "main": "#141414",
+          "trim": "#2a2a2a",
+          "image": "/assets/img/mx1323-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Supple black goat grain leather palm and fingertips",
+        "Padded goat leather knuckle panel",
+        "Breathable four-way stretch back",
+        "Touchscreen Amara index tip and neoprene cuff"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Palm",
+          "value": "Black Goat Grain Leather Palm With Goat Leather Palm And Thumb Reinforcement"
+        },
+        {
+          "label": "Back",
+          "value": "Breathable Four-Way Stretch Fabric With Leather Finger Overlays"
+        },
+        {
+          "label": "Impact Protection",
+          "value": "Contoured Padded Goat Leather Knuckle Panel"
+        },
+        {
+          "label": "Fingertips",
+          "value": "Touchscreen-Compatible Amara Index Fingertip"
+        },
+        {
+          "label": "Closure",
+          "value": "Neoprene Cuff With Hook-And-Loop Strap, Moulded Rubber MECAXE Badge And Webbing Pull Loop"
+        },
+        {
+          "label": "Use",
+          "value": "Law Enforcement, Security, Shooting, Field Operations, Driving And General Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 1
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
