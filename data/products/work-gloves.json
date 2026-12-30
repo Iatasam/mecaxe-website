@@ -3183,6 +3183,82 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1312",
+      "title": "Woodland Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Tactical Gloves",
+      "also_in": [
+        "Assembly & Precision Gloves",
+        "Driver Gloves"
+      ],
+      "tag": "New",
+      "spec": "Beige Amara Palm · Laminated Woodland Camo Polyester Back · Elasticated Wrist",
+      "description": "A lightweight, low-profile glove that blends into outdoor surroundings while delivering a precise, comfortable fit for hands-on work. The palm and fingertips are crafted from soft beige Amara synthetic suede, finished with contoured double-row stitched panels across the palm and fingers that add durability and help the material flex naturally with the hand. The back of the hand and the back of the thumb are tailored from a laminated polyester fabric in a woodland camouflage print, offering a smooth, wind-resistant outer layer that stays supple in changing weather, with Amara overlays across the knuckles and fingertips for added wear resistance. A shirred elasticated wrist draws the glove snugly into place, and the slip-on cuff, finished with olive binding and a pull tab, makes it quick to put on and take off.",
+      "images": [
+        "/assets/img/mx1312-front-w.webp",
+        "/assets/img/mx1312-palm-w.webp",
+        "/assets/img/mx1312-scene.webp"
+      ],
+      "colors": [
+        {
+          "name": "Woodland Camo / Beige",
+          "main": "#6b5a44",
+          "trim": "#cdb89a",
+          "image": "/assets/img/mx1312-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Soft beige Amara palm with stitched reinforcement panels",
+        "Laminated polyester woodland camo back and thumb",
+        "Amara knuckle and fingertip overlays",
+        "Shirred elastic wrist, slip-on cuff with olive binding"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Palm",
+          "value": "Beige Amara Synthetic Suede Palm With Contoured Double-Row Stitched Reinforcement Panels"
+        },
+        {
+          "label": "Back",
+          "value": "Laminated Polyester Fabric In Woodland Camouflage Print With Amara Knuckle Overlays"
+        },
+        {
+          "label": "Thumb",
+          "value": "Amara Thumb Palm With Laminated Polyester Camouflage Back"
+        },
+        {
+          "label": "Wrist",
+          "value": "Shirred Elasticated Wrist"
+        },
+        {
+          "label": "Cuff",
+          "value": "Slip-On Cuff With Olive Binding And Pull Tab"
+        },
+        {
+          "label": "Use",
+          "value": "Field Operations, Outdoor Work, Driving, Light Assembly, Hunting And General Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 2,
+        "rating_2": 1,
+        "rating_3": 1
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,

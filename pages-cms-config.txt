@@ -423,6 +423,11 @@ content:
         - mx1311-side-w.webp
         - mx1311-use1.webp
         - mx1311-use2.webp
+        - mx1312-front.webp
+        - mx1312-front-w.webp
+        - mx1312-palm.webp
+        - mx1312-palm-w.webp
+        - mx1312-scene.webp
         - cov-front.webp
         - cov-left.webp
         - cov-right.webp
