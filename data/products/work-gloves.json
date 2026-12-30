@@ -2943,6 +2943,82 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1309",
+      "title": "Cardinal Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Cut-Resistant Gloves",
+      "also_in": [
+        "Mechanic & Impact Gloves",
+        "Anti-Vibration Gloves"
+      ],
+      "tag": "New",
+      "spec": "Cut-Resistant · TPR Impact Guards · Black Amara Palm With Grip Reinforcement",
+      "description": "A heavy-duty cut and impact glove built for the toughest oil and gas, drilling, construction and rigging environments, where sharp edges, pinch points and crushing knocks are a constant risk. The back is tailored from a two-tone four-way stretch fabric that flexes with every movement, armoured with high-visibility lime and black moulded TPR guards over the fingers, knuckles and thumb and a padded knuckle band that spreads the force of impact. A cut-resistant construction protects the hand against slashes and lacerations, while the palm is formed from durable black Amara synthetic suede, reinforced across the palm, fingers and thumb crotch with high-friction grip overlays for a confident hold on tools, pipe and wet or oily surfaces. Lime contrast piping frames the cuff, and a hook-and-loop wrist strap with a rubberised MECAXE tab and a pull loop secures a firm, adjustable fit.",
+      "images": [
+        "/assets/img/mx1309-front-w.webp",
+        "/assets/img/mx1309-palm-w.webp",
+        "/assets/img/mx1309-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Red / Black / Lime",
+          "main": "#d61f26",
+          "trim": "#c8f03c",
+          "image": "/assets/img/mx1309-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Cut-resistant construction against slashes and lacerations",
+        "Hi-vis lime and black moulded TPR impact guards",
+        "Black Amara palm with high-friction grip reinforcement",
+        "Rubberised strap with lime contrast piping"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388 · ANSI/ISEA 105 · ANSI/ISEA 138"
+        },
+        {
+          "label": "Back",
+          "value": "Two-Tone Four-Way Stretch Fabric With Padded Knuckle Band"
+        },
+        {
+          "label": "Impact Protection",
+          "value": "Lime And Black Moulded TPR Guards On Fingers, Knuckles And Thumb"
+        },
+        {
+          "label": "Cut Protection",
+          "value": "Cut-Resistant Construction For Slash And Laceration Protection"
+        },
+        {
+          "label": "Palm",
+          "value": "Black Amara Synthetic Suede Palm With High-Friction Grip Reinforcement On Palm, Fingers And Thumb Crotch"
+        },
+        {
+          "label": "Closure",
+          "value": "Hook-And-Loop Wrist Strap With Rubberised MECAXE Tab, Lime Contrast Piping And Pull Loop"
+        },
+        {
+          "label": "Use",
+          "value": "Oil And Gas, Drilling, Rigging, Construction, Mining And Heavy Material Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 4,
+        "rating_2": 4,
+        "rating_3": 3
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
