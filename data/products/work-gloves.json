@@ -4514,6 +4514,81 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1330",
+      "title": "Royal Grip Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Cut-Resistant Gloves",
+      "also_in": [
+        "Mechanic & Impact Gloves"
+      ],
+      "tag": "New",
+      "spec": "Grey Amara Palm · Textured Grip Reinforcement · Blue Four-Way Stretch Back",
+      "description": "A bold, hard-working glove that combines a secure grip with flexible, all-day comfort. The palm and thumb are crafted from soft grey Amara synthetic suede, overlaid with textured black grip reinforcement panels across the palm, fingertips and thumb that are double-stitched for strength and long wear. The back is tailored from royal blue and black four-way stretch fabric that moves freely with the hand, with grey Amara fingertip caps and yellow synthetic leather fourchettes that add durability between the fingers. A neoprene cuff with a moulded rubber hook-and-loop strap and a pull tab secures a snug, adjustable fit and makes the glove quick to put on and take off.",
+      "images": [
+        "/assets/img/mx1330-front-w.webp",
+        "/assets/img/mx1330-palm-w.webp",
+        "/assets/img/mx1330-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Royal Blue / Grey / Yellow",
+          "main": "#2a48c9",
+          "trim": "#f2b705",
+          "image": "/assets/img/mx1330-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Grey Amara palm with textured grip reinforcement",
+        "Double-stitched grip fingertips and thumb",
+        "Royal blue four-way stretch back",
+        "Neoprene cuff with rubber hook-and-loop strap"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Palm",
+          "value": "Grey Amara Synthetic Suede Palm With Double-Stitched Textured Grip Reinforcement"
+        },
+        {
+          "label": "Fingertips",
+          "value": "Textured Grip Fingertip Caps On Palm Side, Grey Amara Caps On Back"
+        },
+        {
+          "label": "Back",
+          "value": "Royal Blue And Black Four-Way Stretch Fabric"
+        },
+        {
+          "label": "Fourchettes",
+          "value": "Yellow Synthetic Leather Fourchettes"
+        },
+        {
+          "label": "Closure",
+          "value": "Neoprene Cuff With Moulded Rubber Hook-And-Loop Strap And Pull Tab"
+        },
+        {
+          "label": "Use",
+          "value": "Mechanics, Construction, Maintenance, Logistics And General Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 2
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
