@@ -3625,6 +3625,81 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1318",
+      "title": "Obsidian Welders",
+      "published": true,
+      "featured": true,
+      "sub_category": "Tig & Welding Gloves",
+      "also_in": [
+        "Heat Resistant Gloves",
+        "Cut-Resistant Gloves"
+      ],
+      "tag": "New",
+      "spec": "White Grain Cowhide · Black Cow Suede · KEVLAR® Lining & Stitching · Foam-Padded Palm",
+      "description": "A premium 14-inch welding glove that brings together dexterity, cut protection and cushioned comfort for demanding MIG and stick work. The palm, fingertips and thumb are crafted from supple white grain cowhide leather for a sensitive, confident grip on torches and workpieces, with a foam-padded palm that absorbs pressure and insulates against radiant heat. The back of the hand and the extended gauntlet are cut from rugged black cow suede leather that deflects sparks and spatter. Inside, a full KEVLAR® lining adds a strong layer of cut and heat resistance, and every seam is sewn with KEVLAR® thread so the glove holds together long after ordinary stitching would burn through. A grain-leather pull patch at the cuff aids donning, and the 14-inch gauntlet provides generous wrist and forearm coverage.",
+      "images": [
+        "/assets/img/mx1318-front-w.webp",
+        "/assets/img/mx1318-palm-w.webp",
+        "/assets/img/mx1318-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Black / White",
+          "main": "#141414",
+          "trim": "#f2f2f2",
+          "image": "/assets/img/mx1318-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "White grain cowhide palm, fingertips and thumb",
+        "Black cow suede back and 14-inch gauntlet",
+        "Full KEVLAR® lining and KEVLAR® stitching",
+        "Foam-padded palm for comfort and heat insulation"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388 · EN 407 · EN 12477 Type A"
+        },
+        {
+          "label": "Palm",
+          "value": "White Grain Cowhide Leather Palm, Fingertips And Thumb With Foam Padding"
+        },
+        {
+          "label": "Back",
+          "value": "Black Cow Suede Leather Back Of Hand"
+        },
+        {
+          "label": "Lining",
+          "value": "Full KEVLAR® Cut- And Heat-Resistant Lining"
+        },
+        {
+          "label": "Stitching",
+          "value": "KEVLAR® Thread Throughout"
+        },
+        {
+          "label": "Cuff",
+          "value": "14 Inch (Approx. 35 cm) Black Cow Suede Gauntlet With Grain Leather Pull Patch"
+        },
+        {
+          "label": "Use",
+          "value": "MIG Welding, Stick (MMA) Welding, Fabrication, Foundry And Hot Work"
+        }
+      ],
+      "ratings": {
+        "rating_1": 4,
+        "rating_2": 4,
+        "rating_3": 3
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
