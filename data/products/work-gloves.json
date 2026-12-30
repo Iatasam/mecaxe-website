@@ -3931,6 +3931,82 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1322",
+      "title": "Vanguard Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Tactical Gloves",
+      "also_in": [
+        "Mechanic & Impact Gloves",
+        "Cut-Resistant Gloves"
+      ],
+      "tag": "New",
+      "spec": "Grain Cowhide Palm · Hard Knuckle Guard · TPR Finger Guards · Touchscreen Tips",
+      "description": "A rugged, all-black glove built for duty, operations and heavy handling where knocks, edges and grip all matter. The back is tailored from black four-way stretch fabric for unrestricted movement, armoured with a moulded leather-covered knuckle guard across the hand and articulated TPR guards over each finger and along the thumb that disperse the force of impacts. The palm is crafted from supple black grain cowhide leather, reinforced across the palm and between the thumb and index finger for long wear and a confident hold, while touchscreen-compatible Amara tips on the index finger and thumb allow devices to be used without removing the glove. A neoprene cuff with a hook-and-loop wrist strap and moulded rubber MECAXE badge secures a snug, adjustable fit, finished with a pull loop for quick donning.",
+      "images": [
+        "/assets/img/mx1322-front-w.webp",
+        "/assets/img/mx1322-palm-w.webp",
+        "/assets/img/mx1322-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "main": "#141414",
+          "trim": "#2a2a2a",
+          "image": "/assets/img/mx1322-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Leather-covered hard knuckle guard",
+        "Articulated TPR finger and thumb guards",
+        "Black grain cowhide palm with reinforcement",
+        "Touchscreen Amara index and thumb tips"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388 · ANSI/ISEA 138"
+        },
+        {
+          "label": "Back",
+          "value": "Black Four-Way Stretch Fabric With Leather-Covered Moulded Knuckle Guard"
+        },
+        {
+          "label": "Impact Protection",
+          "value": "Articulated TPR Guards On Fingers And Thumb"
+        },
+        {
+          "label": "Palm",
+          "value": "Black Grain Cowhide Leather Palm With Palm And Thumb Crotch Reinforcement"
+        },
+        {
+          "label": "Fingertips",
+          "value": "Touchscreen-Compatible Amara Index Finger And Thumb Tips"
+        },
+        {
+          "label": "Closure",
+          "value": "Neoprene Cuff With Hook-And-Loop Strap, Moulded Rubber MECAXE Badge And Pull Loop"
+        },
+        {
+          "label": "Use",
+          "value": "Law Enforcement, Security, Field Operations, Rigging, Construction And Heavy Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 4,
+        "rating_2": 3,
+        "rating_3": 2
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
