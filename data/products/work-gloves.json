@@ -3030,7 +3030,7 @@
       ],
       "tag": "New",
       "spec": "Silicone-Printed Amara Palm · KEVLAR® Lining · Breathable Mesh Back",
-      "description": "A versatile, triple-purpose work glove engineered to deliver cut resistance, impact readiness and assembly-grade dexterity in a single design. The palm is crafted from durable Amara synthetic suede, finished with an all-over silicone print that maintains a tenacious grip on tools, panels and components in dry or lightly oily conditions, and a high-friction grip reinforcement between the index finger and thumb strengthens the zone that takes the most wear. Inside, a full KEVLAR® lining adds a dependable layer of cut and slash protection, and every seam is sewn with KEVLAR® thread for exceptional strength and abrasion resistance. The back is tailored from breathable mesh fabric that keeps hands cool over long shifts, and a neoprene cuff with a hook-and-loop closure and moulded rubber MECAXE tab secures a snug, adjustable fit, with a pull loop for quick donning.",
+      "description": "A rugged, high-dexterity work glove engineered for demanding handling where sharp edges and a secure grip matter. The palm is crafted from durable Amara synthetic suede, finished with an all-over silicone print that maintains a tenacious grip on tools, panels and components in dry or lightly oily conditions, and a high-friction grip reinforcement between the index finger and thumb strengthens the zone that takes the most wear. Inside, a full KEVLAR® lining adds a dependable layer of cut and slash protection, and every seam is sewn with KEVLAR® thread for exceptional strength and abrasion resistance. The back is tailored from breathable mesh fabric that keeps hands cool over long shifts, and a neoprene cuff with a hook-and-loop closure and moulded rubber MECAXE tab secures a snug, adjustable fit, with a pull loop for quick donning.",
       "images": [
         "/assets/img/mx1310-front-w.webp",
         "/assets/img/mx1310-palm-w.webp",
@@ -3089,11 +3089,88 @@
         },
         {
           "label": "Use",
-          "value": "Cut-Resistant Handling, Impact-Prone Tasks, Precision Assembly, Automotive And Maintenance"
+          "value": "Metal Fabrication, Automotive, Maintenance, Construction, Logistics And General Handling"
         }
       ],
       "ratings": {
         "rating_1": 4,
+        "rating_2": 3,
+        "rating_3": 2
+      },
+      "theme": "auto"
+    },
+    {
+      "sku": "MX-1311",
+      "title": "Graphite Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Cut-Resistant Gloves",
+      "also_in": [
+        "Mechanic & Impact Gloves",
+        "Assembly & Precision Gloves",
+        "Tactical Gloves"
+      ],
+      "tag": "New",
+      "spec": "Grey Amara Palm · Black Grip Overlays · Black Four-Way Stretch Back",
+      "description": "A refined, hard-wearing work glove that combines confident grip with close-fitting comfort for demanding hands-on tasks. The palm is crafted from soft grey Amara synthetic suede, layered with textured black grip overlays across the palm, fingers and thumb, and a high-friction reinforcement between the index finger and thumb where tools and loads bear down hardest. The back is tailored from black four-way stretch fabric for unrestricted movement, with grey Amara overlays across the fingers and knuckles that add abrasion resistance, and a soft towelling panel on the back of the thumb lets the wearer wipe away sweat and grime without stopping work. A contoured neoprene cuff with a hook-and-loop closure and moulded rubber MECAXE logo secures a snug, adjustable fit, finished with a contrast-bound cuff edge and a pull loop for quick donning.",
+      "images": [
+        "/assets/img/mx1311-front-w.webp",
+        "/assets/img/mx1311-palm-w.webp",
+        "/assets/img/mx1311-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Black / Grey",
+          "main": "#141414",
+          "trim": "#8a8f86",
+          "image": "/assets/img/mx1311-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Grey Amara palm with textured black grip overlays",
+        "Grip reinforcement between index finger and thumb",
+        "Black four-way stretch back with Amara finger overlays",
+        "Towelling thumb back and neoprene cuff with rubber logo strap"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388 · ANSI/ISEA 105"
+        },
+        {
+          "label": "Palm",
+          "value": "Grey Amara Synthetic Suede Palm With Textured Black Grip Overlays On Palm, Fingers And Thumb"
+        },
+        {
+          "label": "Reinforcement",
+          "value": "High-Friction Grip Reinforcement Between Index Finger And Thumb"
+        },
+        {
+          "label": "Back",
+          "value": "Black Four-Way Stretch Fabric With Grey Amara Finger And Knuckle Overlays"
+        },
+        {
+          "label": "Thumb",
+          "value": "Absorbent Towelling Sweat-Wipe Panel On Back Of Thumb"
+        },
+        {
+          "label": "Closure",
+          "value": "Neoprene Cuff With Hook-And-Loop Strap, Moulded Rubber MECAXE Logo And Pull Loop"
+        },
+        {
+          "label": "Use",
+          "value": "Construction, Metalwork, Automotive, Maintenance, Logistics And Field Operations"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
         "rating_2": 3,
         "rating_3": 2
       },
