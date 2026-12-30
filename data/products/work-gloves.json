@@ -3552,6 +3552,79 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1317",
+      "title": "Ivory Drivers",
+      "published": true,
+      "featured": true,
+      "sub_category": "Driver Gloves",
+      "also_in": [],
+      "tag": "New",
+      "spec": "White Grain Cowhide · Cream Split Leather Reinforcement · Elasticated Wrist",
+      "description": "A premium driver glove that pairs the smooth, refined feel of white grain cowhide with rugged split leather reinforcement for lasting everyday performance. The shell is crafted from supple white grain cowhide leather, offering a soft, close fit and dependable resistance to abrasion, while cream split leather reinforcement across the palm, index finger and thumb crotch adds a second protective layer exactly where tools, wheels and materials cause the most wear. A keystone thumb follows the natural movement of the hand, and the shirred elasticated wrist draws the glove snugly into place. A leather pull loop at the cuff, a metal-eyelet hang tab and a neatly bound slip-on cuff complete a clean, durable finish.",
+      "images": [
+        "/assets/img/mx1317-front-w.webp",
+        "/assets/img/mx1317-palm-w.webp",
+        "/assets/img/mx1317-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "White / Cream",
+          "main": "#efefec",
+          "trim": "#e3d6bf",
+          "image": "/assets/img/mx1317-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Supple white grain cowhide shell",
+        "Cream split leather palm, index finger and thumb reinforcement",
+        "Keystone thumb and shirred elasticated wrist",
+        "Bound slip-on cuff with leather pull loop"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Shell",
+          "value": "White Grain Cowhide Leather"
+        },
+        {
+          "label": "Reinforcement",
+          "value": "Cream Split Leather Overlay On Palm, Index Finger And Thumb Crotch"
+        },
+        {
+          "label": "Thumb",
+          "value": "Keystone Thumb Construction"
+        },
+        {
+          "label": "Wrist",
+          "value": "Shirred Elasticated Wrist"
+        },
+        {
+          "label": "Cuff",
+          "value": "Bound Slip-On Cuff With Leather Pull Loop And Eyelet Hang Tab"
+        },
+        {
+          "label": "Use",
+          "value": "Driving, Logistics, Warehousing, Construction, Agriculture And General Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 1
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
