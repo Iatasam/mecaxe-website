@@ -1808,6 +1808,7 @@ button:disabled,[aria-disabled="true"]{cursor:not-allowed}
 .fp-body{display:grid;gap:4px;padding-inline-end:50px}
 .fp-name{font-family:var(--font-head);font-size:21px;font-weight:600;line-height:1.15}
 .fp-name:hover{text-decoration:underline;text-underline-offset:3px}
+.msku{display:inline-block;margin-left:7px;font-size:11px;font-weight:600;letter-spacing:.05em;color:var(--muted);opacity:.8;white-space:nowrap;vertical-align:middle;font-family:var(--font-body)}
 .fp-spec{font-size:13.5px;color:var(--muted)}
 .fp-add{position:absolute;inset-inline-end:0;bottom:4px;width:40px;height:40px;border:1px solid var(--ink);border-radius:50%;background:#fff;color:var(--ink);font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s}
 .fp-add:hover{background:var(--ink);color:#fff}
@@ -4753,7 +4754,7 @@ function MXBOOT(DATA){
     var altImg = alt ? '<img class="garment pimg pimg-alt" src="'+esc(alt)+'" alt="" loading="lazy" decoding="async">' : '';
     return '<article class="pcard'+(alt ? ' has-alt' : '')+'"><div class="pmedia">'+tag+'<a class="pm-link" href="#product-'+p.id+'" aria-label="'+esc(p.name)+'">'+pimg(p)+altImg+'</a>'+
       waProdBtn(p, 'qwa')+'<button class="qadd" type="button" data-add="'+p.id+'" aria-label="Add '+esc(p.name)+' to inquiry list">+</button></div>'+
-      '<a class="pname" href="#product-'+p.id+'">'+esc(p.name)+'</a><span class="pspec">'+esc(p.spec)+'</span></article>';
+      '<a class="pname" href="#product-'+p.id+'">'+esc(p.name)+(p.sku?'<small class="msku">'+esc(p.sku)+'</small>':'')+'</a><span class="pspec">'+esc(p.spec)+'</span></article>';
   }
 
   // ---------- Technical data sheet: product data packed into the link; datasheet.html turns it into a PDF ----------
@@ -5722,7 +5723,7 @@ function MXBOOT(DATA){
     var dots = (p.colors || []).slice(0, 4).map(function(c){ return '<i title="'+esc(c.name)+'" style="--a:'+c.c[0]+';--b:'+c.c[2]+'"></i>'; }).join('');
     return '<article class="rc">'+
       '<a class="rc-media" href="#product-'+p.id+'" style="background:'+bg+'" aria-label="'+esc(p.name)+'" draggable="false">'+(p.tag ? '<span class="rc-tag">'+esc(p.tag)+'</span>' : '')+pimg(p)+'</a>'+
-      '<div class="rc-body"><span class="rc-cat">'+esc(p.cat || '')+'</span><a class="rc-name" href="#product-'+p.id+'" draggable="false">'+esc(p.name)+'</a><span class="rc-spec">'+esc(p.spec || '')+'</span>'+
+      '<div class="rc-body"><span class="rc-cat">'+esc(p.cat || '')+'</span><a class="rc-name" href="#product-'+p.id+'" draggable="false">'+esc(p.name)+(p.sku?'<small class="msku">'+esc(p.sku)+'</small>':'')+'</a><span class="rc-spec">'+esc(p.spec || '')+'</span>'+
       '<div class="rc-foot"><span class="rc-dots">'+dots+'</span>'+waProdBtn(p, 'rc-wa')+'<button class="rc-add" type="button" data-add="'+p.id+'" aria-label="Add '+esc(p.name)+' to inquiry list">+</button></div></div></article>';
   }
   function railHTML(o){
@@ -6305,7 +6306,7 @@ function MXBOOT(DATA){
     return '<article class="fp-card" style="--d:'+(i % 6)+'"><a class="fp-media" data-th="'+fpTheme(p)+'" href="#product-'+p.id+'" aria-label="'+esc(p.name)+'">'+
         '<span class="fp-fx" aria-hidden="true"></span>'+(p.tag ? '<span class="fp-tag">'+esc(p.tag)+'</span>' : '')+
         '<span class="fp-cat">'+esc(p.cat || '')+'</span>'+pimg(p)+'</a>'+
-      '<div class="fp-body"><a class="fp-name" href="#product-'+p.id+'">'+esc(p.name)+'</a><span class="fp-spec">'+esc(p.spec || '')+'</span></div>'+
+      '<div class="fp-body"><a class="fp-name" href="#product-'+p.id+'">'+esc(p.name)+(p.sku?'<small class="msku">'+esc(p.sku)+'</small>':'')+'</a><span class="fp-spec">'+esc(p.spec || '')+'</span></div>'+
       '<button class="fp-add" type="button" data-add="'+p.id+'" aria-label="Add '+esc(p.name)+' to inquiry list">+</button></article>';
   }
   // Reel engine: moves on its own, stops under the cursor, arrows and swipe move it by hand
@@ -6714,7 +6715,7 @@ function MXBOOT(DATA){
     q = q.trim().toLowerCase();
     var list = Object.keys(ALL).map(function(k){ return ALL[k]; }).filter(function(p){ return !q || (p.name + ' ' + p.spec + ' ' + p.cat + ' ' + (p.sku || '')).toLowerCase().indexOf(q) > -1; }).slice(0, q ? 40 : 12);
     $('#s-results').innerHTML = list.length ? list.map(function(p){
-      return '<li><a href="#product-'+p.id+'">'+pimg(p)+'<span>'+esc(p.name)+'<small>'+esc(p.spec || '')+'</small></span></a></li>';
+      return '<li><a href="#product-'+p.id+'">'+pimg(p)+'<span>'+esc(p.name)+(p.sku?'<small class="msku">'+esc(p.sku)+'</small>':'')+'<small>'+esc(p.spec || '')+'</small></span></a></li>';
     }).join('') : '<li style="padding:10px 0;color:var(--muted)">No products match "'+esc(q)+'".</li>';
   }
   function openSearch(q){ search.classList.add('open'); search.setAttribute('aria-hidden','false'); $('#s-input').value = q || ''; renderSearch(q || ''); setTimeout(function(){ $('#s-input').focus(); }, 50); }
