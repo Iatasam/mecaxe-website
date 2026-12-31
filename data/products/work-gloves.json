@@ -4978,6 +4978,85 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1336",
+      "title": "Magma Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Mechanic & Impact Gloves",
+      "also_in": [
+        "Assembly & Precision Gloves"
+      ],
+      "tag": "New",
+      "spec": "Orange TPR Impact Guards · Silicone-Printed Amara Palm · Neoprene Cuff",
+      "description": "A high-visibility impact glove engineered to shield the back of the hand while keeping full dexterity for detailed work. Moulded orange TPR guards cover the fingers, knuckles, metacarpals and thumb, with segmented, flex-grooved profiles that absorb and disperse knocks without stiffening the hand. The back is built on a breathable grey mesh fabric that keeps air moving through long shifts. The palm is cut from durable orange synthetic amara with an orange dot-pattern silicone print for a confident, slip-resistant hold on tools and materials, and a black reinforcement at the thumb crotch strengthens the highest-wear zone. A bright orange neoprene cuff gives a snug, flexible fit, finished with a moulded MECAXE pull tab for quick, easy donning.",
+      "images": [
+        "/assets/img/mx1336-front-w.webp",
+        "/assets/img/mx1336-palm-w.webp",
+        "/assets/img/mx1336-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Orange / Grey",
+          "main": "#ff6a13",
+          "trim": "#9a9a9a",
+          "image": "/assets/img/mx1336-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Moulded orange TPR guards on fingers, knuckles and thumb",
+        "Breathable grey mesh back",
+        "Orange amara palm with silicone grip print",
+        "Neoprene cuff with moulded pull tab"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Impact Protection",
+          "value": "Moulded Orange TPR Guards On Fingers, Knuckles, Metacarpals And Thumb"
+        },
+        {
+          "label": "Back",
+          "value": "Breathable Grey Mesh Fabric"
+        },
+        {
+          "label": "Palm",
+          "value": "Orange Synthetic Amara With Orange Dot-Pattern Silicone Print"
+        },
+        {
+          "label": "Reinforcement",
+          "value": "Black Synthetic Thumb-Crotch Reinforcement"
+        },
+        {
+          "label": "Cuff",
+          "value": "Orange Neoprene Slip-On Cuff"
+        },
+        {
+          "label": "Closure",
+          "value": "Moulded Rubber MECAXE Pull Tab"
+        },
+        {
+          "label": "Use",
+          "value": "Oil And Gas, Construction, Heavy Assembly, Maintenance, Mining, Logistics And General Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 2
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
