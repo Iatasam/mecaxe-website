@@ -1323,39 +1323,14 @@ body.pp-sticky-on .wa,body.pp-sticky-on .to-top{bottom:92px}
   .col-layout.hov .cat-list.open{display:block}
 }
 @media (prefers-reduced-motion:reduce){ .cat-list,.cat-list.swap .cl-in{animation:none} .cl-pl,.cl-tg svg{transition:none} }
-/* Flyout opening style: the panel starts as a pill, drops open with a soft bounce, then its rows slide in one by one */
+/* Sub-category rows in the flyout: a light shine sweeps across on hover */
 @media (min-width:961px){
-  .col-layout.hov .cat-list.open{animation:mxDrop .62s cubic-bezier(.22,1.25,.36,1) both;transform-origin:top center}
-  [dir="rtl"] .col-layout.hov .cat-list.open{animation-name:mxDrop}
-  .col-layout.hov .cat-list.open .cl-head{animation:mxHead .38s cubic-bezier(.2,.8,.2,1) .12s both}
-  .col-layout.hov .cat-list.open .cl-sub{animation:mxRow .42s cubic-bezier(.2,.9,.25,1.15) both}
-  .col-layout.hov .cat-list.open .cl-sub:nth-child(1){animation-delay:.24s}
-  .col-layout.hov .cat-list.open .cl-sub:nth-child(2){animation-delay:.30s}
-  .col-layout.hov .cat-list.open .cl-sub:nth-child(3){animation-delay:.36s}
-  .col-layout.hov .cat-list.open .cl-sub:nth-child(4){animation-delay:.42s}
-  .col-layout.hov .cat-list.open .cl-sub:nth-child(5){animation-delay:.48s}
-  .col-layout.hov .cat-list.open .cl-sub:nth-child(6){animation-delay:.54s}
-  .col-layout.hov .cat-list.open .cl-sub:nth-child(7){animation-delay:.60s}
-  .col-layout.hov .cat-list.open .cl-sub:nth-child(n+8){animation-delay:.64s}
-  .col-layout.hov .cat-list.open.swap{animation:none}
-  .col-layout.hov .cat-list.open.swap .cl-in{animation:none}
-  .col-layout.hov .cat-list.closing{display:block;animation:mxShut .2s cubic-bezier(.4,0,.8,.4) both;pointer-events:none}
-  .col-layout.hov .cat-list.closing .cl-sub,.col-layout.hov .cat-list.closing .cl-head{animation:mxFade .1s ease-out both}
   .col-layout.hov .cat-list .cl-st{position:relative;overflow:hidden}
   .col-layout.hov .cat-list .cl-st::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.75) 50%,transparent 70%);transform:translateX(-120%);pointer-events:none}
   .col-layout.hov .cat-list .cl-st:hover::after{animation:mxShine .55s ease-out}
 }
-@keyframes mxDrop{
-  0%{opacity:0;clip-path:inset(0 0 calc(100% - 56px) 0 round 28px);transform:scale(.94,.86);filter:blur(3px)}
-  18%{opacity:1;clip-path:inset(0 0 calc(100% - 56px) 0 round 28px);transform:scale(1.02,.94);filter:blur(0)}
-  100%{opacity:1;clip-path:inset(0 0 0 0 round 12px);transform:none;filter:none}
-}
-@keyframes mxHead{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
-@keyframes mxRow{from{opacity:0;transform:translateY(10px) scale(.97);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
-@keyframes mxShut{0%{clip-path:inset(0 0 0 0 round 12px);opacity:1}100%{clip-path:inset(0 0 calc(100% - 56px) 0 round 28px);opacity:0;transform:scale(.96,.9)}}
-@keyframes mxFade{to{opacity:0}}
 @keyframes mxShine{to{transform:translateX(120%)}}
-@media (prefers-reduced-motion:reduce){ .col-layout.hov .cat-list.open,.col-layout.hov .cat-list.open .cl-head,.col-layout.hov .cat-list.open .cl-sub,.col-layout.hov .cat-list.closing,.col-layout.hov .cat-list .cl-st:hover::after{animation:none!important} }
+@media (prefers-reduced-motion:reduce){ .col-layout.hov .cat-list .cl-st:hover::after{animation:none!important} }
 
 /* Certificates page: commitment paragraph */
 .cert-intro{position:relative;display:grid;gap:12px;max-width:980px;margin:0 0 52px;padding:6px 0 6px 26px;border-inline-start:4px solid var(--gold)}
@@ -5616,7 +5591,6 @@ function MXBOOT(DATA){
         list.innerHTML = clInner(COLS[sl].name, cur); list.dataset.cat = sl; list.scrollTop = 0;
         $$('.cl-sub.open', list).forEach(function(x){ setSubOpen(x, false); });
         if (list.classList.contains('open')){ list.classList.remove('swap'); void list.offsetWidth; list.classList.add('swap'); }
-        list.classList.remove('closing'); clearTimeout(list._shut);
       }
       list.classList.add('open');
       $$('.ct', side).forEach(function(x){ x.classList.toggle('shown', x === li); });
@@ -5625,10 +5599,6 @@ function MXBOOT(DATA){
     }
     function close(){
       clearTimeout(catTimer); clearTimeout(subTimer);
-      if (list.classList.contains('open') && !reduce){
-        list.classList.add('closing'); clearTimeout(list._shut);
-        list._shut = setTimeout(function(){ list.classList.remove('closing'); }, 200);
-      }
       list.classList.remove('open', 'swap'); list.dataset.cat = ''; curLi = null;
       $$('.ct', side).forEach(function(x){ x.classList.remove('shown'); });
     }
