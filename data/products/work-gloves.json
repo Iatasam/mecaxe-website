@@ -4747,8 +4747,8 @@
         "Winter Gloves"
       ],
       "tag": "New",
-      "spec": "Textured Synthetic Grip Palm · Black Four-Way Stretch Back · Retroreflective Piping",
-      "description": "A sleek all-black work glove built for confident grip and dependable comfort in cold conditions. The palm, thumb and fingertips are crafted from a textured synthetic grip material with a fine diamond pattern that holds securely on tools, handles and materials, while a padded black four-way stretch back flexes freely with the hand. Contrasting retroreflective white piping traces the side of the hand and returns light from headlamps in low-light conditions, and a snowflake badge marks its cold-weather design. A neoprene cuff with a moulded rubber MECAXE hook-and-loop strap secures a snug, adjustable fit, finished with a silver-bound cuff edge and a pull tab for quick donning.",
+      "spec": "Textured Synthetic Grip Palm · Thinsulate™ Thermal Lining · Retroreflective Piping",
+      "description": "A sleek all-black work glove built for confident grip and dependable comfort in cold conditions. The palm, thumb and fingertips are crafted from a textured synthetic grip material with a fine diamond pattern that holds securely on tools, handles and materials, while a padded black four-way stretch back flexes freely with the hand. Contrasting retroreflective white piping traces the side of the hand and returns light from headlamps in low-light conditions, and a snowflake badge marks its cold-weather design. Inside, a Thinsulate™ thermal lining traps warmth without bulk, keeping the hand agile and dexterous through long shifts in low temperatures. A neoprene cuff with a moulded rubber MECAXE hook-and-loop strap secures a snug, adjustable fit, finished with a silver-bound cuff edge and a pull tab for quick donning.",
       "images": [
         "/assets/img/mx1333-front-w.webp",
         "/assets/img/mx1333-palm-w.webp",
@@ -4772,6 +4772,7 @@
       "bullets": [
         "Textured diamond-pattern synthetic grip palm",
         "Black four-way stretch back",
+        "Thinsulate™ thermal lining for warmth without bulk",
         "Retroreflective white piping",
         "Neoprene cuff with rubber MECAXE strap"
       ],
@@ -4789,6 +4790,10 @@
           "value": "Padded Black Four-Way Stretch Fabric With Snowflake Badge"
         },
         {
+          "label": "Lining",
+          "value": "Thinsulate™ Thermal Insulation Lining"
+        },
+        {
           "label": "Visibility",
           "value": "Retroreflective White Side Piping"
         },
@@ -4803,6 +4808,83 @@
         {
           "label": "Use",
           "value": "Cold Stores, Winter Sites, Logistics, Construction, Maintenance And General Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 2
+      },
+      "theme": "auto"
+    },
+    {
+      "sku": "MX-1334",
+      "title": "Nocturne Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Assembly & Precision Gloves",
+      "also_in": [],
+      "tag": "New",
+      "spec": "Cowhide Grain Leather Palm · Softshell Stretch Back · Elasticated Wrist",
+      "description": "A refined all-black precision glove that pairs the tactile feel of leather with the freedom of a technical stretch back. The palm, fingers and thumb are cut from supple cowhide grain leather that delivers a sure, sensitive grip on small parts, tools and controls, with overlaid fingertips on the index finger and thumb for added durability where contact is greatest. The back is tailored from a smooth softshell stretch fabric that moves naturally with every flex of the hand, while leather inserts between the fingers reinforce the high-wear forks. A shirred elastic wrist draws the glove into a close, secure fit, and the clean bound cuff is finished with a leather pull tab and a woven MECAXE label for a premium, understated look.",
+      "images": [
+        "/assets/img/mx1334-front-w.webp",
+        "/assets/img/mx1334-palm-w.webp",
+        "/assets/img/mx1334-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "main": "#111111",
+          "trim": "#2a2a2a",
+          "image": "/assets/img/mx1334-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Supple cowhide grain leather palm",
+        "Softshell stretch fabric back",
+        "Leather-reinforced finger forks",
+        "Shirred elastic wrist with pull tab"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Palm",
+          "value": "Supple Cowhide Grain Leather Palm, Fingers And Thumb"
+        },
+        {
+          "label": "Back",
+          "value": "Softshell Stretch Fabric"
+        },
+        {
+          "label": "Fingertips",
+          "value": "Overlaid Leather Index Finger And Thumb Tips"
+        },
+        {
+          "label": "Fourchettes",
+          "value": "Cowhide Grain Leather Finger Forks"
+        },
+        {
+          "label": "Wrist",
+          "value": "Shirred Elastic Wrist For A Close, Secure Fit"
+        },
+        {
+          "label": "Cuff",
+          "value": "Bound Slip-On Cuff With Leather Pull Tab"
+        },
+        {
+          "label": "Use",
+          "value": "Precision Handling, Light Assembly, Maintenance, Driving, Logistics And Everyday Work"
         }
       ],
       "ratings": {
