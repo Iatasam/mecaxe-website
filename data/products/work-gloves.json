@@ -4589,6 +4589,81 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1331",
+      "title": "Bronze Drivers",
+      "published": true,
+      "featured": true,
+      "sub_category": "Driver Gloves",
+      "also_in": [
+        "Cut-Resistant Gloves"
+      ],
+      "tag": "New",
+      "spec": "Grain Cowhide Leather · KEVLAR® Lining · KEVLAR® Stitching · Keystone Thumb",
+      "description": "A premium driver glove that pairs the refined comfort of full grain cowhide with hidden cut protection. The shell is crafted entirely from supple tan grain cowhide leather, offering a smooth, sensitive feel, a confident grip and long-lasting resistance to abrasion, with an embossed MECAXE emblem on the back of the hand. Inside, a KEVLAR® lining adds a strong layer of cut resistance without adding bulk, and every seam is sewn with KEVLAR® thread for exceptional durability. A keystone thumb follows the natural movement of the hand for greater flexibility and comfort, a shirred elasticated wrist keeps the glove snug, and a leather pull tab at the cuff makes it quick to put on.",
+      "images": [
+        "/assets/img/mx1331-front-w.webp",
+        "/assets/img/mx1331-palm-w.webp",
+        "/assets/img/mx1331-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Tan",
+          "main": "#d8b07a",
+          "trim": "#c79c62",
+          "image": "/assets/img/mx1331-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Supple tan grain cowhide leather shell",
+        "KEVLAR® cut-resistant lining",
+        "KEVLAR® thread throughout",
+        "Keystone thumb and leather pull tab"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Shell",
+          "value": "Tan Grain Cowhide Leather With Embossed MECAXE Emblem"
+        },
+        {
+          "label": "Lining",
+          "value": "KEVLAR® Cut-Resistant Lining"
+        },
+        {
+          "label": "Stitching",
+          "value": "KEVLAR® Thread Throughout"
+        },
+        {
+          "label": "Thumb",
+          "value": "Keystone Thumb Construction"
+        },
+        {
+          "label": "Wrist And Cuff",
+          "value": "Shirred Elasticated Wrist, Slip-On Cuff With Leather Pull Tab"
+        },
+        {
+          "label": "Use",
+          "value": "Driving, Logistics, Warehousing, Construction, Metal Handling And General Work"
+        }
+      ],
+      "ratings": {
+        "rating_1": 4,
+        "rating_2": 3,
+        "rating_3": 2
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
