@@ -5136,6 +5136,85 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1338",
+      "title": "Polaris Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Mechanic & Impact Gloves",
+      "also_in": [
+        "Driver Gloves"
+      ],
+      "tag": "New",
+      "spec": "Premium Goatskin Grain Leather · TPR Impact Guards · KEVLAR® Stitching",
+      "description": "A premium white leather impact glove that combines the soft, tactile feel of a classic driver with serious back-of-hand protection. The shell is cut from supple goatskin grain leather, naturally dense and abrasion-resistant yet remarkably pliable, with a keystone thumb that wraps the base of the thumb for unrestricted movement and a more natural grip. Moulded grey-and-orange TPR guards shield the fingers, knuckles, metacarpals and the outer edge of the thumb, with a bold MECAXE logo set into the central knuckle plate. Every seam is sewn with KEVLAR® thread for exceptional seam strength and long service life. A shirred elastic wrist secures the fit, and a slip-on cuff with a leather pull tab makes the glove quick and easy to put on.",
+      "images": [
+        "/assets/img/mx1338-front-w.webp",
+        "/assets/img/mx1338-palm-w.webp",
+        "/assets/img/mx1338-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "White / Orange",
+          "main": "#f2f2f2",
+          "trim": "#ff5a1f",
+          "image": "/assets/img/mx1338-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Supple goatskin grain leather shell",
+        "Keystone thumb for natural movement",
+        "TPR guards with moulded MECAXE logo",
+        "KEVLAR® stitched seams"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Shell",
+          "value": "Premium White Goatskin Grain Leather, Palm And Back"
+        },
+        {
+          "label": "Thumb",
+          "value": "Keystone Thumb For Unrestricted Movement And A Natural Grip"
+        },
+        {
+          "label": "Impact Protection",
+          "value": "Moulded Grey And Orange TPR Guards On Fingers, Knuckles, Metacarpals And Thumb With MECAXE Logo"
+        },
+        {
+          "label": "Stitching",
+          "value": "KEVLAR® Thread Throughout"
+        },
+        {
+          "label": "Wrist",
+          "value": "Shirred Elastic Wrist For A Secure Fit"
+        },
+        {
+          "label": "Cuff",
+          "value": "Slip-On Leather Cuff With Pull Tab"
+        },
+        {
+          "label": "Use",
+          "value": "Construction, Oil And Gas, Heavy Equipment, Driving, Maintenance, Logistics And General Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 2
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
