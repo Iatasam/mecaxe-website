@@ -4895,6 +4895,89 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1335",
+      "title": "Nordic Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Winter Gloves",
+      "also_in": [
+        "Tactical Gloves"
+      ],
+      "tag": "New",
+      "spec": "Black Cowhide Grain Leather · Fleece Lining · Neoprene Cuff",
+      "description": "A full-leather cold-weather glove built for warmth, control and lasting durability. The shell is crafted entirely from supple black cowhide grain leather, with a pre-curved, articulated finger pattern and an accordion-ribbed flex panel across the back of the hand that lets the glove bend naturally without binding. A reinforced leather overlay at the palm, thumb crotch and heel adds strength exactly where grip and abrasion are heaviest. Inside, a soft fleece lining holds in body heat and feels comfortable against the skin through long, cold shifts. A shirred elastic wrist seals the fit, while a neoprene gauntlet cuff with a hook-and-loop strap and pull loop closes securely over a jacket sleeve, finished with a MECAXE snowflake emblem.",
+      "images": [
+        "/assets/img/mx1335-front-w.webp",
+        "/assets/img/mx1335-palm-w.webp",
+        "/assets/img/mx1335-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "main": "#241c1a",
+          "trim": "#1a1414",
+          "image": "/assets/img/mx1335-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Full black cowhide grain leather shell",
+        "Soft fleece thermal lining",
+        "Accordion-ribbed back flex panel",
+        "Neoprene cuff with hook-and-loop strap"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Shell",
+          "value": "Supple Black Cowhide Grain Leather, Palm And Back"
+        },
+        {
+          "label": "Palm",
+          "value": "Reinforced Leather Overlay At Palm, Thumb Crotch And Heel"
+        },
+        {
+          "label": "Back",
+          "value": "Accordion-Ribbed Leather Flex Panel Across The Knuckles"
+        },
+        {
+          "label": "Fingers",
+          "value": "Pre-Curved, Articulated Finger Pattern With Leather Fourchettes"
+        },
+        {
+          "label": "Lining",
+          "value": "Soft Fleece Thermal Lining"
+        },
+        {
+          "label": "Wrist",
+          "value": "Shirred Elastic Wrist For A Close, Draft-Sealing Fit"
+        },
+        {
+          "label": "Cuff",
+          "value": "Neoprene Gauntlet Cuff With Hook-And-Loop Strap And Pull Loop"
+        },
+        {
+          "label": "Use",
+          "value": "Cold Stores, Winter Sites, Security And Patrol Duty, Outdoor Work, Driving And General Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 2
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
