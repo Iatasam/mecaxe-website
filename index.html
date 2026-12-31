@@ -1266,7 +1266,7 @@ body.pp-sticky-on .wa,body.pp-sticky-on .to-top{bottom:92px}
   .col-layout.has-list .ct.shown>.ct-row a small{background:var(--gold);color:var(--ink)}
   .col-layout.has-list .ct.shown>.ct-row a::after{content:"";flex:none;width:7px;height:7px;border-top:2px solid var(--gold);border-right:2px solid var(--gold);transform:rotate(45deg)}
   [dir="rtl"] .col-layout.has-list .ct.shown>.ct-row a::after{border-right:0;border-left:2px solid var(--gold);transform:rotate(-45deg)}
-  .col-layout.has-list .col-tree li a{transition:background .15s,color .15s}
+  .col-layout.has-list .col-tree li a{transition:background .05s,color .05s}
   .col-layout.has-list .ct:not(.shown)>.ct-row a.on{background:none;color:inherit;font-weight:700;box-shadow:inset 3px 0 0 var(--gold)}
   [dir="rtl"] .col-layout.has-list .ct:not(.shown)>.ct-row a.on{box-shadow:inset -3px 0 0 var(--gold)}
   .col-layout.has-list .ct:not(.shown)>.ct-row a.on small{background:#e4e2dc;color:var(--ink)}
@@ -5611,7 +5611,7 @@ function MXBOOT(DATA){
       li.addEventListener('mouseenter', function(){
         clearTimeout(catTimer); clearTimeout(closeTimer);
         // Heading diagonally for the list: wait a moment so the categories on the way don't take over
-        if (curLi && curLi !== li && list.classList.contains('open')) catTimer = setTimeout(function(){ if (li.matches(':hover')) open(li); }, clAiming(list) ? 170 : 90);
+        if (curLi && curLi !== li && list.classList.contains('open') && clAiming(list)) catTimer = setTimeout(function(){ if (li.matches(':hover')) open(li); }, 110);
         else open(li);
       });
       li.addEventListener('mouseleave', function(){ clearTimeout(catTimer); scheduleClose(); });
