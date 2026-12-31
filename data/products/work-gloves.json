@@ -4737,6 +4737,82 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1333",
+      "title": "Blizzard Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Cut-Resistant Gloves",
+      "also_in": [
+        "Mechanic & Impact Gloves",
+        "Winter Gloves"
+      ],
+      "tag": "New",
+      "spec": "Textured Synthetic Grip Palm · Black Four-Way Stretch Back · Retroreflective Piping",
+      "description": "A sleek all-black work glove built for confident grip and dependable comfort in cold conditions. The palm, thumb and fingertips are crafted from a textured synthetic grip material with a fine diamond pattern that holds securely on tools, handles and materials, while a padded black four-way stretch back flexes freely with the hand. Contrasting retroreflective white piping traces the side of the hand and returns light from headlamps in low-light conditions, and a snowflake badge marks its cold-weather design. A neoprene cuff with a moulded rubber MECAXE hook-and-loop strap secures a snug, adjustable fit, finished with a silver-bound cuff edge and a pull tab for quick donning.",
+      "images": [
+        "/assets/img/mx1333-front-w.webp",
+        "/assets/img/mx1333-palm-w.webp",
+        "/assets/img/mx1333-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Black / Silver",
+          "main": "#141414",
+          "trim": "#c8c8c8",
+          "image": "/assets/img/mx1333-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Textured diamond-pattern synthetic grip palm",
+        "Black four-way stretch back",
+        "Retroreflective white piping",
+        "Neoprene cuff with rubber MECAXE strap"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Palm",
+          "value": "Textured Diamond-Pattern Synthetic Grip Palm, Thumb And Fingertips"
+        },
+        {
+          "label": "Back",
+          "value": "Padded Black Four-Way Stretch Fabric With Snowflake Badge"
+        },
+        {
+          "label": "Visibility",
+          "value": "Retroreflective White Side Piping"
+        },
+        {
+          "label": "Closure",
+          "value": "Neoprene Cuff With Moulded Rubber MECAXE Hook-And-Loop Strap And Pull Tab"
+        },
+        {
+          "label": "Cuff",
+          "value": "Silver-Bound Cuff Edge"
+        },
+        {
+          "label": "Use",
+          "value": "Cold Stores, Winter Sites, Logistics, Construction, Maintenance And General Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 2
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
