@@ -590,6 +590,12 @@ content:
         - mx1339-palm-w.webp
         - mx1339-side.webp
         - mx1339-side-w.webp
+        - mx1340-front.webp
+        - mx1340-front-w.webp
+        - mx1340-palm.webp
+        - mx1340-palm-w.webp
+        - mx1340-side.webp
+        - mx1340-side-w.webp
         - cov-front.webp
         - cov-left.webp
         - cov-right.webp

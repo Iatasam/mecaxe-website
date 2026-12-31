@@ -5294,6 +5294,81 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1340",
+      "title": "Neptune Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Mechanic & Impact Gloves",
+      "also_in": [
+        "Assembly & Precision Gloves"
+      ],
+      "tag": "New",
+      "spec": "Blue TPR Impact Guards · Silicone-Printed Amara Palm · Elastic Cuff",
+      "description": "A crisp grey-and-blue impact glove built to protect the back of the hand while keeping the dexterity needed for assembly and handling work. Moulded blue TPR guards with a grid-segmented, flex-grooved profile cover the fingers, knuckles, metacarpals and the outer edge of the thumb, absorbing knocks without stiffening movement, with a bold MECAXE logo set into the knuckle plate. The back is built on a breathable light-grey mesh fabric that keeps air moving through long shifts. The palm is cut from durable grey synthetic amara with a black dot-pattern silicone print for a confident, slip-resistant grip on tools and parts, with black fourchettes between the fingers for added durability. A royal-blue elasticated cuff with the MECAXE emblem gives a snug, comfortable fit.",
+      "images": [
+        "/assets/img/mx1340-front-w.webp",
+        "/assets/img/mx1340-palm-w.webp",
+        "/assets/img/mx1340-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Grey / Blue",
+          "main": "#b8b8b8",
+          "trim": "#1f4fd1",
+          "image": "/assets/img/mx1340-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Moulded blue TPR guards on fingers, knuckles and thumb",
+        "Breathable grey mesh back",
+        "Grey amara palm with black silicone grip print",
+        "Royal-blue elastic cuff"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Impact Protection",
+          "value": "Moulded Blue TPR Guards On Fingers, Knuckles, Metacarpals And Thumb With MECAXE Logo"
+        },
+        {
+          "label": "Back",
+          "value": "Breathable Light-Grey Mesh Fabric"
+        },
+        {
+          "label": "Palm",
+          "value": "Grey Synthetic Amara With Black Dot-Pattern Silicone Print"
+        },
+        {
+          "label": "Fourchettes",
+          "value": "Black Synthetic Finger Forks"
+        },
+        {
+          "label": "Cuff",
+          "value": "Royal-Blue Elasticated Slip-On Cuff With MECAXE Emblem"
+        },
+        {
+          "label": "Use",
+          "value": "Assembly, Construction, Oil And Gas, Maintenance, Mining, Logistics And General Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 2
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
