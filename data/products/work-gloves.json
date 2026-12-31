@@ -5057,6 +5057,85 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1337",
+      "title": "Cinder Gloves",
+      "published": true,
+      "featured": true,
+      "sub_category": "Mechanic & Impact Gloves",
+      "also_in": [
+        "Assembly & Precision Gloves"
+      ],
+      "tag": "New",
+      "spec": "Orange TPR Impact Guards · Silicone-Printed Amara Palm · Grey Elastic Cuff",
+      "description": "A rugged impact glove that pairs bold orange armour with a discreet charcoal-grey build for dependable protection on demanding jobs. Moulded orange TPR guards with a raised, grid-segmented profile cover the fingers, knuckles, metacarpals and the outer edge of the thumb, absorbing knocks while flexing freely with the hand. The back is built on a breathable grey mesh fabric that keeps the hand cool through long shifts. The palm is cut from durable orange synthetic amara with an orange dot-pattern silicone print for a secure, slip-resistant hold, and a grey reinforcement at the thumb crotch strengthens the highest-wear zone. A grey elasticated cuff with a moulded rubber hook-and-loop closure delivers a snug, adjustable fit.",
+      "images": [
+        "/assets/img/mx1337-front-w.webp",
+        "/assets/img/mx1337-palm-w.webp",
+        "/assets/img/mx1337-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Grey / Orange",
+          "main": "#4a4a4a",
+          "trim": "#ff5a1f",
+          "image": "/assets/img/mx1337-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Moulded orange TPR guards on fingers, knuckles and thumb",
+        "Breathable grey mesh back",
+        "Orange amara palm with silicone grip print",
+        "Grey elastic cuff with hook-and-loop closure"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Impact Protection",
+          "value": "Moulded Orange TPR Guards On Fingers, Knuckles, Metacarpals And Thumb"
+        },
+        {
+          "label": "Back",
+          "value": "Breathable Grey Mesh Fabric"
+        },
+        {
+          "label": "Palm",
+          "value": "Orange Synthetic Amara With Orange Dot-Pattern Silicone Print"
+        },
+        {
+          "label": "Reinforcement",
+          "value": "Grey Synthetic Thumb-Crotch Reinforcement"
+        },
+        {
+          "label": "Cuff",
+          "value": "Grey Elasticated Cuff"
+        },
+        {
+          "label": "Closure",
+          "value": "Moulded Rubber Hook-And-Loop Wrist Strap"
+        },
+        {
+          "label": "Use",
+          "value": "Oil And Gas, Construction, Heavy Assembly, Maintenance, Mining, Logistics And General Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 3,
+        "rating_2": 2,
+        "rating_3": 2
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
