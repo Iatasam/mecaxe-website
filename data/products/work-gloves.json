@@ -4664,6 +4664,79 @@
       "theme": "auto"
     },
     {
+      "sku": "MX-1332",
+      "title": "Silver Assembly",
+      "published": true,
+      "featured": true,
+      "sub_category": "Assembly & Precision Gloves",
+      "also_in": [],
+      "tag": "New",
+      "spec": "Matte Black Grain Cowhide Palm · Breathable Grey Mesh Back · Hook-And-Loop Strap",
+      "description": "A sleek, lightweight assembly glove designed for precise handling and cool comfort through long shifts. The palm, fingers and thumb are crafted from matte black grain cowhide leather that offers a smooth, sensitive feel and a reliable grip on small parts, tools and panels, with a leather reinforcement between the thumb and index finger where wear is greatest. The back is tailored from a breathable light grey mesh fabric that lets heat and moisture escape, while black leather fingertip caps and fourchettes add durability across the fingers. A hook-and-loop wrist strap with a moulded rubber tab and a pull loop secures a snug, adjustable fit, finished with a black bound cuff edge.",
+      "images": [
+        "/assets/img/mx1332-front-w.webp",
+        "/assets/img/mx1332-palm-w.webp",
+        "/assets/img/mx1332-side-w.webp"
+      ],
+      "colors": [
+        {
+          "name": "Light Grey / Black",
+          "main": "#cfd0cf",
+          "trim": "#141414",
+          "image": "/assets/img/mx1332-front-w.webp"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "bullets": [
+        "Matte black grain cowhide palm and fingers",
+        "Reinforcement between thumb and index finger",
+        "Breathable light grey mesh back",
+        "Hook-and-loop strap with rubber tab"
+      ],
+      "specs": [
+        {
+          "label": "Standard",
+          "value": "EN ISO 21420 · EN 388"
+        },
+        {
+          "label": "Palm",
+          "value": "Matte Black Grain Cowhide Leather Palm, Fingers And Thumb"
+        },
+        {
+          "label": "Reinforcement",
+          "value": "Grain Leather Reinforcement Between Thumb And Index Finger"
+        },
+        {
+          "label": "Back",
+          "value": "Breathable Light Grey Mesh Fabric With Leather Fingertip Caps"
+        },
+        {
+          "label": "Closure",
+          "value": "Hook-And-Loop Wrist Strap With Moulded Rubber Tab And Pull Loop"
+        },
+        {
+          "label": "Cuff",
+          "value": "Black Bound Cuff Edge"
+        },
+        {
+          "label": "Use",
+          "value": "Precision Assembly, Automotive, Electronics, Maintenance And Light Handling"
+        }
+      ],
+      "ratings": {
+        "rating_1": 2,
+        "rating_2": 1,
+        "rating_3": 1
+      },
+      "theme": "auto"
+    },
+    {
       "sku": "MX-1273",
       "title": "Argon TIG",
       "published": true,
