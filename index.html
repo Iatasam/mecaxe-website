@@ -7752,6 +7752,78 @@ window.MXDATA.then(MXBOOT);
 })();
 </script>
 
+<!-- Neon 3-box banner demo for "Explore our product ranges": only runs when the address has ?demo=neon -->
+<script>
+(function(){
+  if (!/[?&]demo=neon\b/.test(location.search)) return;
+  document.documentElement.classList.add('neon3');
+  var st = document.createElement('style');
+  st.textContent =
+    'html.neon3 .ranges .rng-head{display:none!important}' +
+    '.nx{position:relative;overflow:hidden;padding:clamp(36px,5vw,64px) 16px clamp(40px,5vw,70px);background:radial-gradient(90% 80% at 50% 45%,#14213a 0%,#0c1424 45%,#060a13 100%);color:#fff;text-align:center}' +
+    '.nx::before{content:"";position:absolute;left:50%;bottom:-40%;width:90%;height:70%;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(217,224,33,.16),transparent);filter:blur(20px);pointer-events:none}' +
+    '.nx h2{position:relative;margin:0 0 6px;font:600 clamp(30px,3.6vw,52px)/1 var(--font-head);letter-spacing:.01em}' +
+    '.nx p{position:relative;margin:0 auto;max-width:560px;color:rgba(255,255,255,.62);font-size:15px}' +
+    '.nx-stage{position:relative;height:clamp(360px,34vw,470px);margin-top:clamp(18px,3vw,34px);perspective:1600px}' +
+    '.nx-b{--neon:#d9e021;position:absolute;left:50%;top:50%;width:clamp(230px,22vw,320px);aspect-ratio:.82;border-radius:28px;border:2px solid var(--neon);background:linear-gradient(165deg,#161d2b 0%,#0b0f18 60%,#080b12 100%);box-shadow:0 0 6px var(--neon),0 0 22px color-mix(in srgb,var(--neon) 60%,transparent),0 0 60px color-mix(in srgb,var(--neon) 25%,transparent),inset 0 0 26px color-mix(in srgb,var(--neon) 16%,transparent),0 40px 60px -20px rgba(0,0,0,.8);transform-style:preserve-3d;transition:transform .75s cubic-bezier(.2,.8,.2,1),opacity .6s,filter .6s,box-shadow .4s;cursor:pointer;color:#fff;text-decoration:none;display:block;overflow:hidden}' +
+    '.nx-b::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(70% 45% at 50% 0%,rgba(255,255,255,.08),transparent 70%);pointer-events:none}' +
+    '.nx-b .im{position:absolute;left:50%;top:38%;width:62%;height:50%;transform:translate(-50%,-50%);display:grid;place-items:center}' +
+    '.nx-b .im>*{max-width:100%;max-height:100%;width:auto;height:100%;object-fit:contain;filter:drop-shadow(0 20px 22px rgba(0,0,0,.7))}' +
+    '.nx-b .im svg{width:90%;height:auto}' +
+    '.nx-b .tx{position:absolute;left:0;right:0;bottom:22px;display:grid;gap:4px;justify-items:center}' +
+    '.nx-b .tx b{font:600 clamp(20px,1.9vw,28px)/1.05 var(--font-head);letter-spacing:.01em}' +
+    '.nx-b .tx small{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--neon)}' +
+    '.nx-b .go{margin-top:8px;padding:8px 16px;border-radius:30px;background:var(--neon);color:#0b0f18;font-size:13px;font-weight:700;opacity:0;transform:translateY(6px);transition:opacity .4s,transform .4s}' +
+    '.nx-b.c .go{opacity:1;transform:none}' +
+    '.nx-b.c{transform:translate(-50%,-50%) translateZ(140px) scale(1.08);z-index:3;animation:nxGlow 3.2s ease-in-out infinite}' +
+    '.nx-b.l{transform:translate(-50%,-50%) translateX(-86%) rotateY(32deg) translateZ(-40px) scale(.84);z-index:1;filter:brightness(.72)}' +
+    '.nx-b.r{transform:translate(-50%,-50%) translateX(86%) rotateY(-32deg) translateZ(-40px) scale(.84);z-index:1;filter:brightness(.72)}' +
+    '.nx-b.l:hover,.nx-b.r:hover{filter:brightness(.95)}' +
+    '.nx-b.l .go,.nx-b.r .go{display:none}' +
+    '.nx-floor{position:absolute;left:50%;bottom:2%;width:min(900px,90%);height:60px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(0,0,0,.65),transparent);pointer-events:none}' +
+    '@keyframes nxGlow{0%,100%{box-shadow:0 0 6px var(--neon),0 0 22px color-mix(in srgb,var(--neon) 60%,transparent),0 0 60px color-mix(in srgb,var(--neon) 25%,transparent),inset 0 0 26px color-mix(in srgb,var(--neon) 16%,transparent),0 40px 60px -20px rgba(0,0,0,.8)}50%{box-shadow:0 0 10px var(--neon),0 0 34px color-mix(in srgb,var(--neon) 75%,transparent),0 0 90px color-mix(in srgb,var(--neon) 35%,transparent),inset 0 0 34px color-mix(in srgb,var(--neon) 22%,transparent),0 40px 60px -20px rgba(0,0,0,.8)}}' +
+    '@media (max-width:760px){.nx-stage{height:380px}.nx-b{width:200px}.nx-b.l{transform:translate(-50%,-50%) translateX(-62%) rotateY(32deg) translateZ(-60px) scale(.72)}.nx-b.r{transform:translate(-50%,-50%) translateX(62%) rotateY(-32deg) translateZ(-60px) scale(.72)}}' +
+    '@media (prefers-reduced-motion:reduce){.nx-b{transition:none;animation:none!important}}';
+  document.head.appendChild(st);
+
+  var R = [
+    {k:'workwear', name:'Safety Workwear', img:'<img src="assets/img/p-parka.webp" alt="">'},
+    {k:'moto', name:'Motorbike Wear', img:'<img src="assets/img/p-jacket-rl.webp" alt="">'},
+    {k:'uniform', name:'Uniforms & Costumes', img:'<svg viewBox="0 0 200 220" style="--g1:#1f2a44;--g2:#c9ced3;--g3:#f2b51d" aria-hidden="true"><use href="#g-shirt"></use></svg>'}
+  ];
+  var order = ['workwear','moto','uniform'], root;
+  function count(k){ var n = document.getElementById('rng-n-' + k); return n && n.textContent.trim() ? n.textContent.trim() : ''; }
+  function place(){
+    var c = order[0], l = order[1], r = order[2];
+    root.querySelectorAll('.nx-b').forEach(function(b){
+      var k = b.dataset.k; b.classList.remove('c','l','r');
+      b.classList.add(k === c ? 'c' : k === l ? 'l' : 'r');
+      var sm = b.querySelector('small'); var n = count(k); sm.textContent = n ? (/\D/.test(n) ? n : n + ' categories') : ' ';
+    });
+  }
+  function pick(k){
+    if (order[0] === k) { var g = document.getElementById('tiles'); if (g) g.scrollIntoView({behavior:'smooth', block:'start'}); return; }
+    var old = order[0]; var i = order.indexOf(k);
+    order[0] = k; order[i] = old; place();
+    var t = document.querySelector('.rng-tabs [data-rng="' + k + '"]'); if (t) t.click();
+  }
+  function init(){
+    var sec = document.getElementById('collections'), head = sec && sec.querySelector('.rng-head');
+    if (!head) return setTimeout(init, 300);
+    var h = document.getElementById('col-title'), p = head.querySelector('p');
+    root = document.createElement('div'); root.className = 'nx';
+    root.innerHTML = '<h2>' + (h ? h.textContent : 'EXPLORE OUR PRODUCT RANGES') + '</h2><p>' + (p ? p.textContent : '') + '</p>' +
+      '<div class="nx-stage">' + R.map(function(r){
+        return '<a class="nx-b" href="#collections" data-k="' + r.k + '"><span class="im">' + r.img + '</span><span class="tx"><b>' + r.name.replace(/&/g,'&amp;') + '</b><small></small><span class="go">View categories →</span></span></a>';
+      }).join('') + '<div class="nx-floor"></div></div>';
+    head.insertAdjacentElement('afterend', root);
+    root.addEventListener('click', function(e){ var b = e.target.closest('.nx-b'); if (!b) return; e.preventDefault(); pick(b.dataset.k); });
+    place(); setTimeout(place, 1500);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>
+
 <!-- Mobile layout demo: only runs when the address has ?demo=mobile -->
 <script>
 (function(){
