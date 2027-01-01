@@ -1331,6 +1331,19 @@ body.pp-sticky-on .wa,body.pp-sticky-on .to-top{bottom:92px}
   .col-layout.hov .cat-list .cl-st:hover::after{animation:mxShine .55s ease-out}
 }
 @keyframes mxShine{to{transform:translateX(120%)}}
+/* Left category list (desktop): rounded blocks like the sub-category panel; hover shows a soft dull block, not full black */
+@media (min-width:961px){
+  .col-side ul.col-tree,.col-side .col-tree{gap:3px}
+  .col-side li a{border-radius:10px;border-bottom:0!important}
+  .col-side .ct-row{border-bottom:0}
+  .col-side li a:hover{background:rgba(20,21,22,.07)}
+  .col-layout.has-list .ct.shown>.ct-row a,.col-layout.has-list .ct.shown>.ct-row a.on{background:rgba(20,21,22,.08);color:var(--ink);font-weight:700;box-shadow:none}
+  .col-layout.has-list .ct.shown>.ct-row a small{background:var(--gold);color:var(--ink)}
+  .col-layout.has-list .ct.shown>.ct-row a::after{border-color:var(--ink)}
+  .col-layout.has-list .col-tree li a{transition:background-color .12s ease,color .12s ease}
+  .col-help{border-radius:12px}
+  .col-help .pill{border-radius:10px}
+}
 /* Header dropdown menus: Inter font */
 @font-face{font-family:'Inter';src:url(assets/fonts/inter-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:'Inter';src:url(assets/fonts/inter-latin-500-normal.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
