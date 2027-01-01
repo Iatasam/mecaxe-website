@@ -7621,21 +7621,32 @@ window.MXDATA.then(MXBOOT);
       el.classList.toggle('cf-on', a < .5);
     });
   }
-  function tick(){ cur += (tgt - cur) * .14; if (Math.abs(tgt - cur) < .002) cur = tgt; lay(); raf = cur === tgt ? 0 : requestAnimationFrame(tick); }
+  function tick(){ cur += (tgt - cur) * .075; if (Math.abs(tgt - cur) < .002) cur = tgt; lay(); raf = cur === tgt ? 0 : requestAnimationFrame(tick); }
   function go(v){ tgt = Math.max(0, Math.min(ts.length - 1, v)); if (!raf) raf = requestAnimationFrame(tick); }
   function reset(){
     grid = document.getElementById('tiles'); if (!grid) return;
     ts = [].slice.call(grid.querySelectorAll(':scope > .rng'));
     if (!mq.matches){ ts.forEach(function(el){ el.style.transform = el.style.zIndex = el.style.filter = el.style.opacity = ''; }); return; }
     cur = tgt = Math.floor((ts.length - 1) / 2); lay();
-    if (!grid.querySelector('.cf-hint')) grid.insertAdjacentHTML('beforeend', '<div class="cf-hint">Move the mouse left or right to browse</div>');
+    if (!grid.querySelector('.cf-hint')) grid.insertAdjacentHTML('beforeend', '<div class="cf-hint">Point at a category to bring it to the centre</div>');
   }
   function init(){
     grid = document.getElementById('tiles'); if (!grid){ return setTimeout(init, 300); }
+    /* the tile under the mouse comes to the centre; a short pause and a small mouse move are needed before the next pick, so tiles sliding under a still mouse do not jump */
+    var lastPick = 0, lx = -999, ly = -999, pending = -1, pt = 0;
+    function pickAt(x, y){
+      var el = document.elementFromPoint(x, y), a = el && el.closest && el.closest('#tiles .rng');
+      return a ? ts.indexOf(a) : -1;
+    }
     grid.addEventListener('pointermove', function(e){
       if (!mq.matches || !ts.length) return;
-      var r = grid.getBoundingClientRect(), f = (e.clientX - r.left - r.width * .1) / (r.width * .8);
-      go(f * (ts.length - 1)); clearTimeout(snap); snap = setTimeout(function(){ go(Math.round(tgt)); }, 160);
+      if (Math.abs(e.clientX - lx) + Math.abs(e.clientY - ly) < 10) return;
+      lx = e.clientX; ly = e.clientY;
+      var k = pickAt(lx, ly); if (k < 0) return;
+      var now = performance.now();
+      if (now - lastPick < 420){ pending = k; clearTimeout(pt); pt = setTimeout(function(){ if (pending > -1 && pending !== Math.round(tgt)){ lastPick = performance.now(); go(pending); } pending = -1; }, 420 - (now - lastPick)); return; }
+      pending = -1; if (k === Math.round(tgt)) return;
+      lastPick = now; go(k);
     });
     grid.addEventListener('pointerleave', function(){ go(Math.round(tgt)); });
     /* any tile opens its category on click, centred or not */
