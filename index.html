@@ -3999,7 +3999,7 @@ html.pp2 .pp-main .garment.pphoto{filter:none!important}
       <form class="cform" id="c-form">
         <h2 data-cms="pg_contact_us.t05">Send us a message</h2>
         <div class="row2"><label for="c-name">Name *<input id="c-name" required autocomplete="name"></label><label for="c-company">Company<input id="c-company" autocomplete="organization"></label></div>
-        <div class="row2"><label for="c-email">Email *<input id="c-email" type="email" required autocomplete="email"></label><label for="c-phone">Phone<span class="tel"><span class="tel-cc"><b class="tel-show">+1</b><select data-tel="c-phone" aria-label="Country code"></select></span><input id="c-phone" type="tel" autocomplete="tel-national" inputmode="tel"></span></label></div>
+        <div class="row2"><label for="c-email">Email *<input id="c-email" type="email" required autocomplete="email"></label><label for="c-phone">Phone *<span class="tel"><span class="tel-cc"><b class="tel-show">+1</b><select data-tel="c-phone" aria-label="Country code"></select></span><input id="c-phone" type="tel" required minlength="6" autocomplete="tel-national" inputmode="tel"></span></label></div>
         <label for="c-type">What is it about?<select id="c-type"><option>Retail order</option><option>Wholesale / bulk order</option><option>Private label / OEM</option><option>Catalog request</option><option>Other enquiry</option></select></label>
         <label for="c-msg">Message *<textarea id="c-msg" required placeholder="Type your message, or tap a question below"></textarea></label>
         <div class="c-sugg" id="c-sugg"><div></div></div>
@@ -4135,7 +4135,7 @@ html.pp2 .pp-main .garment.pphoto{filter:none!important}
     <form class="cb-form" id="cb-form" novalidate>
       <label class="visually-hidden" for="cb-name" data-cms="pg_contact_us.t20">Your name</label><input id="cb-name" placeholder="Your name" autocomplete="name" required>
       <label class="visually-hidden" for="cb-email" data-cms="pg_contact_us.t21">Email</label><input id="cb-email" type="email" placeholder="Email" autocomplete="email" required>
-      <label class="visually-hidden" for="cb-phone" data-cms="pg_contact_us.t22">Phone (optional)</label><span class="tel"><span class="tel-cc"><b class="tel-show">+1</b><select data-tel="cb-phone" aria-label="Country code"></select></span><input id="cb-phone" type="tel" placeholder="Phone (optional)" autocomplete="tel-national" inputmode="tel"></span>
+      <label class="visually-hidden" for="cb-phone" data-cms="pg_contact_us.t22">Phone</label><span class="tel"><span class="tel-cc"><b class="tel-show">+1</b><select data-tel="cb-phone" aria-label="Country code"></select></span><input id="cb-phone" type="tel" placeholder="Phone" required pattern="[0-9 ()+\-]{6,}" autocomplete="tel-national" inputmode="tel"></span>
       <label class="visually-hidden" for="cb-text" data-cms="pg_contact_us.t23">Your message</label><input id="cb-text" class="cb-text" placeholder="Your message" required>
       <div class="cb-btns"><button class="cb-send" type="submit" data-cms="pg_contact_us.t24">Send Message</button><button class="cb-wa" type="button" id="cb-wa" aria-label="Send on WhatsApp" title="Send on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6A9.4 9.4 0 0 0 3.9 16.7L2.6 21.4L7.5 20.1A9.4 9.4 0 1 0 12 2.6Z" fill="#fff"/><path d="M12 4.2A7.8 7.8 0 0 0 5.4 16.2L4.8 18.9L7.6 18.2A7.8 7.8 0 1 0 12 4.2Z" fill="#25D366"/><path d="M9 7.9C9.3 7.3 9.8 7.3 10.1 7.6L10.9 9.4C11 9.7 10.9 10 10.7 10.2L10.2 10.7C10.7 11.9 11.7 12.9 12.9 13.5L13.4 13C13.6 12.8 13.9 12.7 14.2 12.8L15.9 13.6C16.2 13.8 16.2 14.3 15.7 14.7C15.1 15.3 14.2 15.6 13.3 15.3C11 14.5 9.2 12.7 8.4 10.4C8.1 9.5 8.4 8.5 9 7.9Z" fill="#fff"/></svg></button></div>
     </form>
@@ -6830,17 +6830,17 @@ function MXBOOT(DATA){
     }
     function ok(fields){
       var bad = fields.filter(function(id){ return !$('#' + id).checkValidity(); });
-      if (bad.length){ $('#' + bad[0]).focus(); msg.textContent = T('Please fill in your name, email and message.'); return false; }
+      if (bad.length){ $('#' + bad[0]).focus(); msg.textContent = T('Please fill in your name, email, phone and message.'); return false; }
       return true;
     }
     f.addEventListener('submit', function(e){
       e.preventDefault();
-      if (!ok(['cb-name', 'cb-email', 'cb-text'])) return;
+      if (!ok(['cb-name', 'cb-email', 'cb-phone', 'cb-text'])) return;
       MXT.lead('email'); location.href = 'mailto:' + EMAIL1 + '?subject=' + encodeURIComponent('Inquiry from ' + $('#cb-name').value.trim()) + '&body=' + encodeURIComponent(text());
       msg.textContent = T('Your email app has opened with your message. Press Send to deliver it.');
     });
     $('#cb-wa').addEventListener('click', function(){
-      if (!ok(['cb-name', 'cb-text'])) return;
+      if (!ok(['cb-name', 'cb-phone', 'cb-text'])) return;
       window.open(waLink('Hello MECAXE International,\n\n' + text()), '_blank', 'noopener');
       msg.textContent = T('WhatsApp has opened with your message. Press Send to deliver it.');
     });
@@ -7516,7 +7516,7 @@ window.MXDATA.then(MXBOOT);
     var rules = {
       'c-name': function(v){ return v.trim().length < 2 ? 'Enter your name' : ''; },
       'c-email': function(v){ return !v.trim() ? 'Enter your email address' : (/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) ? '' : 'Enter an email address like name@company.com'); },
-      'c-phone': function(v){ return v.trim() && v.replace(/\D/g, '').length < 6 ? 'Enter a valid phone number' : ''; },
+      'c-phone': function(v){ return !v.trim() ? 'Enter your phone number' : (v.replace(/\D/g, '').length < 6 ? 'Enter a valid phone number' : ''); },
       'c-msg': function(v){ return v.trim().length < 10 ? 'Tell us a little more: at least 10 characters' : ''; }
     };
     var h2 = f.querySelector('h2'); var req = document.createElement('p'); req.className = 'ux-req'; req.textContent = 'Fields marked * are required.'; h2.insertAdjacentElement('afterend', req);
@@ -7527,7 +7527,7 @@ window.MXDATA.then(MXBOOT);
     if (msg){ var hint = document.createElement('span'); hint.className = 'ux-hint'; hint.id = 'c-msg-hint'; hint.textContent = 'For a faster quote, include the product, quantity and destination country.'; msg.insertAdjacentElement('afterend', hint); }
     Object.keys(rules).forEach(function(id){
       var el = document.getElementById(id); if (!el) return;
-      var er = document.createElement('span'); er.className = 'ux-err'; er.id = id + '-err'; el.parentNode.appendChild(er);
+      var er = document.createElement('span'); er.className = 'ux-err'; er.id = id + '-err'; var telBox = el.closest('.tel'); if (telBox) telBox.insertAdjacentElement('afterend', er); else el.parentNode.appendChild(er);
       el.setAttribute('aria-describedby', (el.getAttribute('aria-describedby') ? el.getAttribute('aria-describedby') + ' ' : '') + er.id + (id === 'c-msg' ? ' c-msg-hint' : ''));
       el.addEventListener('blur', function(e){ if (e.relatedTarget && e.relatedTarget.type === 'submit') return; check(id, true); });
       el.addEventListener('input', function(){ if (el.closest('label').classList.contains('bad')) check(id, true); });
