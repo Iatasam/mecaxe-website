@@ -1331,6 +1331,11 @@ body.pp-sticky-on .wa,body.pp-sticky-on .to-top{bottom:92px}
   .col-layout.hov .cat-list .cl-st:hover::after{animation:mxShine .55s ease-out}
 }
 @keyframes mxShine{to{transform:translateX(120%)}}
+/* Header dropdown menus: Inter font */
+@font-face{font-family:'Inter';src:url(assets/fonts/inter-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url(assets/fonts/inter-latin-500-normal.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Inter';src:url(assets/fonts/inter-latin-700-normal.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+.mega .ww-h,.mega .ww-cat li a,.mega .ww-all,.mega h4,.mega-cols a,.mega-cols button{font-family:'Inter','Noto Sans Arabic',system-ui,-apple-system,'Segoe UI',sans-serif;letter-spacing:-.005em}
 /* Sub-category panel: no scrollbar flashing while it opens (still scrolls with wheel or touch if ever needed) */
 .cat-list{scrollbar-width:none!important;-ms-overflow-style:none}
 .cat-list::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}
@@ -6640,6 +6645,32 @@ function MXBOOT(DATA){
   // ---------- Click: soft "tik" sound and a neon ripple ----------
   (function(){
     var ctx = null, last = 0;
+    var lastSoft = 0;
+    // Header dropdown menus: a tiny "tik" each time the mouse moves onto another item, like scrolling an iPhone picker.
+    // Move the mouse faster and the ticks come faster. (Browsers allow sound only after the visitor's first click or tap.)
+    function softTick(){
+      var AC = window.AudioContext || window.webkitAudioContext; if (!AC || !ctx) return;
+      var now = performance.now(); if (now - lastSoft < 28) return; lastSoft = now;
+      try {
+        if (ctx.state !== 'running') return;
+        var t = ctx.currentTime + 0.001, o = ctx.createOscillator(), g = ctx.createGain(), hp = ctx.createBiquadFilter();
+        hp.type = 'highpass'; hp.frequency.value = 900; hp.connect(ctx.destination);
+        o.type = 'triangle'; o.frequency.setValueAtTime(3200, t); o.frequency.exponentialRampToValueAtTime(1700, t + 0.012);
+        g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.06, t + 0.0012); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.022);
+        o.connect(g); g.connect(hp); o.start(t); o.stop(t + 0.03);
+      } catch(e){}
+    }
+    var hovEl = null;
+    document.addEventListener('mouseover', function(e){
+      var a = e.target.closest && e.target.closest('.mega .ww-cat li a, .mega .ww-h, .mega .ww-all, .mega-cols a, .mega-cols button');
+      if (a === hovEl) return; hovEl = a;
+      if (a) softTick();
+    }, {passive:true});
+    function wake(){
+      var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+      try { if (!ctx) ctx = new AC(); if (ctx.state === 'suspended') ctx.resume(); } catch(e){}
+    }
+    ['pointerdown','keydown','touchstart'].forEach(function(ev){ window.addEventListener(ev, wake, {capture:true, passive:true}); });
     function tick(){
       var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
       var now = performance.now(); if (now - last < 35) return; last = now;
