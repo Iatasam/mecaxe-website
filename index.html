@@ -1331,6 +1331,11 @@ body.pp-sticky-on .wa,body.pp-sticky-on .to-top{bottom:92px}
   .col-layout.hov .cat-list .cl-st:hover::after{animation:mxShine .55s ease-out}
 }
 @keyframes mxShine{to{transform:translateX(120%)}}
+/* Sub-category flyout: no white edge around the black header */
+@media (min-width:961px){
+  .col-layout.hov .cat-list{border:0!important;box-shadow:0 26px 60px -18px rgba(0,0,0,.45)!important;overflow:hidden auto;border-radius:12px}
+  .col-layout.hov .cat-list .cl-head{border-radius:12px 12px 0 0;margin:0}
+}
 /* Left category list (desktop): rounded blocks like the sub-category panel; hover shows a soft dull block, not full black */
 @media (min-width:961px){
   .col-side ul.col-tree,.col-side .col-tree{gap:3px}
