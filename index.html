@@ -6686,7 +6686,7 @@ function MXBOOT(DATA){
   (function(){
     var ctx = null, last = 0;
     var lastSoft = 0;
-    // Header dropdown menus: a tiny "tik" each time the mouse moves onto another item, like scrolling an iPhone picker.
+    // Header dropdown menus and the collection category list + sub-category panel: a tiny "tik" each time the mouse moves onto another item, like scrolling an iPhone picker.
     // Move the mouse faster and the ticks come faster. (Browsers allow sound only after the visitor's first click or tap.)
     function softTick(){
       var AC = window.AudioContext || window.webkitAudioContext; if (!AC || !ctx) return;
@@ -6702,7 +6702,7 @@ function MXBOOT(DATA){
     }
     var hovEl = null;
     document.addEventListener('mouseover', function(e){
-      var a = e.target.closest && e.target.closest('.mega .ww-cat li a, .mega .ww-h, .mega .ww-all, .mega-cols a, .mega-cols button');
+      var a = e.target.closest && e.target.closest('.mega .ww-cat li a, .mega .ww-h, .mega .ww-all, .mega-cols a, .mega-cols button, .col-side .col-tree li a, .cat-list .cl-st, .cat-list .cl-all');
       if (a === hovEl) return; hovEl = a;
       if (a) softTick();
     }, {passive:true});
