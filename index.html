@@ -7638,10 +7638,7 @@ window.MXDATA.then(MXBOOT);
       go(f * (ts.length - 1)); clearTimeout(snap); snap = setTimeout(function(){ go(Math.round(tgt)); }, 160);
     });
     grid.addEventListener('pointerleave', function(){ go(Math.round(tgt)); });
-    grid.addEventListener('click', function(e){
-      var a = e.target.closest('.rng'); if (!a || !mq.matches) return;
-      var k = ts.indexOf(a); if (k > -1 && !a.classList.contains('cf-on')){ e.preventDefault(); e.stopPropagation(); go(k); }
-    }, true);
+    /* any tile opens its category on click, centred or not */
     new MutationObserver(function(){ clearTimeout(reset.t); reset.t = setTimeout(reset, 60); }).observe(grid, {childList: true});
     addEventListener('resize', function(){ reset(); });
     reset();
