@@ -1330,6 +1330,9 @@ body.pp-sticky-on .wa,body.pp-sticky-on .to-top{bottom:92px}
   .col-layout.hov .cat-list .cl-st:hover::after{animation:mxShine .55s ease-out}
 }
 @keyframes mxShine{to{transform:translateX(120%)}}
+/* Sub-category panel: no scrollbar flashing while it opens (still scrolls with wheel or touch if ever needed) */
+.cat-list{scrollbar-width:none!important;-ms-overflow-style:none}
+.cat-list::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}
 @media (prefers-reduced-motion:reduce){ .col-layout.hov .cat-list .cl-st:hover::after{animation:none!important} }
 
 /* Certificates page: commitment paragraph */
