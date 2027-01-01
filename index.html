@@ -5934,9 +5934,29 @@ function MXBOOT(DATA){
 
   // ---------- Header: transparent at top, fixed + solid after scrolling ----------
   var header = $('#header'), toTop = $('#to-top'), ticking = false;
+  // fixes after 140px down; on the way up it stays solid until the very top, then settles into place
+  // (no jump off-screen and no cream-to-transparent flash half way up the hero)
+  function setFixed(y){
+    var fixed = header.classList.contains('is-fixed');
+    if (!fixed && y > 140){
+      header.style.transition = 'none'; header.classList.add('is-fixed');
+      requestAnimationFrame(function(){ header.style.transition = ''; });
+    } else if (fixed && y < 12){
+      var before = header.getBoundingClientRect().top;
+      header.classList.remove('is-fixed');
+      var dy = before - header.getBoundingClientRect().top;
+      if (dy && !reduce){
+        header.style.transition = 'none'; header.style.transform = 'translateY(' + dy + 'px)';
+        header.getBoundingClientRect();
+        header.style.transition = 'transform .35s cubic-bezier(.2,.8,.2,1),background .35s,color .35s';
+        header.style.transform = '';
+        setTimeout(function(){ header.style.transition = ''; }, 400);
+      }
+    }
+  }
   function onScroll(){
     var y = window.scrollY || window.pageYOffset;
-    header.classList.toggle('is-fixed', y > 140);
+    setFixed(y);
     toTop.classList.toggle('show', y > 700);
     updateShowcase();
     ticking = false;
