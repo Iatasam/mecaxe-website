@@ -7607,7 +7607,7 @@ window.MXDATA.then(MXBOOT);
     '.mbn-bub{position:absolute;top:-25px;left:-26px;will-change:transform;width:52px;height:52px;border-radius:50%;background:#d9e021;box-shadow:0 8px 18px rgba(217,224,33,.35);pointer-events:none;z-index:0}',
     '.mbn a,.mbn button{position:relative;z-index:1}',
     '.mbn a svg,.mbn button svg{transition:transform .5s cubic-bezier(.5,1.6,.45,.9),color .3s}',
-    '.mbn .on svg{transform:translateY(-27px);color:#13233a}',
+    '.mbn .on svg{transform:translateY(-24px);color:#13233a}',
     '.mbn .on span{color:#d9e021}',
     '.mbn .mbn-wa.on svg{fill:#13233a}',
     '.mbn a,.mbn button{display:grid;justify-items:center;align-content:center;gap:3px;height:64px;padding:0;border:0;background:none;color:rgba(255,255,255,.72);font:600 11px/1 var(--font-body,inherit);text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}',
@@ -7695,7 +7695,7 @@ window.MXDATA.then(MXBOOT);
     bgPath.setAttribute('d', 'M0 0H' + (x - 62) + 'C' + (x - 40) + ' 0 ' + (x - 41) + ' 37 ' + x + ' 37C' + (x + 41) + ' 37 ' + (x + 40) + ' 0 ' + (x + 62) + ' 0H' + w + 'V' + h + 'H0Z');
     bub.style.transform = 'translateX(' + x + 'px)';
   }
-  function target(i){ return (i + .5) * nav.clientWidth / items.length; }
+  function target(i){ var el = items[i]; return el.offsetLeft + el.offsetWidth / 2; }
   function slide(to){
     cancelAnimationFrame(anim);
     if (curX === null || matchMedia('(prefers-reduced-motion: reduce)').matches){ curX = to; shape(to); return; }
