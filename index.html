@@ -2601,6 +2601,7 @@ html.ann-drop .announce::after{content:"";position:absolute;left:0;bottom:0;heig
 .j-tab{position:relative;background:none;border:0;color:#fff;text-align:left;padding:20px 26px 22px;font-size:14.5px;font-weight:600;line-height:1.35;cursor:var(--cur-p,pointer);transition:background .3s;opacity:.72}
 .j-tab:hover{opacity:1;background:rgba(255,255,255,.05)}
 .j-tab.on{opacity:1;background:rgba(255,255,255,.07)}
+.j-tab:focus,.j-tab:focus-visible{outline:none!important;box-shadow:none!important}
 .j-tab i{position:absolute;left:0;top:-1px;height:3px;width:0;background:#a7bd05}
 .j-tab.on i{width:100%}
 .j-tab.on.run i{animation:jProg 3.5s linear forwards}
@@ -6561,10 +6562,31 @@ function MXBOOT(DATA){
       return '<button type="button" role="tab" class="j-tab" data-j="' + n + '"><span>' + esc(A.title) + '</span><i></i></button>';
     }).join('');
     var tabs = $$('.j-tab', box);
-    function mark(){ tabs.forEach(function(b, n){ var on = n === ji; b.classList.toggle('on', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); b.classList.remove('run'); if (on){ void b.offsetWidth; if (!hover && !reduce) b.classList.add('run'); } }); }
+    function mark(){ tabs.forEach(function(b, n){ var on = n === ji; b.classList.toggle('on', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); b.tabIndex = on ? 0 : -1; b.classList.remove('run'); if (on){ void b.offsetWidth; if (!hover && !reduce) b.classList.add('run'); } }); }
     function go(n){ ji = n; renderJournal(ji, true); mark(); }
     function tick(){ clearTimeout(timer); if (hover || reduce) return; timer = setTimeout(function(){ go((ji + 1) % COUNT); tick(); }, DELAY); }
     tabs.forEach(function(b){ b.addEventListener('click', function(){ go(+b.dataset.j); tick(); }); });
+    // Keyboard: Left / Right arrows (also Home / End) move the banner back and forth
+    function key(e){
+      var t = e.target; if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+      var n = null;
+      if (e.key === 'ArrowRight') n = (ji + 1) % COUNT;
+      else if (e.key === 'ArrowLeft') n = (ji - 1 + COUNT) % COUNT;
+      else if (box.contains(t) && e.key === 'Home') n = 0;
+      else if (box.contains(t) && e.key === 'End') n = COUNT - 1;
+      if (n == null) return;
+      e.preventDefault(); go(n); tick();
+      if (box.contains(t)) tabs[n].focus();
+    }
+    box.addEventListener('keydown', key);
+    var inView = false;
+    document.addEventListener('keydown', function(e){
+      if (!inView || box.contains(e.target) || e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      var r = sec.getBoundingClientRect(); if (r.top > innerHeight * .5 || r.bottom < innerHeight * .5) return;
+      key(e);
+    });
+    if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ inView = es[0].isIntersecting; }).observe(sec);
     if ('IntersectionObserver' in window){
       new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) tick(); else clearTimeout(timer); }); }).observe(sec);
     } else tick();
