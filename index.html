@@ -7595,14 +7595,16 @@ window.MXDATA.then(MXBOOT);
   if (!/[?&]demo=mobile\b/.test(location.search)) return;
   document.documentElement.classList.add('mdemo');
   var Q = '@media (max-width:760px){';
-  var css = '@property --x{syntax:"<percentage>";inherits:true;initial-value:10%}.mrng-more{display:none}' + Q + [
+  var css = '.mrng-more{display:none}' + Q + [
     /* app-style bottom bar; the floating WhatsApp and back-to-top buttons step aside */
     'html.mdemo .wa,html.mdemo .to-top{display:none!important}',
     'html.mdemo body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}',
     /* bottom bar with a curved notch that slides under the chosen icon; the icon rises into a round bubble */
-    '.mbn{position:fixed;left:0;right:0;bottom:0;z-index:70;display:grid;grid-template-columns:repeat(5,1fr);align-items:end;height:calc(64px + env(safe-area-inset-bottom));padding:0 4px env(safe-area-inset-bottom);background:none;--x:10%;transition:--x .55s cubic-bezier(.5,1.5,.45,.9)}',
-    '.mbn::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(13,17,24,.98);box-shadow:0 -10px 30px rgba(0,0,0,.25);-webkit-mask:radial-gradient(circle 37px at var(--x) 0,transparent 35.5px,#000 36.5px);mask:radial-gradient(circle 37px at var(--x) 0,transparent 35.5px,#000 36.5px)}',
-    '.mbn-bub{position:absolute;top:-25px;left:calc(var(--x) - 26px);width:52px;height:52px;border-radius:50%;background:#d9e021;box-shadow:0 8px 18px rgba(217,224,33,.35);pointer-events:none;z-index:0}',
+    '.mbn{position:fixed;left:0;right:0;bottom:0;z-index:70;display:grid;grid-template-columns:repeat(5,1fr);align-items:end;height:calc(64px + env(safe-area-inset-bottom));padding:0 4px env(safe-area-inset-bottom);background:none}',
+    '.mbn-bg{position:absolute;left:0;top:0;width:100%;height:100%;z-index:-1;overflow:visible;filter:drop-shadow(0 -8px 18px rgba(0,0,0,.25))}',
+    '.mbn .mbn-bg{width:100%;height:100%;stroke:none}',
+    '.mbn-bg path{fill:rgba(13,17,24,.98);stroke:none}',
+    '.mbn-bub{position:absolute;top:-25px;left:-26px;will-change:transform;width:52px;height:52px;border-radius:50%;background:#d9e021;box-shadow:0 8px 18px rgba(217,224,33,.35);pointer-events:none;z-index:0}',
     '.mbn a,.mbn button{position:relative;z-index:1}',
     '.mbn a svg,.mbn button svg{transition:transform .5s cubic-bezier(.5,1.6,.45,.9),color .3s}',
     '.mbn .on svg{transform:translateY(-27px);color:#13233a}',
@@ -7665,7 +7667,7 @@ window.MXDATA.then(MXBOOT);
   };
   var nav = document.createElement('nav'); nav.className = 'mbn'; nav.setAttribute('aria-label', 'Quick actions');
   nav.innerHTML =
-    '<span class="mbn-bub" aria-hidden="true"></span>' +
+    '<svg class="mbn-bg" aria-hidden="true" preserveAspectRatio="none"><path/></svg><span class="mbn-bub" aria-hidden="true"></span>' +
     '<a href="#top" class="mbn-home">' + I.home + '<span>Home</span></a>' +
     '<button type="button" class="mbn-shop">' + I.shop + '<span>Shop</span></button>' +
     '<button type="button" class="mbn-q">' + I.quote + '<span>Quote</span></button>' +
@@ -7684,13 +7686,33 @@ window.MXDATA.then(MXBOOT);
     if (T && typeof T.maximize === 'function'){ try { T.showWidget && T.showWidget(); T.maximize(); return; } catch(e){} }
     var w = document.querySelector('.mbn-wa'); if (w) w.click();
   });
-  /* move the bubble and notch to the tapped icon */
+  /* move the bubble and notch to the tapped icon: the bar is drawn as one smooth curve, no sharp corners */
   var items = [].slice.call(nav.querySelectorAll('a,button'));
+  var bgPath = nav.querySelector('.mbn-bg path'), bub = nav.querySelector('.mbn-bub'), curX = null, anim = 0;
+  function shape(x){
+    var w = nav.clientWidth, h = nav.clientHeight || 64;
+    nav.querySelector('.mbn-bg').setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+    bgPath.setAttribute('d', 'M0 0H' + (x - 62) + 'C' + (x - 40) + ' 0 ' + (x - 41) + ' 37 ' + x + ' 37C' + (x + 41) + ' 37 ' + (x + 40) + ' 0 ' + (x + 62) + ' 0H' + w + 'V' + h + 'H0Z');
+    bub.style.transform = 'translateX(' + x + 'px)';
+  }
+  function target(i){ return (i + .5) * nav.clientWidth / items.length; }
+  function slide(to){
+    cancelAnimationFrame(anim);
+    if (curX === null || matchMedia('(prefers-reduced-motion: reduce)').matches){ curX = to; shape(to); return; }
+    var from = curX, t0 = performance.now(), d = 560;
+    (function step(t){
+      var k = Math.min(1, (t - t0) / d), c = 1.5, e = 1 + (c + 1) * Math.pow(k - 1, 3) + c * Math.pow(k - 1, 2);
+      curX = from + (to - from) * e; shape(curX);
+      if (k < 1) anim = requestAnimationFrame(step);
+    })(t0);
+  }
+  var onIdx = 0;
   function pick(el){
     items.forEach(function(x){ x.classList.toggle('on', x === el); });
-    var i = items.indexOf(el); nav.style.setProperty('--x', ((i + .5) * 20) + '%');
+    onIdx = items.indexOf(el); slide(target(onIdx));
     if (navigator.vibrate) try { navigator.vibrate(8); } catch(e){}
   }
+  addEventListener('resize', function(){ if (nav.isConnected){ curX = target(onIdx); shape(curX); } });
   items.forEach(function(el){ el.addEventListener('click', function(){ pick(el); }); });
   function markHome(){ var h = location.hash; if (!h || h === '#top') pick(items[0]); else if (/^#contact/.test(h)) pick(nav.querySelector('.mbn-contact')); else if (/^#(collection|product)-/.test(h)) pick(nav.querySelector('.mbn-shop')); }
   window.addEventListener('hashchange', markHome); markHome();
