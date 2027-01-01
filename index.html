@@ -7595,17 +7595,21 @@ window.MXDATA.then(MXBOOT);
   if (!/[?&]demo=mobile\b/.test(location.search)) return;
   document.documentElement.classList.add('mdemo');
   var Q = '@media (max-width:760px){';
-  var css = '.mrng-more{display:none}' + Q + [
+  var css = '@property --x{syntax:"<percentage>";inherits:true;initial-value:10%}.mrng-more{display:none}' + Q + [
     /* app-style bottom bar; the floating WhatsApp and back-to-top buttons step aside */
     'html.mdemo .wa,html.mdemo .to-top{display:none!important}',
     'html.mdemo body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}',
-    '.mbn{position:fixed;left:0;right:0;bottom:0;z-index:70;display:grid;grid-template-columns:repeat(5,1fr);align-items:end;height:calc(64px + env(safe-area-inset-bottom));padding:0 4px env(safe-area-inset-bottom);background:rgba(13,17,24,.97);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid rgba(255,255,255,.08);box-shadow:0 -10px 30px rgba(0,0,0,.25)}',
+    /* bottom bar with a curved notch that slides under the chosen icon; the icon rises into a round bubble */
+    '.mbn{position:fixed;left:0;right:0;bottom:0;z-index:70;display:grid;grid-template-columns:repeat(5,1fr);align-items:end;height:calc(64px + env(safe-area-inset-bottom));padding:0 4px env(safe-area-inset-bottom);background:none;--x:10%;transition:--x .55s cubic-bezier(.5,1.5,.45,.9)}',
+    '.mbn::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(13,17,24,.98);box-shadow:0 -10px 30px rgba(0,0,0,.25);-webkit-mask:radial-gradient(circle 37px at var(--x) 0,transparent 35.5px,#000 36.5px);mask:radial-gradient(circle 37px at var(--x) 0,transparent 35.5px,#000 36.5px)}',
+    '.mbn-bub{position:absolute;top:-25px;left:calc(var(--x) - 26px);width:52px;height:52px;border-radius:50%;background:#d9e021;box-shadow:0 8px 18px rgba(217,224,33,.35);pointer-events:none;z-index:0}',
+    '.mbn a,.mbn button{position:relative;z-index:1}',
+    '.mbn a svg,.mbn button svg{transition:transform .5s cubic-bezier(.5,1.6,.45,.9),color .3s}',
+    '.mbn .on svg{transform:translateY(-27px);color:#13233a}',
+    '.mbn .on span{color:#d9e021}',
+    '.mbn .mbn-wa.on svg{fill:#13233a}',
     '.mbn a,.mbn button{display:grid;justify-items:center;align-content:center;gap:3px;height:64px;padding:0;border:0;background:none;color:rgba(255,255,255,.72);font:600 11px/1 var(--font-body,inherit);text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}',
     '.mbn svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}',
-    '.mbn .on{color:#d9e021}',
-    '.mbn .mbn-q{position:relative;color:#13233a}',
-    '.mbn .mbn-q i{display:grid;place-items:center;width:54px;height:54px;margin-top:-26px;border-radius:50%;background:#d9e021;box-shadow:0 8px 20px rgba(217,224,33,.35),0 0 0 5px rgba(13,17,24,.97)}',
-    '.mbn .mbn-q span{color:#d9e021}',
     '.mbn .mbn-wa svg{fill:#25D366;stroke:none}',
     'html.mdemo body.pp-sticky-on .pp-sticky{bottom:calc(64px + env(safe-area-inset-bottom))}',
     /* top bar on one line */
@@ -7635,9 +7639,9 @@ window.MXDATA.then(MXBOOT);
     '.mrng-more{display:block;margin:12px var(--pad,16px) 4px;width:calc(100% - 2 * var(--pad,16px));min-height:46px;border:1px solid rgba(255,255,255,.25);border-radius:30px;background:none;color:#fff;font:700 14px/1 var(--font-body,inherit);cursor:pointer}',
     '.mrng-more[hidden]{display:none}',
     /* live chat: a small round button above the bar */
-    '.mchat{position:fixed;right:14px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:69;width:46px;height:46px;border-radius:50%;border:0;display:grid;place-items:center;background:#13233a;color:#d9e021;box-shadow:0 6px 18px rgba(0,0,0,.3),0 0 0 2px rgba(217,224,33,.55);cursor:pointer;-webkit-tap-highlight-color:transparent}',
+    '.mchat{position:fixed;right:14px;bottom:calc(104px + env(safe-area-inset-bottom));z-index:69;width:46px;height:46px;border-radius:50%;border:0;display:grid;place-items:center;background:#13233a;color:#d9e021;box-shadow:0 6px 18px rgba(0,0,0,.3),0 0 0 2px rgba(217,224,33,.55);cursor:pointer;-webkit-tap-highlight-color:transparent}',
     '.mchat svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}',
-    'html.mdemo body.pp-sticky-on .mchat{bottom:calc(142px + env(safe-area-inset-bottom))}',
+    'html.mdemo body.pp-sticky-on .mchat{bottom:calc(164px + env(safe-area-inset-bottom))}',
     'html.mdemo body.menu-open .mchat,html.mdemo body.modal-open .mchat{display:none}',
     /* product page: no company blurb in the middle, tidy sticky bar */
     'html.mdemo .pp-more>.pp-kicker:first-child,html.mdemo .pp-more>.pp-kicker:first-child+p{display:none}',
@@ -7661,9 +7665,10 @@ window.MXDATA.then(MXBOOT);
   };
   var nav = document.createElement('nav'); nav.className = 'mbn'; nav.setAttribute('aria-label', 'Quick actions');
   nav.innerHTML =
+    '<span class="mbn-bub" aria-hidden="true"></span>' +
     '<a href="#top" class="mbn-home">' + I.home + '<span>Home</span></a>' +
     '<button type="button" class="mbn-shop">' + I.shop + '<span>Shop</span></button>' +
-    '<button type="button" class="mbn-q"><i>' + I.quote + '</i><span>Quote</span></button>' +
+    '<button type="button" class="mbn-q">' + I.quote + '<span>Quote</span></button>' +
     '<a class="mbn-wa" href="https://wa.me/923037007998?text=' + encodeURIComponent('Hello MECAXE International, I would like some information.') + '" target="_blank" rel="noopener">' + I.wa + '<span>WhatsApp</span></a>' +
     '<a href="#contact-us" class="mbn-contact">' + I.mail + '<span>Contact</span></a>';
   var chatBtn = document.createElement('button'); chatBtn.type = 'button'; chatBtn.className = 'mchat'; chatBtn.setAttribute('aria-label', 'Live chat'); chatBtn.innerHTML = I.chat;
@@ -7679,7 +7684,15 @@ window.MXDATA.then(MXBOOT);
     if (T && typeof T.maximize === 'function'){ try { T.showWidget && T.showWidget(); T.maximize(); return; } catch(e){} }
     var w = document.querySelector('.mbn-wa'); if (w) w.click();
   });
-  function markHome(){ var h = location.hash; nav.querySelector('.mbn-home').classList.toggle('on', !h || h === '#top'); }
+  /* move the bubble and notch to the tapped icon */
+  var items = [].slice.call(nav.querySelectorAll('a,button'));
+  function pick(el){
+    items.forEach(function(x){ x.classList.toggle('on', x === el); });
+    var i = items.indexOf(el); nav.style.setProperty('--x', ((i + .5) * 20) + '%');
+    if (navigator.vibrate) try { navigator.vibrate(8); } catch(e){}
+  }
+  items.forEach(function(el){ el.addEventListener('click', function(){ pick(el); }); });
+  function markHome(){ var h = location.hash; if (!h || h === '#top') pick(items[0]); else if (/^#contact/.test(h)) pick(nav.querySelector('.mbn-contact')); else if (/^#(collection|product)-/.test(h)) pick(nav.querySelector('.mbn-shop')); }
   window.addEventListener('hashchange', markHome); markHome();
 
   /* live chat: on phones the floating bubble hides; the bar's "Live chat" opens it */
